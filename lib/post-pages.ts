@@ -44,7 +44,7 @@ export const longDate = (d: string) => !d ? "Date to be set" :
 export type ArchiveItem = { group: string; title: string; date: string; url: string; summary: string; packageId: string };
 export function archiveGroups() {
   const groups = new Map<string, (ArchiveItem & { href: string; external: boolean })[]>();
-  for (const item of archive.items as ArchiveItem[]) {
+  for (const item of fixCopy(archive.items as ArchiveItem[])) {
     const own = item.packageId ? all.find((p) => p.id === item.packageId && isPublicPost(p)) : undefined;
     const card = { ...item, href: own ? `/p/${own.slug}` : item.url, external: !own };
     groups.set(item.group, [...(groups.get(item.group) ?? []), card]);
