@@ -26,8 +26,8 @@ const GENERAL = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
 const SERVICES = [
   { name: "Brand direction", what: "A workshop, voice and visual direction, and a one-page brand guide for science content." },
   { name: "Content strategy", what: "Content pillars, a 3- or 12-month calendar, a platform plan, an archive map and the measures that show it is working." },
-  { name: "Content production", what: "Carousels, single image posts, Reels, articles and newsletters, every one fact-checked and every image's licence recorded. Includes on-site capture days: photo and video at your event." },
-  { name: "Content operations", what: "Posting kits, scheduling set-up, licence audits, workflow design, a brand kit and templates, and training for your team." },
+  { name: "Content production", what: "Carousels, single image posts, Reels, articles and newsletters, every one fact-checked and every image's license recorded. Includes on-site capture days: photo and video at your event." },
+  { name: "Content operations", what: "Posting kits, scheduling set-up, license audits, workflow design, a brand kit and templates, and training for your team." },
   { name: "Content management", what: "Weekly running of your accounts, replies to your community on business days, scheduling and a basic monthly report." },
   { name: "AI for business and content", what: "Bringing AI into your business and content workflow: choosing the tools, setting up the steps, and checking what it writes against the sources before anything goes out." },
 ];

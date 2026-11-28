@@ -35,7 +35,7 @@ export function discoveryItems(now=new Date()):DiscoveryItem[] {
  ...essayAccounts.flatMap(a=>releasedEssays(a.key,now).map(p=>item(p.title,`/essays/${a.key}/${p.id}`,p.description,'Essay',a.name))),
  ...releasedDdwEssays(now).map(p=>item(p.title,`/writing/dutch-design-week/${p.family}/${p.slug}`,p.description,'Essay',p.familyLabel)),
  ...[
- ['Zero to One','/ideas','Concepts, proposals and working systems conceived by RN Collins.'],
+ ['Ideas','/ideas','Concepts, proposals and prototypes I came up with.'],
  ['Practice','/practice','How research becomes a framework, working system, or public resource.'],
  ['For organizations','/for-organizations','Ways to work together, from a question to a concrete project.'],
  ['Initiatives','/initiatives','Explore Aloha AI, Institutions of One, and neurocognitive systems research.'],

@@ -150,11 +150,11 @@ export const buildNotes: BuildNote[] = [
     status: "Live · internal · admin key required",
     statusKind: "live",
     linkHeld:
-      "The dashboard sits behind an admin key and holds enquiry data, so its address is not offered here. The write-up is the public record.",
+      "The dashboard sits behind an admin key and holds inquiry data, so its address is not offered here. The write-up is the public record.",
     problem:
-      "The NSAG assessment modules each collected enquiries on their own, so there was no single place to see which modules were drawing interest, from what kinds of organisation, or whether a tier was producing anything at all.",
+      "The NSAG assessment modules each collected inquiries on their own, so there was no single place to see which modules were drawing interest, from what kinds of organization, or whether a tier was producing anything at all.",
     does:
-      "Aggregates enquiries across the NSAG modules into one dashboard, filterable by module and by organisation tier, with totals for leads, active modules and organisations represented, and a CSV export.",
+      "Aggregates inquiries across the NSAG modules into one dashboard, filterable by module and by organization tier, with totals for leads, active modules and organizations represented, and a CSV export.",
     builtOn:
       "An admin-key gate in front of the dashboard; the lead data is not served until the key is accepted.",
     limits:
@@ -277,7 +277,7 @@ export const buildNotes: BuildNote[] = [
     problem:
       "Fifty-eight years of James Fadiman's recorded public output, from a 1968 KQED documentary through April 2026, is scattered across platforms that come and go.",
     does:
-      "Publishes a proposed knowledge infrastructure as a catalogue of 132 entries from 1968 to 2026. A scope audit dated 24 October 2026 marks 63 entries historical, dead, or without a URL. The page includes local search, an annotation demonstration, and an archive explorer.",
+      "Publishes a proposed knowledge infrastructure as a catalog of 132 entries from 1968 to 2026. A scope audit dated 24 October 2026 marks 63 entries historical, dead, or without a URL. The page includes local search, an annotation demonstration, and an archive explorer.",
     builtOn: "A single static HTML document served from Vercel. No build step, no dependencies, no account.",
     limits: "A catalog of the works, not copies of them, and not an authorized archive.",
   },
@@ -482,7 +482,7 @@ export const buildNotes: BuildNote[] = [
     does:
       "Evaluates one specific child-facing AI use in five steps: context, use, safeguards, decision and sources. Along the way it weighs the role the AI will play, the thinking it may replace, which adult stays involved, how much is at stake, and the data and safety protections. The decision logic is inspectable rather than hidden, and the output names the developmental capacities to protect, the questions to put to a vendor or school, and the signals to monitor.",
     builtOn:
-      "A static browser application with local persistence and dated source links, served from Vercel. The decision model draws on the AAP 2026 state-of-the-art review, UNICEF child-centred AI guidance, UNESCO guidance for education, US Department of Education FERPA guidance, the FTC's amended COPPA Rule, and the NIST Generative AI Profile.",
+      "A static browser application with local persistence and dated source links, served from Vercel. The decision model draws on the AAP 2026 state-of-the-art review, UNICEF child-centered AI guidance, UNESCO guidance for education, US Department of Education FERPA guidance, the FTC's amended COPPA Rule, and the NIST Generative AI Profile.",
     limits:
       "It doesn’t diagnose children, certify products, decide legal compliance or claim the long-term brain effects are known.",
     caseStudy: "ai-for-developing-brains",
@@ -557,7 +557,7 @@ export const buildNotes: BuildNote[] = [
       "Demonstrates pseudonymously linked pre and post questionnaire records held entirely in the browser, so the linkage design can be inspected rather than described.",
     builtOn: "A web app that saves your work in your browser, hosted on Vercel.",
     limits:
-      "Explicitly unvalidated. It does not measure effectiveness, knowledge gain, behaviour change or clinical outcomes, and no instrument in it has been normed.",
+      "Explicitly unvalidated. It does not measure effectiveness, knowledge gain, behavior change or clinical outcomes, and no instrument in it has been normed.",
     caseStudy: "cannabis-healthcare-impact-assessment",
   },
   {
@@ -644,12 +644,12 @@ export const buildNotes: BuildNote[] = [
     status: "Live · family guide for Hawaiʻi Tech Week 2026",
     statusKind: "live",
     problem:
-      "Competitive robotics has real on-ramps in Hawaiʻi, and no plain guide to them. The practical consequence is that the families who find their way in are disproportionately the ones who already knew someone inside, which turns a programme meant to widen access into one that quietly narrows it. The missing artefact is small: a page answering the questions a parent actually has, in the order they have them.",
+      "Competitive robotics has real on-ramps in Hawaiʻi, and no plain guide to them. The practical consequence is that the families who find their way in are disproportionately the ones who already knew someone inside, which turns a program meant to widen access into one that quietly narrows it. The missing artefact is small: a page answering the questions a parent actually has, in the order they have them.",
     does:
       "A one-page guide for families: what competitive robotics is, how to start, what it can cost, and where to look on Oʻahu, with local examples. The header says it was made with Oʻahu A.I. for the Hawaiʻi Tech Week 2026 showcase.",
     builtOn: "A static single-page site with an installable web manifest, served from Vercel.",
     limits:
-      "The page states that the organisations it describes did not produce or endorse the handout. Programs and costs change, so the page tells families to confirm current details with a local team or coach.",
+      "The page states that the organizations it describes did not produce or endorse the handout. Programs and costs change, so the page tells families to confirm current details with a local team or coach.",
     caseStudy: "keiki-robotics",
   },
   {
@@ -1067,7 +1067,7 @@ export const buildNotes: BuildNote[] = [
       "Sets out an interactive public-source decision room for a proposed pilot: the timeline, research universe, account portfolio and governance workflow it would use.",
     builtOn: "A static interactive site on Vercel with downloadable brief, report, deck and research registers.",
     limits:
-      "Proposed scope, not pilot results. It was not commissioned, authorised, reviewed, approved, endorsed or adopted by the organisation it addresses.",
+      "Proposed scope, not pilot results. It was not commissioned, authorized, reviewed, approved, endorsed or adopted by the organization it addresses.",
     caseStudy: "inflection-radar",
   },
 ];

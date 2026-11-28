@@ -7,7 +7,7 @@ import { builds, inventoryGeneratedAt, populatedCategories, projectCountLine } f
 export const metadata: Metadata = {
   alternates: { canonical: "/work" },
   title: "Selected Work",
-  description: "RN Collins’s case studies and live tools: research, guides, proposals and working projects.",
+  description: "My case studies and live tools: research, guides, proposals and working projects.",
 };
 
 export default function Page() {

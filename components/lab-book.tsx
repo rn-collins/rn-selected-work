@@ -62,7 +62,7 @@ const BLURB: Record<Id, string> = {
   "go-deeper": "Where to read next, by how deep you want to go.",
   "listen-watch": "Talks and podcasts, only ones watched or read in transcript.",
   bibliography: "Every source, what it found, and who paid for it.",
-  images: "Who made each image, its licence, and the data behind our charts.",
+  images: "Who made each image, its license, and the data behind our charts.",
   glossary: "The terms in this post, in plain words.",
   law: "The laws and rules, with the date their status was checked.",
   clinical: "Trial registrations, what was measured, and side effects.",
