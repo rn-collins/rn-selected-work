@@ -108,7 +108,7 @@ function AmendmentNote({ change }: { change: Amendment }) {
   return <details className={styles.amendment}>
     <summary>Web edition correction · October 18, 2026 · sources and original wording</summary>
     <p>{change.reason}</p>
-    {change.sources.length ? <ul>{change.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label}</a>{source.note ? ` — ${source.note}` : ""}</li>)}</ul> : null}
+    {change.sources.length ? <ul>{change.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label}</a>{source.note ? `: ${source.note}` : ""}</li>)}</ul> : null}
     <p><strong>As first published</strong></p>
     <blockquote>{change.original}</blockquote>
   </details>;
