@@ -9,7 +9,7 @@ export const revalidate = 3600;
 export function generateMetadata(): Metadata {
   return {
   title: "Tech From Here: sources",
-  description: "The listings and sources behind RN Collins's Tech From Here: NL posts from Dutch Design Week 2026, linked to the originals.",
+  description: "The listings and sources behind my Tech From Here: NL posts from Dutch Design Week 2026, linked to the originals.",
   alternates: { canonical: "/sources/tfh" },
   // Estate-wide page genre tag (see rn-estate-tools README): judged on completeness, not length.
   other: { "rn:kind": "reference", "rn:entries": String(tfhPostedSoFar().length) },
@@ -24,7 +24,7 @@ export default function TfhIndex() {
         <p className="eyebrow">Tech From Here: NL</p>
         <h1 className={styles.title}>Sources</h1>
         <p className={styles.intro}>
-          RN Collins&apos;s Tech From Here posts on the technology underneath places and events. Each one has a page
+          My Tech From Here posts on the technology underneath places and events. Each one has a page
           here listing the work it covers and every source it draws on, linked to the original. The address in a
           post&apos;s first reply leads to that post&apos;s page.
         </p>

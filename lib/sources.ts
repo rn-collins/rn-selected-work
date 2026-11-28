@@ -66,7 +66,7 @@ const TAKEOVER_INTRO = "The sources and the image credits behind this post, link
 
 export const accounts: Account[] = [
   { key: "ddw26", name: "Dutch Design Week 2026", timeZone: "Europe/Amsterdam", posts: sorted(ddw26),
-    blurb: "Sets on the Dutch Design Week 2026 programme: the listing, the sources and where each image comes from." },
+    blurb: "Sets on the Dutch Design Week 2026 program: the listing, the sources and where each image comes from." },
   { key: "venues", name: "Dutch Design Week venues", timeZone: "Europe/Amsterdam", posts: sorted(venues),
     blurb: "Eindhoven places that host Dutch Design Week, traced through the archive: sources and image credits." },
   { key: "makers", name: "Dutch Design Week makers", timeZone: "Europe/Amsterdam", posts: sorted(makers),
@@ -74,7 +74,7 @@ export const accounts: Account[] = [
   { key: "editions", name: "Dutch Design Week editions", timeZone: "Europe/Amsterdam", posts: sorted(editions),
     blurb: "Dutch Design Week year by year, 2015 to 2025: sources and image credits." },
   { key: "ddw27", name: "Dutch Design Week essays", timeZone: "Europe/Amsterdam", posts: sorted(ddw27),
-    blurb: "Essays on work in the Dutch Design Week 2026 programme: the sources and where each image comes from." },
+    blurb: "Essays on work in the Dutch Design Week 2026 program: the sources and where each image comes from." },
   { key: "dda", name: "Dutch Design Awards", timeZone: "Europe/Amsterdam", posts: sorted(dda),
     blurb: "The Dutch Design Awards year by year in the official photo archive: sources and image credits." },
   { key: "htw", name: "Tech From Here: Hawaiʻi", timeZone: "Pacific/Honolulu", posts: sorted(htw),

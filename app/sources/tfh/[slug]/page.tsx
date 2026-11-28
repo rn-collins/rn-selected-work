@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `Sources: ${p.title}`,
     description: isBeyond(p)
-      ? `The sources and image credits behind RN Collins's Tech From Here post "${p.title}", linked to the originals.`
-      : `The listing and sources behind RN Collins's Tech From Here post on "${p.title}" at Dutch Design Week 2026, linked to the originals.`,
+      ? `The sources and image credits behind my Tech From Here post "${p.title}", linked to the originals.`
+      : `The listing and sources behind my Tech From Here post on "${p.title}" at Dutch Design Week 2026, linked to the originals.`,
     alternates: { canonical: `/sources/tfh/${p.slug}` },
     // Estate-wide page genre tag (see rn-estate-tools README): judged on completeness, not length.
     other: { "rn:kind": "reference", "rn:entries": String(entryCount(p)) },
