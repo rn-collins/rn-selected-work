@@ -1,5 +1,5 @@
 import { PreviewFrame } from "./preview-frame";
-import { canPreview, hostOf } from "../lib/site-preview";
+import { canPreview, hostOf, staticShot } from "../lib/site-preview";
 
 export function hasPreview(url: string) {
   return canPreview(url);
@@ -19,5 +19,5 @@ export function LivePreview({
   compact?: boolean;
 }) {
   if (!url || !canPreview(url)) return null;
-  return <PreviewFrame url={url} title={title} host={hostOf(url)} compact={compact} />;
+  return <PreviewFrame url={url} title={title} host={hostOf(url)} compact={compact} image={staticShot(url) ?? undefined} />;
 }

@@ -15,11 +15,13 @@ export function PreviewFrame({
   title,
   host,
   compact = false,
+  image,
 }: {
   url: string;
   title: string;
   host: string;
   compact?: boolean;
+  image?: string;
 }) {
   return (
     <section className={compact ? "buildPreview buildPreview--tile" : "buildPreview"} aria-label={`${title} preview`}>
@@ -41,13 +43,18 @@ export function PreviewFrame({
           <span />
           <p>{host}</p>
         </div>
-        <iframe
-          src={proxySrc(url)}
-          title={`Preview of ${title}`}
-          loading="lazy"
-          referrerPolicy="no-referrer"
-          sandbox=""
-        />
+        {image ? (
+          // A page too large for the live proxy (data/previews.json "embed": false) shows its saved screenshot.
+          <img src={image} alt={`${title}, home page`} loading="lazy" style={{ display: "block", width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
+        ) : (
+          <iframe
+            src={proxySrc(url)}
+            title={`Preview of ${title}`}
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            sandbox=""
+          />
+        )}
       </div>
       {compact ? null : (
         <p className="buildPreviewNote">
