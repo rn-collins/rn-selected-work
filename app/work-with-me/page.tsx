@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/work-with-me" },
 };
 
-// A general address for museums, brands, science institutions and AI companies (RN, Nov 27). It lives only in
+// A general address for museums, brands, science institutions and AI work (RN, Nov 27). It lives only in
 // the Vercel env var RN_GENERAL_EMAIL, never in git; with no value set, the row is left out.
 const GENERAL = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
 
@@ -29,7 +29,7 @@ const SERVICES = [
   { name: "Content production", what: "Carousels, single image posts, Reels, articles and newsletters, every one fact-checked and every image's licence recorded. Includes on-site capture days: photo and video at your event." },
   { name: "Content operations", what: "Posting kits, scheduling set-up, licence audits, workflow design, a brand kit and templates, and training for your team." },
   { name: "Content management", what: "Weekly running of your accounts, replies to your community on business days, scheduling and a basic monthly report." },
-  { name: "AI expert work", what: "Checking and writing what AI tools say about the brain and health: each claim traced to the paper, then rewritten so it's accurate and clear." },
+  { name: "AI for business and content", what: "Bringing AI into your business and content workflow: choosing the tools, setting up the steps, and checking what it writes against the sources before anything goes out." },
 ];
 
 const PROCESS = [
@@ -136,7 +136,7 @@ export default function WorkWithMePage() {
           <div>
             <p className={s.headline}>Tell me about the project.</p>
             <ul className={s.rows}>
-              {[...(GENERAL ? [{ label: "Museums, brands, science institutions and AI", address: GENERAL }] : []), ...hub.email].map((m) => (
+              {[...(GENERAL ? [{ label: "Museums, brands, science institutions and AI work", address: GENERAL }] : []), ...hub.email].map((m) => (
                 <li
                   key={m.label}
                   dangerouslySetInnerHTML={{

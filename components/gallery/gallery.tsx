@@ -88,7 +88,7 @@ export function Gallery() {
   const receipt = withClaims.slice().reverse().find((p) => isReleased(aanId(p.slug))) ?? (isPreviewDeploy ? withClaims[0] : undefined);
   let roomNo = 0;
   const room = () => ++roomNo; // rooms are numbered in page order, so a hidden room leaves no gap
-  const crawl = ["Now showing: RN Collins", "Neuroscience for museums, science institutions, brands and AI", "M.S. Anatomy & Neurobiology", "Every claim sourced", "Admission free"].join(" ✦ ") + " ✦ ";
+  const crawl = ["Now showing: RN Collins", "Neuroscience for museums, science institutions and brands", "M.S. Anatomy & Neurobiology", "Every claim sourced", "AI for business and content", "Admission free"].join(" ✦ ") + " ✦ ";
   return (
     <div className="gl">
       <section className="lobby">
@@ -109,7 +109,7 @@ export function Gallery() {
                 <span className="rec"><i />REC</span><span className="tc">00:00:05:00</span>
                 <p className="who">RN Collins · neuroscientist, content creator, analyst</p>
                 <h1>TIL, but <span className="x">every fact<Under /></span> has a source.</h1>
-                <p className="intro">I turn neuroscience studies into posts, sites and exhibits that people read to the end. I work with museums, science institutions, brands and AI companies.</p>
+                <p className="intro">I turn neuroscience studies into posts, sites and exhibits that people read to the end. I work with museums, science institutions and brands, and I help businesses bring AI into their content.</p>
                 <p className="herocta"><Link className="btn" href="/work-with-me">Work with me →</Link><a className="seework" href="#work">See the work ↓</a></p>
               </div>
               <span className="grill" /><span className="knobs"><i /><i /></span>
@@ -371,7 +371,7 @@ export function Gallery() {
                   <p className="mono q">Rewrite</p><p className="fixed">{samples.aiCheck.fixed}</p>
                   <p className="mono c">{samples.aiCheck.credit}</p>
                 </div>
-                <figcaption><b>For AI companies.</b> I check what a model says about the brain against the papers, then fix it.</figcaption>
+                <figcaption><b>For businesses using AI.</b> I bring AI into your content workflow, then check what it writes against the papers before anything goes out.</figcaption>
               </figure>
             </div>
             <p className="more"><a className="btn" href={samples.sources}>See every source for this post →</a></p>
