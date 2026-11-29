@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { hasVcard } from "../../lib/vcard";
+import { showable } from "../../lib/private-name";
 import aanSite from "../../data/aan-site.json";
 import hub from "../../data/links-hub.json";
 import { postedSoFar, longDate, sourcePosts } from "../../lib/aan-sources";
@@ -21,7 +22,9 @@ export const metadata: Metadata = {
 
 // A general address for museums, brands, science institutions and AI work (RN, Nov 27). It lives only in
 // the Vercel env var RN_GENERAL_EMAIL, never in git; with no value set, the row is left out.
-const GENERAL = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
+const RAW_GENERAL = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
+// An address that contains RN's legal name is left out (lib/private-name.ts).
+const GENERAL = showable(RAW_GENERAL) ? RAW_GENERAL : "";
 
 const SERVICES = [
   { name: "Brand direction", what: "A workshop, voice and visual direction, and a one-page brand guide for science content." },

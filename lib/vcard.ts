@@ -1,5 +1,6 @@
 import hub from "../data/links-hub.json";
 import social from "../data/social-links.json";
+import { showable } from "./private-name";
 
 // "Save contact" vCard for RN's card (/links, /connect, /work-with-me). Coordinator spec, Nov 22 (RN: "all"):
 // name "RN Collins" only (never her legal name), no phone, every card email with its label, and the links for both
@@ -10,7 +11,7 @@ type Mail = { label: string; email: string };
 export function vcardEmails(): Mail[] {
   try {
     const v = JSON.parse(process.env.VCARD_EMAILS ?? "[]");
-    const list: Mail[] = Array.isArray(v) ? v.filter((m) => m && typeof m.email === "string" && m.email.includes("@")) : [];
+    const list: Mail[] = Array.isArray(v) ? v.filter((m) => m && typeof m.email === "string" && m.email.includes("@") && showable(m.email)) : [];
     return withGeneral(list);
   } catch {
     return withGeneral([]);
@@ -21,7 +22,7 @@ export function vcardEmails(): Mail[] {
 // under the same label the page gives it, unless VCARD_EMAILS already holds it.
 function withGeneral(list: Mail[]): Mail[] {
   const g = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
-  if (!g.includes("@") || list.some((m) => m.email.trim().toLowerCase() === g.toLowerCase())) return list;
+  if (!g.includes("@") || !showable(g) || list.some((m) => m.email.trim().toLowerCase() === g.toLowerCase())) return list;
   return [{ label: "Museums, brands, science institutions and AI work", email: g }, ...list];
 }
 
