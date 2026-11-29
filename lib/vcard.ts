@@ -10,10 +10,19 @@ type Mail = { label: string; email: string };
 export function vcardEmails(): Mail[] {
   try {
     const v = JSON.parse(process.env.VCARD_EMAILS ?? "[]");
-    return Array.isArray(v) ? v.filter((m) => m && typeof m.email === "string" && m.email.includes("@")) : [];
+    const list: Mail[] = Array.isArray(v) ? v.filter((m) => m && typeof m.email === "string" && m.email.includes("@")) : [];
+    return withGeneral(list);
   } catch {
-    return [];
+    return withGeneral([]);
   }
+}
+
+// RN (Nov 28): all four addresses on the card. The general address on /work-with-me (RN_GENERAL_EMAIL) goes first,
+// under the same label the page gives it, unless VCARD_EMAILS already holds it.
+function withGeneral(list: Mail[]): Mail[] {
+  const g = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
+  if (!g.includes("@") || list.some((m) => m.email.trim().toLowerCase() === g.toLowerCase())) return list;
+  return [{ label: "Museums, brands, science institutions and AI work", email: g }, ...list];
 }
 
 export const hasVcard = () => vcardEmails().length > 0;
