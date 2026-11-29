@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { hasVcard } from "../../lib/vcard";
 import { showable } from "../../lib/private-name";
+import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 import aanSite from "../../data/aan-site.json";
 import hub from "../../data/links-hub.json";
 import { postedSoFar, longDate, sourcePosts } from "../../lib/aan-sources";
@@ -151,6 +152,13 @@ export default function WorkWithMePage() {
               <li>
                 <a className={s.row} href={hub.linkedin.url} rel="noopener">
                   <span className={s.rowLabel}>Me on LinkedIn</span>
+                  <span className={s.arrow} aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a className={s.row} href={GITHUB_PROFILE} rel="noopener">
+                  <span className={s.rowLabel}>My code on GitHub</span>
+                  <span className={s.rowNote}>I build in the open: {publicCodeCount} public projects</span>
                   <span className={s.arrow} aria-hidden="true">→</span>
                 </a>
               </li>

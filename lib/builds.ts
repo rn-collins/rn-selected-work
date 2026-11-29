@@ -155,3 +155,8 @@ export type { CategoryId, BuildNote };
 export const liveCount = shippedBuilds.length;
 export const inProgressCount = studioBuilds.length;
 export const projectCountLine = `${liveCount} live projects, plus ${inProgressCount} in progress`;
+
+// "I build in the open" (RN, Nov 29, 2026): the projects whose code is public on GitHub, counted from the same data
+// the Builds page links from, so the number stays true as repos change.
+export const GITHUB_PROFILE = "https://github.com/rn-collins";
+export const publicCodeCount = builds.filter((b) => b.repoUrl).length;

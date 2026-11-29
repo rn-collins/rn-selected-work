@@ -4,7 +4,7 @@ import Link from "next/link";
 import { CanonicalPage } from "../../components/canonical-page";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
 import "../gallery-skin.css";
-import { projectCountLine } from "../../lib/builds";
+import { GITHUB_PROFILE, projectCountLine, publicCodeCount } from "../../lib/builds";
 
 export const metadata: Metadata = {
   title: "About RN Collins",
@@ -79,6 +79,10 @@ export default function Page() {
               research atlases that keep provenance attached, browser-local decision tools
               that state what they cannot decide for you, and public guides written for a
               named audience.
+            </p>
+            <p>
+              I build in the open: {publicCodeCount} of them have their code public on{" "}
+              <a href={GITHUB_PROFILE} target="_blank" rel="noreferrer">GitHub ↗</a>
             </p>
             <p>
               Most of the tools run in your browser with no account. That’s on purpose:

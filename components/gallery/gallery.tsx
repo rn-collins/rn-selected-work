@@ -393,7 +393,7 @@ export function Gallery() {
       <footer className="gift">
         <div className="w">
           <p><b>Gift shop.</b> If you read this far, you’d probably like the newsletter: <a href="https://polymath-rn-collins.beehiiv.com/subscribe">The Polymath ↗</a></p>
-          <p>Everything else I’ve made is in <Link href="/archive">the archive →</Link></p>
+          <p>Everything else I’ve made is in <Link href="/archive">the archive →</Link>, and the code is on <a href="https://github.com/rn-collins">GitHub ↗</a></p>
           <details><summary className="mono">Sound credits</summary><ul>{soundCredits.map((c) => <li key={c}>{c}</li>)}</ul></details>
         </div>
       </footer>
