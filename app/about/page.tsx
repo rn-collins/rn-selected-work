@@ -9,7 +9,7 @@ import { projectCountLine } from "../../lib/builds";
 export const metadata: Metadata = {
   title: "About RN Collins",
   description:
-    "RN Collins, neuroscientist, content creator and analyst in Honolulu, Hawaiʻi. M.S. Anatomy & Neurobiology.",
+    "RN Collins: science x design x law x tech. I'm a neuroscientist, technologist, educator, and producer. As a content creator, I meet people where they're at.",
   alternates: { canonical: "/about" },
 };
 
@@ -25,9 +25,13 @@ export default function Page() {
           <br />
           <em>wherever it leads.</em>
         </h1>
+        <p className="tagline">science x design x law x tech</p>
         <p>
-          I’m RN Collins, a neuroscientist, content creator and analyst in Honolulu,
-          Hawaiʻi, with an M.S. in Anatomy &amp; Neurobiology. I’m also a law student
+          I&apos;m a neuroscientist, technologist, educator, and producer. As a content creator, I meet people where
+          they&apos;re at.
+        </p>
+        <p>
+          I&apos;m RN Collins. I live in Honolulu, Hawaiʻi, and have an M.S. in Anatomy &amp; Neurobiology. I’m also a law student
           at Northeastern University School of Law (Class of 2029), where I chair
           FlexJD Interests for the Student Bar Association.
         </p>

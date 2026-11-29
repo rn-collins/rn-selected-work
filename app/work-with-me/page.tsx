@@ -63,6 +63,7 @@ export default function WorkWithMePage() {
           <p className={s.label}>Work with me</p>
           <h1 className={s.hero}>RN Collins</h1>
           <p className={s.title}>{hub.title}</p>
+          <p className={s.lede}>{hub.bio}</p>
           <p className={s.lede}>Science content that is accurate, credited and worth stopping for, for brands, events and institutions.</p>
         </header>
 

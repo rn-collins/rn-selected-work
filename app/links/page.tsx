@@ -80,6 +80,7 @@ export default function LinksPage() {
         <header className={s.plate}>
           <h1 className={s.hero}>RN Collins</h1>
           <p className={s.title}>{hub.title}</p>
+          <p className={s.lede}>{hub.bio}</p>
           {hasVcard() && <a className={s.ghost} href="/rn-collins-card.vcf" download="RN-Collins.vcf">Save my contact</a>}
           <a className={s.ghost} href="/links/qr">Show my QR code</a>
         </header>

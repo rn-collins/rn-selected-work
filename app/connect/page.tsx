@@ -26,7 +26,8 @@ export default function ConnectPage() {
         <div className="connectIdentity">
           <p className="eyebrow">Connect with me</p>
           <h1>RN <em>Collins</em></h1>
-          <p className="connectRoles">Neuroscientist, content creator and analyst. M.S. Anatomy &amp; Neurobiology.</p>
+          <p className="connectRoles">science x design x law x tech</p>
+          <p className="connectRoles">I&apos;m a neuroscientist, technologist, educator, and producer. As a content creator, I meet people where they&apos;re at.</p>
           <p className="connectPositioning">I work across science, law, technology and culture, and I build what’s missing between them.</p>
           <div className="connectActions" aria-label="Contact options">
             <a className="button" href="https://www.instagram.com/rn_collins/" target="_blank" rel="noreferrer">Instagram DM ↗</a>

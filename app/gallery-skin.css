@@ -26,3 +26,6 @@
 .wwm [class*="row"]{border-color:#17251d}
 .wwm [class*="row"]:hover{background:#d9ff4f}
 .wwm [class*="label"]{font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+
+/* RN's tagline, in her words (Nov 28): shown as written, lowercase. */
+.glskin .tagline { margin: 0 0 .4rem; font-size: .95rem; letter-spacing: .06em; opacity: .8; }
