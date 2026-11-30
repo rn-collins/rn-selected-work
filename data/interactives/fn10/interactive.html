@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build the room: what the evidence says about each part of a setting | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block;border:2px solid var(--ink);border-radius:8px}.note{font-size:16px;color:var(--muted)}
+.card{background:#fff;border-top:5px solid var(--acc);border-radius:0 0 10px 10px;padding:10px 14px;margin:10px 0}.card h3{margin:0 0 4px;font-size:18px}.card p{margin:4px 0}
+.k{font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:1px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">SET AND SETTING · INTERACTIVE</p>
+<h1>Build the room</h1>
+<p>In psychedelic therapy, the room may matter. Add parts to the room below. Each one shows what was actually tested, in how many people, and whether anyone has changed that part alone in a psychedelic study.</p>
+<div class="row" role="group" aria-label="Parts of the room" id="parts"></div>
+<svg id="room" viewBox="0 0 720 300" role="img" aria-labelledby="rt rd"><title id="rt">A simple drawn room with the parts you added</title><desc id="rd"></desc></svg>
+<p id="tally" aria-live="polite"></p>
+<div id="cards" aria-live="polite"></div>
+
+<h2>How sure is this?</h2>
+<p><strong>Small studies, mostly outside psychedelic therapy.</strong> No trial has yet changed only the room. A 2021 pilot changed only the music, in 10 people (Strickland et al., 2021, as reported by Rowe et al., 2026). A 2019 review of how building design affects emotion found 7 studies, with methods too varied to combine (Bower et al., 2019). And a 2018 review found that 82.3% of 282 participants in psychedelic studies were non-Hispanic White (Michaels et al., 2018): whose comfort shapes the room?</p>
+<p class="note">This page is education about published research. It gives no doses, names no products and shows no use. Education, not medical advice.<br>
+Sources: Hartogsohn, I. (2017). Constructing drug effects: a history of set and setting. Drug Science, Policy and Law, 3, 1-17. https://doi.org/10.1177/2050324516683325 · Kaelen, M., et al. (2018). The hidden therapist: evidence for a central role of music in psychedelic therapy. Psychopharmacology, 235(2), 505-519. · Rowe, T., et al. (2026). Psychedelic therapy and the role of music: a scoping review. Brain and Behavior. https://doi.org/10.1002/brb3.71533 · Vartanian, O., et al. (2013). Impact of contour on aesthetic judgments and approach-avoidance decisions in architecture. PNAS, 110(Suppl. 2), 10446-10453. · Ulrich, R. S. (1984). View through a window may influence recovery from surgery. Science, 224, 420-421. · Bower, I. S., Tucker, R., &amp; Enticott, P. G. (2019). Journal of Environmental Psychology. · Michaels, T. I., Purdon, J., Collins, A., &amp; Williams, M. T. (2018). BMC Psychiatry, 18, 245. https://doi.org/10.1186/s12888-018-1824-6 · Collins, R. N. (2026, May 22). Set, Setting, and Structure in Psychedelic Therapy Spaces. Fat Nugs Magazine.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+const P=[
+{k:'light',n:'Soft light',alone:false,who:'History, no test',t:'1950s LSD experiments often ran in hospital rooms under fluorescent lights; a later psilocybin trial for depression adjusted the light along with other changes (Hartogsohn, 2017; Kaelen et al., 2018). Light was never changed alone.'},
+{k:'music',n:'Music',alone:true,who:'19 patients interviewed; a 10-person pilot',t:'In a psilocybin trial for hard-to-treat depression, how 19 patients experienced the music predicted lower depression a week later; how strong the drug felt did not (Kaelen et al., 2018). A 2021 pilot in 10 smokers changed only the music and found no difference on two experience scales (Strickland et al., as reported by Rowe et al., 2026).'},
+{k:'soft',n:'Cushions, plants, paintings',alone:false,who:'Part of one trial, never isolated',t:'Researchers of the 1950s and 60s often used rooms with sofas and pillows; a psilocybin trial for depression added cushions, plants, paintings and adjusted light (Hartogsohn, 2017; Kaelen et al., 2018). None was tested on its own.'},
+{k:'curve',n:'Curved walls',alone:false,who:'18 adults, photos, not therapy',t:'In a brain scan study, 18 adults judged 200 photos of rooms and called curved rooms beautiful more often; curves activated the anterior cingulate cortex. Curves did not change whether they chose to enter (Vartanian et al., 2013).'},
+{k:'view',n:'A window on trees',alone:false,who:'46 surgery patients, not therapy',t:'In hospital records from 1972 to 1981, 23 gallbladder surgery patients with a window on trees went home sooner than 23 matched patients facing a brick wall: 7.96 days against 8.70 (Ulrich, 1984).'},
+{k:'crowd',n:'An audience',alone:false,who:'One 1960 report',t:'In one 1960 report, being exhibited to a group of students made bad reactions worse in 88% of patients (Hyde, 1960, as reported by Hartogsohn, 2017).'}];
+const on={};const bx=$('parts');
+P.forEach(p=>{const b=document.createElement('button');b.textContent=p.n;b.setAttribute('aria-pressed','false');b.onclick=()=>{on[p.k]=!on[p.k];b.setAttribute('aria-pressed',!!on[p.k]);draw();};bx.appendChild(b);});
+function draw(){const s=$('room');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ el('rect',{x:0,y:0,width:720,height:300,fill:on.light?'#f7ecd2':'#e6ecf0'},s);el('rect',{x:0,y:230,width:720,height:70,fill:'#cbbf9f'},s);
+ if(!on.light){for(let i=0;i<3;i++)el('rect',{x:140+i*180,y:12,width:110,height:10,fill:'#fff',stroke:'#9aa'},s);}else el('circle',{cx:600,cy:60,r:26,fill:'#F4B41A',opacity:.7},s);
+ if(on.curve)el('path',{d:'M0 230 Q 360 120 720 230',fill:'none',stroke:'#8a6a1f','stroke-width':6},s);
+ if(on.view){el('rect',{x:60,y:60,width:150,height:110,fill:'#bfe0c6',stroke:'#1e2430','stroke-width':4},s);[[100,140],[150,120],[185,145]].forEach(([x,y])=>el('circle',{cx:x,cy:y,r:22,fill:'#2e6b3a'},s));}
+ else el('rect',{x:60,y:60,width:150,height:110,fill:'#b06a4a',stroke:'#1e2430','stroke-width':4},s);
+ if(on.soft){el('rect',{x:280,y:200,width:180,height:40,rx:14,fill:'#7a2340'},s);el('rect',{x:500,y:185,width:30,height:50,fill:'#8a6a1f'},s);el('circle',{cx:515,cy:170,r:26,fill:'#2E9E4F'},s);el('rect',{x:300,y:70,width:120,height:80,fill:'#0F7C80',stroke:'#1e2430','stroke-width':3},s);}
+ if(on.music){const g=el('g',{fill:'#1e2430'},s);el('circle',{cx:640,cy:200,r:10},g);el('rect',{x:648,y:160,width:4,height:42},g);el('path',{d:'M652 160 q 18 6 14 22',stroke:'#1e2430','stroke-width':4,fill:'none'},s);}
+ if(on.crowd){for(let i=0;i<5;i++){el('circle',{cx:250+i*50,cy:255,r:14,fill:'#4a5262'},s);}}
+ const sel=P.filter(p=>on[p.k]);const alone=sel.filter(p=>p.alone).length;
+ $('tally').textContent=sel.length?`${sel.length} part${sel.length>1?'s':''} in your room. Changed alone in a psychedelic study: ${alone?'music only, in a 10-person pilot':'none of them'}.`:'Add a part to the room.';
+ $('rd').textContent='Room parts added: '+(sel.map(p=>p.n).join(', ')||'none')+'.';
+ $('cards').innerHTML=sel.map(p=>`<div class="card"><h3>${p.n}</h3><p class="k">${p.who.toUpperCase()} · CHANGED ALONE IN A PSYCHEDELIC STUDY: ${p.alone?'YES (PILOT)':'NO'}</p><p>${p.t}</p></div>`).join('');}
+draw();
+</script></body></html>

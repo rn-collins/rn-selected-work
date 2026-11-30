@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How big is 16 percent? Classroom design and pupils' progress | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">CLASSROOM DESIGN · INTERACTIVE</p>
+<h1>How big is 16 percent?</h1>
+<p>The HEAD project tracked 3,766 pupils in 153 classrooms in 27 UK primary schools. Seven features of the room explained 16% of the variation in pupils' progress over a year (Barrett et al., 2015). Two ways to see what that means.</p>
+
+<h2>1. All the differences between pupils</h2>
+<div class="row" role="group" aria-label="Choose a breakdown"><button data-b="0" aria-pressed="true">Room against everything else</button><button data-b="1" aria-pressed="false">Inside the room's share</button></div>
+<svg id="a" viewBox="0 0 720 130" role="img" aria-labelledby="at ad"><title id="at">Share of the variation in pupils' progress</title><desc id="ad"></desc></svg>
+<p id="sa" aria-live="polite"></p>
+
+<h2>2. Best room against least effective room</h2>
+<svg id="b" viewBox="0 0 720 150" role="img" aria-labelledby="bt bd"><title id="bt">Progress in a year, in sub-levels</title><desc id="bd"></desc></svg>
+<p id="sb" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>One large study (strong for its size):</strong> the seven are light, temperature, air quality, ownership, flexibility, complexity and color; naturalness, the group with light, temperature and air quality, accounted for about half of the design impact. Moving from the least effective to the best room was linked with about 1.34 sub-levels of progress per subject, where pupils are expected to gain two a year (Barrett et al., 2015). It is observational: the rooms were not assigned at random.</p>
+<p><strong>More decoration isn't always better:</strong> kindergartners in a highly decorated lab classroom were less focused and scored lower than in the same room with the decorations removed, though novelty may explain part of it (Fisher et al., 2014, as Imuta and Scarf, 2014, report it).</p>
+<p class="note">"About two-thirds of a year" is our arithmetic: 1.34 divided by the expected 2 sub-levels.<br>
+Sources: Barrett, P., Davies, F., Zhang, Y., &amp; Barrett, L. (2015). The impact of classroom design on pupils' learning: final results of a holistic, multi-level analysis. Building and Environment, 89, 118-133. https://doi.org/10.1016/j.buildenv.2015.02.013 · Imuta, K., &amp; Scarf, D. (2014). When too much of a novel thing may be what's 'bad'. Frontiers in Psychology, 5, 1444. https://doi.org/10.3389/fpsyg.2014.01444</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let bk=0;
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':16,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+function drawA(){const s=$('a');while(s.childNodes.length>2)s.removeChild(s.lastChild);const W=680;let m;
+ if(bk===0){el('rect',{x:20,y:20,width:W*0.16,height:50,fill:'#8a6a1f'},s);el('rect',{x:20+W*0.16,y:20,width:W*0.84,height:50,fill:'#c9c3b4'},s);
+  txt(s,24,96,'the room: 16%');txt(s,20+W*0.16+8,96,'everything else: 84% (pupils, teaching, home and more)');m='The seven room features explained 16% of the variation in progress; the other 84% lies elsewhere.';}
+ else{el('rect',{x:20,y:20,width:W*0.5,height:50,fill:'#2e6b3a'},s);el('rect',{x:20+W*0.5,y:20,width:W*0.5,height:50,fill:'#8a6a1f'},s);
+  txt(s,24,96,'naturalness: about half (light, temperature, air)');txt(s,24,118,'the other half: ownership, flexibility, complexity, color',{fill:'#8a6a1f'});m='Within the room\'s 16%, naturalness (light, temperature and air quality) accounted for about half.';}
+ $('sa').textContent=m;$('ad').textContent=m;}
+function drawB(){const s=$('b');while(s.childNodes.length>2)s.removeChild(s.lastChild);const K=280;
+ txt(s,20,24,'expected progress in a year',{'font-size':15});el('rect',{x:20,y:32,width:2*K,height:36,fill:'#c9c3b4'},s);txt(s,20+2*K+8,56,'2 sub-levels');
+ txt(s,20,94,'difference, best room against least effective',{'font-size':15});el('rect',{x:20,y:102,width:1.34*K,height:36,fill:'#2e6b3a'},s);txt(s,20+1.34*K+8,126,'1.34 sub-levels');
+ const m='The best room was linked with about 1.34 more sub-levels of progress per subject than the least effective room: about two-thirds of the 2 sub-levels expected in a year.';$('sb').textContent=m;$('bd').textContent=m;}
+document.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{bk=+b.dataset.b;document.querySelectorAll('[data-b]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawA();});
+drawA();drawB();
+</script></body></html>

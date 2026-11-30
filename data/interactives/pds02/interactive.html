@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Light across your day: the three indoor targets | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f;--ok:#2e6b3a;--no:#9a3a22}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}label{min-width:190px}input[type=range]{width:240px;max-width:55%}
+.v{font-weight:700;min-width:120px}.ok{color:var(--ok);font-weight:700}.no{color:var(--no);font-weight:700}
+input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">LIGHT AND THE BODY CLOCK · INTERACTIVE</p>
+<h1>Light across your day</h1>
+<p>In 2022, light scientists agreed three indoor targets for the body clock in healthy adults aged 18 to 55: bright by day, dim in the evening, dark at night. Light here is measured at eye level as melanopic EDI, a lux scale weighted for the eye cells that set the clock. Set your bedtime and your light, and check each against the targets.</p>
+<div class="row"><label for="bed"><strong>Bedtime</strong></label><input id="bed" type="range" min="20" max="26" step="0.5" value="23"><span class="v" id="bedv"></span></div>
+<div class="row"><label for="wake"><strong>Wake time</strong></label><input id="wake" type="range" min="4" max="10" step="0.5" value="7"><span class="v" id="wakev"></span></div>
+<div class="row"><label for="day"><strong>Daytime light</strong></label><input id="day" type="range" min="0" max="8" step="1" value="3" aria-describedby="dayv"><span class="v" id="dayv"></span><span id="dayc"></span></div>
+<div class="row"><label for="eve"><strong>Last 3 hours before bed</strong></label><input id="eve" type="range" min="0" max="8" step="1" value="4" aria-describedby="evev"><span class="v" id="evev"></span><span id="evec"></span></div>
+<div class="row"><label for="slp"><strong>While asleep</strong></label><input id="slp" type="range" min="0" max="8" step="1" value="1" aria-describedby="slpv"><span class="v" id="slpv"></span><span id="slpc"></span></div>
+<svg id="v" viewBox="0 0 720 160" role="img" aria-labelledby="vt vd"><title id="vt">Your day as a 24-hour strip, colored by whether each part meets its target</title><desc id="vd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+
+<h2>What people actually got</h2>
+<p>In one early study, 89 UK adults wore light sensors on the wrist for a week. On average they spent about 208 minutes a day above 250 lux (some days none). Their evening light averaged 6.6 lux, above 10 on 18% of days, and their light during sleep averaged 0.2 lux. Longer, steadier daytime light went with earlier sleep timing (Akgun et al., 2026).</p>
+
+<h2>How sure is this?</h2>
+<p><strong>Settled science:</strong> a master clock in the hypothalamus, the SCN, keeps your daily rhythms, and light reaching the eye is its main time cue. Morning light moves the clock earlier; evening and night light push it later (Blume et al., 2019).</p>
+<p><strong>Expert consensus, not a trial:</strong> the three targets come from an expert panel for healthy adults aged 18 to 55, with daylight used first by day; some authors disclosed lighting-industry ties (Brown et al., 2022). The UK sensor study is observational, measured at the wrist, and partly funded by a lighting company (Akgun et al., 2026).</p>
+<p class="note">Education, not medical advice.<br>
+Sources: Brown, T. M., Brainard, G. C., Cajochen, C., Czeisler, C. A., Hanifin, J. P., Lockley, S. W., et al. (2022). Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults. PLOS Biology, 20(3), e3001571. https://doi.org/10.1371/journal.pbio.3001571 · Blume, C., Garbazza, C., &amp; Spitschan, M. (2019). Effects of light on human circadian rhythms, sleep and mood. Somnologie, 23(3), 147-156. https://doi.org/10.1007/s11818-019-00215-x · Akgun, S. G., et al. (2026). Light exposure and sleep architecture in real-world settings. npj Biological Timing and Sleep, 3. https://doi.org/10.1038/s44323-026-00087-z</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);const LV=[0.1,1,3,10,30,100,250,500,1000];
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+const hh=h=>{h=((h%24)+24)%24;return String(Math.floor(h)).padStart(2,'0')+':'+(h%1?'30':'00');};const X=h=>20+(((h%24)+24)%24)*(680/24);
+function band(a,b,fill,s){a=((a%24)+24)%24;b=((b%24)+24)%24;if(b<=a){el('rect',{x:X(a),y:40,width:700-X(a),height:50,fill:fill},s);a=0;}el('rect',{x:X(a),y:40,width:X(b)-X(a),height:50,fill:fill},s);}
+function draw(){const bed=+$('bed').value,wake=+$('wake').value,d=LV[$('day').value],e=LV[$('eve').value],sl=LV[$('slp').value];
+ $('bedv').textContent=hh(bed);$('wakev').textContent=hh(wake);$('dayv').textContent=d+' lux';$('evev').textContent=e+' lux';$('slpv').textContent=sl+' lux';
+ const okD=d>=250,okE=e<=10,okS=sl<=1;const c=(ok,el2,t)=>{$(el2).className=ok?'ok':'no';$(el2).textContent=ok?'meets '+t:'misses '+t;};
+ c(okD,'dayc','at least 250');c(okE,'evec','at most 10');c(okS,'slpc','at most 1');
+ const s=$('v');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ band(wake,bed-3,okD?'#2e6b3a':'#9a3a22',s);band(bed-3,bed,okE?'#2e6b3a':'#9a3a22',s);band(bed,wake,okS?'#2e6b3a':'#9a3a22',s);
+ el('rect',{x:20,y:40,width:680,height:50,fill:'none',stroke:'#1e2430','stroke-width':2},s);
+ [[wake,'wake',24],[bed-3,'dim from',24],[bed,'bed',140]].forEach(([h,n,ty])=>{el('line',{x1:X(h),y1:30,x2:X(h),y2:ty>100?132:100,stroke:'#1e2430','stroke-width':3},s);const t=el('text',{x:Math.max(40,Math.min(660,X(h))),y:ty>100?148:ty,'text-anchor':'middle','font-size':15,fill:'#1e2430'},s);t.textContent=n+' '+hh(h);});
+ for(let h=0;h<=24;h+=6){const t=el('text',{x:X(h===24?23.99:h),y:122,'text-anchor':h===24?'end':h===0?'start':'middle','font-size':15,fill:'#4a5262'},s);t.textContent=String(h%24).padStart(2,'0')+':00';}
+ const n=[okD,okE,okS].filter(Boolean).length;const m=`Your day meets ${n} of the 3 targets: daytime ${d} lux (${okD?'meets':'misses'} at least 250), last 3 hours before bed ${e} lux (${okE?'meets':'misses'} at most 10), asleep ${sl} lux (${okS?'meets':'misses'} at most 1).`;
+ $('say').textContent=m;$('vd').textContent=m;}
+['bed','wake','day','eve','slp'].forEach(k=>$(k).oninput=draw);draw();
+</script></body></html>

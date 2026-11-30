@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cones in pairs: how your eye compares color signals | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}label{min-width:150px}input[type=range]{width:240px;max-width:60%}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">PRISMA1.0 · DDW 2026 · INTERACTIVE</p>
+<h1>Cones in pairs</h1>
+<p>Your eye has three cone types, tuned to long, middle and short wavelengths of light. Your brain does not read them one by one. It compares them in pairs: long against middle, and short against the other two together. Move the three cone signals and watch the two comparisons, and the color they add up to.</p>
+<div class="row"><label for="L"><strong>Long-wave cones</strong></label><input id="L" type="range" min="0" max="100" value="80"><span id="Lv"></span></div>
+<div class="row"><label for="M"><strong>Middle-wave cones</strong></label><input id="M" type="range" min="0" max="100" value="60"><span id="Mv"></span></div>
+<div class="row"><label for="S"><strong>Short-wave cones</strong></label><input id="S" type="range" min="0" max="100" value="20"><span id="Sv"></span></div>
+<div class="row"><button data-p="80,60,20">Warm orange</button><button data-p="55,70,30">Green</button><button data-p="40,45,90">Blue</button><button data-p="70,70,70">White</button></div>
+<svg id="v" viewBox="0 0 720 320" role="img" aria-labelledby="vt vd"><title id="vt">The two cone comparisons plotted on a plane, beside the resulting color</title><desc id="vd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>Well established:</strong> three cone types, compared in two opponent pairs, long against middle and short against long plus middle (Li et al., 2022).</p>
+<p><strong>The brain's patches (one study, in monkeys):</strong> in macaque visual cortex, these paired signals combine in patches that prefer particular hues, following rules from human color studies (Li et al., 2022).</p>
+<p><strong>About this page:</strong> the swatch converts cone signals to screen color with a standard cone-to-screen conversion (Viénot, Brettel and Mollon, 1999). Real cone sensitivities overlap, so light can never excite one cone type alone; some slider settings could not happen in a real eye, and the screen shows the nearest color it can.</p>
+<p class="note">Harim Lee's PRISMA1.0, at Dutch Design Week 2026, combines transparent and reflective materials; turned, its colors "appear, disappear, and transform" without digital parts.<br>
+Sources: Li, P., Garg, A. K., Zhang, L. A., Rashid, M. S., &amp; Callaway, E. M. (2022). Cone opponent functional domains in primary visual cortex combine signals for color appearance mechanisms. Nature Communications, 13, 6344. https://doi.org/10.1038/s41467-022-34020-2 · Viénot, F., Brettel, H., &amp; Mollon, J. D. (1999). Color Research and Application, 24(4), 243-252. · Dutch Design Week (2026), PRISMA1.0, programme page.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':17,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+const W=[65.51785,34.47819,1.68136];const gam=c=>{c=Math.max(0,Math.min(1,c));return Math.round(255*(c<=0.0031308?12.92*c:1.055*Math.pow(c,1/2.4)-0.055))};
+function rgb(l,m,s){const L=l*W[0],M=m*W[1],S=s*W[2];const r=0.0809444479*L-0.130504409*M+0.116721066*S,g=-0.0102485335*L+0.0540193266*M-0.113614708*S,b=-0.000365296938*L-0.00412161469*M+0.693511405*S;
+ const out=[r,g,b].some(v=>v<-0.02||v>1.02);return {c:[gam(r),gam(g),gam(b)],out};}
+function draw(){const l=$('L').value/100,m=$('M').value/100,s=$('S').value/100;['L','M','S'].forEach(k=>$(k+'v').textContent=$(k).value);
+ const lm=l-m,sy=s-(l+m)/2,v=$('v');while(v.childNodes.length>2)v.removeChild(v.lastChild);
+ const cx=170,cy=160,R=130;el('rect',{x:cx-R,y:cy-R,width:2*R,height:2*R,fill:'#fff',stroke:'#1e2430','stroke-width':2},v);
+ el('line',{x1:cx-R,y1:cy,x2:cx+R,y2:cy,stroke:'#c9c3b4'},v);el('line',{x1:cx,y1:cy-R,x2:cx,y2:cy+R,stroke:'#c9c3b4'},v);
+ txt(v,cx+R-4,cy-6,'long > middle',{'text-anchor':'end','font-size':14});txt(v,cx-R+4,cy-6,'middle > long',{'font-size':14});
+ txt(v,cx+4,cy-R+16,'short > long + middle',{'font-size':14});txt(v,cx+4,cy+R-6,'short < long + middle',{'font-size':14});
+ el('circle',{cx:cx+lm*R,cy:cy-sy*R,r:11,fill:'#1e2430'},v);
+ const {c,out}=rgb(l,m,s);el('rect',{x:380,y:40,width:300,height:200,rx:12,fill:'rgb('+c.join(',')+')',stroke:'#1e2430','stroke-width':2},v);
+ txt(v,380,270,'the color these signals add up to');if(out)txt(v,380,294,'(nearest color a screen can show)',{'font-size':14,fill:'#4a5262'});
+ const m1=`Long minus middle: ${lm>=0?'+':''}${lm.toFixed(2)}. Short minus the average of long and middle: ${sy>=0?'+':''}${sy.toFixed(2)}.`;
+ const hue=Math.abs(lm)<0.05&&Math.abs(sy)<0.05?' Both comparisons near zero: a neutral gray or white.':'';$('say').textContent=m1+hue;$('vd').textContent=m1;}
+['L','M','S'].forEach(k=>$(k).oninput=draw);document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const [l,m,s]=b.dataset.p.split(',');$('L').value=l;$('M').value=m;$('S').value=s;draw();});draw();
+</script></body></html>

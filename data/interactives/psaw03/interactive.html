@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arriving in Pisa: where your body clock's low lands | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}input[type=range]{width:260px;max-width:100%}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible,input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.big{font-family:Cinzel,Georgia,serif;font-size:32px;color:var(--acc)}svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:15px;margin:6px 0}.sw{display:inline-block;width:14px;height:14px;border:1px solid var(--ink);vertical-align:-2px;margin-right:5px}
+</style></head><body><main>
+<p class="tag">FLORIDA TO PISA · INTERACTIVE</p>
+<h1>Arriving in Pisa</h1>
+<p>Your body clock's daily low falls near 04:00 if you sleep 23:00 to 07:00 at home. Fly east to Pisa and it lands later on Pisa's clock. Pick where you fly from, then step through the days after arrival on Dec 30.</p>
+<div class="row" role="group" aria-label="Fly from"><button data-z="6" aria-pressed="true">Cape Coral, Florida (6 hours east)</button><button data-z="11" aria-pressed="false">Honolulu (11 hours east)</button></div>
+<div class="row"><label for="day"><strong>Day after arrival</strong></label><input id="day" type="range" min="0" max="6" step="1" value="0" aria-describedby="dv"><span id="dv">arrival day</span></div>
+<p><span class="big" id="low" aria-live="polite"></span></p>
+<svg id="strip" viewBox="0 0 720 150" role="img" aria-labelledby="stt std"><title id="stt">Pisa's 24-hour clock with daylight, the body-clock low and the light windows</title><desc id="std"></desc></svg>
+<div class="key"><span><i class="sw" style="background:#f4d27a"></i>Pisa daylight, Dec 30 (07:52 to 16:50)</span><span><i class="sw" style="background:#2c5d8f"></i>light here pushes the clock later</span><span><i class="sw" style="background:#b4532a"></i>light here pushes it earlier</span></div>
+<p id="say" aria-live="polite"></p>
+
+<h2>Where these numbers come from, and how sure they are</h2>
+<p><strong>Time zones (exact):</strong> Florida keeps UTC minus 5 in winter and Italy UTC plus 1, so Pisa is 6 hours ahead of Cape Coral; Honolulu, at UTC minus 10, is 11 hours behind Pisa (IANA time zone database, 2026). Pisa's sunrise and sunset on Dec 30, 2026 are from the US Naval Observatory.</p>
+<p><strong>The body clock (well established, decades of lab studies):</strong> flying east, the clock runs behind local time and must move earlier. Light before the daily low pushes it later; light after, earlier. For 6 hours east, the paper places the low at 10:00 local time after the flight, projects partial adaptation by day 3 and complete adaptation by day 6; its guide for 9 hours east takes 8 days, and it gives no guide for 11 hours (Roach and Sargent, 2019). This page moves the 6-hour low about 1 hour a day, matching that guide.</p>
+<p class="note">A teaching model: real clocks vary from person to person. Education, not medical advice.<br>
+Sources: Roach, G. D., &amp; Sargent, C. (2019). Interventions to minimize jet lag after westward and eastward flight. Frontiers in Physiology, 10, 927. https://doi.org/10.3389/fphys.2019.00927 · IANA (2026), Time zone database, release 2026c. https://www.iana.org/time-zones · US Naval Observatory (2026), Astronomical Applications API. https://aa.usno.navy.mil/data/api</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let Z=6;
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+const X=h=>20+h*(680/24);const hh=h=>{h=((h%24)+24)%24;const H=Math.floor(h),M=Math.round((h-H)*60);return String(H).padStart(2,'0')+':'+String(M).padStart(2,'0');};
+function band(a,len,fill,op,p){a=((a%24)+24)%24;while(len>0){const end=Math.min(24,a+len);el('rect',{x:X(a),y:34,width:X(end)-X(a),height:56,fill:fill,opacity:op},p);len-=end-a;a=0;}}
+function draw(){const d=+$('day').value,guide=Z===6;$('day').disabled=!guide;if(!guide)$('day').value=0;
+ const left=guide?Math.max(0,6-d):Z,low=4+(guide?left:Z);$('dv').textContent=guide?(d===0?'arrival day':'day '+d):'no guide in the paper for 11 hours';
+ $('low').textContent='Body-clock low: '+hh(low)+' in Pisa';const s=$('strip');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ band(7+52/60,9-1/30,'#f4d27a',1,s);band(low-6,6,'#2c5d8f',.45,s);band(low,6,'#b4532a',.45,s);
+ el('rect',{x:X(0),y:34,width:680,height:56,fill:'none',stroke:'#1e2430','stroke-width':2},s);
+ for(let h=0;h<=24;h+=6){const t=el('text',{x:X(h),y:118,'text-anchor':h===0?'start':h===24?'end':'middle','font-size':20,fill:'#1e2430'},s);t.textContent=String(h%24).padStart(2,'0')+':00';}
+ const lx=X(((low%24)+24)%24);el('line',{x1:lx,y1:22,x2:lx,y2:98,stroke:'#1e2430','stroke-width':4},s);
+ let late=0,early=0;for(let h=7+52/60;h<16+50/60;h+=1/60){const r=((h-low)%24+24)%24;if(r>=18)late+=1/60;else if(r<6)early+=1/60;}
+ const m=`${guide?(d===0?'On arrival':'Day '+d)+', from Cape Coral':'On arrival, from Honolulu'}: the low falls at ${hh(low)} in Pisa. Of Pisa's daylight, ${late.toFixed(1)} hours fall before the low, where light pushes the clock later (the wrong way after flying east), and ${early.toFixed(1)} hours after it, where light helps.`+(guide&&left===0?' By day 6 the guide projects complete adaptation.':'');
+ $('say').textContent=m;$('std').textContent=m;}
+document.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{Z=+b.dataset.z;document.querySelectorAll('[data-z]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});$('day').oninput=draw;draw();
+</script></body></html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bend or poke: why coarse wool prickles | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}input[type=range]{width:300px;max-width:100%}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}.big{font-family:Cinzel,Georgia,serif;font-size:30px;color:var(--acc)}
+</style></head><body><main>
+<p class="tag">WHAT WE FELT · DDW 2026 · INTERACTIVE</p>
+<h1>Bend or poke</h1>
+<p>A wool fabric has fiber ends sticking out of it. When one presses on your skin, it either bends out of the way or pokes. Prickle comes mostly from fibers over 30 micrometers thick. Slide the thickness to see why a few micrometers matter so much.</p>
+<div class="row"><label for="d"><strong>Fiber thickness</strong></label><input id="d" type="range" min="12" max="40" step="1" value="30" aria-describedby="dv"><span id="dv">30 µm</span></div>
+<div class="row"><button data-d="17">Next-to-skin wool, 17 µm</button><button data-d="30">The prickle line, 30 µm</button><button data-d="36">Coarse wool, 36 µm</button></div>
+<svg id="v" viewBox="0 0 720 260" role="img" aria-labelledby="vt vd"><title id="vt">A fiber's cross-section to scale and the force needed to bend its end</title><desc id="vd"></desc></svg>
+<p><span class="big" id="verdict" aria-live="polite"></span></p>
+<p id="say" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>The thresholds (a review of wool science):</strong> prickle is caused mostly by coarse fibers over 30 µm; fibers that take more than about 0.74 millinewtons to bend set off the skin's prickle response; wool worn next to the skin is generally under 18 µm (Doyle et al., 2021, citing Garnsworthy et al., 1988).</p>
+<p><strong>The fourth-power rule (textbook mechanics):</strong> the force that bends a thin rod grows with the fourth power of its thickness. This page scales the force so that 30 µm sits at the 0.74 mN line, as the review describes. Real fiber ends differ in length, so read the numbers as a guide to the shape of the rule, not as measurements.</p>
+<p><strong>Not tested:</strong> whether felting Austrian wool, as Lilian Marie Furrer does in What We Felt, tames the prickle. A Wool ComfortMeter could test it.</p>
+<p class="note">Sources: Doyle, E. K., Preston, J. W. V., McGregor, B. A., &amp; Hynd, P. I. (2021). The science behind the wool industry: the importance and value of wool production from sheep. Animal Frontiers, 11(2), 15-23. https://doi.org/10.1093/af/vfab005 · Dutch Design Week (2026), What We Felt, programme page.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':18,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+const F=d=>0.74*Math.pow(d/30,4),FX=f=>300+f*220;
+function draw(){const d=+$('d').value,f=F(d),s=$('v');while(s.childNodes.length>2)s.removeChild(s.lastChild);$('dv').textContent=d+' µm';
+ txt(s,20,30,'cross-section, to scale');el('circle',{cx:140,cy:140,r:d*2.6,fill:d>30?'#b4532a':d<18?'#2e6b3a':'#8a6a1f',opacity:.85},s);
+ [18,30].forEach(r=>{el('circle',{cx:140,cy:140,r:r*2.6,fill:'none',stroke:'#1e2430','stroke-dasharray':'5 5'},s);});
+ txt(s,140,140+18*2.6-6,'18',{'text-anchor':'middle','font-size':14,fill:'#4a5262'});txt(s,140,140-30*2.6-4,'30 µm',{'text-anchor':'middle','font-size':14,fill:'#4a5262'});
+ txt(s,300,30,'force to bend the fiber end');const w=Math.min(FX(f),705)-300;el('rect',{x:300,y:80,width:w,height:44,fill:f>0.74?'#b4532a':'#2e6b3a'},s);
+ el('line',{x1:FX(0.74),y1:60,x2:FX(0.74),y2:150,stroke:'#1e2430','stroke-width':3,'stroke-dasharray':'7 5'},s);txt(s,FX(0.74),172,'0.74 mN',{'text-anchor':'middle','font-size':16});
+ txt(s,300,210,f.toFixed(2)+' mN'+(FX(f)>705?' (off the scale)':''),{'font-size':22});
+ const v=d>30?'Pokes: prickles':d<18?'Bends: soft next to skin':'Bends, but near the line';$('verdict').textContent=v;
+ const m=`At ${d} µm the end takes about ${f.toFixed(2)} mN to bend, ${f>0.74?'over':'under'} the 0.74 mN line. ${(Math.pow(d/18,4)).toFixed(1)} times the force of an 18 µm fiber.`;$('say').textContent=m;$('vd').textContent=m;}
+$('d').oninput=draw;document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{$('d').value=b.dataset.d;draw();});draw();
+</script></body></html>

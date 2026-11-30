@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow the red line: a classroom chart through different eyes | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block;background:#fff;border:2px solid var(--ink);border-radius:8px}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">FOLLOW THE RED LINE · INTERACTIVE</p>
+<h1>Follow the red line</h1>
+<p>A worksheet says: "Follow the red line. In which month was it highest?" Switch how the chart is seen, then switch on the redesign.</p>
+<div class="row" role="group" aria-label="Choose a view"><button data-v="typ" aria-pressed="true">Typical color vision</button><button data-v="deu" aria-pressed="false">Simulated: no middle-wave pigment</button><button data-v="pro" aria-pressed="false">Simulated: no long-wave pigment</button></div>
+<div class="row" role="group" aria-label="Chart design"><button data-d="color" aria-pressed="true">Color only</button><button data-d="fix" aria-pressed="false">Labels and patterns too</button></div>
+<svg id="c" viewBox="0 0 720 330" role="img" aria-labelledby="ct cd"><title id="ct">A classroom line chart with a red line and a green line</title><desc id="cd"></desc></svg>
+<p id="q"><strong>Which month was the red line highest?</strong></p>
+<div class="row" role="group" aria-label="Answer" id="ans"></div>
+<p id="say" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>Well established:</strong> red-green color vision differences affect up to 8% of males and 0.5% of females of Northern European descent. Diagnosis often waits until school age or later, and many don't know until adolescence. Color-coded charts, maps and lab work can trip up students who don't know, which can be mistaken for a learning difficulty. Patterns, labels and high-contrast materials help when teachers know (Almustanyir, 2025).</p>
+<p><strong>One study of behavior:</strong> in 44 boys with a color vision difference compared with 44 classmates, parents rated more behavioral and emotional problems in the boys with the difference. It was a snapshot study, so it cannot show cause (Thomas et al., 2026).</p>
+<p><strong>The simulation:</strong> the views use the method of Viénot, Brettel and Mollon (1999), an estimate on your screen; it cannot show any person's experience exactly. The chart's values are made up for this page.</p>
+<p class="note">Sources: Almustanyir, A. (2025). A global perspective of color vision deficiency: awareness, diagnosis, and lived experiences. Healthcare, 13(16), 2031. https://doi.org/10.3390/healthcare13162031 · Thomas, B. W. M., et al. (2026). PLOS ONE, 21(7), e0353847. https://doi.org/10.1371/journal.pone.0353847 · Viénot, F., Brettel, H., &amp; Mollon, J. D. (1999). Color Research and Application, 24(4), 243-252.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let view='typ',fix=false;
+const lin=c=>{c/=255;return c<=0.04045?c/12.92:Math.pow((c+0.055)/1.055,2.4)},gam=c=>{c=Math.max(0,Math.min(1,c));return Math.round(255*(c<=0.0031308?12.92*c:1.055*Math.pow(c,1/2.4)-0.055))};
+function sim([r,g,b]){if(view==='typ')return[r,g,b];const R=lin(r),G=lin(g),B=lin(b);let L=17.8824*R+43.5161*G+4.11935*B,M=3.45565*R+27.1554*G+3.86714*B,S=0.0299566*R+0.184309*G+1.46709*B;
+ if(view==='deu')M=0.494207*L+1.24827*S;else L=2.02344*M-2.52581*S;return[gam(0.0809444479*L-0.130504409*M+0.116721066*S),gam(-0.0102485335*L+0.0540193266*M-0.113614708*S),gam(-0.000365296938*L-0.00412161469*M+0.693511405*S)];}
+const css=c=>'rgb('+sim(c).join(',')+')';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':16,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+const MON=['Sep','Oct','Nov','Dec','Jan','Feb'],RED=[3,5,8,6,4,3],GRN=[6,7,5,4,7,8];
+function draw(){const s=$('c');while(s.childNodes.length>2)s.removeChild(s.lastChild);const X=i=>70+i*92,Y=v=>280-v*28;
+ for(let v=0;v<=9;v+=3){el('line',{x1:60,y1:Y(v),x2:545,y2:Y(v),stroke:'#e4e0d6'},s);txt(s,50,Y(v)+5,v,{'text-anchor':'end','font-size':14,fill:'#4a5262'});}
+ MON.forEach((m,i)=>txt(s,X(i),306,m,{'text-anchor':'middle'}));
+ [[RED,[214,40,40],'red','',fix?'8 4':''],[GRN,[60,160,60],'green','',fix?'':'']].forEach(([d,c,n,_,dash])=>{
+  el('polyline',{points:d.map((v,i)=>X(i)+','+Y(v)).join(' '),fill:'none',stroke:css(c),'stroke-width':6,'stroke-dasharray':dash},s);
+  d.forEach((v,i)=>{if(fix&&n==='red')el('rect',{x:X(i)-7,y:Y(v)-7,width:14,height:14,fill:css(c)},s);else el('circle',{cx:X(i),cy:Y(v),r:7,fill:css(c)},s);});
+  if(fix)txt(s,X(5)+14,Y(d[5])+6,n==='red'?'red (dashed, squares)':'green (solid, dots)',{'font-size':14,'font-weight':700});});
+ $('cd').textContent=`Two lines across Sep to Feb. View: ${{typ:'typical color vision',deu:'simulated no middle-wave pigment',pro:'simulated no long-wave pigment'}[view]}. ${fix?'Each line is also labeled and drawn with its own pattern.':'The lines differ only by color.'}`;}
+const ab=$('ans');MON.forEach(m=>{const b=document.createElement('button');b.textContent=m;b.onclick=()=>{$('say').textContent=m==='Nov'?'Right: November. '+(view!=='typ'&&!fix?'Was that easy to be sure of in this view? With color alone, the two lines can look alike.':''):'Not this one: the red line peaked in November.'+(view!=='typ'&&!fix?' In this view the red and green lines look much alike, which is the point. Switch on the redesign.':'');};ab.appendChild(b);});
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('say').textContent='';draw();});
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{fix=b.dataset.d==='fix';document.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});draw();
+</script></body></html>

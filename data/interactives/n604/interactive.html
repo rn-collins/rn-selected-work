@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Just hard enough: a hold-and-release tracking task | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}#hold{font-size:20px;padding:16px 28px;background:#1e2430;color:#f3f1ec}
+svg{width:100%;height:auto;display:block;border:2px solid var(--ink);border-radius:8px;background:#fff}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">CUBCHO LAB · DDW 2026 · INTERACTIVE</p>
+<h1>Just hard enough</h1>
+<p>Pressing just hard enough is a skill. In one study, people pinched a force sensor to keep a line on a screen at a target. Try a simple version: hold the button (or the space bar) to push the line up; let go and it sinks. Keep it inside the band for 15 seconds.</p>
+<div class="row"><button id="start">Start a 15-second try</button><button id="hold" aria-describedby="hh">Hold to press</button><span id="hh" class="note">or hold the space bar</span></div>
+<svg id="v" viewBox="0 0 720 260" role="img" aria-labelledby="vt vd"><title id="vt">Your trace over 15 seconds against the target band</title><desc id="vd">Press Start, then hold the button or the space bar to raise the line.</desc></svg>
+<p id="say" aria-live="polite"></p>
+
+<h2>What the study found</h2>
+<p>88 people aged 8 to 30 pinched a force sensor between finger and thumb to follow a target on a screen while EEG recorded their brain activity. Children aged 8 to 10 were least precise and adults aged 20 to 30 most precise; the two teen groups, 12 to 14 and 16 to 18, fell between. Better grip went with coupling in a premotor and parietal grasping network at every age (Beck et al., 2021).</p>
+<h2>How sure is this?</h2>
+<p><strong>One careful study:</strong> a single EEG study with four age groups. Children under 8, and workshops like Cubcho Lab's pulp press, were not tested. Across 11 studies, preschool hand skills went with math, most for visual-motor integration, but those are correlations only (Li et al., 2025).</p>
+<p><strong>About this page:</strong> a key press is not a pinch, and your score cannot be compared with the study's. It shows the kind of steady, tiny corrections the task asks for.</p>
+<p class="note">At Dutch Design Week 2026, Cubcho Lab ran free workshops where children pressed recycled paper pulp into blocks, learning "how much pressure is needed and what makes a solid block" (DDW press kit, our translation).<br>
+Sources: Beck, M. M., Spedden, M. E., Dietz, M. J., Karabanov, A. N., Christensen, M. S., &amp; Lundbye-Jensen, J. (2021). Cortical signatures of precision grip force control in children, adolescents, and adults. eLife, 10, e61018. https://doi.org/10.7554/eLife.61018 · Li, Y., Wu, X., Ye, D., Zuo, J., &amp; Liu, L. (2025). Frontiers in Sports and Active Living, 6, 1386967. https://doi.org/10.3389/fspor.2024.1386967 · Dutch Design Week (2026), Cubcho Lab: Material Play Workshop.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+let down=false,run=false,lv=20,vel=0,t0=0,trace=[],raf=null;const T=15000,LO=45,HI=60;
+const Y=v=>240-v*2.2,X=ms=>20+ms/T*680;
+function frame(){const s=$('v');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ el('rect',{x:20,y:Y(HI),width:680,height:Y(LO)-Y(HI),fill:'#8a6a1f',opacity:.25},s);el('line',{x1:20,y1:Y((LO+HI)/2),x2:700,y2:Y((LO+HI)/2),stroke:'#8a6a1f','stroke-width':2,'stroke-dasharray':'6 5'},s);
+ if(trace.length)el('polyline',{points:trace.map(p=>X(p[0])+','+Y(p[1])).join(' '),fill:'none',stroke:'#2c5d8f','stroke-width':3},s);
+ const tx=document.createElementNS(NS,'text');tx.setAttribute('x',24);tx.setAttribute('y',Y(HI)-8);tx.setAttribute('font-size',15);tx.setAttribute('fill','#8a6a1f');tx.textContent='target band';s.appendChild(tx);}
+let last=0;function tick(now){const dt=Math.min(50,now-last);last=now;const ms=now-t0;
+ vel+=(down?0.09:-0.07)*dt/16;vel*=0.86;lv=Math.max(0,Math.min(100,lv+vel*dt/16));trace.push([ms,lv]);frame();
+ if(ms<T)raf=requestAnimationFrame(tick);else finish();}
+function finish(){run=false;const inB=trace.filter(p=>p[1]>=LO&&p[1]<=HI).length/trace.length;const err=trace.reduce((a,p)=>a+Math.abs(p[1]-(LO+HI)/2),0)/trace.length;
+ const m=`You kept the line inside the band ${Math.round(inB*100)}% of the time, about ${err.toFixed(0)} units from its middle on average. Try again, and aim for smaller, earlier corrections.`;$('say').textContent=m;$('vd').textContent=m;$('start').disabled=false;}
+$('start').onclick=()=>{if(run)return;run=true;lv=20;vel=0;trace=[];$('say').textContent='Go: hold to raise, let go to lower.';$('start').disabled=true;t0=performance.now();last=t0;raf=requestAnimationFrame(tick);$('hold').focus();};
+const on=e=>{down=true;e.preventDefault();},off=()=>{down=false;};
+$('hold').addEventListener('pointerdown',on);$('hold').addEventListener('pointerup',off);$('hold').addEventListener('pointerleave',off);$('hold').addEventListener('pointercancel',off);
+addEventListener('keydown',e=>{if(e.code==='Space'&&run){e.preventDefault();down=true;}});addEventListener('keyup',e=>{if(e.code==='Space')down=false;});
+$('hold').addEventListener('keydown',e=>{if(e.key==='Enter'&&run){down=true;}});$('hold').addEventListener('keyup',e=>{if(e.key==='Enter')down=false;});
+window.__sim=()=>{return new Promise(r=>{$('start').click();const iv=setInterval(()=>{down=lv<(LO+HI)/2;},60);setTimeout(()=>{clearInterval(iv);down=false;r($('say').textContent);},T+400);});};
+frame();
+</script></body></html>

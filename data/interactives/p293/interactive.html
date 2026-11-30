@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your name as a melody | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}input[type=text]{font:inherit;padding:6px 10px;border:2px solid var(--ink);border-radius:10px;width:240px}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible,input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}.shape{width:150px;height:150px;padding:6px}
+</style></head><body><main>
+<p class="tag">PLAY THE NAME · DDW 2026 · INTERACTIVE</p>
+<h1>Your name as a melody</h1>
+<p>At Dutch Design Week 2026, Iji Shin built a tool that turns each letter of a name into a note and plays it on a music box. Type a name to hear it through a simple code of our own. Sound plays only when you press Play.</p>
+<div class="row"><label for="nm"><strong>A name</strong></label><input id="nm" type="text" value="Iji" maxlength="20" autocomplete="off"><button id="play">Play</button><button id="stop">Stop</button></div>
+<svg id="roll" viewBox="0 0 720 200" role="img" aria-labelledby="rt rd"><title id="rt">The name as notes on a music-box roll</title><desc id="rd"></desc></svg>
+<p class="note">Our code: letters A to Z climb a C major scale over two octaves, from A, the lowest note, to Z, the highest; neighboring letters can share a note. Shin's own code is her design and is not reproduced here.</p>
+
+<h2>Round or spiky?</h2>
+<p>Which shape is "bouba", and which is "kiki"?</p>
+<div class="row" role="group" aria-label="Pick the shape for bouba">
+<button class="shape" id="sa" aria-label="The round shape is bouba"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8 C78 6 96 30 88 52 C98 76 72 96 48 90 C22 98 4 74 12 50 C4 24 24 8 50 8Z" fill="#0F7C80"/></svg></button>
+<button class="shape" id="sb" aria-label="The spiky shape is bouba"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4 L60 38 L96 30 L66 54 L88 92 L52 68 L18 96 L32 58 L4 40 L40 36Z" fill="#b4532a"/></svg></button></div>
+<p id="bk" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>Your own name is special to your brain (one study, 38 adults):</strong> among repeated sounds, people's own names drew a P300 brain response of about 3.95 microvolts, about twice the 1.77 for an odd tone (Duan et al., 2026).</p>
+<p><strong>Bouba and kiki (strong, across cultures):</strong> across 25 languages and 10 writing systems, 917 people matched "bouba" to round shapes and "kiki" to spiky ones (Ćwiek et al., 2022).</p>
+<p><strong>Sound and color:</strong> some people experience sounds as colors; the odds of synaesthesia were about four times higher in musicians (Williamson, Bailey and Ward, 2025). Shin's tool, and this page's code, are designed codes, a different thing from synaesthesia.</p>
+<p class="note">Sources: Duan, F., Cao, X., Yan, Z., &amp; Chen, J. (2026). Enhanced neural responses to self-name stimuli relative to tone and reversed speech deviants in the auditory oddball paradigm. Brain Sciences, 16, 608. https://doi.org/10.3390/brainsci16060608 · Ćwiek, A., et al. (2022). The bouba/kiki effect is robust across cultures and writing systems. Philosophical Transactions of the Royal Society B, 377, 20200390. https://doi.org/10.1098/rstb.2020.0390 · Williamson, L., Bailey, S., &amp; Ward, J. (2025). Increased prevalence of synaesthesia in musicians. Perception. https://doi.org/10.1177/03010066251390106 · Dutch Design Week (2026), Play the name, programme page.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let ac=null,nodes=[];
+const SCALE=[0,2,4,5,7,9,11];const freq=i=>{const oct=Math.floor(i/7),st=SCALE[i%7]+12*oct;return 261.63*Math.pow(2,st/12);};
+const notes=s=>[...s.toUpperCase()].filter(c=>c>='A'&&c<='Z').map(c=>({c,i:Math.floor((c.charCodeAt(0)-65)*14/26)}));
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function draw(hl){const n=notes($('nm').value),s=$('roll');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ el('rect',{x:10,y:10,width:700,height:150,rx:10,fill:'#f7ecd2',stroke:'#1e2430','stroke-width':2},s);for(let r=0;r<14;r++)el('line',{x1:10,y1:150-r*10,x2:710,y2:150-r*10,stroke:'#e0d4b8'},s);
+ n.forEach((o,k)=>{const x=40+k*Math.min(60,660/Math.max(1,n.length));el('circle',{cx:x,cy:150-o.i*10,r:8,fill:k===hl?'#b4532a':'#1e2430'},s);const t=el('text',{x:x,y:188,'text-anchor':'middle','font-size':16,fill:'#1e2430'},s);t.textContent=o.c;});
+ $('rd').textContent=n.length?'Notes for '+n.map(o=>o.c).join(' ')+', each letter one pin on the roll, higher letters higher pins.':'Type a name with letters A to Z.';}
+function stop(){nodes.forEach(o=>{try{o.stop();}catch(e){}});nodes=[];}
+$('play').onclick=()=>{stop();const n=notes($('nm').value);if(!n.length)return;ac=ac||new (window.AudioContext||window.webkitAudioContext)();const t0=ac.currentTime+0.05;
+ n.forEach((o,k)=>{const os=ac.createOscillator(),g=ac.createGain();os.type='triangle';os.frequency.value=freq(o.i);g.gain.setValueAtTime(0.0001,t0+k*0.32);g.gain.exponentialRampToValueAtTime(0.25,t0+k*0.32+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t0+k*0.32+0.6);
+  os.connect(g).connect(ac.destination);os.start(t0+k*0.32);os.stop(t0+k*0.32+0.65);nodes.push(os);setTimeout(()=>draw(k),(k*0.32+0.05)*1000);});setTimeout(()=>draw(-1),(n.length*0.32+0.3)*1000);};
+$('stop').onclick=()=>{stop();draw(-1);};$('nm').oninput=()=>draw(-1);
+const ans=r=>{$('bk').textContent=(r?'Most people agree with you: ':'Most people chose the other way: ')+'across 25 languages and 10 writing systems, people matched "bouba" to the round shape and "kiki" to the spiky one (Ćwiek et al., 2022).';$('sa').setAttribute('aria-pressed',r);$('sb').setAttribute('aria-pressed',!r);};
+$('sa').onclick=()=>ans(true);$('sb').onclick=()=>ans(false);draw(-1);
+</script></body></html>

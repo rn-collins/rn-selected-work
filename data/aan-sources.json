@@ -15860,6 +15860,10 @@
      "note": "Education, not medical advice. If clothing causes a rash, pain or distress, a clinician can help, and a dermatologist can patch test for dyes and finishes."
     },
     "corrections": []
+   },
+   "interactive": {
+    "title": "Bend or poke",
+    "file": "interactives/p177/interactive.html"
    }
   },
   {
@@ -16521,6 +16525,10 @@
      }
     ],
     "corrections": []
+   },
+   "interactive": {
+    "title": "Cones in pairs",
+    "file": "interactives/p253/interactive.html"
    }
   },
   {
@@ -18726,7 +18734,11 @@
      "where": "instagram_single",
      "file": "fn05-ig.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "A remedy that does nothing",
+    "file": "interactives/fn05/interactive.html"
+   }
   },
   {
    "slug": "38",
@@ -19406,6 +19418,10 @@
      "note": "Education, not medical advice. Questions about a child's development are best taken to a pediatrician."
     },
     "corrections": []
+   },
+   "interactive": {
+    "title": "Just hard enough",
+    "file": "interactives/n604/interactive.html"
    }
   },
   {
@@ -22138,7 +22154,11 @@
      "where": "instagram_single",
      "file": "ht05-insta-labs.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Watch the effect shrink",
+    "file": "interactives/ht05/interactive.html"
+   }
   },
   {
    "slug": "aanpm14",
@@ -23632,7 +23652,11 @@
      "where": "Story 2",
      "file": "fn10-story-3.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Build the room",
+    "file": "interactives/fn10/interactive.html"
+   }
   },
   {
    "slug": "87",
@@ -27467,7 +27491,11 @@
      "where": "threads",
      "file": "CV12-slide-2.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Follow the red line",
+    "file": "interactives/cv12/interactive.html"
+   }
   },
   {
    "slug": "my18",
@@ -29372,7 +29400,11 @@
      "where": "shorts cover",
      "file": "ng13-shorts.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "How big is 16 percent",
+    "file": "interactives/ng13/interactive.html"
+   }
   },
   {
    "slug": "45",
@@ -40020,7 +40052,11 @@
      "where": "x",
      "file": "P293-d11.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Your name as a melody",
+    "file": "interactives/p293/interactive.html"
+   }
   },
   {
    "slug": "ng26",
@@ -112747,7 +112783,11 @@
      "where": "bluesky",
      "file": "PDS02-d7.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Light across your day",
+    "file": "interactives/pds02/interactive.html"
+   }
   },
   {
    "slug": "mjbyb14",
@@ -113972,7 +114012,11 @@
      "where": "x",
      "file": "PDSC06-mitigation.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Compound the days",
+    "file": "interactives/pdsc06/interactive.html"
+   }
   },
   {
    "slug": "mjbcat02n",
@@ -114348,6 +114392,10 @@
       "file": "07-chart-zhen-bugbee-2020-far-red-substitution.csv"
      }
     ]
+   },
+   "interactive": {
+    "title": "More light, or smarter light",
+    "file": "interactives/mjbcat02n/interactive.html"
    }
   },
   {
@@ -116834,7 +116882,11 @@
      "card": false
     }
    ],
-   "region": "somatosensory"
+   "region": "somatosensory",
+   "interactive": {
+    "title": "Your hand, a ruler",
+    "file": "interactives/p298/interactive.html"
+   }
   },
   {
    "slug": "bswc01",
@@ -119504,7 +119556,11 @@
      "where": "pinterest",
      "file": "PSAW03-d13.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Arriving in Pisa",
+    "file": "interactives/psaw03/interactive.html"
+   }
   },
   {
    "slug": "pdaw05",
@@ -120443,7 +120499,11 @@
      "card": false
     }
    ],
-   "region": "prefrontal"
+   "region": "prefrontal",
+   "interactive": {
+    "title": "The stop race",
+    "file": "interactives/p417/interactive.html"
+   }
   },
   {
    "slug": "rqa02",
@@ -120924,7 +120984,11 @@
      "where": "pinterest",
      "file": "RQA02-d12.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Store or source",
+    "file": "interactives/rqa02/interactive.html"
+   }
   },
   {
    "slug": "p042",
@@ -124121,7 +124185,11 @@
      "where": "linkedin",
      "file": "PDAW07-d4.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "The early lead",
+    "file": "interactives/pdaw07/interactive.html"
+   }
   },
   {
    "slug": "pdc02",

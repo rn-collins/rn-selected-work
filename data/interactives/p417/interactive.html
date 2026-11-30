@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The stop race: a short stop-signal task | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:12px 0}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}.pad{font-size:36px;width:120px;height:80px}
+#stage{height:160px;display:flex;align-items:center;justify-content:center;background:#fff;border:2px solid var(--ink);border-radius:10px;font-size:96px;font-weight:700;font-family:system-ui,sans-serif}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">STOP · DDW 2026 · INTERACTIVE</p>
+<h1>The stop race</h1>
+<p>Labs study stopping with the stop-signal task. Press the left or right arrow key (or the buttons) to match each green arrow, as fast as you can. Sometimes the arrow turns into <strong>XX</strong>: then don't press anything. 40 short trials, about a minute.</p>
+<div class="row"><button id="go">Start</button></div>
+<div id="stage" aria-live="assertive" aria-atomic="true"></div>
+<div class="row"><button class="pad" id="L" aria-label="Left">←</button><button class="pad" id="R" aria-label="Right">→</button></div>
+<p id="prog" class="note" style="text-align:center"></p>
+<svg id="race" viewBox="0 0 720 190" role="img" aria-labelledby="rt rd" hidden><title id="rt">Your go runner and stop runner</title><desc id="rd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+
+<h2>The race model</h2>
+<p>Researchers model stopping as a race between a go runner, started by the arrow, and a stop runner, started by the XX. If the stop runner finishes first, no response is made (Verbruggen et al., 2019). The later the XX comes, the harder it is to stop, so the task moves the XX later after each successful stop and earlier after each failed one, until you stop about half the time.</p>
+<h2>How sure is this?</h2>
+<p><strong>The task and the model (an expert consensus):</strong> many labs agreed 12 recommendations for this task, because small design details can have an immense impact (Verbruggen et al., 2019). <strong>This page</strong> is a short version for teaching; its stop time is a rough estimate from few trials, on a keyboard or touch screen with uneven timing.</p>
+<p><strong>Habits run the other way:</strong> a stable place and time made a new study habit more automatic, in 95 students over 6 weeks (Stojanovic, Grund and Fries, 2022).</p>
+<p class="note">At Dutch Design Week 2026, studio Bomba took a traffic sign out of traffic: "A clear instruction suddenly becomes an open-ended question." Bomba asks: "What should we, as a society, stop doing?"<br>
+Sources: Verbruggen, F., Aron, A. R., Band, G. P. H., Beste, C., Bissett, P. G., Brockett, A. T., et al. (2019). A consensus guide to capturing the ability to inhibit actions and impulsive behaviors in the stop-signal task. eLife, 8, e46323. https://doi.org/10.7554/eLife.46323 · Stojanovic, M., Grund, A., &amp; Fries, S. (2022). Context stability in habit building increases automaticity and goal attainment. Frontiers in Psychology, 13, 883795. https://doi.org/10.3389/fpsyg.2022.883795 · Dutch Design Week (2026), STOP, programme page.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);const NT=40;
+let trials=[],k=0,ssd=250,cur=null,timers=[],log=[];
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':16,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+function clear(){timers.forEach(clearTimeout);timers=[];}
+function start(){trials=[...Array(NT)].map((_,i)=>({dir:Math.random()<0.5?'L':'R',stop:i>=4&&Math.random()<0.25}));k=0;ssd=250;log=[];$('race').hidden=true;$('say').textContent='';$('go').disabled=true;next();}
+function next(){clear();if(k>=NT)return done();$('prog').textContent=`Trial ${k+1} of ${NT}`;$('stage').textContent='+';$('stage').style.color='#4a5262';
+ timers.push(setTimeout(()=>{const t=trials[k];cur={t,on:performance.now(),resp:null,ssd:t.stop?ssd:null};$('stage').textContent=t.dir==='L'?'←':'→';$('stage').style.color='#2e6b3a';
+  if(t.stop)timers.push(setTimeout(()=>{if(cur&&!cur.resp){$('stage').textContent='XX';$('stage').style.color='#9a3a22';}},ssd));
+  timers.push(setTimeout(()=>finish(),1200));},500));}
+function respond(d){if(!cur||cur.resp)return;cur.resp={d,rt:performance.now()-cur.on};finish();}
+function finish(){if(!cur)return;const c=cur;cur=null;clear();const t=c.t;
+ if(t.stop){const stopped=!c.resp;log.push({stop:true,stopped,ssd:c.ssd});ssd=Math.max(50,Math.min(900,ssd+(stopped?50:-50)));
+  $('stage').textContent=stopped?'stopped':'oops';$('stage').style.color=stopped?'#2e6b3a':'#9a3a22';}
+ else{log.push({stop:false,rt:c.resp?c.resp.rt:null,correct:c.resp&&c.resp.d===t.dir});$('stage').textContent=c.resp?(c.resp.d===t.dir?'':'wrong way'):'too slow';$('stage').style.color='#9a3a22';}
+ k++;timers.push(setTimeout(next,400));}
+function done(){clear();$('stage').textContent='done';$('stage').style.color='#1e2430';$('prog').textContent='';$('go').disabled=false;$('go').textContent='Try again';
+ const go=log.filter(x=>!x.stop&&x.correct&&x.rt),st=log.filter(x=>x.stop);const mrt=go.reduce((a,x)=>a+x.rt,0)/Math.max(1,go.length);
+ const pst=st.filter(x=>x.stopped).length/Math.max(1,st.length),mssd=st.reduce((a,x)=>a+x.ssd,0)/Math.max(1,st.length),ssrt=Math.max(0,mrt-mssd);
+ const s=$('race');s.hidden=false;while(s.childNodes.length>2)s.removeChild(s.lastChild);const X=ms=>40+ms*0.5;
+ el('line',{x1:40,y1:20,x2:40,y2:160,stroke:'#1e2430','stroke-width':2},s);txt(s,44,180,'arrow appears (0 ms)',{'font-size':13,fill:'#4a5262'});
+ el('rect',{x:40,y:30,width:X(mrt)-40,height:34,fill:'#2e6b3a'},s);txt(s,X(mrt)+8,53,`go: ${Math.round(mrt)} ms`);
+ el('rect',{x:40,y:90,width:X(mssd)-40,height:34,fill:'#c9c3b4'},s);el('rect',{x:X(mssd),y:90,width:X(mssd+ssrt)-X(mssd),height:34,fill:'#9a3a22'},s);
+ txt(s,X(mssd+ssrt)+8,113,`stop: ${Math.round(ssrt)} ms`);txt(s,44,146,`XX came after ${Math.round(mssd)} ms on average`,{'font-size':14,fill:'#4a5262'});
+ const m=`Your typical go time: ${Math.round(mrt)} ms on ${go.length} correct go trials. You stopped on ${Math.round(pst*100)}% of ${st.length} XX trials. Rough stop-runner time: about ${Math.round(ssrt)} ms (go time minus the average XX delay; a rough estimate from few trials).`;
+ $('say').textContent=m;$('rd').textContent=m;}
+$('go').onclick=start;$('L').onclick=()=>respond('L');$('R').onclick=()=>respond('R');
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();respond('L');}else if(e.key==='ArrowRight'){e.preventDefault();respond('R');}});
+</script></body></html>

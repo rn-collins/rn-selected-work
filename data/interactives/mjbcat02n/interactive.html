@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Light schedules for lettuce: more light, or smarter light? | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">GROW LIGHTS · INTERACTIVE</p>
+<h1>More light, or smarter light?</h1>
+<p>Same lettuce, same LEDs, different light schedules for 28 days indoors (Kang et al., 2026). Pick a schedule to see how big the heads grew and how much lettuce each unit of light made, compared with the dim schedule.</p>
+<div class="row" role="group" aria-label="Choose a light schedule"><button data-s="dim" aria-pressed="false">Dim, fixed</button><button data-s="bright" aria-pressed="true">Bright, fixed</button><button data-s="step" aria-pressed="false">Stepped up over time</button></div>
+<svg id="v" viewBox="0 0 720 290" role="img" aria-labelledby="vt vd"><title id="vt">The chosen schedule's shape and its results compared with the dim schedule</title><desc id="vd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+
+<h2>Add far-red light (tomatoes)</h2>
+<p>Standard LEDs give little far-red light. A review pooled tomato studies that added it (Fischer et al., 2026). Pick an outcome.</p>
+<div class="row" role="group" aria-label="Choose an outcome"><button data-f="h" aria-pressed="true">Plant height</button><button data-f="dw" aria-pressed="false">Dry weight</button><button data-f="chl" aria-pressed="false">Chlorophyll</button></div>
+<svg id="fr" viewBox="0 0 720 120" role="img" aria-labelledby="frt frd"><title id="frt">Share of tests in which the outcome rose, did not change, or fell</title><desc id="frd"></desc></svg>
+<p id="say2" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>Lettuce (one study, one cultivar):</strong> red-leaf lettuce 'Rouxai' grown in water culture under one LED recipe (about 76% red, 16% green, 3% blue and 5% far red), lit around the clock. Brighter fixed light gave 66% more fresh mass, but each unit of light grew 27 to 29% less lettuce. A stepped schedule gave heads about as big as bright fixed light, with 23 to 31% more growth per unit of light than bright fixed light. The page puts the stepped schedule's efficiency against the dim one by chaining those two percentages; the paper does not report that comparison directly.</p>
+<p><strong>Tomato far red (a review of many studies):</strong> height rose in 31 of 36 tests, median +36%. Dry weight rose in 48.8% of tests, did not change in 27.9% and fell in 23.3%; chlorophyll fell in 79.2%. The authors say study setups may explain much of the spread.</p>
+<p class="note">Schedule shapes are drawn as shapes only, not to the paper's light levels.<br>
+Sources: Kang, I., Ding, S., &amp; Meng, Q. (2026). Temporally increasing light intensity produces similar lettuce growth more efficiently than fixed high light. Frontiers in Plant Science, 17, 1763702. https://doi.org/10.3389/fpls.2026.1763702 · Fischer, A., Vänninen, I., &amp; Himanen, K. (2026). Far-red light supplementation in tomato cultivation: a quantitative review of morphological and physiological responses. Physiologia Plantarum, 178(5), e71141. https://doi.org/10.1111/ppl.71141</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':16,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+// relative to dim fixed = 100. Bright: +66% mass, -28% (27 to 29) per unit light. Stepped: mass about equal to bright; per unit light +23 to 31% over bright, so about 0.72 x 1.27 = 91 of dim (worked).
+const S={dim:{m:100,e:100,shape:[[0,30],[28,30]],t:'Dim, fixed: the baseline, set to 100.'},
+ bright:{m:166,e:72,shape:[[0,80],[28,80]],t:'Bright, fixed: 66% more fresh mass than dim, but about 28% less lettuce per unit of light (27 to 29%).'},
+ step:{m:166,e:91,shape:[[0,30],[9,30],[9,55],[19,55],[19,80],[28,80]],t:'Stepped up over time: heads about as big as bright fixed light, with 23 to 31% more growth per unit of light than bright fixed. Against dim, about 91 (worked from the two percentages).'}};
+let cur='bright';
+function draw(){const d=S[cur],s=$('v');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ txt(s,20,24,'light over 28 days (shape only)');el('rect',{x:20,y:36,width:240,height:110,fill:'#fff',stroke:'#1e2430','stroke-width':2},s);
+ el('polyline',{points:d.shape.map(([x,y])=>(20+x/28*240)+','+(146-y)).join(' '),fill:'none',stroke:'#F4B41A','stroke-width':6},s);
+ txt(s,20,168,'day 0',{'font-size':14,fill:'#4a5262'});txt(s,260,168,'day 28',{'text-anchor':'end','font-size':14,fill:'#4a5262'});
+ const K=1.6;[['head mass',d.m,'#2e6b3a',40],['lettuce per unit of light',d.e,'#2c5d8f',120]].forEach(([n,v,c,y])=>{txt(s,300,y,n);el('rect',{x:300,y:y+8,width:v*K,height:30,fill:c},s);txt(s,Math.abs(v-100)<20?Math.max(306+v*K,300+100*K+8):306+v*K,y+30,String(v),{'font-size':18});});
+ el('line',{x1:300+100*K,y1:30,x2:300+100*K,y2:170,stroke:'#1e2430','stroke-width':2,'stroke-dasharray':'6 5'},s);txt(s,300+100*K,186,'dim = 100',{'text-anchor':'middle','font-size':14,fill:'#4a5262'});
+ txt(s,20,230,'Bars: relative to the dim, fixed schedule, drawn to scale.',{'font-size':14,fill:'#4a5262'});
+ $('say').textContent=d.t;$('vd').textContent=d.t+` Head mass ${d.m}, lettuce per unit of light ${d.e}.`;}
+const FR={h:{up:31/36*100,none:5/36*100,down:0,t:'Height rose in 31 of 36 tests (median +36%). The other 5 showed no rise.',lab:['rose','no rise','']},
+ dw:{up:48.8,none:27.9,down:23.3,t:'Dry weight rose in 48.8% of tests, did not change in 27.9% and fell in 23.3%: mixed.',lab:['rose','no change','fell']},
+ chl:{up:0,none:20.8,down:79.2,t:'Chlorophyll fell in 79.2% of tests and did not change in 20.8%.',lab:['','no change','fell']}};
+let fc='h';
+function drawF(){const d=FR[fc],s=$('fr');while(s.childNodes.length>2)s.removeChild(s.lastChild);let x=20;
+ [[d.up,'#2e6b3a',d.lab[0]],[d.none,'#c9c3b4',d.lab[1]],[d.down,'#9a3a22',d.lab[2]]].forEach(([v,c,n])=>{const w=v*6.8;if(w>0){el('rect',{x:x,y:20,width:w,height:44,fill:c},s);if(w>60)txt(s,x+6,92,n+' '+v.toFixed(0)+'%',{'font-size':15});}x+=w;});
+ $('say2').textContent=d.t;$('frd').textContent=d.t;}
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{cur=b.dataset.s;document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fc=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawF();});
+draw();drawF();
+</script></body></html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your hand, a ruler: how hand size changes the size of the world | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block;border:2px solid var(--ink);border-radius:8px;background:#fff}.note{font-size:16px;color:var(--muted)}.big{font-family:Cinzel,Georgia,serif;font-size:28px;color:var(--acc)}
+</style></head><body><main>
+<p class="tag">AGAK-AGAK · DDW 2026 · INTERACTIVE</p>
+<h1>Your hand, a ruler</h1>
+<p>Your brain seems to measure the world partly in body units. Change the size of your virtual hand and measure the same ball with it.</p>
+<div class="row" role="group" aria-label="Choose the virtual hand"><button data-h="0.65" aria-pressed="false">Small hand</button><button data-h="1" aria-pressed="true">Medium hand</button><button data-h="1.5" aria-pressed="false">Large hand</button></div>
+<div class="row" role="group" aria-label="Whose hand"><button data-o="own" aria-pressed="true">My own virtual hand</button><button data-o="other" aria-pressed="false">Another avatar's hand</button></div>
+<svg id="v" viewBox="0 0 720 260" role="img" aria-labelledby="vt vd"><title id="vt">A hand and a ball, with the ball measured in hand widths</title><desc id="vd"></desc></svg>
+<p><span class="big" id="hw" aria-live="polite"></span></p>
+<p id="say" aria-live="polite"></p>
+
+<h2>What was found</h2>
+<p>In virtual reality, 12 people judged the size of balls while seeing their own hand drawn large, medium or small. With a large virtual hand, the same balls looked smaller; with a small one, bigger. Another avatar's hand, or a pen beside the balls, left size judgments unchanged (Linkenauger et al., 2013).</p>
+<p><strong>The inner ruler is warped, too:</strong> measured in hand units, people overestimate the size of the torso most and the foot least (Readman et al., 2022).</p>
+<h2>How sure is this?</h2>
+<p>One VR study of 12 people, with follow-up experiments ruling out other hands and a pen; a separate study on body proportions. The hand sizes on this page are drawn for teaching, not the study's exact sizes.</p>
+<p class="note">Agak-agak is Malay for "roughly" or "to guess". At Dutch Design Week 2026, three designers made steel rulers, weights and an hourglass to measure by feel, and asked: "when did we stop trusting what our hands already know?"<br>
+Sources: Linkenauger, S. A., Leyrer, M., Bülthoff, H. H., &amp; Mohler, B. J. (2013). Welcome to wonderland: the influence of the size and shape of a virtual hand on the perceived size and shape of virtual objects. PLOS ONE, 8(7), e68594. https://doi.org/10.1371/journal.pone.0068594 · Readman, M. R., Longo, M. R., McLatchie, N. M., Crawford, T. J., &amp; Linkenauger, S. A. (2022). The distorted body. Psychonomic Bulletin and Review. https://doi.org/10.3758/s13423-022-02099-9 · Dutch Design Week (2026), Agak-Agak, programme page.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let h=1,own=true;
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function draw(){const s=$('v');while(s.childNodes.length>2)s.removeChild(s.lastChild);const W=70*h,cx=200,base=220;
+ const g=el('g',{fill:own?'#d9a37a':'#9aa4b5',stroke:'#1e2430','stroke-width':2},s);
+ el('rect',{x:cx-W/2,y:base-W*1.1,width:W,height:W*1.1,rx:W*0.18},g);for(let i=0;i<4;i++)el('rect',{x:cx-W/2+i*W/4+W*0.03,y:base-W*1.1-W*0.75,width:W/4-W*0.06,height:W*0.8,rx:W*0.1},g);
+ el('rect',{x:cx-W/2-W*0.28,y:base-W*0.95,width:W*0.3,height:W*0.6,rx:W*0.12,transform:`rotate(-25 ${cx-W/2} ${base-W*0.6})`},g);
+ const R=70;el('circle',{cx:520,cy:base-R,r:R,fill:'#0F7C80'},s);
+ for(let x=520-R,i=0;x<520+R-0.5;x+=W,i++){el('rect',{x:x,y:base+8,width:Math.min(W,520+R-x),height:12,fill:i%2?'#d9a37a':'#8a6a1f',opacity:own?1:.4},s);}
+ const hw=(2*R/W);$('hw').textContent=own?`The ball is ${hw.toFixed(1)} hand-widths across`:'Not your hand: no ruler';
+ const m=own?(h>1?'Your hand is large, so the ball measures fewer hands across. In the study, the same ball looked smaller.':h<1?'Your hand is small, so the ball measures more hands across. In the study, the same ball looked bigger.':'A medium hand: the baseline.'):'With another avatar\'s hand, size judgments did not change in the study. The brain seems to use only its own body as the ruler.';
+ $('say').textContent=m;$('vd').textContent=m;}
+document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{h=+b.dataset.h;document.querySelectorAll('[data-h]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{own=b.dataset.o==='own';document.querySelectorAll('[data-o]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});draw();
+</script></body></html>

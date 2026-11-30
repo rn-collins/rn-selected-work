@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The early lead: how being just ahead can decide a public vote | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}label{min-width:230px}input[type=range]{width:240px;max-width:55%}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}.sim{font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:1px;color:#9a3a22}
+</style></head><body><main>
+<p class="tag">THE PEOPLE'S CHOICE · INTERACTIVE</p>
+<h1>The early lead</h1>
+<p>In a public vote where people can see who is ahead, some follow the leader. Here, two options compete: Teal is a little better liked than Rust. Voters arrive one at a time. Each mostly follows their own taste, but is pulled toward whichever option is ahead, however small the lead.</p>
+<p class="sim">SIMULATION · A TEACHING MODEL, NOT THE PAPER'S FITTED MODEL</p>
+<div class="row"><label for="gap"><strong>How much more Teal is liked</strong></label><input id="gap" type="range" min="0" max="20" step="1" value="6"><span id="gv"></span></div>
+<div class="row"><label for="pull"><strong>Pull of being just ahead</strong></label><input id="pull" type="range" min="0" max="40" step="1" value="12"><span id="pv"></span></div>
+<div class="row"><button id="one">Run one vote</button><button id="many">Run 100 votes</button></div>
+<svg id="v" viewBox="0 0 720 260" role="img" aria-labelledby="vt vd"><title id="vt">Teal's lead over Rust as 300 voters arrive</title><desc id="vd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+
+<h2>What the study found</h2>
+<p>A team reanalyzed three past online experiments with two options at a time. When the pull of being just ahead beat the gap between two options, the weaker one ended ahead at least once in 28 of 29 questions. In taste questions, such as which artwork people preferred, the crowd corrected itself, even after a fake head start of about 110 to 10. The pull was strongest on geometry questions that needed know-how; the authors link it to people copying more when unsure. When people saw only which side led, not by how much, the less likely side ended ahead at least once on 19 of 20 statements (Gelastopoulos et al., 2026).</p>
+<h2>How sure is this?</h2>
+<p>One reanalysis of three past online experiments, two options at a time. It did not study the Psychedelics Design people's choice award or how its votes were shown. This page's model shows the idea in its simplest form.</p>
+<p class="note">Kyle Rosner won Mushroom of the Year at Psychedelics Design 2026, the people's choice award, picked by public vote. Disclosure: one finalist, Dustin Hoxworth, is the founder of Fat Nugs Magazine, where I write.<br>
+Sources: Gelastopoulos, A., Analytis, P. P., Le Mens, G., &amp; van de Rijt, A. (2026). The marginal majority effect: when social influence produces lock-in. Science Advances, 12, eadr4237. https://doi.org/10.1126/sciadv.adr4237 · Psychedelics Design (2026), award pages.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':15,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+const N=300;
+function race(){const g=+$('gap').value/100,w=+$('pull').value/100,q=0.5+g/2;let a=0,b=0,tr=[0];
+ for(let i=0;i<N;i++){const lead=a>b?1:a<b?0:0.5;const pA=(1-w)*q+w*lead;Math.random()<pA?a++:b++;tr.push(a-b);}return tr;}
+function lbl(){$('gv').textContent='Teal liked by '+(50+(+$('gap').value)/2)+'% on their own';$('pv').textContent=$('pull').value+'% of voters copy the leader';}
+function plot(tr){const s=$('v');while(s.childNodes.length>2)s.removeChild(s.lastChild);const m=Math.max(10,...tr.map(Math.abs)),Y=v=>130-v/m*105,X=i=>40+i/N*660;
+ el('rect',{x:40,y:25,width:660,height:105,fill:'#0F7C80',opacity:.08},s);el('rect',{x:40,y:130,width:660,height:105,fill:'#b4532a',opacity:.08},s);
+ el('line',{x1:40,y1:130,x2:700,y2:130,stroke:'#1e2430','stroke-width':2},s);txt(s,46,42,'Teal ahead',{fill:'#0F7C80'});txt(s,46,228,'Rust ahead',{fill:'#b4532a'});
+ el('polyline',{points:tr.map((v,i)=>X(i)+','+Y(v)).join(' '),fill:'none',stroke:'#1e2430','stroke-width':3},s);txt(s,700,254,N+' voters',{'text-anchor':'end','font-size':13,fill:'#4a5262'});
+ const end=tr[tr.length-1],m2=`After ${N} voters: ${end>0?'Teal, the better-liked option, wins by '+end:end<0?'Rust, the less-liked option, wins by '+(-end):'a tie'}.`;$('say').textContent=m2+(end<0?' An early lead locked in.':'');$('vd').textContent=m2;}
+$('one').onclick=()=>plot(race());
+$('many').onclick=()=>{let rust=0;for(let k=0;k<100;k++){const t=race();if(t[t.length-1]<0)rust++;}const g=+$('gap').value/2,w=+$('pull').value;
+ $('say').textContent=`In 100 votes, Rust, the less-liked option, won ${rust} times. `+(w/100>(+$('gap').value)/100?'Here the pull of being ahead is bigger than the gap in taste, so an early lead can stick.':'Here the gap in taste is bigger than the pull, so the better-liked option usually recovers.');};
+['gap','pull'].forEach(k=>$(k).oninput=lbl);lbl();plot(race());
+</script></body></html>
