@@ -140915,6 +140915,157 @@
     "charts": [],
     "corrections": []
    }
+  },
+  {
+   "slug": "tl01",
+   "date": "2026-12-20",
+   "id": "TL01",
+   "title": "How we learned the brain is made of cells: Golgi, Cajal and a Nobel Prize they shared while disagreeing",
+   "origin": null,
+   "series": "Ask a Neuroscientist",
+   "research": [
+    {
+     "label": "Bentivoglio, M., Cotrufo, T., Ferrari, S., Tesoriero, C., Mariotto, S., Bertini, G., Berzero, A., & Mazzarello, P. (2019). The original histological slides of Camillo Golgi and his discoveries on neuronal structure. Frontiers in Neuroanatomy, 13, 3 (full text read Nov 30, 2026, Europe PMC PMC6388087, CC BY)",
+     "url": "https://doi.org/10.3389/fnana.2019.00003"
+    },
+    {
+     "label": "DeFelipe, J. (2025). Cajal and the discovery of the Golgi method: a neuroanatomist's dream. Anatomical Science International, 100(4), 384-399 (full text read Nov 30, 2026, Europe PMC PMC12513909, CC BY)",
+     "url": "https://doi.org/10.1007/s12565-025-00840-7"
+    },
+    {
+     "label": "Mehta, A. R., Mehta, P. R., Anderson, S. P., MacKinnon, B. L. H., & Compston, A. (2020). Grey matter: etymology and the neuron(e). Brain, 143(1), 374-379 (Waldeyer and Sherrington sections read in full Nov 30, 2026, Europe PMC PMC6935745, CC BY)",
+     "url": "https://doi.org/10.1093/brain/awz367"
+    },
+    {
+     "label": "Tansey, E. M. (2022). The synapse: people, words and connections. Neuronal Signaling, 6(2), NS20220017 (synapse-naming sections read in full Nov 30, 2026, Europe PMC PMC9208269, CC BY)",
+     "url": "https://doi.org/10.1042/NS20220017"
+    },
+    {
+     "label": "Rozo, J. A., Martínez-Gallego, I., & Rodríguez-Moreno, A. (2024). Cajal, the neuronal theory and the idea of brain plasticity. Frontiers in Neuroanatomy, 18, 1331666 (Cajal history sections read Nov 30, 2026, PMC10910026, CC BY)",
+     "url": "https://doi.org/10.3389/fnana.2024.1331666"
+    },
+    {
+     "label": "Bechtel, W. (2023). Minding the gap: discovering the phenomenon of chemical transmission in the nervous system. History and Philosophy of the Life Sciences, 45(4), 37 (electron microscopy and gap-junction passages read Nov 30, 2026, Europe PMC PMC10600054, CC BY)",
+     "url": "https://doi.org/10.1007/s40656-023-00591-6"
+    }
+   ],
+   "other": [
+    {
+     "label": "Golgi, C. (1873). Sulla struttura della sostanza grigia del cervello. Gazzetta Medica Italiana, Lombardia, 6, 244-246. Reprinted in Opera Omnia, vol. 1 (Hoepli, 1903), p. 91 ff. (reprint read for its first 3 pages, Internet Archive OCR and page scan, Nov 30, 2026; public domain)",
+     "url": "https://archive.org/details/golgioperaomniav1"
+    },
+    {
+     "label": "Golgi, C. (1886). Sulla fina anatomia degli organi centrali del sistema nervoso. Hoepli (first published 1885) (plate legend for Tavola I read on the Wellcome scan, Nov 30, 2026; Public Domain Mark; the rest of the book not read)",
+     "url": "https://wellcomecollection.org/works/xvrk2yjj"
+    },
+    {
+     "label": "Golgi, C. (1906). The neuron doctrine: theory and facts. Nobel Lecture, December 11, 1906 (Nobel Lectures, Physiology or Medicine 1901-1921, Elsevier, 1967, pp. 189-217) (full text read, Nobel Prize PDF, Nov 30, 2026; facts and short quotes only)",
+     "url": "https://www.nobelprize.org/prizes/medicine/1906/golgi/lecture/"
+    },
+    {
+     "label": "Ramón y Cajal, S. (1888). Estructura de los centros nerviosos de las aves. Revista Trimestral de Histología Normal y Patológica, 1(1), 1-10 (bird cerebellum article read in full, Universidad de Zaragoza scan, OCR, Nov 30, 2026; scan CC BY-NC 4.0, so used for text only, no image)",
+     "url": "https://zaguan.unizar.es/record/4583"
+    },
+    {
+     "label": "Ramón y Cajal, S. (1889). Sur l'origine et la direction des prolongations nerveuses de la couche moléculaire du cervelet. Internationale Monatsschrift für Anatomie und Physiologie, 6, 158-174, pl. XVIII-XIX (pp. 158-173 read in full, Internet Archive OCR and scans, Nov 30, 2026; public domain by age)",
+     "url": "https://archive.org/details/internationalemo1889leip"
+    },
+    {
+     "label": "Ramón y Cajal, S. (1906). The structure and connexions of neurons. Nobel Lecture, December 12, 1906 (Nobel Lectures, Physiology or Medicine 1901-1921, Elsevier, 1967, pp. 220-253) (about two thirds read closely, including pp. 220-221 and 239-240, Nobel Prize PDF, Nov 30, 2026; facts and short quotes only)",
+     "url": "https://www.nobelprize.org/prizes/medicine/1906/cajal/lecture/"
+    },
+    {
+     "label": "Mörner, K. A. H. (1906). Presentation speech, Nobel Prize in Physiology or Medicine 1906 (read in full, nobelprize.org, Nov 30, 2026)",
+     "url": "https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/"
+    },
+    {
+     "label": "Foster, M., assisted by Sherrington, C. S. (1897). A Text Book of Physiology (7th ed.), Part III: The Central Nervous System. Macmillan (title page and pp. 928-929 read, Wellcome scan and OCR, Nov 30, 2026; Public Domain Mark)",
+     "url": "https://wellcomecollection.org/works/nj7ssfy6"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Golgi's own drawings, Tavola I (Fig. 1 to 4), drawn by Golgi from black-reaction tissue: whole nerve cells of the human cerebral cortex from black-reaction preparations, axon starts in red; the legend says the axon of cell 2 seems destined to get lost in the diffuse network",
+     "credit": "Camillo Golgi, Plate I, drawn from black-reaction tissue, Sulla fina anatomia degli organi centrali del sistema nervoso (Milan, 1886); Royal College of Physicians of Edinburgh, Wellcome Collection. Public domain (published 1886)",
+     "url": "https://wellcomecollection.org/works/xvrk2yjj",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Camillo Golgi, Portrait of the anatomist who proposed the diffuse nerve network, from a Munich publication (J. F. Lehmann), 1907",
+     "credit": "Camillo Golgi, portrait from a 1907 Munich publication (J. F. Lehmann); Courtesy of the National Library of Medicine. Public domain (published 1907)",
+     "url": "http://resource.nlm.nih.gov/101416842",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Cajal's own drawings, Taf. XIX (Fig. 1 to 7), 'Cervelet des Mammifères', from his 1889 French article restating the 1888 findings; Fig. 7 shows axon branches ending in baskets around Purkinje cell bodies, free endings, not a net",
+     "credit": "S. Ramón y Cajal, Internationale Monatsschrift für Anatomie und Physiologie 6 (1889), Taf. XIX; Ernst Mayr Library, Harvard, via Biodiversity Heritage Library and Internet Archive. Public domain (published 1889)",
+     "url": "https://archive.org/details/internationalemo1889leip",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Albert von Kölliker, Portrait photograph of the histologist Cajal convinced in Berlin in 1889, head and shoulders, as a young man (NLM photoprint B016676)",
+     "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+     "url": "http://resource.nlm.nih.gov/101420730",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Wilhelm Waldeyer, Portrait of the Berlin anatomist who named the neuron in 1891, about 1890",
+     "credit": "Wilhelm Waldeyer, photograph about 1890, Courtesy of the National Library of Medicine. Public domain (photograph about 1890; NLM public domain statement)",
+     "url": "http://resource.nlm.nih.gov/101431406",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
+     "what": "Page 929 of Foster's A Text Book of Physiology, Part III (London, 1897), with Fig. 97 'Diagram of a neuron' and the sentence that names the contact between nerve cells a synapsis, with its Greek footnote",
+     "credit": "M. Foster, assisted by C. S. Sherrington, A Text Book of Physiology, Part III (London, 1897), p. 929; UCL Library Services, Wellcome Collection. Public domain (published 1897)",
+     "url": "https://wellcomecollection.org/works/nj7ssfy6",
+     "card": false
+    },
+    {
+     "where": "Slide 7",
+     "what": "Cajal's own side-by-side schematic, Fig. 9 of Recuerdos de mi vida (Madrid, 1923): (I) Golgi's conception of the spinal cord with a diffuse interstitial network, (II) the result of Cajal's own investigations, collaterals ending freely in contact with motor cells",
+     "credit": "Santiago Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
+     "url": "http://resource.nlm.nih.gov/101435838",
+     "card": false
+    },
+    {
+     "where": "Slide 8",
+     "what": "DeFelipe (2025), sentence on the synaptic cleft: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0): electron microscopy confirmed that presynaptic and postsynaptic elements are physically separated by about 10 to 20 nm, the synaptic cleft",
+     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0",
+     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "card": false
+    },
+    {
+     "where": "Story 1",
+     "what": "Document: first page of Golgi's 1873 paper 'Sulla sostanza grigia del cervello' (Gazzetta Medica Italiana, 1873), as reprinted in Golgi, Opera Omnia vol. 1 (Milan: Hoepli, 1903), p. 91",
+     "credit": "Camillo Golgi, Opera Omnia vol. 1 (Milan, 1903), p. 91; scan via HathiTrust and Internet Archive. Public domain (published 1903)",
+     "url": "https://archive.org/details/golgioperaomniav1",
+     "card": false
+    },
+    {
+     "where": "Story 2",
+     "what": "DeFelipe (2025), sentence on Cajal and Kölliker in Berlin: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0, quoting van Gehuchten (1913)): van Gehuchten's memory of Cajal taking Kölliker aside into a corner of the demonstration hall in Berlin, 1889",
+     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0, quoting van Gehuchten (1913)",
+     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "card": false
+    },
+    {
+     "where": "Story 3",
+     "what": "DeFelipe (2025), sentence on electron microscopy in the 1950s: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0): the introduction of electron microscopy in the 1950s, with new methods to prepare nervous tissue for fine structural analysis",
+     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0",
+     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "card": false
+    }
+   ],
+   "interactive": {
+    "title": "How we learned the brain is made of cells",
+    "file": "interactives/tl01/interactive.html"
+   }
   }
  ],
  "redirects": {
