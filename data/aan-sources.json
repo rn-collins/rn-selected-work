@@ -140235,6 +140235,27 @@
    "title": "Casino myths, rated: is a cold slot machine due, and does a scent make you bet more?",
    "origin": null,
    "series": "Ask a Neuroscientist",
+   "sound": [
+    {
+     "where": "Animated Reel (12:00)",
+     "what": "Kimiko Ishizaka · Bach, Goldberg Variations, BWV 988, Variation 29 (2012), Kimiko Ishizaka (album \"The Open Goldberg Variations\"; solo piano, Bösendorfer 290 Imperial, Teldex Studio Berlin)",
+     "credit": "Sound: Kimiko Ishizaka, J. S. Bach, Goldberg Variations, BWV 988, Variation 29 (The Open Goldberg Variations, 2012), Free Music Archive / Internet Archive, CC0",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823",
+     "house_credit": "Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": [
+      "Patrick Lauser (CC0)",
+      "A Clock in the Kingdom (CC0)"
+     ]
+    },
+    {
+     "where": "Slideshow Reel (15:00)",
+     "what": "Kimiko Ishizaka · Bach, Goldberg Variations, BWV 988, Variation 20 (2012), Kimiko Ishizaka (album \"The Open Goldberg Variations\"; solo piano, Bösendorfer 290 Imperial, Teldex Studio Berlin)",
+     "credit": "Sound: Kimiko Ishizaka, J. S. Bach, Goldberg Variations, BWV 988, Variation 20 (The Open Goldberg Variations, 2012), Free Music Archive / Internet Archive, CC0",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823",
+     "house_credit": "Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": []
+    }
+   ],
    "research": [
     {
      "label": "Nevada Gaming Commission. (2026). Regulation 14, Rev. 08/26, section 14.040 Minimum standards for gaming devices (gaming.nv.gov PDF, read in full Nov 30, 2026; government regulation text)",
@@ -140261,6 +140282,10 @@
     {
      "label": "National Council on Problem Gambling. (n.d.). National Problem Gambling Helpline (ncpgambling.org/help-treatment, read Nov 30, 2026)",
      "url": "https://www.ncpgambling.org/help-treatment/"
+    },
+    {
+     "label": "Sound, Animated Reel (12:00): Sound: Kimiko Ishizaka, J. S. Bach, Goldberg Variations, BWV 988, Variation 29 (The Open Goldberg Variations, 2012), Free Music Archive / Internet Archive, CC0. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); A Clock in the Kingdom (CC0).",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
     }
    ],
    "images": [
@@ -140348,7 +140373,548 @@
      "url": "https://gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf",
      "card": false
     }
-   ]
+   ],
+   "extra": {
+    "last_checked": "2026-11-30",
+    "start_here": {
+     "summary": [
+      "Nevada's gaming rules say every slot machine must decide its outcome solely by chance, skill or both, and may not change how it works based on how much it has actually kept.",
+      "Expecting a change after a losing streak is the gambler's fallacy, found again and again; in one set of experiments it was strongest after a run of wrong guesses.",
+      "A near miss is a loss, and the famous '45% more with a scent' figure comes from one 1995 study at the Las Vegas Hilton whose scent was never disclosed."
+     ],
+     "how_sure": "mixed",
+     "how_sure_note": "Two points are binding Nevada rules; the gambler's fallacy is well replicated; the near-miss training study had 24 people; the scent figure is one unreplicated study reported through a review.",
+     "reading_minutes": 7
+    },
+    "claims": [
+     {
+      "claim": "Every Nevada gaming device must decide the outcome solely by chance, skill or both.",
+      "source": "Nevada Gaming Commission 2026",
+      "where": "Regulation 14.040(1)(b)",
+      "study": "state regulation"
+     },
+     {
+      "claim": "A device may not alter any function based on its actual hold percentage.",
+      "source": "Nevada Gaming Commission 2026",
+      "where": "Regulation 14.040(6)",
+      "study": "state regulation"
+     },
+     {
+      "claim": "Theoretical payout must be at least 75 percent for each wager.",
+      "source": "Nevada Gaming Commission 2026",
+      "where": "Regulation 14.040(1)(a)",
+      "study": "state regulation"
+     },
+     {
+      "claim": "The gambler's fallacy has been replicated robustly; it was predominant after a run of failed guesses.",
+      "source": "Mossbridge et al. 2017",
+      "where": "Abstract; Experiment 1 (100 online participants, 72 analyzed)",
+      "study": "online experiments"
+     },
+     {
+      "claim": "Near misses seem close to a win yet are losses; 'loss' training reduced attention to them in 24 gamblers.",
+      "source": "Grant & Provost 2025",
+      "where": "Introduction; Abstract",
+      "study": "one randomized experiment, 24 people"
+     },
+     {
+      "claim": "Hirsch reported 45% more spent on 18 scented quarter slot machines at the Las Vegas Hilton; the scent was never disclosed.",
+      "source": "Spence 2021",
+      "where": "Section 'Scented Slot Machines'",
+      "study": "review reporting one 1995 field study"
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The scent figure rests on one study that the review could only report; the original was not opened.",
+      "source": "Spence 2021",
+      "url": "https://doi.org/10.1177/20416695211034538"
+     },
+     {
+      "point": "The near-miss study used a simulated slot machine and 24 people.",
+      "source": "Grant & Provost 2025",
+      "url": "https://doi.org/10.1007/s10899-025-10420-z"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Gambler's fallacy",
+      "plain": "Expecting a different outcome after a run of the same one, even when each outcome is independent."
+     },
+     {
+      "term": "Near miss",
+      "plain": "A losing result that looks close to a win, such as two matching symbols and a third just off the line."
+     },
+     {
+      "term": "Hold percentage",
+      "plain": "The share of money wagered that a gaming machine keeps."
+     }
+    ],
+    "safety": {
+     "relevant": true,
+     "lines": [
+      "If gambling stops being fun: the National Problem Gambling Helpline, 1-800-MY-RESET (call or text)."
+     ],
+     "note": "Education, not advice. No gambling promotion."
+    },
+    "annotations": [],
+    "go_deeper": {
+     "new": []
+    },
+    "listen_watch": [],
+    "charts": [],
+    "corrections": []
+   }
+  },
+  {
+   "slug": "aanmb04",
+   "date": "2026-12-07",
+   "id": "AANMB04",
+   "title": "Is the 'dopamine crash' after a big week real? What the research measures instead",
+   "origin": null,
+   "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
+   "sound": [
+    {
+     "where": "Animated Reel (12:00)",
+     "what": "Kimiko Ishizaka · Bach, Goldberg Variations, BWV 988, Variation 12 (canon at the fourth) (2012), Kimiko Ishizaka (album \"The Open Goldberg Variations\"; solo piano, Bösendorfer 290 Imperial, Teldex Studio Berlin)",
+     "credit": "Sound: Kimiko Ishizaka, J. S. Bach, Goldberg Variations, BWV 988, Variation 12 (canon at the fourth) (The Open Goldberg Variations, 2012), Free Music Archive / Internet Archive, CC0",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823",
+     "house_credit": "Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": [
+      "Patrick Lauser (CC0)"
+     ]
+    },
+    {
+     "where": "Slideshow Reel (15:00)",
+     "what": "Kevin MacLeod · Avec Soin (2011), Kevin MacLeod (album \"incompetech.com\"; incompetech.com: feel \"Calming, Relaxed\"; instruments \"Piano\")",
+     "credit": "Sound: \"Avec Soin\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+     "url": "https://archive.org/details/Incompetech",
+     "house_credit": "Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": []
+    }
+   ],
+   "research": [
+    {
+     "label": "Tomaso, C. C., Johnson, A. B., & Nelson, T. D. (2021). The effect of sleep deprivation and restriction on mood, emotion, and emotion regulation: Three meta-analyses in one. Sleep, 44(6), zsaa289 (full text read Nov 30, 2026, PMC8193556, free copy; rights reserved: facts and one-sentence quotation crops only)",
+     "url": "https://doi.org/10.1093/sleep/zsaa289"
+    },
+    {
+     "label": "Dudhabhate, B. B., & Costa, K. M. (2026). A brief history of dopamine prediction errors. Frontiers in Computational Neuroscience (full text read Nov 30, 2026, Europe PMC PMC13189776, CC BY)",
+     "url": "https://doi.org/10.3389/fncom.2026.1825622"
+    },
+    {
+     "label": "Méndez-Díaz, M., Mendoza Méndez, V., Franco-Pérez, J., Galicia-Castillo, O., & Amancio-Belmont, O. (2026). From hedonia to neural circuits: A historical and neurobiological framework of reward processing. Brain Sciences, 16(11), 1227 (full text read Nov 30, 2026, Europe PMC PMC13800563, CC BY)",
+     "url": "https://doi.org/10.3390/brainsci16111227"
+    },
+    {
+     "label": "Thomsen, A., Syrek, C., Brückner, H. A., de Bloom, J., Janneck, M., Domin, M., Reins, J. A., & Lehr, D. (2026). Effectiveness of the mobile application Holidaily in reducing work-related rumination when returning to work after vacation: A randomized controlled trial. Frontiers in Digital Health, 8, 1698339 (full text read Nov 30, 2026, Europe PMC PMC13144003, CC BY)",
+     "url": "https://doi.org/10.3389/fdgth.2026.1698339"
+    },
+    {
+     "label": "Desai, D., Patel, J., Saiyed, F., Upadhyay, H., Kariya, P., & Patel, J. (2024). A literature review on holistic well-being and dopamine fasting: An integrated approach. Cureus, 16(6), e61643 (full text read Nov 30, 2026, Europe PMC PMC11223451, CC BY)",
+     "url": "https://doi.org/10.7759/cureus.61643"
+    }
+   ],
+   "other": [
+    {
+     "label": "Sound, Animated Reel (12:00): Sound: Kimiko Ishizaka, J. S. Bach, Goldberg Variations, BWV 988, Variation 12 (canon at the fourth) (The Open Goldberg Variations, 2012), Free Music Archive / Internet Archive, CC0. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0).",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
+    },
+    {
+     "label": "Sound, Slideshow Reel (15:00): Sound: \"Avec Soin\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/. Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "url": "https://archive.org/details/Incompetech"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Chart drawn to scale for this post in code by Claude (packages/tools/chart.mjs), Chart: Ask a Neuroscientist, from Tomaso et al. (2021) data: effect sizes of sleep loss on positive mood (0.94) and negative mood (0.45), 64 studies",
+     "credit": "Chart: Ask a Neuroscientist, from Tomaso et al. (2021) data",
+     "url": "https://doi.org/10.1093/sleep/zsaa289",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Tomaso et al. (2021), results sentence on mood: text crop of the article's own sentence (Tomaso et al. (2021), Sleep, quoted, all rights reserved): the Abstract's Results: moderate effect on negative mood (g = 0.45), large negative effect on positive mood (g = -0.94)",
+     "credit": "Text: Tomaso et al. (2021), Sleep, quoted, all rights reserved",
+     "url": "https://doi.org/10.1093/sleep/zsaa289",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Tomaso et al. (2021), sentence on total sleep deprivation: text crop of the article's own sentence (Tomaso et al. (2021), Sleep, quoted, all rights reserved): for negative mood only, total sleep deprivation had larger effect sizes than restriction",
+     "credit": "Text: Tomaso et al. (2021), Sleep, quoted, all rights reserved",
+     "url": "https://doi.org/10.1093/sleep/zsaa289",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Dudhabhate & Costa (2026), sentence defining reward prediction errors: text crop of the article's own sentence (Dudhabhate & Costa (2026), Frontiers in Computational Neuroscience, CC BY): dopamine signaling has become closely associated with reward prediction errors",
+     "credit": "Text: Dudhabhate & Costa (2026), Frontiers in Computational Neuroscience, CC BY",
+     "url": "https://doi.org/10.3389/fncom.2026.1825622",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Méndez-Díaz et al. (2026), sentence on liking and wanting: text crop of the article's own sentence (Méndez-Díaz et al. (2026), Brain Sciences, CC BY): Berridge and Robinson distinguished the hedonic impact of reward from its motivational properties",
+     "credit": "Text: Méndez-Díaz et al. (2026), Brain Sciences, CC BY",
+     "url": "https://doi.org/10.3390/brainsci16111227",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
+     "what": "Thomsen et al. (2026), sentence on vacation fade-out: text crop of the article's own sentence (Thomsen et al. (2026), Frontiers in Digital Health, CC BY): vacation effects tended to diminish within two to four weeks after returning to work",
+     "credit": "Text: Thomsen et al. (2026), Frontiers in Digital Health, CC BY",
+     "url": "https://doi.org/10.3389/fdgth.2026.1698339",
+     "card": false
+    },
+    {
+     "where": "Slide 7",
+     "what": "Thomsen et al. (2026), Frontiers in Digital Health, Fig. 2: work-related rumination at six time points, intervention and control groups (whole figure, the trial's own result)",
+     "credit": "Thomsen et al. (2026), Frontiers in Digital Health, Fig. 2, CC BY",
+     "url": "https://doi.org/10.3389/fdgth.2026.1698339",
+     "card": false
+    },
+    {
+     "where": "Slide 8",
+     "what": "Tomaso et al. (2021), conclusion sentence: text crop of the article's own sentence (Tomaso et al. (2021), Sleep, quoted, all rights reserved): sleep loss compromises optimal affective functioning, though the magnitude of effects varies",
+     "credit": "Text: Tomaso et al. (2021), Sleep, quoted, all rights reserved",
+     "url": "https://doi.org/10.1093/sleep/zsaa289",
+     "card": false
+    },
+    {
+     "where": "Story 1",
+     "what": "Dudhabhate & Costa (2026), sentence on learning: text crop of the article's own sentence (Dudhabhate & Costa (2026), Frontiers in Computational Neuroscience, CC BY): it is now well accepted that learning relies on reconciling prediction and experience, or prediction errors",
+     "credit": "Text: Dudhabhate & Costa (2026), Frontiers in Computational Neuroscience, CC BY",
+     "url": "https://doi.org/10.3389/fncom.2026.1825622",
+     "card": false
+    },
+    {
+     "where": "Story 2",
+     "what": "Thomsen et al. (2026), sentence on the first weeks back: text crop of the article's own sentence (Thomsen et al. (2026), Frontiers in Digital Health, CC BY): post-vacation benefits may diminish during the first weeks after returning to work",
+     "credit": "Text: Thomsen et al. (2026), Frontiers in Digital Health, CC BY",
+     "url": "https://doi.org/10.3389/fdgth.2026.1698339",
+     "card": false
+    },
+    {
+     "where": "Story 3",
+     "what": "Thomsen et al. (2026), sentence on the trial result: text crop of the article's own sentence (Thomsen et al. (2026), Frontiers in Digital Health, CC BY): the intervention group reported significantly lower work-related rumination two weeks post-vacation",
+     "credit": "Text: Thomsen et al. (2026), Frontiers in Digital Health, CC BY",
+     "url": "https://doi.org/10.3389/fdgth.2026.1698339",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-11-30",
+    "start_here": {
+     "summary": [
+      "Across 64 studies and 241 effect sizes, sleep loss lowered positive mood a lot (g = -0.94) and raised negative mood moderately (g = 0.45).",
+      "Dopamine's best-known signal tracks reward prediction errors, the gap between the reward you expected and the one you got, and is tied more to wanting than to liking.",
+      "Earlier studies found vacation benefits fade within two to four weeks back at work; none of these studies measured a 'dopamine crash'."
+     ],
+     "how_sure": "mixed",
+     "how_sure_note": "The sleep and mood finding pools 64 studies; the dopamine account is well replicated but still being refined; the vacation fade rests on earlier studies and one trial.",
+     "reading_minutes": 6
+    },
+    "claims": [
+     {
+      "claim": "Sleep loss lowered positive mood (g = -0.94) and raised negative mood (g = 0.45).",
+      "source": "Tomaso et al. 2021",
+      "where": "Abstract, Results",
+      "study": "three meta-analyses, 64 studies"
+     },
+     {
+      "claim": "For negative mood, total sleep deprivation had larger effects than restriction.",
+      "source": "Tomaso et al. 2021",
+      "where": "Abstract, Results",
+      "study": "meta-analytic moderator"
+     },
+     {
+      "claim": "Dopamine signaling is closely associated with reward prediction errors.",
+      "source": "Dudhabhate & Costa 2026",
+      "where": "Abstract",
+      "study": "historical review"
+     },
+     {
+      "claim": "Liking (hedonic impact) is partly separable from wanting (incentive salience), and mesolimbic dopamine contributes particularly to wanting.",
+      "source": "Méndez-Díaz et al. 2026",
+      "where": "Review, Berridge and Robinson as reported",
+      "study": "narrative review"
+     },
+     {
+      "claim": "Vacation benefits tended to diminish within two to four weeks after returning to work.",
+      "source": "Thomsen et al. 2026",
+      "where": "Introduction (earlier studies)",
+      "study": "earlier observational studies, as reported"
+     },
+     {
+      "claim": "In 190 workers, an app group reported lower work-related rumination two weeks after vacation.",
+      "source": "Thomsen et al. 2026",
+      "where": "Results; Fig. 2",
+      "study": "one randomized controlled trial"
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "No study here measured mood or dopamine after a trade show or similar event.",
+      "source": "Tomaso et al. 2021",
+      "url": "https://doi.org/10.1093/sleep/zsaa289"
+     },
+     {
+      "point": "The return-to-work trial is one study, in workers back from vacation.",
+      "source": "Thomsen et al. 2026",
+      "url": "https://doi.org/10.3389/fdgth.2026.1698339"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Reward prediction error",
+      "plain": "The difference between the reward you expected and the reward you got."
+     },
+     {
+      "term": "Incentive salience",
+      "plain": "The 'wanting' pull a reward or its cue has, as distinct from how much you like it."
+     },
+     {
+      "term": "Effect size (Hedges' g)",
+      "plain": "A standard way to say how big a difference is; values near 1 are large."
+     }
+    ],
+    "safety": {
+     "relevant": true,
+     "lines": [],
+     "note": "Education, not medical advice. If low mood lasts or worries you, talk to a health professional."
+    },
+    "annotations": [],
+    "go_deeper": {
+     "new": []
+    },
+    "listen_watch": [],
+    "charts": [],
+    "corrections": []
+   }
+  },
+  {
+   "slug": "aanmb05",
+   "date": "2026-12-08",
+   "id": "AANMB05",
+   "title": "Schedule III in plain words: what moved, what didn't, and what is still a proposal",
+   "origin": null,
+   "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
+   "sound": [
+    {
+     "where": "Animated Reel (12:00)",
+     "what": "Kevin MacLeod · Accralate (2006), Kevin MacLeod (album \"incompetech.com\"; incompetech.com: feel \"Grooving\"; instruments \"Percussion, Marimba\")",
+     "credit": "Sound: \"Accralate\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+     "url": "https://archive.org/details/Incompetech",
+     "house_credit": "Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": [
+      "Patrick Lauser (CC0)"
+     ]
+    },
+    {
+     "where": "Slideshow Reel (15:00)",
+     "what": "Kevin MacLeod · Anamalie (2015), Kevin MacLeod (album \"incompetech.com\"; incompetech.com: feel \"Dark, Calming, Mysterious\"; instruments \"Guitar, Bass, Piano, Percussion, Clarinets, English Horn\")",
+     "credit": "Sound: \"Anamalie\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+     "url": "https://archive.org/details/Incompetech",
+     "house_credit": "Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": []
+    }
+   ],
+   "research": [
+    {
+     "label": "Schedules of controlled substances, 21 U.S.C. 812(b) (govinfo, 2023 edition, read Nov 30, 2026; public domain)",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap13-subchapI-partB-sec812.pdf"
+    },
+    {
+     "label": "Continuing Appropriations and Extensions Act, 2027, Pub. L. No. 119-103, sec. 2019 (govinfo, read Nov 30, 2026; public domain); public laws 119-104 to 119-142 on govinfo checked for hemp: none mention it",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf"
+    }
+   ],
+   "other": [
+    {
+     "label": "Drug Enforcement Administration. (2026a). Schedules of controlled substances: Rescheduling of Food and Drug Administration approved products containing marijuana from schedule I to schedule III; corresponding change to permit requirements. Federal Register, 91(81), 22714 (final rule, effective April 28, 2026; govinfo PDF and HTML read in full Nov 30, 2026; public domain)",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176"
+    },
+    {
+     "label": "Drug Enforcement Administration. (2026b). Schedules of controlled substances: Rescheduling of marijuana [Notice of hearing on proposed rulemaking]. Federal Register, 91(81), 22777 (govinfo, read in full Nov 30, 2026; public domain)",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08177"
+    },
+    {
+     "label": "Drug Enforcement Administration. (2026c). Schedules of controlled substances: Rescheduling of marijuana; withdrawal. Federal Register, 91(81), 22778 (govinfo, read in full Nov 30, 2026; public domain)",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08178"
+    },
+    {
+     "label": "Federal Register API search of DEA documents and of 'rescheduling of marijuana', April 29 to November 30, 2026 (run Nov 30, 2026)",
+     "url": "https://www.federalregister.gov/api/v1/documents.json"
+    },
+    {
+     "label": "Schedules of controlled substances, 21 C.F.R. 1308.11 and 1308.13 (eCFR, up to date as of November 25, 2026; read Nov 30, 2026; public domain)",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+    },
+    {
+     "label": "Sound, Animated Reel (12:00): Sound: \"Accralate\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0).",
+     "url": "https://archive.org/details/Incompetech"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "DEA (2026), final rule summary, sentence placing FDA-approved products in schedule III: text crop of the document's own words (91 FR 22714): places drug products containing marijuana approved by the FDA in schedule III",
+     "credit": "Text: 91 FR 22714, public domain",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "DEA (2026), final rule, sentence on what remains in schedule I: text crop of the document's own words (91 FR 22714, p. 22719): any other form of marijuana remains a schedule I controlled substance",
+     "credit": "Text: 91 FR 22714, p. 22719, public domain",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "21 U.S.C. 812(b)(1), Schedule I findings: text crop of the document's own words (21 U.S.C. 812(b)(1)): high potential for abuse; no currently accepted medical use",
+     "credit": "Text: 21 U.S.C. 812(b)(1), public domain",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap13-subchapI-partB-sec812.pdf",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "21 U.S.C. 812(b)(3), Schedule III findings: text crop of the document's own words (21 U.S.C. 812(b)(3)): less potential for abuse than I and II; accepted medical use; moderate or low physical or high psychological dependence",
+     "credit": "Text: 21 U.S.C. 812(b)(3), public domain",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap13-subchapI-partB-sec812.pdf",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "DEA (2026), notice of hearing, sentence setting the June 29, 2026 hearing: text crop of the document's own words (91 FR 22777): a hearing on the proposed rescheduling of marijuana into schedule III, beginning June 29, 2026",
+     "credit": "Text: 91 FR 22777, public domain",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08177",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
+     "what": "DEA (2026), final rule, tax section, sentence on federal tax liability: text crop of the document's own words (91 FR 22714, p. 22719): nothing in this rule constitutes a determination regarding federal tax liability",
+     "credit": "Text: 91 FR 22714, p. 22719, public domain",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176",
+     "card": false
+    },
+    {
+     "where": "Slide 7",
+     "what": "Pub",
+     "credit": "Text: Pub. L. No. 119-103, sec. 2019, public domain",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf",
+     "card": false
+    },
+    {
+     "where": "Story 1",
+     "what": "DEA (2026), final rule, scope, sentence on the rule's scope: text crop of the document's own words (91 FR 22714, scope): applies to marijuana, extracts and plant-derived delta-9-THC outside hemp, in FDA-approved products or under state medical licenses",
+     "credit": "Text: 91 FR 22714, scope, public domain",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176",
+     "card": false
+    },
+    {
+     "where": "Story 2",
+     "what": "DEA (2026), final rule, synthetic THC, sentence on synthetic THC: text crop of the document's own words (91 FR 22714, synthetic THC): synthetic THC remains in schedule I",
+     "credit": "Text: 91 FR 22714, synthetic THC, public domain",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176",
+     "card": false
+    },
+    {
+     "where": "Story 3",
+     "what": "DEA (2026), withdrawal notice, 2024 proposal, sentence on the May 21, 2024 proposal: text crop of the document's own words (91 FR 22778, background): the Department of Justice proposed on May 21, 2024 to transfer marijuana from schedule I to schedule III",
+     "credit": "Text: 91 FR 22778, background, public domain",
+     "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08178",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-11-30",
+    "start_here": {
+     "summary": [
+      "Since April 28, 2026, marijuana in FDA-approved drug products and marijuana subject to a state medical marijuana license are in federal Schedule III.",
+      "Every other form of marijuana stays in Schedule I, and synthetic THC does too; hemp is unaffected.",
+      "Moving all marijuana to Schedule III is still a proposal: a DEA hearing was set for June 29 to July 15, 2026, and no final rule appears in the Federal Register through Nov 30, 2026."
+     ],
+     "how_sure": "strong",
+     "how_sure_note": "Every point is federal text (final rule, notice, statute, public law), checked on primary sources Nov 30, 2026; federal law can change, so re-check before relying on it.",
+     "reading_minutes": 6
+    },
+    "claims": [
+     {
+      "claim": "FDA-approved drug products containing marijuana are in Schedule III, effective April 28, 2026.",
+      "source": "DEA 2026a",
+      "where": "91 FR 22714, Summary and Dates",
+      "study": "final rule"
+     },
+     {
+      "claim": "Marijuana subject to a state medical marijuana license is covered; any other form remains in Schedule I.",
+      "source": "DEA 2026a",
+      "where": "91 FR 22714-22715; 22719",
+      "study": "final rule"
+     },
+     {
+      "claim": "Schedule I means a high potential for abuse and no currently accepted medical use.",
+      "source": "21 U.S.C. 812(b)(1)",
+      "where": "statute",
+      "study": "statute"
+     },
+     {
+      "claim": "Schedule III means less abuse potential than I and II, an accepted medical use, and moderate or low physical or high psychological dependence.",
+      "source": "21 U.S.C. 812(b)(3)",
+      "where": "statute",
+      "study": "statute"
+     },
+     {
+      "claim": "A hearing on moving all marijuana was set for June 29 to no later than July 15, 2026.",
+      "source": "DEA 2026b",
+      "where": "91 FR 22777",
+      "study": "notice of hearing"
+     },
+     {
+      "claim": "Most of the federal hemp change is delayed to December 11, 2026.",
+      "source": "Pub. L. 119-103",
+      "where": "sec. 2019",
+      "study": "public law"
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Whether the June 29 to July 15, 2026 hearing was held, and its outcome, is not on any primary source read; a later rule could change the picture.",
+      "source": "DEA 2026b",
+      "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08177"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Schedule I",
+      "plain": "The federal category for drugs found to have a high potential for abuse and no currently accepted medical use."
+     },
+     {
+      "term": "Schedule III",
+      "plain": "The federal category for drugs with less abuse potential than Schedules I and II and an accepted medical use."
+     },
+     {
+      "term": "Federal Register",
+      "plain": "The U.S. government's daily publication of rules, proposed rules and notices."
+     }
+    ],
+    "safety": {
+     "relevant": true,
+     "lines": [],
+     "note": "Education, not medical advice. Not legal advice. No doses."
+    },
+    "annotations": [],
+    "go_deeper": {
+     "new": []
+    },
+    "listen_watch": [],
+    "charts": [],
+    "corrections": []
+   }
   }
  ],
  "redirects": {
