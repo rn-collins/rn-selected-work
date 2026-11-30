@@ -13,10 +13,10 @@
      "summary": [
       "Van Gogh painted his own face about 35 times, most of them in Paris, and the Van Gogh Museum said it was practice in portrait painting.",
       "The piece reads those faces skull first, using an open anatomy textbook and the anatomy book Van Gogh bought in 1884, John Marshall's Anatomy for Artists.",
-      "RN Collins, an anatomist and medical educator, photographed five of the faces in one room of the Van Gogh Museum on 21 October 2026: four self-portraits and one portrait by his friend John Peter Russell."
+      "I photographed five of the faces in one room of the Van Gogh Museum on 21 October 2026: four self-portraits and one portrait by his friend John Peter Russell."
      ],
      "how_sure": "strong",
-     "how_sure_note": "Every museum fact, letter quote and anatomy line was checked word for word against the museums' own pages, the scholarly edition of the letters, OpenStax and Marshall's book. Two things are softer: reading the bone through the paint is the piece's own anatomist's reading, since a painting is not an X-ray, and two quotes rest on secondary sources because the originals could not be opened.",
+     "how_sure_note": "Every museum fact, letter quote and anatomy line was checked word for word against the museums' own pages, the scholarly edition of the letters, OpenStax and Marshall's book. Two things are softer: reading the bone through the paint is the piece's own reading, since a painting is not an X-ray, and two quotes rest on secondary sources because the originals could not be opened.",
      "how_sure_approved": "RN approved Nov 24: \"strong\" kept",
      "reading_minutes": 20
     },
@@ -145,7 +145,7 @@
       "source": "Van Gogh Museum, \"Self-Portrait,\" s0155V1962",
       "doi": "https://www.vangoghmuseum.nl/en/collection/s0155V1962",
       "group": "official",
-      "note": "Used here for: one of the smallest oil paintings he made, the cheap card, the speed and the faded red. Matched to RN Collins's photo by comparing the images. Read in full.",
+      "note": "Used here for: one of the smallest oil paintings he made, the cheap card, the speed and the faded red. Matched to my photo by comparing the images. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -331,7 +331,7 @@
       "url": "https://www.gpb.org/news/2022/07/14/hidden-self-portrait-of-van-gogh-has-been-discovered-heres-what-you-can-see-so-far"
      },
      {
-      "point": "Reading the brow, orbit, cheekbone and jaw in the paint is the piece's own anatomist's reading of the pictures, not a measurement. A painting is not an X-ray.",
+      "point": "Reading the brow, orbit, cheekbone and jaw in the paint is the piece's own reading of the pictures, not a measurement. A painting is not an X-ray.",
       "source": "OpenStax, Anatomy and Physiology 2e, 7.2",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
      }
