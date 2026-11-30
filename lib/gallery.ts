@@ -50,6 +50,7 @@ export const sites = [ // RN, Nov 30: no content sites here; science and design 
   { host: "color-vision-field-guide", title: "Color Vision Field Guide", medium: "2026 · interactive guide", note: "How your eyes build color, and why your colors aren’t mine.", frame: "lime", size: "c5 tilt2" },
   { host: "keiki-robotics-oahu-ai", title: "Keiki Robotics, Oʻahu", medium: "2026 · parent guide", note: "How to get your kid into competitive robotics on Oʻahu.", frame: "blue", size: "c6" },
   { host: "entheogen-atlas", title: "Entheogen Atlas", medium: "2026 · atlas", note: "Plants, the people who used them, and the papers behind each one.", frame: "coral", size: "c4" },
+  { host: "htw-field-kit", title: "Tech From Here: Field Kit", medium: "2026 · website", note: "Five days, five venues, five looks. I photographed it, then built the site that holds it all.", frame: "coral", size: "c7" },
   { host: "fadiman-atlas", title: "The Fadiman Knowledge Atlas", medium: "2026 · atlas", note: "Fifty-eight years of James Fadiman’s public work, 132 entries from 1968 to 2026.", frame: "blue", size: "c5" },
   { host: "psychonaut-bookworm", title: "The Psychonaut Bookworm", medium: "2026 · research library", note: "460 items on 11 books, each showing where it came from.", frame: "coral", size: "c5" },
   { host: "destig-toolkit", title: "Destigmatization Toolkit", medium: "2026 · toolkit", note: "Pharmacology, law and policy for plant medicine, in six paths with 222 sources.", frame: "lime", size: "c5" },
