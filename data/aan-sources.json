@@ -140227,6 +140227,128 @@
     }
    ],
    "region": "design-materials"
+  },
+  {
+   "slug": "aanmb03",
+   "date": "2026-12-06",
+   "id": "AANMB03",
+   "title": "Casino myths, rated: is a cold slot machine due, and does a scent make you bet more?",
+   "origin": null,
+   "series": "Ask a Neuroscientist",
+   "research": [
+    {
+     "label": "Nevada Gaming Commission. (2026). Regulation 14, Rev. 08/26, section 14.040 Minimum standards for gaming devices (gaming.nv.gov PDF, read in full Nov 30, 2026; government regulation text)",
+     "url": "https://gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf"
+    },
+    {
+     "label": "Nevada Gaming Control Board. (2026). Technical Standard 1, section 1.400 Random selection process and random number generator (gaming.nv.gov PDF, amended Feb 26, 2026, read in full Nov 30, 2026)",
+     "url": "https://gaming.nv.gov/siteassets/content/regs/technical-standard-1.pdf"
+    },
+    {
+     "label": "Mossbridge, J. A., Roney, C. J. R., & Suzuki, S. (2017). Losses and external outcomes interact to produce the gambler's fallacy. PLOS ONE, 12(1), e0170057 (full text read Nov 30, 2026, Europe PMC PMC5268496, CC BY)",
+     "url": "https://doi.org/10.1371/journal.pone.0170057"
+    },
+    {
+     "label": "Grant, L. D., & Provost, S. (2025). Derived relations and attentional bias for near-misses in slot machines. Journal of Gambling Studies, 41(4), 1787-1804 (full text read Nov 30, 2026, Europe PMC PMC12657543, CC BY)",
+     "url": "https://doi.org/10.1007/s10899-025-10420-z"
+    },
+    {
+     "label": "Spence, C. (2021). Scenting entertainment: Virtual reality storytelling, theme park rides, gambling, and video-gaming. i-Perception, 12(4) (full text read Nov 30, 2026, Europe PMC PMC8388231, CC BY)",
+     "url": "https://doi.org/10.1177/20416695211034538"
+    }
+   ],
+   "other": [
+    {
+     "label": "National Council on Problem Gambling. (n.d.). National Problem Gambling Helpline (ncpgambling.org/help-treatment, read Nov 30, 2026)",
+     "url": "https://www.ncpgambling.org/help-treatment/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Photograph: Casino interior, Las Vegas, Nevada (Library of Congress 2011636120), slot machines under an 'On the Money' sign with a jackpot meter",
+     "credit": "Carol M. Highsmith, Casino interior, Las Vegas, Nevada, Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division (public domain)",
+     "url": "https://www.loc.gov/item/2011636120/",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Nevada Gaming Commission (2026), Regulation 14 (Rev. 08/26), section 14.040, subsection 1(b): text crop of the regulation, game outcome determined solely by chance, the skill of the player, or a combination",
+     "credit": "Text: Nevada Gaming Commission (2026), Regulation 14 (Rev. 08/26), section 14.040, subsection 1(b)",
+     "url": "https://gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Nevada Gaming Commission (2026), Regulation 14 (Rev. 08/26), section 14.040, subsection 6: text crop of the regulation, gaming devices must not alter any function based on the actual hold percentage",
+     "credit": "Text: Nevada Gaming Commission (2026), Regulation 14 (Rev. 08/26), section 14.040, subsection 6",
+     "url": "https://gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Mossbridge et al. (2017), sentence defining the gambler's fallacy: text crop of the article's own sentence (Mossbridge et al. (2017), PLOS ONE, CC BY): the Abstract's description of the gambler's fallacy, 'replicated robustly'",
+     "credit": "Text: Mossbridge et al. (2017), PLOS ONE, CC BY",
+     "url": "https://doi.org/10.1371/journal.pone.0170057",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Photograph: Vintage slot machine at the Casino Legends Hall of Fame at the Tropicana Hotel and Casino in Las Vegas, Nevada (Library of Congress 2011631860), a three-reel mechanical slot machine",
+     "credit": "Carol M. Highsmith, Vintage slot machine at the Casino Legends Hall of Fame at the Tropicana Hotel and Casino in Las Vegas, Nevada, Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division (public domain)",
+     "url": "https://www.loc.gov/item/2011631860/",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
+     "what": "Grant & Provost (2025), sentence on the study design: text crop of the article's own sentence (Grant & Provost (2025), Journal of Gambling Studies, CC BY): the Abstract's design sentence: 24 recreational gamblers trained to link near misses with 'loss' or 'almost'",
+     "credit": "Text: Grant & Provost (2025), Journal of Gambling Studies, CC BY",
+     "url": "https://doi.org/10.1007/s10899-025-10420-z",
+     "card": false
+    },
+    {
+     "where": "Slide 7",
+     "what": "Spence (2021), sentence on the 45% scent finding: text crop of the article's own sentence (Spence (2021), i-Perception, CC BY): Hirsch reported that gamblers spent 45% more on 18 quarter slot machines in a scented section of the Las Vegas Hilton",
+     "credit": "Text: Spence (2021), i-Perception, CC BY",
+     "url": "https://doi.org/10.1177/20416695211034538",
+     "card": false
+    },
+    {
+     "where": "Slide 8",
+     "what": "Photograph: Casino and leaded-glass ceiling at the Tropicana Hotel, Las Vegas, Nevada (Library of Congress 2011634482), rows of slot machines on a casino floor",
+     "credit": "Carol M. Highsmith, Casino and leaded-glass ceiling at the Tropicana Hotel, Las Vegas, Nevada, Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division (public domain)",
+     "url": "https://www.loc.gov/item/2011634482/",
+     "card": false
+    },
+    {
+     "where": "Slide 9",
+     "what": "Photograph: Golden Nugget historic casino sign in the Neon Boneyard, Las Vegas, Nevada (Library of Congress 2011630278), the 'Golden Nugget Gambling Hall Entrance' sign",
+     "credit": "Carol M. Highsmith, Golden Nugget historic casino sign in the Neon Boneyard, Las Vegas, Nevada, Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division (public domain)",
+     "url": "https://www.loc.gov/item/2011630278/",
+     "card": false
+    },
+    {
+     "where": "Story 1",
+     "what": "Photograph: Casino interior, Las Vegas, Nevada (Library of Congress 2011636108), a Tropicana 'Jackpot' sign under a leaded-glass ceiling",
+     "credit": "Carol M. Highsmith, Casino interior, Las Vegas, Nevada, Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division (public domain)",
+     "url": "https://www.loc.gov/item/2011636108/",
+     "card": false
+    },
+    {
+     "where": "Story 2",
+     "what": "Spence (2021), sentence on scent and lingering: text crop of the article's own sentence (Spence (2021), i-Perception, CC BY): a well-chosen scent may lead people to linger for longer, rather than acting directly on spending",
+     "credit": "Text: Spence (2021), i-Perception, CC BY",
+     "url": "https://doi.org/10.1177/20416695211034538",
+     "card": false
+    },
+    {
+     "where": "Story 3",
+     "what": "Nevada Gaming Commission (2026), Regulation 14 (Rev. 08/26), section 14.040, subsection 3: text crop of the regulation, all possible game outcomes must be available upon the initiation of each play",
+     "credit": "Text: Nevada Gaming Commission (2026), Regulation 14 (Rev. 08/26), section 14.040, subsection 3",
+     "url": "https://gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf",
+     "card": false
+    }
+   ]
   }
  ],
  "redirects": {
