@@ -109,6 +109,21 @@
       "source": "/sources/tfh/129",
       "destination": "/sources/ddw26/s129",
       "permanent": true
+    },
+    {
+      "source": "/p/where-she-knew-no-one",
+      "destination": "/p/where-i-knew-no-one",
+      "permanent": true
+    },
+    {
+      "source": "/p/the-interview-she-wanted",
+      "destination": "/p/the-interview-i-wanted",
+      "permanent": true
+    },
+    {
+      "source": "/p/an-anatomist-reads-a-radio-remote",
+      "destination": "/p/reading-a-radio-remote",
+      "permanent": true
     }
   ],
   "rewrites": [
