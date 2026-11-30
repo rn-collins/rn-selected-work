@@ -81,7 +81,7 @@ export default async function JournalArticlePage({ params }: { params: Promise<{
         {a.references.length > 0 ? (
           <section className={styles.refs} aria-labelledby="references">
             <h2 id="references">References as printed</h2>
-            <p className={styles.refnote}>Citations below preserve the publication record. Sources supporting amendments appear beside each corrected passage. Verified replacement links are identified below. Unverified or mismatched links are withheld. These verification notes are additions to this web edition.</p>
+            <p className={styles.refnote}>The references below are as printed. Where I corrected a passage, its source sits beside it. Checked replacement links are marked. Links I couldn’t check, or that point to the wrong work, are left out. These notes are new to the web edition.</p>
             <ol>
               {a.references.map((r) => (
                 <li key={r}>{linkify(r)}</li>
@@ -106,9 +106,9 @@ const fixes = linkFixes.links as Record<string, string | null>;
 type Amendment = { section: number; original: string; text: string; reason: string; sources: { label: string; url: string; note?: string }[] };
 function AmendmentNote({ change }: { change: Amendment }) {
   return <details className={styles.amendment}>
-    <summary>Web edition correction · 18 October 2026 · sources and original wording</summary>
+    <summary>Web edition correction · October 18, 2026 · sources and original wording</summary>
     <p>{change.reason}</p>
-    {change.sources.length ? <ul>{change.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label}</a>{source.note ? ` — ${source.note}` : ""}</li>)}</ul> : null}
+    {change.sources.length ? <ul>{change.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label}</a>{source.note ? `: ${source.note}` : ""}</li>)}</ul> : null}
     <p><strong>As first published</strong></p>
     <blockquote>{change.original}</blockquote>
   </details>;
@@ -118,7 +118,7 @@ const verificationNotes = linkFixes.notes as Record<string, string>;
 // Printed addresses that no longer resolve are swapped for the verified record of the same work,
 // or shown as plain text when none exists. The citation text itself is never changed.
 function linkify(text: string) {
-  if (verificationNotes[text]) return <>{text}<span className={styles.refnote}> — {verificationNotes[text]}</span></>;
+  if (verificationNotes[text]) return <>{text}<span className={styles.refnote}> ({verificationNotes[text]})</span></>;
   const parts = text.split(/(https?:\/\/\S+)/g);
   return parts.map((part, i) => {
     if (!/^https?:\/\//.test(part)) return part;
@@ -128,14 +128,14 @@ function linkify(text: string) {
     if (target === null) return (
       <span key={i}>
         {part}
-        <span className={styles.refnote}> — {verificationNotes[printed] || "Source verification pending: no verified matching destination is available for this printed address."}</span>
+        <span className={styles.refnote}> ({verificationNotes[printed] || "Source verification pending: no verified matching destination is available for this printed address."})</span>
       </span>
     );
     return (
       <span key={i}>
         <a href={target} target="_blank" rel="noreferrer">{target}</a>
         {tail}
-        {(verificationNotes[printed] || target !== printed) && <span className={styles.refnote}> — {verificationNotes[printed] || "Link corrected to the verified record of the cited work."}</span>}
+        {(verificationNotes[printed] || target !== printed) && <span className={styles.refnote}> ({verificationNotes[printed] || "Link corrected to the cited work."})</span>}
       </span>
     );
   });

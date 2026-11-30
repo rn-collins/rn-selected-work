@@ -15,19 +15,21 @@ export function PreviewFrame({
   title,
   host,
   compact = false,
+  image,
 }: {
   url: string;
   title: string;
   host: string;
   compact?: boolean;
+  image?: string;
 }) {
   return (
     <section className={compact ? "buildPreview buildPreview--tile" : "buildPreview"} aria-label={`${title} preview`}>
       {compact ? null : (
         <div className="buildPreviewHeader">
           <div>
-            <p className="eyebrow">Public site</p>
-            <h2>Current public page</h2>
+            <p className="eyebrow">Live preview</p>
+            <h2>The site as it looks today</h2>
           </div>
           <a href={url} target="_blank" rel="noreferrer">
             Open full site ↗
@@ -41,17 +43,22 @@ export function PreviewFrame({
           <span />
           <p>{host}</p>
         </div>
-        <iframe
-          src={proxySrc(url)}
-          title={`Preview of ${title}`}
-          loading="lazy"
-          referrerPolicy="no-referrer"
-          sandbox=""
-        />
+        {image ? (
+          // A page too large for the live proxy (data/previews.json "embed": false) shows its saved screenshot.
+          <img src={image} alt={`${title}, home page`} loading="lazy" style={{ display: "block", width: "100%", height: "100%", objectFit: "cover", objectPosition: "top" }} />
+        ) : (
+          <iframe
+            src={proxySrc(url)}
+            title={`Preview of ${title}`}
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            sandbox=""
+          />
+        )}
       </div>
       {compact ? null : (
         <p className="buildPreviewNote">
-          This window shows the current public page. Open the full site to use the build.
+          A live view of the site. Open it to use it.
         </p>
       )}
     </section>

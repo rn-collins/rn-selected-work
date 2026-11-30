@@ -2,30 +2,38 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CanonicalPage } from "../../components/canonical-page";
-import { builds } from "../../lib/builds";
+import { GalleryBar } from "../../components/gallery/gallery-bar";
+import "../gallery-skin.css";
+import { GITHUB_PROFILE, projectCountLine, publicCodeCount } from "../../lib/builds";
 
 export const metadata: Metadata = {
-  title: "About RN",
+  title: "About RN Collins",
   description:
-    "RN Collins, neuroscientist, knowledge content creator, and builder. Chair of FlexJD Interests, Student Bar Association, Northeastern University School of Law, Class of 2029.",
+    "RN Collins: science x design x law x tech. I'm a neuroscientist, technologist, educator, and producer. As a content creator, I meet people where they're at.",
   alternates: { canonical: "/about" },
 };
 
 export default function Page() {
   return (
     <CanonicalPage>
+      <GalleryBar room="About · RN Collins" />
+      <div className="glskin">
       <header className="canonicalSubhero shell">
-        <p className="eyebrow">About RN</p>
+        <p className="eyebrow">About me</p>
         <h1>
-          I follow the question
+          I follow a question
           <br />
-          <em>across the boundaries.</em>
+          <em>wherever it leads.</em>
         </h1>
+        <p className="tagline">science x design x law x tech</p>
         <p>
-          RN Collins is a neuroscientist, knowledge content
-          creator, and builder in Honolulu, Hawaiʻi. She is Chair of FlexJD
-          Interests, Student Bar Association, Northeastern University School of
-          Law, Class of 2029.
+          I&apos;m a neuroscientist, technologist, educator, and producer. As a content creator, I meet people where
+          they&apos;re at.
+        </p>
+        <p>
+          I&apos;m RN Collins. I live in Honolulu, Hawaiʻi, and have an M.S. in Anatomy &amp; Neurobiology. I’m also a law student
+          at Northeastern University School of Law (Class of 2029), where I chair
+          FlexJD Interests for the Student Bar Association.
         </p>
       </header>
 
@@ -42,21 +50,19 @@ export default function Page() {
             />
           </figure>
           <div>
-            <p className="eyebrow">The throughline</p>
-            <h2>I make difficult systems easier to see and use.</h2>
+            <p className="eyebrow">What I do</p>
+            <h2>I make confusing rules, science and tools easier to understand and use.</h2>
             <p className="bigcopy">
-              The work crosses technology, law, neuroscience, governance, education,
-              institutional design and public knowledge because the problems themselves
-              cross those boundaries — and because a problem that has been cut to fit one
-              discipline has usually had its most important part cut off.
+              My work crosses technology, law, neuroscience, education and public
+              knowledge because the problems do. Cut a problem to fit one field and you
+              usually cut off the part that matters most.
             </p>
             <p>
-              I may research an organisation, map what is breaking, draft the strategy,
-              design the resource, build the tool, or facilitate the conversation. What
-              stays consistent is the method: understand the system, find what actually
-              matters, make it concrete, and create the next useful form. The form is
-              chosen at the end. Choosing it at the start is how you get a deliverable
-              nobody needed.
+              I might research an organization, map what’s breaking, write the strategy,
+              design a guide, build a tool or run the conversation. The method stays the
+              same: learn how it actually works, find what matters, make it concrete, then
+              make the next useful thing. I pick the format last. Picking it first is how
+              you get a deliverable nobody needed.
             </p>
           </div>
         </div>
@@ -64,48 +70,42 @@ export default function Page() {
 
       <section className="canonicalBand">
         <div className="shell canonicalSplit">
-          <p className="eyebrow">What that produces</p>
+          <p className="eyebrow">What I’ve made</p>
           <div>
-            <h2>Not opinions about a field. Things that run in it.</h2>
+            <h2>Tools and guides you can open today.</h2>
             <p className="bigcopy">
-              There are currently {builds.length} reachable builds across the practice:
+              There are {projectCountLine} across the practice:
               monitors that watch official sources and report their own staleness,
               research atlases that keep provenance attached, browser-local decision tools
               that state what they cannot decide for you, and public guides written for a
               named audience.
             </p>
             <p>
-              The reason so much of it is browser-local and account-free is not modesty
-              about the technology. It is that most of these tools ask someone to write
-              down something they would not want transmitted — a claim they are unsure of,
-              a governance gap in their own programme, a decision about a child. A tool
-              that collects that in order to demonstrate its own sophistication has traded
-              away the condition that made it usable.
+              I build in the open: {publicCodeCount} of them have their code public on{" "}
+              <a href={GITHUB_PROFILE} target="_blank" rel="noreferrer">GitHub ↗</a>
             </p>
-            <Link href="/builds">Read the complete build index →</Link>
+            <p>
+              Most of the tools run in your browser with no account. That’s on purpose:
+              they ask people to write down things they wouldn’t want sent anywhere, like a
+              claim they aren’t sure of, a gap in their own program or a decision about a
+              child. A tool that collected that would stop being usable.
+            </p>
+            <Link href="/builds">See all the projects →</Link>
           </div>
         </div>
       </section>
 
       <section className="canonicalSection shell">
         <div className="canonicalSplit">
-          <p className="eyebrow">How the work is disciplined</p>
+          <p className="eyebrow">How I check my work</p>
           <div>
-            <h2>A quality claim should be reproducible by someone who does not trust me.</h2>
+            <h2>Anyone should be able to check my work and get the same answer.</h2>
             <p>
-              An audit across six builds found the same failure each time: the prose was
-              accurate and the pointer to the source was not. Real articles with fabricated
-              identifiers. DOIs registered nowhere. A tobacco statute cited as the source of
-              an employment protection that does not exist. None of that is catchable by a
-              link checker, because a link checker only asks whether a URL returns 200 —
-              not whether the source says what the citation claims it says.
-            </p>
-            <p>
-              So the estate carries its own checkers, and the standard is that they run on
-              someone else&rsquo;s machine and reach the same verdict. The same discipline
-              governs the language here. Where a build reports itself stale, this site says
-              stale. Where a prototype is one screen, it is described as one screen. Where a
-              claim would need a study to support it, the claim is not made.
+              A link that opens isn’t the same as a source that says what I claim. So I check
+              that every citation points to a real source and that the source actually says it,
+              and every project runs checkers anyone can rerun on their own computer and get the
+              same result. If a tool is out of date, the site says so. If a prototype is one
+              screen, it says one screen. If a claim would need a study, I don’t make it.
             </p>
             <div className="canonicalActions">
               <Link className="button" href="/practice">See how the work is done →</Link>
@@ -114,6 +114,7 @@ export default function Page() {
           </div>
         </div>
       </section>
+      </div>
     </CanonicalPage>
   );
 }

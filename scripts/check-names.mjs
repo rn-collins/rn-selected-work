@@ -16,7 +16,14 @@ function walk(dir) {
     const p = join(dir, n);
     if (statSync(p).isDirectory()) { if (!p.startsWith("public/review")) walk(p); continue; }
     if (!TEXT.test(n)) continue;
-    const text = readFileSync(p, "utf8").replace(URLS, (m) => (/^(content)=/i.test(m) ? m : ""));
+    const raw = readFileSync(p, "utf8");
+    // Decode HTML entities first: email addresses are entity-encoded against scrapers, which once hid the name here.
+    const decoded = raw.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+      .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&amp;/g, "&");
+    // RN's exception (Nov 28, 2026): the general address she saved in RN_GENERAL_EMAIL may contain her legal name.
+    const general = (process.env.RN_GENERAL_EMAIL ?? "").trim();
+    const allowed = general ? decoded.split(general).join("") : decoded;
+    const text = allowed.replace(URLS, (m) => (/^(content|href)=/i.test(m) && /mailto:/i.test(m) ? m : (/^(content)=/i.test(m) ? m : "")));
     if (NAMES.test(text)) bad.push(p);
   }
 }

@@ -35,22 +35,22 @@ export function discoveryItems(now=new Date()):DiscoveryItem[] {
  ...essayAccounts.flatMap(a=>releasedEssays(a.key,now).map(p=>item(p.title,`/essays/${a.key}/${p.id}`,p.description,'Essay',a.name))),
  ...releasedDdwEssays(now).map(p=>item(p.title,`/writing/dutch-design-week/${p.family}/${p.slug}`,p.description,'Essay',p.familyLabel)),
  ...[
- ['Zero to One','/ideas','Concepts, proposals and working systems conceived by RN Collins.'],
+ ['Ideas','/ideas','Concepts, proposals and prototypes I came up with.'],
  ['Practice','/practice','How research becomes a framework, working system, or public resource.'],
  ['For organizations','/for-organizations','Ways to work together, from a question to a concrete project.'],
  ['Initiatives','/initiatives','Explore Aloha AI, Institutions of One, and neurocognitive systems research.'],
- ['About RN','/about','The background and perspective connecting the work.'],
+ ['About me','/about','The background and perspective connecting the work.'],
  ['Start a conversation','/contact','Discuss a question, collaboration, or project.'],
  ].map(([t,h,d])=>item(t,h,d,'Portfolio','Practice')),
  ];
  return Array.from(new Map(rows.map(r=>[r.href,r])).values());
 }
 export const pathways=[
- {title:"Enter the concept collection",href:"/ideas",description:"Zero to One: the questions, the connections, and the worlds they become."},
- {title:'Understand how I work',href:'/work',description:'Case studies: the question, the reasoning, and what I made.'},
- {title:'Try something I built',href:'/explore?kind=Build',description:'Tools, observatories, learning resources, and experiments—with their status.'},
- {title:'Read across disciplines',href:'/writing',description:'Journalism, design writing, scientific papers, and policy work.'},
- {title:'Follow the evidence',href:'/sources',description:'Research references, original records, and image credits for released work.'},
- {title:'Explore an ongoing inquiry',href:'/initiatives',description:'The larger questions behind Aloha AI and Institutions of One.'},
- {title:'Work with me',href:'/for-organizations',description:'Find a useful starting point for your organization or project.'},
+ {title:"See ideas in progress",href:"/ideas",description:"Proposals, prototypes and paused ideas that aren’t products yet."},
+ {title:'Read the case studies',href:'/work',description:'Six projects in depth: the question, my reasoning and what I made.'},
+ {title:'Try something I built',href:'/explore?kind=Build',description:'Tools, guides and experiments you can open, each with its current status.'},
+ {title:'Read my published writing',href:'/writing',description:'Journalism, design writing, scientific papers, and policy work.'},
+ {title:'Follow the evidence',href:'/sources',description:'The studies, source records and image credits behind each post.'},
+ {title:'Follow a long-running project',href:'/initiatives',description:'The larger questions behind Aloha AI and Institutions of One.'},
+ {title:'Work with me',href:'/for-organizations',description:'See how a project with me starts, and what to send first.'},
 ];

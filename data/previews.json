@@ -146,8 +146,9 @@
  },
  "htw-field-kit.vercel.app": {
   "captured": "2026-10-09",
-  "embed": true,
-  "image": "/previews/htw-field-kit.jpg"
+  "embed": false,
+  "image": "/previews/htw-field-kit.jpg",
+  "note": "Page is over the live-preview proxy's 1.5 MB limit (Nov 28, 2026), so the saved screenshot shows instead."
  },
  "inflection-radar-real-chemistry.vercel.app": {
   "captured": "2026-10-09",
@@ -301,8 +302,9 @@
  },
  "psychonaut-bookworm.vercel.app": {
   "captured": "2026-10-09",
-  "embed": true,
-  "image": "/previews/psychonaut-bookworm.jpg"
+  "embed": false,
+  "image": "/previews/psychonaut-bookworm.jpg",
+  "note": "Page is over the live-preview proxy's 1.5 MB limit (Nov 28, 2026), so the saved screenshot shows instead."
  },
  "psychops-intel.vercel.app": {
   "captured": "2026-10-09",

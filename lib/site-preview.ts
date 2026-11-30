@@ -32,6 +32,12 @@ export function previewShot(url: string): { image: string; captured: string } | 
   return { image: shot.image, captured: shot.captured };
 }
 
+/** The saved screenshot for a site whose page is too large to proxy live ("embed": false in data/previews.json). */
+export function staticShot(url: string): string | null {
+  const shot = shots[hostOf(url)];
+  return shot && shot.embed === false && shot.image ? shot.image : null;
+}
+
 /** https URL on an allowlisted public host, with no embedded credentials. */
 export function previewTarget(raw: string): URL | null {
   let url: URL;
