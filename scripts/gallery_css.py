@@ -73,6 +73,10 @@ h1 .x{position:relative;white-space:nowrap}
 .track{overflow:hidden;aspect-ratio:4/5;background:#fff}
 .track>div{display:flex;height:100%;transition:transform .6s cubic-bezier(.7,0,.2,1)}
 .track img{flex:none;width:100%;height:100%;object-fit:cover}
+.phone{position:relative;touch-action:pan-y}
+.phone .nav{position:absolute;top:50%;width:30px;height:30px;border-radius:50%;border:2px solid var(--ink);background:rgba(255,255,255,.92);color:var(--ink);font:900 18px/1 Inter,sans-serif;display:grid;place-items:center;cursor:pointer;z-index:2;padding:0}
+.phone .nav.prev{left:2px}.phone .nav.next{right:2px}
+.phone .nav:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .dots{background:#fff;display:flex;gap:4px;justify-content:center;padding:7px 0 10px;border-radius:0 0 16px 16px}
 .dots i{width:5px;height:5px;border-radius:50%;background:#ccc}
 .dots i.a{background:#3897f0}
@@ -98,7 +102,8 @@ h1 .x{position:relative;white-space:nowrap}
 .bspost img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
 .bspost .acts{margin:6px 0 0;color:#6b7a8a;font-size:10px}
 .ph.mid .plinth{height:52px}
-.phones .note{top:0;right:4px}
+.phones .note{top:-34px;right:0;z-index:3}
+.swipehint{display:none}
 .crawl{background:var(--ink);color:var(--lime);font:500 14px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden;padding:12px 0;position:relative;z-index:2}
 .crawl>div{display:inline-block;animation:glcrawl 40s linear infinite}
 .til{background:var(--coral);padding:90px 0}
@@ -301,6 +306,9 @@ h1 .x{position:relative;white-space:nowrap}
 .tv{padding:14px 14px 46px;border-radius:24px}
 h1{font-size:44px}
 .phones{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 16px 0;margin:0 -28px}
+.phones .note{display:none}
+.swipehint{display:flex;gap:6px;align-items:center;justify-content:center;margin:18px 0 -18px;font-size:20px;transform:rotate(-3deg)}
+.swipehint .arr{width:44px}
 .ph{flex:none;margin:0 4px;scroll-snap-align:center}
 .phone{width:150px;padding:6px;border-radius:20px}
 .ph.mid .phone{width:170px}

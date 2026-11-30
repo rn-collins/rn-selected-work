@@ -40,11 +40,24 @@ export function GalleryClient() {
     root.querySelectorAll<HTMLElement>(".phone").forEach((ph, k) => {
       const tr = ph.querySelector<HTMLElement>(".track > div"); if (!tr) return; // the lobby's video phone has no slides
       const n = tr.children.length, dots = ph.querySelectorAll(".dots i");
-      let i = 0;
+      let i = 0, held = false;
       const go = () => { tr.style.transform = `translateX(${-100 * i}%)`; dots.forEach((d, j) => d.classList.toggle("a", j === i)); };
+      const step = (d: number) => { held = true; i = (i + d + n) % n; go(); play("page-turn-01", 0.4); };
       go();
-      if (!rm) timers.push(window.setTimeout(() => every(() => { i = (i + 1) % n; go(); }, 2600), k * 700));
-      ph.addEventListener("click", () => { i = (i + 1) % n; go(); play("page-turn-01", 0.4); });
+      // Slides advance by themselves until the visitor swipes, taps or uses an arrow; then they stay where the visitor put them.
+      if (!rm) timers.push(window.setTimeout(() => every(() => { if (!held) { i = (i + 1) % n; go(); } }, 2600), k * 700));
+      ph.querySelector(".nav.prev")?.addEventListener("click", (e) => { e.stopPropagation(); step(-1); });
+      ph.querySelector(".nav.next")?.addEventListener("click", (e) => { e.stopPropagation(); step(1); });
+      let x0: number | null = null, swiped = false;
+      ph.addEventListener("dragstart", (e) => e.preventDefault());
+      ph.addEventListener("pointerdown", (e) => { if ((e.target as HTMLElement).closest(".nav")) return; x0 = e.clientX; swiped = false; try { ph.setPointerCapture(e.pointerId); } catch {} });
+      ph.addEventListener("pointercancel", () => { x0 = null; });
+      ph.addEventListener("pointerup", (e) => {
+        if (x0 === null) return; const dx = e.clientX - x0; x0 = null;
+        if (Math.abs(dx) > 30) { swiped = true; step(dx < 0 ? 1 : -1); }
+      });
+      ph.addEventListener("click", () => { if (swiped) { swiped = false; return; } step(1); });
+      ph.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
     });
 
     // Paint follows the pointer in the lobby.

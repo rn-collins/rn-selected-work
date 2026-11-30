@@ -77,7 +77,7 @@ const Pre = ({ on }: { on: boolean }) => (isPreviewDeploy && on ? <span classNam
 export function Gallery() {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Pacific/Honolulu" }).format(new Date());
   const later = (d: string) => d > today;
-  const cs = shown(carousels), ts = shown(tils), ch = shown(channels), zs = shown(zines);
+  const cs = [...shown(carousels)].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3), ts = shown(tils), ch = shown(channels), zs = shown(zines);
   const app = everyAppPost();
   const smp = shown([{ date: samples.date }])[0];
   // The Warhol grid repeats the first released carousel (Faces in Things once it is out).
@@ -115,14 +115,19 @@ export function Gallery() {
               <span className="grill" /><span className="knobs"><i /><i /></span>
             </div>
             {/* Instagram carousels, as they look on @ask_a_neuroscientist (RN, Nov 27: the real account, the real app look). */}
+            <p className="swipehint mk">swipe or tap the arrows <Arrow /></p>
             <div className="phones">
               {(cs.length > 0 ? cs : [null]).map((c, k, all) => (
                 <div className={`ph${k === Math.floor(all.length / 2) ? " mid" : ""}`} key={c?.id ?? "ig"}>
-                  <div className="phone ig" role="img" aria-label={c ? `Instagram post by @${accounts.instagram}: ${c.title}, a carousel. Tap for the next slide.` : `Instagram post by @${accounts.instagram}: Every claim, read in full`}>
+                  <div className="phone ig" role="img" aria-label={c ? `Instagram post by @${accounts.instagram}: ${c.title}, a carousel. Swipe or use the arrows to see each slide.` : `Instagram post by @${accounts.instagram}: Every claim, read in full`}>
                     <div className="bar"><i /></div>
                     <div className="hd"><span className="ring"><span /></span><span className="h">{accounts.instagram}</span><em>•••</em></div>
                     {c ? (
-                      <div className="track"><div>{Array.from({ length: c.slides }, (_, n) => <img key={n} src={`/gallery-slides/${c.id}/slide-${String(n + 1).padStart(2, "0")}.webp`} alt="" />)}</div></div>
+                      <>
+                        <div className="track"><div>{Array.from({ length: c.slides }, (_, n) => <img key={n} src={`/gallery-slides/${c.id}/slide-${String(n + 1).padStart(2, "0")}.webp`} alt="" draggable={false} />)}</div></div>
+                        <button type="button" className="nav prev" aria-label="Previous slide">‹</button>
+                        <button type="button" className="nav next" aria-label="Next slide">›</button>
+                      </>
                     ) : (
                       <div className="track"><video src="/gallery/video/claim-check.mp4" poster="/gallery/video/claim-check.jpg" muted playsInline loop autoPlay preload="metadata" className="howvid lobbyvid" /></div>
                     )}
@@ -132,7 +137,7 @@ export function Gallery() {
                   <div className="plinth"><span className="app">Instagram</span>{c && <Pre on={later(c.date)} />}</div>
                 </div>
               ))}
-              <span className="note mk">swipe <Arrow /></span>
+              <span className="note mk">swipe or tap the arrows <Arrow /></span>
             </div>
           </div>
         </div>

@@ -9,7 +9,7 @@ const description =
 export const revalidate = 3600; // dated rooms open on their release day (Hawaii time)
 
 export const metadata: Metadata = {
-  title: { absolute: "RN Collins · Neuroscience you can check" },
+  title: { absolute: "RN Collins · science x design x law x tech" },
   description,
   alternates: { canonical: "/" },
   openGraph: { title: "RN Collins", description, url: "/" },
