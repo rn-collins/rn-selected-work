@@ -84,7 +84,7 @@ export const offers = [
   { title: "Content series", text: "Carousels, Reels and newsletters. Fact-checked, license-clear, on time." },
   { title: "Exhibit and event content", text: "Wall text, guides and on-site coverage that people read to the end." },
   { title: "Research briefs", text: "What the studies say, how sure we can be, and what to do next." },
-  { title: "AI for business and content", text: "Bringing AI into your content and workflow, with what it writes checked against the sources." },
+  { title: "AI integration, as your COO", text: "I help businesses and creators integrate AI as COO, with what it writes checked against the sources." },
 ];
 
 // Sound effects behind the "Sound on" switch (from Ask a Neuroscientist's sound kit, sound/sounds.json).

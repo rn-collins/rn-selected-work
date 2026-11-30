@@ -33,7 +33,7 @@ const SERVICES = [
   { name: "Content production", what: "Carousels, single image posts, Reels, articles and newsletters, every one fact-checked and every image's license recorded. Includes on-site capture days: photo and video at your event." },
   { name: "Content operations", what: "Posting kits, scheduling set-up, license audits, workflow design, a brand kit and templates, and training for your team." },
   { name: "Content management", what: "Weekly running of your accounts, replies to your community on business days, scheduling and a basic monthly report." },
-  { name: "AI for business and content", what: "Bringing AI into your business and content workflow: choosing the tools, setting up the steps, and checking what it writes against the sources before anything goes out." },
+  { name: "AI integration, as your COO", what: "I help businesses and creators integrate AI as COO: choosing the tools, setting up the steps and the team around them, and checking what it writes against the sources before anything goes out." },
 ];
 
 const PROCESS = [
