@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Through the door: how a doorway splits memory into events | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:800px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+button{font:inherit;font-size:16px;padding:6px 11px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">SHIFT HOOK · DDW 2026 · INTERACTIVE</p>
+<h1>Through the door</h1>
+<p>You walk through your home and meet eight things in a row. The researchers' idea: each memory is tied to a mental backdrop that drifts slowly as time passes and shifts faster when you cross a boundary, such as a doorway. Two things that share a backdrop stay linked, so their order is easier to remember. Put doorways between the things and watch the links.</p>
+<p><strong>Doorways</strong> (tap a pair to add or remove one):</p>
+<div class="row" role="group" aria-label="Doorways between the things" id="doors"></div>
+<div class="row"><button id="none">No doorways</button><button id="every">A doorway between every pair</button></div>
+<svg id="walk" viewBox="0 0 760 280" role="img" aria-labelledby="wt wd"><title id="wt">Eight things in a row with their mental backdrop and the link between each neighboring pair</title><desc id="wd">Each thing sits on a colored backdrop. Bars below each pair show how strongly the two stay linked in this sketch.</desc></svg>
+<p class="note">Bars: the link between each neighboring pair; taller means more strongly linked in this sketch.</p>
+<p id="say" aria-live="polite"></p>
+<p class="note">A sketch of the authors' model for teaching: the shades and bar lengths are illustrative, not values fitted to the study's data.</p>
+
+<h2>What was measured</h2>
+<p><strong>The doorway finding (one set of experiments):</strong> in virtual rooms, people remembered the order of two objects better when no doorway lay between them (Horner et al., 2016). The drifting backdrop is the authors' model of why.</p>
+<p><strong>Everyday forgetting (one diary study):</strong> in week-long diaries from 152 adults, forgetting to do something was the most common everyday slip: 838 of the 1,319 memory failures recorded, 64% (Niedźwieńska et al., 2020).</p>
+<p><strong>The hook:</strong> Mal Yu's Shift Hook, shown at Dutch Design Week 2026, is a keyhole-inspired wall hook for keys about "the threshold between entrance and exit." None of these studies tested the hook.</p>
+<p class="note">Sources: Horner, A. J., Bisby, J. A., Wang, A., Bogus, K., &amp; Burgess, N. (2016). The role of spatial boundaries in shaping long-term event representations. Cognition, 154, 151-164. https://doi.org/10.1016/j.cognition.2016.05.013 · Niedźwieńska, A., Sołga, J., Zagaja, P., &amp; Żołnierz, M. (2020). Everyday memory failures across adulthood: implications for the age prospective memory paradox. PLOS ONE, 15(9), e0239581. https://doi.org/10.1371/journal.pone.0239581 · Dutch Design Week (2026), Shift Hook + Axis Pencil, programme page.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+const THINGS=['keys','mug','book','phone','scarf','letter','glasses','plant'];const door=[false,false,true,false,false,true,false];
+const DRIFT=0.12,JUMP=1.1;
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+const bx=$('doors');door.forEach((d,i)=>{const b=document.createElement('button');b.textContent=THINGS[i]+' | '+THINGS[i+1];b.setAttribute('aria-pressed',d);b.setAttribute('aria-label','Doorway between '+THINGS[i]+' and '+THINGS[i+1]);b.onclick=()=>{door[i]=!door[i];draw();};bx.appendChild(b);});
+$('none').onclick=()=>{door.fill(false);draw();};$('every').onclick=()=>{door.fill(true);draw();};
+function draw(){
+ [...bx.children].forEach((b,i)=>b.setAttribute('aria-pressed',door[i]));
+ const c=[0];for(let i=1;i<8;i++)c.push(c[i-1]+DRIFT+(door[i-1]?JUMP:0));
+ const s=$('walk');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ const W=86,G=7;for(let i=0;i<8;i++){const x=10+i*(W+G),h=(30+c[i]*55)%360;
+  el('rect',{x:x,y:20,width:W,height:110,rx:8,fill:`hsl(${h},45%,78%)`,stroke:'#1e2430','stroke-width':2},s);
+  const t=el('text',{x:x+W/2,y:82,'text-anchor':'middle','font-size':22,fill:'#1e2430'},s);t.textContent=THINGS[i];
+  if(i<7&&door[i]){const dx=x+W+G/2;el('rect',{x:dx-6,y:8,width:12,height:134,fill:'#1e2430'},s);}}
+ let weak=0;for(let i=0;i<7;i++){const link=Math.exp(-(c[i+1]-c[i])*1.4),x=10+i*(W+G)+W/2,w=W+G;
+  el('rect',{x:x,y:170,width:w,height:100,fill:'none',stroke:'#c9c3b4'},s);
+  const hgt=Math.round(link*92);el('rect',{x:x+w/2-14,y:268-hgt,width:28,height:hgt,fill:door[i]?'#b4532a':'#2e6b3a'},s);if(door[i])weak++;}
+ $('say').textContent=weak===0?'No doorways: the backdrop only drifts, so every neighboring pair stays strongly linked.':`${weak} doorway${weak>1?'s':''}: at each one the backdrop shifts, so the pair on either side shares less of it and their order is harder to recall. The memory splits into ${weak+1} events.`;}
+draw();
+</script></body></html>

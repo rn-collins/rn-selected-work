@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open up 3.23 years: one stage number, four views | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}#say{min-height:4.5em}
+</style></head><body><main>
+<p class="tag">SAID ON STAGE, CHECKED IN THE PAPER · INTERACTIVE</p>
+<h1>Open up 3.23 years</h1>
+<p>At Psychedelics Design 2026, a speaker said an 8-week diet and lifestyle program took 3.23 years off biological age. Step through what sits behind that one number.</p>
+<div class="row" role="group" aria-label="Choose a view">
+<button data-v="0" aria-pressed="true">1. The stage number</button><button data-v="1" aria-pressed="false">2. Two groups</button>
+<button data-v="2" aria-pressed="false">3. Each man</button><button data-v="3" aria-pressed="false">4. Other clocks</button></div>
+<svg id="v" viewBox="0 0 720 300" role="img" aria-labelledby="vt vd"><title id="vt">The chosen view of the trial's result</title><desc id="vd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>One small pilot.</strong> The trial randomized healthy men aged 50 to 72; after 8 weeks, 18 in the program and 20 controls with no intervention were analyzed. Biological age was a clock read from DNA in saliva, at 353 sites (Horvath's clock). The program's funder made its two supplements (Fitzgerald et al., 2021). A 2024 correction fixed the within-group results; the gap between groups was unchanged (Fitzgerald et al., 2024).</p>
+<p><strong>Reanalyzed in 2026:</strong> with the trial's public data and 12 clocks, none dropped significantly, and the original clock's effect was not significant in the reanalysis (Borrus et al., 2026). Whether slowing a clock cuts disease risk is unproven.</p>
+<p class="note">Education, not medical advice.<br>
+Sources: Fitzgerald, K. N., et al. (2021). Potential reversal of epigenetic age using a diet and lifestyle intervention: a pilot randomized clinical trial. Aging, 13(7). https://doi.org/10.18632/aging.202913 · Fitzgerald, K. N., et al. (2024). Correction. Aging, 16(5), 4943-4945. https://doi.org/10.18632/aging.205700 · Borrus, D. S., Sehgal, R., Armstrong, J. F., Kasamoto, J., Gonzalez, J., &amp; Higgins-Chen, A. (2026). When to trust epigenetic clocks: avoiding false positives in aging interventions. Aging Cell, 25(10). https://doi.org/10.1111/acel.70756</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':19,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+const K=80;// px per year
+const V=[
+ s=>{el('rect',{x:120,y:110,width:3.23*K,height:60,fill:'#8a6a1f'},s);txt(s,120+3.23*K+12,148,'3.23 years',{'font-size':24});txt(s,120,90,'"3.23 years off biological age"');
+  return ['One number, said on stage: 3.23 years off biological age.','Nothing yet says who changed, by how much, or compared with whom.'];},
+ s=>{const z=360;el('line',{x1:z,y1:40,x2:z,y2:240,stroke:'#1e2430','stroke-width':2},s);txt(s,z,30,'no change',{'text-anchor':'middle','font-size':16,fill:'#4a5262'});
+  el('rect',{x:z-2.04*K,y:70,width:2.04*K,height:50,fill:'#2e6b3a'},s);txt(s,z-2.04*K-10,102,'program: 2.04 younger',{'text-anchor':'end','font-size':17});
+  el('rect',{x:z,y:150,width:1.10*K,height:50,fill:'#4a5262'},s);txt(s,z+1.10*K+10,182,'controls: 1.10 older',{'font-size':17});txt(s,z+1.10*K+10,204,'(not significant)',{'font-size':15,fill:'#4a5262'});
+  txt(s,z-2.04*K,265,'←  younger on the clock',{'font-size':15,fill:'#4a5262'});txt(s,z+40,265,'older on the clock  →',{'font-size':15,fill:'#4a5262'});
+  return ['The 3.23 years is the gap between two groups, not one change in one group.','Corrected changes: program men 2.04 years younger on the clock, controls 1.10 older (not significant). Those add to 3.14; the paper\'s 3.23 comes from its between-group test, which the correction left unchanged.'];},
+ s=>{const G=[['younger',8,'#2e6b3a'],['unchanged',9,'#8a6a1f'],['older',1,'#9a3a22']];let x0=40;
+  G.forEach(([n,c,f])=>{for(let i=0;i<c;i++){const col=i%3,row=Math.floor(i/3);el('circle',{cx:x0+30+col*44,cy:90+row*44,r:16,fill:f},s);}
+   txt(s,x0+74,250,c+' '+n,{'text-anchor':'middle','font-size':20});x0+=230;});
+  txt(s,40,40,'The 18 men in the program, one dot each');
+  return ['Of the 18 men in the program, 8 scored younger on the clock, 9 were unchanged and 1 scored older (corrected, 2024).','The average hides that half the men did not move.'];},
+ s=>{txt(s,40,40,'12 clocks run on the same public data (2026)');for(let i=0;i<12;i++){const x=60+i*54;el('rect',{x:x,y:80,width:40,height:110,rx:6,fill:'#fff',stroke:'#1e2430','stroke-width':2},s);el('line',{x1:x+10,y1:135,x2:x+30,y2:135,stroke:'#1e2430','stroke-width':3},s);}
+  txt(s,40,235,'no clock dropped significantly',{'font-size':20});txt(s,40,262,'the original clock: not significant in the reanalysis',{'font-size':17,fill:'#4a5262'});
+  return ['A 2026 team reran the trial\'s public data through 12 epigenetic clocks. None dropped significantly, and the original clock\'s effect was not significant in their reanalysis.','The stage number rests on one clock in one small pilot; read with other clocks, the drop was not significant.'];}];
+function show(i){document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==i));const s=$('v');while(s.childNodes.length>2)s.removeChild(s.lastChild);const [a,b]=V[i](s);$('vd').textContent=a;$('say').textContent=a+' '+b;}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>show(+b.dataset.v));show(0);
+</script></body></html>

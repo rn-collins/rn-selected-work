@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recall before you reveal | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--ok:#2e6b3a;--focus:#2c5d8f;--re:#2c5d8f;--rc:#b4532a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.step{border-top:5px solid var(--acc);background:#fff;padding:14px;border-radius:0 0 10px 10px;margin:14px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+textarea{width:100%;min-height:150px;font:inherit;padding:10px;border:2px solid var(--ink);border-radius:10px}
+mark{background:#cfe6cf;color:inherit;padding:0 2px}.miss{color:var(--muted)}
+[hidden]{display:none!important}svg{width:100%;height:auto;display:block;max-width:640px}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">RECOGNITION IS NOT RECALL · INTERACTIVE</p>
+<h1>Recall before you reveal</h1>
+<p>Rereading feels like learning, because the words look familiar. Writing what you remember before you look again is harder, and in studies it is what lasts. Try it on a short passage. Nothing you type leaves your browser or is saved.</p>
+
+<section class="step" id="s1" aria-labelledby="h1s"><h2 id="h1s">1. Read this once</h2>
+<p id="passage">In 1794, the chemist John Dalton described his own color vision. Blue, purple, pink and crimson were hard for him to tell apart, all "referable to blue". By candlelight, a pink geranium changed color for him, though his friends saw no real change, except his brother. In a prism's spectrum, others saw six colors; he saw only two or at most three. He guessed that a fluid in his eye was tinted blue, and asked for his eyes to be examined after his death. The fluid was clear. In 1995, DNA from his preserved eye tissue showed he lacked the middle-wavelength cone pigment.</p>
+<div class="row"><button id="done">Done reading</button></div></section>
+
+<section class="step" id="s2" hidden aria-labelledby="h2s"><h2 id="h2s">2. Choose how to study it</h2>
+<div class="row"><button id="reread">Read it again</button><button id="recall">Write what I remember</button></div>
+<div id="rereadBox" hidden><p id="again"></p><div class="row"><button id="done2">Done rereading</button></div></div>
+<div id="recallBox" hidden><label for="ans"><strong>Write everything you remember, in any order.</strong> Don't peek.</label><textarea id="ans"></textarea><div class="row"><button id="done3">Done writing</button></div></div></section>
+
+<section class="step" id="s3" hidden aria-labelledby="h3s"><h2 id="h3s">3. How much will you remember in a week?</h2>
+<div class="row"><label for="conf">Not much</label><input id="conf" type="range" min="1" max="7" step="1" value="4" aria-describedby="cv"><label for="conf">A lot</label><span id="cv">4 of 7</span></div>
+<div class="row"><button id="reveal">Reveal the passage</button></div></section>
+
+<section class="step" id="s4" hidden aria-labelledby="h4s"><h2 id="h4s">4. The passage, and what you recalled</h2>
+<p id="result" aria-live="polite"></p><p id="marked"></p>
+<div class="row"><button id="again2">Start again</button></div></section>
+
+<h2>What the studies found</h2>
+<p>Students read short prose passages, then either reread them or wrote down what they remembered, with no feedback (Roediger and Karpicke, 2006). Rereading did better on a test 5 minutes later. Recalling did better after 2 days and after a week:</p>
+<svg viewBox="0 0 640 230" role="img" aria-labelledby="ct cd"><title id="ct">Share of the passage recalled on the final test</title><desc id="cd">After 2 days: recalled 68 percent, reread 54 percent. After 1 week: recalled 56 percent, reread 42 percent.</desc>
+<g font-size="17" fill="#1e2430"><text x="0" y="40">After 2 days</text>
+<rect x="150" y="18" width="326" height="22" fill="#b4532a"/><text x="484" y="35">68% recalled</text><rect x="150" y="44" width="259" height="22" fill="#2c5d8f"/><text x="417" y="61">54% reread</text>
+<text x="0" y="122">After 1 week</text>
+<rect x="150" y="100" width="269" height="22" fill="#b4532a"/><text x="427" y="117">56% recalled</text><rect x="150" y="126" width="202" height="22" fill="#2c5d8f"/><text x="360" y="143">42% reread</text>
+<line x1="150" y1="10" x2="150" y2="160" stroke="#1e2430" stroke-width="2"/>
+<text x="0" y="190" font-size="14" fill="#4a5262">Bars from zero, drawn to scale. Chart: Ask a Neuroscientist,</text><text x="0" y="210" font-size="14" fill="#4a5262">from Roediger and Karpicke (2006) data</text></g></svg>
+<p>Yet the rereaders felt surer they would remember: 4.8 of 7, against 4.2 and 4.0 for those who recalled. In a second experiment, students who read a passage four times recalled 40% of it a week later; those who read it once and recalled it three times recalled 61%.</p>
+
+<h2>How sure is this?</h2>
+<p><strong>Strong and repeated:</strong> the benefit of recalling over rereading has been found many times. Recall practice also beat making concept maps, 67% against 45% correct a week later (Karpicke and Blunt, 2011), and across 86 studies, producing information beat reading it by about 0.4 standard deviations (Bertsch et al., 2007).</p>
+<p><strong>About this page:</strong> it is a demonstration, not the experiment. The word matching is rough, and the benefit shows after days, not minutes, so the page cannot show it on one visit.</p>
+<p class="note">Sources: Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning: taking memory tests improves long-term retention. Psychological Science, 17(3), 249-255. https://doi.org/10.1111/j.1467-9280.2006.01693.x · Karpicke, J. D., &amp; Blunt, J. R. (2011). Retrieval practice produces more learning than elaborative studying with concept mapping. Science, 331(6018), 772-775. https://doi.org/10.1126/science.1199327 · Bertsch, S., Pesta, B. J., Wiscott, R., &amp; McDaniel, M. A. (2007). The generation effect: a meta-analytic review. Memory and Cognition, 35(2), 201-210. https://doi.org/10.3758/bf03193441 · The passage's facts: Dalton (1798), Memoirs of the Literary and Philosophical Society of Manchester, 5(1); Mackey (2022), Eye, 36(4), 704-715.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);const P=$('passage').textContent;
+const U=[['1794',/1794/],['a chemist',/chemist/],['blue, purple, pink and crimson',/purple|crimson|pink.*blue|blue.*pink/],['"referable to blue"',/referable/],['a geranium changed by candlelight',/geranium|candle/],['only his brother agreed',/brother/],['two or three colors in the prism',/prism|spectrum|two or|three/],['the blue fluid guess',/fluid|tint|humou?r/],['eyes examined after death',/death|died|examin|autopsy/],['the fluid was clear',/clear/],['DNA in 1995',/dna|1995/],['no middle-wavelength pigment',/middle|deuteran|green/]];
+let mode='';
+function show(id){$(id).hidden=false;const h=$(id).querySelector('h2');if(h){h.tabIndex=-1;h.focus();}}
+$('done').onclick=()=>{$('passage').hidden=true;$('done').hidden=true;$('s1').querySelector('h2').textContent='1. Read this once (now hidden)';show('s2');};
+$('reread').onclick=()=>{mode='reread';$('again').textContent=P;$('rereadBox').hidden=false;$('recallBox').hidden=true;};
+$('recall').onclick=()=>{mode='recall';$('recallBox').hidden=false;$('rereadBox').hidden=true;$('ans').focus();};
+const fin=()=>{$('s2').querySelector('.row').hidden=true;$('h2s').textContent='2. Studied: '+(mode==='recall'?'you wrote what you remembered':'you read it again');show('s3');};
+$('done2').onclick=()=>{$('rereadBox').hidden=true;fin();};$('done3').onclick=()=>{$('recallBox').hidden=true;fin();};
+$('conf').oninput=()=>{$('cv').textContent=$('conf').value+' of 7';};
+$('reveal').onclick=()=>{show('s4');const c=$('conf').value;
+ if(mode==='recall'){const a=$('ans').value.toLowerCase();const hit=U.filter(u=>u[1].test(a));
+  $('result').textContent=`You recalled about ${hit.length} of ${U.length} ideas, and rated yourself ${c} of 7. Writing it out shows you what you can produce, not just what looks familiar.`;
+  $('marked').innerHTML='<strong>Ideas in the passage:</strong> '+U.map(u=>hit.includes(u)?'<mark>'+u[0]+'</mark>':'<span class="miss">'+u[0]+'</span>').join(' · ')+' <span class="note">(highlighted: found in what you wrote; the matching is rough)</span>';}
+ else{$('result').textContent=`You reread, and rated yourself ${c} of 7. Rereading gives no check of what you can produce; in the study, rereaders felt surer and remembered less a week later. Try again and write before you look.`;$('marked').textContent=P;}};
+$('again2').onclick=()=>location.reload();
+</script></body></html>

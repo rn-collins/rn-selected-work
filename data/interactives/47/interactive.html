@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Look or snap: does saving it mean forgetting it? | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}button:disabled{opacity:.45;cursor:default}
+.stage{background:#fff;border-top:5px solid var(--acc);border-radius:0 0 10px 10px;padding:14px;margin:12px 0}
+.art{width:100%;max-width:300px;display:block;margin:6px auto;border:2px solid var(--ink)}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.choices button{padding:4px}.choices svg{width:100%;display:block}
+.inst{font-size:22px;font-weight:700;text-align:center}[hidden]{display:none!important}svg.chart{width:100%;height:auto;max-width:640px}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">OVERLOAD · DDW 2026 · INTERACTIVE</p>
+<h1>Look or snap</h1>
+<p>In lab tests, artworks people photographed or screenshotted were remembered worse than ones they only looked at (Lurie et al., 2025). Try a small version. You will see 8 drawn artworks, one at a time. For some, the page asks you to take a "photo" with the shutter button; for the rest, just look. Then pick each one out from two you have not seen.</p>
+
+<section class="stage" id="study" aria-labelledby="sh"><h2 id="sh">Part 1: look or snap</h2>
+<p class="inst" id="inst" aria-live="polite"></p><div id="art"></div>
+<div class="row" style="justify-content:center"><button id="snap">Snap a photo</button><button id="next">Next artwork</button></div>
+<p class="note" id="count" style="text-align:center"></p></section>
+
+<section class="stage" id="test" hidden aria-labelledby="th"><h2 id="th">Part 2: which one did you see?</h2>
+<p id="tq" aria-live="polite"></p><div class="choices" id="ch" role="group" aria-label="Three artworks"></div></section>
+
+<section class="stage" id="res" hidden aria-labelledby="rh"><h2 id="rh">Your result</h2><p id="rt" aria-live="polite"></p>
+<div class="row"><button onclick="location.reload()">Try again</button></div></section>
+
+<h2>What the study found</h2>
+<svg class="chart" viewBox="0 0 640 200" role="img" aria-labelledby="ct cd"><title id="ct">Recognition in Lurie et al.'s Study 2</title><desc id="cd">Viewed only 76 percent correct, photographed with a tablet 63 percent, screenshotted 54 percent; chance was 33 percent.</desc>
+<g font-size="17" fill="#1e2430"><text x="0" y="36">Viewed only</text><rect x="200" y="18" width="304" height="24" fill="#2e6b3a"/><text x="512" y="36">76%</text>
+<text x="0" y="76">Photographed</text><rect x="200" y="58" width="252" height="24" fill="#8a6a1f"/><text x="462" y="76">63%</text>
+<text x="0" y="116">Screenshotted</text><rect x="200" y="98" width="216" height="24" fill="#b4532a"/><text x="424" y="116">54%</text>
+<line x1="332" y1="10" x2="332" y2="132" stroke="#1e2430" stroke-width="2" stroke-dasharray="6 5"/><text x="338" y="150" font-size="15" fill="#4a5262">chance, 33%</text>
+<text x="0" y="186" font-size="14" fill="#4a5262">Mean percent correct, 3 choices, bars from zero. Chart: Ask a Neuroscientist, from Lurie et al. (2025) data</text></g></svg>
+
+<h2>How sure is this?</h2>
+<p><strong>Three experiments, one lab (Lurie et al., 2025):</strong> photographed and screenshotted art was remembered worse than art only looked at, with screenshots worst. It held with people's own phones and a lab tablet. This page is a demonstration with 8 drawn pictures, not the experiment, so one try tells you little.</p>
+<p><strong>Why we save so much (small links, self-report):</strong> in 344 students, stress was the strongest of six factors tested for digital hoarding, but the links were small (Bravo-Adasme et al., 2026). Forgetting is a brain function too: active forgetting pathways clear what no longer matters, mostly shown in flies (Berry et al., 2024).</p>
+<p class="note">Overload, an animated short film shown at Dutch Design Week 2026, turned cloud storage into a "Memory Realm" where files grow into creatures.<br>
+Sources: Lurie, R., Fabrizio, S. P., &amp; Westerman, D. L. (2025). The cost of saving: how photos and screenshots impair memory. Memory and Cognition, 53(7), 2301-2311. https://doi.org/10.3758/s13421-025-01711-2 · Bravo-Adasme, N., Cataldo, A., et al. (2026). Behavioral Sciences, 16(3), 429. https://doi.org/10.3390/bs16030429 · Berry, J. A., Guhle, D. C., &amp; Davis, R. L. (2024). Active forgetting and neuropsychiatric diseases. Molecular Psychiatry. https://doi.org/10.1038/s41380-024-02521-9</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function rng(s){return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;};}
+const PAL=['#0F7C80','#F4B41A','#2E9E4F','#b4532a','#2c5d8f','#7a2340','#1e2430','#d9a3b8'];
+function art(seed){const r=rng(seed*7919+17);let s=`<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="${['#f3ead6','#e8eef0','#f1e4e4'][Math.floor(r()*3)]}"/>`;
+ const n=4+Math.floor(r()*4);for(let i=0;i<n;i++){const c=PAL[Math.floor(r()*PAL.length)],x=20+r()*160,y=20+r()*160,z=18+r()*55,t=Math.floor(r()*3);
+  if(t===0)s+=`<circle cx="${x}" cy="${y}" r="${z/1.6}" fill="${c}"/>`;else if(t===1)s+=`<rect x="${x-z/2}" y="${y-z/2}" width="${z}" height="${z*(.5+r())}" fill="${c}" transform="rotate(${Math.floor(r()*60-30)} ${x} ${y})"/>`;
+  else s+=`<path d="M${x-z} ${y+z/2} Q ${x} ${y-z} ${x+z} ${y+z/2}" stroke="${c}" stroke-width="${6+r()*8}" fill="none" stroke-linecap="round"/>`;}
+ return s+'</svg>';}
+const base=Math.floor(Math.random()*1e6);const items=[...Array(8)].map((_,i)=>({seed:base+i,cond:i%2?'snap':'look'}));
+for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]];}
+let k=0,snapped=false;
+function show(){const it=items[k];$('art').innerHTML=art(it.seed).replace('<svg','<svg class="art"');
+ $('inst').textContent=it.cond==='snap'?'Take a photo of this one.':'Just look at this one.';$('snap').disabled=it.cond!=='snap';snapped=false;
+ $('next').disabled=it.cond==='snap';$('count').textContent=`Artwork ${k+1} of ${items.length}`;}
+$('snap').onclick=()=>{snapped=true;$('snap').disabled=true;$('next').disabled=false;$('inst').textContent='Saved to your camera roll (not really).';$('next').focus();};
+$('next').onclick=()=>{k++;if(k<items.length)show();else startTest();};
+let order=[],t=0,score={look:0,snap:0};
+function startTest(){$('study').hidden=true;$('test').hidden=false;order=items.slice();for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}t=0;trial();$('th').tabIndex=-1;$('th').focus();}
+function trial(){const it=order[t],opts=[it.seed,base+100+t*2,base+101+t*2];for(let i=2;i>0;i--){const j=Math.floor(Math.random()*(i+1));[opts[i],opts[j]]=[opts[j],opts[i]];}
+ $('tq').textContent=`Question ${t+1} of ${order.length}: which of these three did you see?`;const ch=$('ch');ch.innerHTML='';
+ opts.forEach((sd,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Artwork '+(i+1));b.innerHTML=art(sd);b.onclick=()=>{if(sd===it.seed)score[it.cond]++;t++;if(t<order.length)trial();else done();};ch.appendChild(b);});}
+function done(){$('test').hidden=true;$('res').hidden=false;const L=score.look,S=score.snap;
+ $('rt').textContent=`Only looked at: ${L} of 4 picked out correctly. Photographed: ${S} of 4. `+(L>S?'Like the study, you did better on the ones you only looked at.':L<S?'You did better on the ones you photographed this time; with 8 pictures, chance swings results a lot.':'A tie; with 8 pictures, chance swings results a lot.')+' In the study, people tested on many more artworks.';}
+show();
+</script></body></html>

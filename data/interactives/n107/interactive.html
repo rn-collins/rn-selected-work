@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grow a pattern from noise | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+canvas{width:100%;max-width:480px;aspect-ratio:1;image-rendering:pixelated;border:2px solid var(--ink);border-radius:8px;display:block;background:#efe6d2}
+.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">TURING · COCKTALES 10 · DDW 2026 · INTERACTIVE</p>
+<h1>Grow a pattern from noise</h1>
+<p>In 1952, Alan Turing showed how two chemicals that react and spread at different speeds can turn a nearly even mixture into spots or stripes: tiny random differences get amplified. Start from noise and watch a pattern grow.</p>
+<div class="row" role="group" aria-label="Choose a pattern"><button data-p="spots" aria-pressed="true">Spots</button><button data-p="stripes" aria-pressed="false">Stripes</button></div>
+<div class="row"><button id="play">Pause</button><button id="seed">New noise</button><button id="jump">Jump ahead</button></div>
+<canvas id="c" width="140" height="140" role="img" aria-label="A square field of two simulated chemicals; darker where the second chemical is high"></canvas>
+<p id="say" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>The idea (Turing, 1952):</strong> pattern can arise by amplifying differences "concealed in the random disorder" of molecules and cells (as Lacalli, 2022, puts it).</p>
+<p><strong>The model on this page:</strong> a standard reaction-diffusion model in Turing's family, the Gray-Scott model as explored by Pearson (1993). It is not Turing's own equations. The two buttons change only how fast the chemicals are fed in and removed.</p>
+<p><strong>In living things (mixed):</strong> Turing-type models got a boost from fish skin and digit patterns, but fruit fly stripes turned out to use another mechanism. Lacalli argues brain wiring may be where Turing's ideas matter most; that is still a proposal (Lacalli, 2022).</p>
+<p class="note">Ralf Jacobs embroidered Turing's "own mathematics, starting with noise" with the Queer Needlework Circle for DayDayGay's Cocktales 10 at Dutch Design Week 2026.<br>
+Sources: Turing, A. M. (1952). The chemical basis of morphogenesis. Philosophical Transactions of the Royal Society of London B, 237(641), 37-72. https://doi.org/10.1098/rstb.1952.0012 · Lacalli, T. C. (2022). Patterning, from conifers to consciousness: Turing's theory and order from fluctuations. Frontiers in Cell and Developmental Biology, 10, 871950. https://doi.org/10.3389/fcell.2022.871950 · Pearson, J. E. (1993). Complex patterns in a simple system. Science, 261(5118), 189-192. https://doi.org/10.1126/science.261.5118.189 · DayDayGay (2026), Cocktales 10 events page.</p>
+</main>
+<script>
+const N=140,cv=document.getElementById('c'),cx=cv.getContext('2d'),img=cx.createImageData(N,N);
+let U=new Float32Array(N*N),V=new Float32Array(N*N),U2=new Float32Array(N*N),V2=new Float32Array(N*N),steps=0;
+const P={spots:{F:0.0367,k:0.0649},stripes:{F:0.029,k:0.057}};let p=P.spots,name='spots';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let run=!reduce;
+function seed(){for(let i=0;i<N*N;i++){U[i]=1;V[i]=0;}
+ for(let b=0;b<60;b++){const x=Math.floor(Math.random()*(N-6)),y=Math.floor(Math.random()*(N-6));for(let dy=0;dy<4;dy++)for(let dx=0;dx<4;dx++){const i=(y+dy)*N+x+dx;U[i]=0.5+Math.random()*0.1;V[i]=0.25+Math.random()*0.1;}}
+ for(let i=0;i<N*N;i++){U[i]+=(Math.random()-0.5)*0.02;V[i]+=Math.random()*0.02;}steps=0;}
+function step(n){const Du=1.0,Dv=0.5,F=p.F,k=p.k;
+ for(let s=0;s<n;s++){for(let y=0;y<N;y++){const ym=((y-1+N)%N)*N,y0=y*N,yp=((y+1)%N)*N;for(let x=0;x<N;x++){const xm=(x-1+N)%N,xp=(x+1)%N,i=y0+x;
+  const lu=0.2*(U[ym+x]+U[yp+x]+U[y0+xm]+U[y0+xp])+0.05*(U[ym+xm]+U[ym+xp]+U[yp+xm]+U[yp+xp])-U[i];
+  const lv=0.2*(V[ym+x]+V[yp+x]+V[y0+xm]+V[y0+xp])+0.05*(V[ym+xm]+V[ym+xp]+V[yp+xm]+V[yp+xp])-V[i];
+  const uvv=U[i]*V[i]*V[i];U2[i]=U[i]+Du*lu-uvv+F*(1-U[i]);V2[i]=V[i]+Dv*lv+uvv-(F+k)*V[i];}}
+  let t=U;U=U2;U2=t;t=V;V=V2;V2=t;}steps+=n;}
+function draw(){for(let i=0;i<N*N;i++){const v=Math.max(0,Math.min(1,V[i]*3)),j=i*4;img.data[j]=239-209*v;img.data[j+1]=230-194*v;img.data[j+2]=210-162*v;img.data[j+3]=255;}cx.putImageData(img,0,0);
+ document.getElementById('say').textContent=(name==='spots'?'Spots':'Stripes')+' setting, '+steps+' steps from noise.'+(run?'':' Paused.');}
+function loop(){if(run){step(10);draw();}requestAnimationFrame(loop);}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{name=b.dataset.p;p=P[name];document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));seed();draw();});
+const pb=document.getElementById('play');pb.textContent=run?'Pause':'Play';pb.onclick=()=>{run=!run;pb.textContent=run?'Pause':'Play';draw();};
+document.getElementById('seed').onclick=()=>{seed();draw();};
+document.getElementById('jump').onclick=()=>{step(2000);draw();};
+window.__step=n=>{step(n);draw();};
+seed();draw();requestAnimationFrame(loop);
+</script></body></html>

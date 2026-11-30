@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Back to the light: why moths circle a lamp | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block;border:2px solid var(--ink);border-radius:8px}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">NOTICED BUT NOT SEEN · DDW 2026 · INTERACTIVE</p>
+<h1>Back to the light</h1>
+<p>Flying insects keep their backs turned toward the brightest light. Under an open sky that is up, so it keeps them level. Near a lamp, the brightest light is the bulb. Pick a light and release a moth, seen from the side.</p>
+<div class="row" role="group" aria-label="Choose the light"><button data-m="sky" aria-pressed="false">Open sky only</button><button data-m="lamp" aria-pressed="true">A lamp</button><button data-m="below" aria-pressed="false">Lit from below</button></div>
+<div class="row"><button id="go">Release a moth</button></div>
+<svg id="f" viewBox="0 0 700 420" role="img" aria-labelledby="ft fd"><title id="ft">Side view of a moth's flight path near the chosen light</title><desc id="fd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+<p class="note">A teaching model of the idea, drawn in code: the moth turns so its back faces the brightest light and its wings push along its back. It is not the authors' own simulation.</p>
+
+<h2>What was filmed</h2>
+<p><strong>In the field:</strong> with a lamp on, in most set-ups, most videos showed one of three odd flight patterns: orbiting the light, stalling as the insect climbed too steeply, or flipping over. With no light, 3 of 41 videos did (Fabian et al., 2024).</p>
+<p><strong>In the lab:</strong> few yellow underwing moths flew straight at the bulb; seen from above, their tracks circled it. Lit from below, many insects flipped and crashed (Fabian et al., 2024).</p>
+<p><strong>How sure:</strong> one study, combining lab motion capture with field video. Its explanation, keeping the back to the light, fits all three patterns it filmed, but it is one team's work so far.</p>
+<p class="note">Sarah Vreeken's installation Noticed But Not Seen, at Dutch Design Week 2026, gathered about 500 handmade paper moths on fluorescent tubes.<br>
+Sources: Fabian, S. T., Sondhi, Y., Allen, P. E., Theobald, J. C., &amp; Lin, H. T. (2024). Why flying insects gather at artificial light. Nature Communications, 15, 689. https://doi.org/10.1038/s41467-024-44785-3 · Dutch Design Week (2026), Noticed But Not Seen, programme listing and press kit.</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let mode='lamp',anim=null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const L={lamp:[52,32],below:[52,1]};
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+const SX=x=>x*7,SY=y=>400-y*6.5;
+function path(){const top=mode==='lamp';let x=top?30:6,y=38,h=0,pts=[[x,y]],end='';const s=12,G=top?0:6,k=top?40:5,dt=0.01,N=top?2600:3000;
+ for(let i=0;i<N;i++){const a=h+Math.PI/2;let t;if(mode==='sky')t=Math.PI/2;else{const [lx,ly]=L[mode];t=Math.atan2(ly-y,lx-x);}
+  let d=t-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;h+=k*d*dt;
+  x+=(s*Math.cos(h)+G*Math.cos(a))*dt;y+=(s*Math.sin(h)+G*(Math.sin(a)-1))*dt;
+  if(i%6===0)pts.push([x,y]);if(mode!=='lamp'&&y<=0){pts.push([x,0]);end='crash';break;}if(x>100||x<0||y>62){end='away';break;}}
+ return {pts,end};}
+function scene(){const s=$('f');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ el('rect',{x:0,y:0,width:700,height:420,fill:mode==='sky'?'#dfe8f0':'#1e2430'},s);if(mode!=='lamp')el('rect',{x:0,y:400,width:700,height:20,fill:'#6b5a3a'},s);
+ if(mode!=='sky'){const [lx,ly]=L[mode];el('circle',{cx:SX(lx),cy:SY(ly),r:44,fill:'#F4B41A',opacity:.25},s);el('circle',{cx:SX(lx),cy:SY(ly),r:13,fill:'#F4B41A'},s);}
+ const t=document.createElementNS(NS,'text');t.setAttribute('x',350);t.setAttribute('y',30);t.setAttribute('text-anchor','middle');t.setAttribute('font-size',18);t.setAttribute('fill',mode==='sky'?'#1e2430':'#f3ead6');t.textContent={sky:'side view: bright sky above',lamp:'seen from above: a lamp',below:'side view: a lamp on the ground'}[mode];s.appendChild(t);
+ return s;}
+function fly(){if(anim){cancelAnimationFrame(anim);anim=null;}const s=scene(),{pts,end}=path();
+ const pl=el('polyline',{points:'',fill:'none',stroke:mode==='sky'?'#7a2340':'#f3ead6','stroke-width':3,'stroke-linejoin':'round'},s);const m=el('circle',{r:7,fill:'#b4532a',stroke:mode==='sky'?'#1e2430':'#fff','stroke-width':2},s);
+ const fin=()=>{const msg={sky:'Its back stays to the sky, so it flies level and away.',lamp:'Seen from above: keeping its back to the bulb turns its flight sideways around the lamp: it circles instead of flying straight at it, like the orbiting moths on film.',below:end==='crash'?'Lit from below, keeping its back to the light means flipping over; its wings now push it down, and it crashes, as many insects did in the lab.':'It flipped toward the light below.'}[mode];
+  $('say').textContent=msg;$('fd').textContent=msg;};
+ if(reduce){pl.setAttribute('points',pts.map(p=>SX(p[0])+','+SY(p[1])).join(' '));const q=pts[pts.length-1];m.setAttribute('cx',SX(q[0]));m.setAttribute('cy',SY(q[1]));fin();return;}
+ let i=0;const step=()=>{i=Math.min(pts.length,i+3);pl.setAttribute('points',pts.slice(0,i).map(p=>SX(p[0])+','+SY(p[1])).join(' '));const q=pts[i-1];m.setAttribute('cx',SX(q[0]));m.setAttribute('cy',SY(q[1]));
+  if(i<pts.length)anim=requestAnimationFrame(step);else{anim=null;fin();}};$('say').textContent='Flying...';step();}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));scene();$('say').textContent='';});
+$('go').onclick=fly;window.__path=m=>{mode=m;const r=path();return {n:r.pts.length,end:r.end,last:r.pts[r.pts.length-1]};};
+scene();
+</script></body></html>

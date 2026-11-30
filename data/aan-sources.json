@@ -572,7 +572,11 @@
      }
     ]
    },
-   "time": "09:00 HST"
+   "time": "09:00 HST",
+   "interactive": {
+    "title": "See Dalton's colors",
+    "file": "interactives/cv14/interactive.html"
+   }
   },
   {
    "slug": "ns01",
@@ -2560,7 +2564,11 @@
     },
     "corrections": []
    },
-   "time": "09:00 HST"
+   "time": "09:00 HST",
+   "interactive": {
+    "title": "Look or snap",
+    "file": "interactives/47/interactive.html"
+   }
   },
   {
    "slug": "eb01",
@@ -11186,7 +11194,11 @@
      "where": "pinterest",
      "file": "MY27-c15.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Recall before you reveal",
+    "file": "interactives/my27/interactive.html"
+   }
   },
   {
    "slug": "ra89",
@@ -13326,6 +13338,10 @@
      }
     ],
     "corrections": []
+   },
+   "interactive": {
+    "title": "The night break",
+    "file": "interactives/kb08/interactive.html"
    }
   },
   {
@@ -101831,6 +101847,10 @@
      "note": "Education, not medical advice. A sudden loss or change of smell that does not come back is worth checking with a clinician."
     },
     "corrections": []
+   },
+   "interactive": {
+    "title": "Fade and switch",
+    "file": "interactives/mjbyb12/interactive.html"
    }
   },
   {
@@ -106872,6 +106892,10 @@
      }
     ],
     "corrections": []
+   },
+   "interactive": {
+    "title": "Through the door",
+    "file": "interactives/p367/interactive.html"
    }
   },
   {
@@ -108038,7 +108062,11 @@
      "where": "Story 3",
      "file": "PDSC04-trig.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Open up 3.23 years",
+    "file": "interactives/pdsc04/interactive.html"
+   }
   },
   {
    "slug": "n107",
@@ -108302,6 +108330,10 @@
      }
     ],
     "corrections": []
+   },
+   "interactive": {
+    "title": "Grow a pattern from noise",
+    "file": "interactives/n107/interactive.html"
    }
   },
   {
@@ -122399,6 +122431,10 @@
      }
     ],
     "corrections": []
+   },
+   "interactive": {
+    "title": "Back to the light",
+    "file": "interactives/ddwbs02/interactive.html"
    }
   },
   {

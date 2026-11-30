@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The night break: how a poinsettia counts the dark | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}input[type=range]{width:260px;max-width:100%}
+button{font:inherit;font-size:16px;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible,input:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}.big{font-family:Cinzel,Georgia,serif;font-size:30px;color:var(--acc)}
+</style></head><body><main>
+<p class="tag">PLANTS COUNT THE DARK · INTERACTIVE</p>
+<h1>The night break</h1>
+<p>Short-day plants such as the poinsettia flower once the nights grow longer than a set length, the critical night length. Set the night, pick a temperature, then try a few minutes of light in the middle of the night.</p>
+<div class="row"><label for="night"><strong>Night length</strong></label><input id="night" type="range" min="8" max="16" step="0.5" value="12" aria-describedby="nv"><span id="nv">12 h</span></div>
+<div class="row" role="group" aria-label="Temperature"><button data-t="60" aria-pressed="false">60°F</button><button data-t="80" aria-pressed="true">80°F</button></div>
+<div class="row" role="group" aria-label="Light in the middle of the night"><button id="red" aria-pressed="false">Add a red night break</button><button id="fr" aria-pressed="false" disabled>Then far-red light</button></div>
+<svg id="bar" viewBox="0 0 720 150" role="img" aria-labelledby="bt bd"><title id="bt">A 24-hour day and night bar with the critical night length marked</title><desc id="bd"></desc></svg>
+<p><span class="big" id="verdict" aria-live="polite"></span></p>
+<p id="say" aria-live="polite"></p>
+<p class="note" id="phy"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>Well established:</strong> for short-day plants the length of night matters more than the length of day, and a night break of often only a few minutes inhibits flowering in many of them (Imaizumi, 2025). In Japanese morning glory, 5 minutes of red light in the middle of the night held back flowering (Gendron and Staiger, 2023). Red light flips the sensor phytochrome to its active form; far-red flips it back and can cancel a red night break (Imaizumi, 2025).</p>
+<p><strong>The poinsettia numbers (one cultivar, 1970):</strong> its critical daylength was over 13 hours at 60°F but 9 to 10 hours at 80°F (NC State Extension, Pennsylvania Flower Growers Bulletin 235). This page turns those into critical nights of about 11 hours at 60°F and about 14 to 15 hours at 80°F (24 hours minus the daylength), so treat the line as a rough guide.</p>
+<p><strong>A simplification:</strong> the page counts the longest unbroken dark, like an hourglass. Real plants work more like a clock: their response to a night break rises and falls on a daily rhythm, and some can sense a 30-minute change. A 2025 review still weighs competing models (Imaizumi, 2025). To rebloom a poinsettia at home, Minnesota Extension advises 16 hours of total darkness a day, from about Sept. 21 to Thanksgiving.</p>
+<p class="note">Sources: Imaizumi, T. (2025). Choosing which models best explain photoperiodic time measurement mechanisms in plants. npj Biological Timing and Sleep, 2, 36. https://doi.org/10.1038/s44323-025-00054-0 · Gendron, J. M., &amp; Staiger, D. (2023). New horizons in plant photoperiodism. Annual Review of Plant Biology, 74, 481-509. https://doi.org/10.1146/annurev-arplant-070522-055628 · NC State Extension, Basic facts about the response of poinsettias to daylength and temperature (Pennsylvania Flower Growers Bulletin 235, 1970). https://hortscans.ces.ncsu.edu/library/all/doc_id/4335 · University of Minnesota Extension, Poinsettia. https://extension.umn.edu/houseplants/poinsettia</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let T=80,red=false,far=false;
+const CRIT={60:[11,11],80:[14,15]};
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':18,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+const X=h=>20+h*(680/24);
+function draw(){
+ const n=+$('night').value,day=24-n,s=$('bar');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ $('nv').textContent=n+' h';
+ el('rect',{x:X(0),y:40,width:X(day)-X(0),height:56,fill:'#f4d27a'},s);el('rect',{x:X(day),y:40,width:X(24)-X(day),height:56,fill:'#1e2430'},s);
+ txt(s,X(day/2),75,'day '+day+' h',{'text-anchor':'middle'});txt(s,X(day+n/2),26,'night '+n+' h',{'text-anchor':'middle'});
+ const mid=day+n/2;const broken=red&&!far;
+ if(red){el('rect',{x:X(mid)-3,y:40,width:6,height:56,fill:'#d33a2c'},s);if(far)el('rect',{x:X(mid)+3,y:40,width:6,height:56,fill:'#7a2340'},s);}
+ const [c0,c1]=CRIT[T],e0=Math.min(X(day+c0),715),e1=Math.min(X(day+c1),715);
+ el('rect',{x:X(day),y:104,width:e0-X(day),height:10,fill:'#8a6a1f'},s);if(c1>c0)el('rect',{x:e0,y:104,width:e1-e0,height:10,fill:'#8a6a1f',opacity:.4},s);
+ el('line',{x1:X(day),y1:98,x2:X(day),y2:120,stroke:'#8a6a1f','stroke-width':3},s);
+ txt(s,20,140,'bracket: the critical night at '+T+'°F, counted from nightfall, about '+(c0===c1?c0:c0+' to '+c1)+' h',{'font-size':16,fill:'#8a6a1f'});
+ const longest=broken?n/2:n,flower=longest>=c1?'yes':longest>=c0?'edge':'no';
+ $('verdict').textContent=flower==='yes'?'Flowers':flower==='edge'?'On the edge':'Stays leafy';
+ $('bd').textContent=`Day ${day} hours, night ${n} hours${red?', with a red night break'+(far?' then far-red':''):''}. Longest unbroken dark: ${longest} hours.`;
+ $('say').textContent=`Longest unbroken dark: ${longest} h, against a critical night of about ${c0===c1?c0:c0+' to '+c1} h at ${T}°F.`+(broken?' The red break split the night into two short nights.':far?' The far-red light canceled the red break, so the night counts as unbroken again.':'');
+ $('phy').textContent=red?(far?'Phytochrome: red flipped it to its active form, then far-red flipped it back.':'Phytochrome: red light flipped it to its active form in the middle of the night.'):'Phytochrome: no light at night.';}
+$('night').oninput=draw;
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{T=+b.dataset.t;document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+$('red').onclick=()=>{red=!red;far=false;$('red').setAttribute('aria-pressed',red);$('fr').disabled=!red;$('fr').setAttribute('aria-pressed','false');draw();};
+$('fr').onclick=()=>{far=!far;$('fr').setAttribute('aria-pressed',far);draw();};
+draw();
+</script></body></html>

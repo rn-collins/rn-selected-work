@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>See Dalton's colors: a color vision simulation | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}blockquote{margin:10px 0;padding-left:14px;border-left:5px solid var(--acc)}
+</style></head><body><main>
+<p class="tag">JOHN DALTON, 1794 · INTERACTIVE</p>
+<h1>See Dalton's colors</h1>
+<p>In 1794, the chemist John Dalton described how his own color vision differed from his friends'. DNA from his preserved eye tissue later showed he lacked the middle-wavelength cone pigment: he was a deuteranope. Switch the view to see the same colors through a simulation of his kind of vision, and of the kind Thomas Young believed he had.</p>
+<div class="row" role="group" aria-label="Choose a view">
+<button data-v="typ" aria-pressed="true">Typical color vision</button>
+<button data-v="deu" aria-pressed="false">Dalton's (no middle-wave pigment)</button>
+<button data-v="pro" aria-pressed="false">Young's guess (no long-wave pigment)</button></div>
+<p id="now" aria-live="polite"></p>
+
+<h2>The colors he named</h2>
+<blockquote>Dalton wrote that white, yellow and green were easy to name, but blue, purple, pink and crimson were hard to tell apart, all "referable to blue".</blockquote>
+<svg id="sw" viewBox="0 0 720 170" role="img" aria-labelledby="swt"><title id="swt">Seven color swatches: white, yellow, green, blue, purple, pink and crimson, drawn in the chosen view</title></svg>
+
+<h2>The prism</h2>
+<blockquote>Looking at a prism's spectrum, he wrote that others saw six colors; he saw "only two or at most three".</blockquote>
+<svg id="sp" viewBox="0 0 720 90" role="img" aria-labelledby="spt"><title id="spt">A drawn rainbow band from red to violet, shown in the chosen view</title></svg>
+<p class="note">The band is a drawn rainbow on a screen, not a measured spectrum.</p>
+
+<h2>The geranium by candlelight</h2>
+<p>By candlelight, a pink zonal geranium changed color for him; his friends saw no real change, except his brother. Pick a light to see the same pink flower color as candle and day light might shift it.</p>
+<div class="row" role="group" aria-label="Choose the light"><button data-l="day" aria-pressed="true">Daylight</button><button data-l="candle" aria-pressed="false">Candlelight</button></div>
+<svg id="gr" viewBox="0 0 720 120" role="img" aria-labelledby="grt"><title id="grt">A pink flower color and a leaf green, in the chosen light and view</title></svg>
+<p class="note">The candle tint here is a rough warm shift drawn for this page, not a measurement of Dalton's candle.</p>
+
+<h2>How sure is this?</h2>
+<p><strong>What Dalton saw and wrote (his own account, 1794):</strong> the color names, the prism and the geranium are his words in his memoir, read to the Manchester society in 1794 and printed in 1798.</p>
+<p><strong>What he lacked (DNA, 1995):</strong> DNA from his preserved eye tissue showed a deuteranope, lacking the middle-wave pigment. That contradicted Young's belief that he lacked the long-wave pigment. His guess that a blue-tinted fluid in his eye filtered light was wrong: after his death the fluid was found perfectly clear (Mackey, 2022).</p>
+<p><strong>The simulation (a standard method, with limits):</strong> the views use the method of Viénot, Brettel and Mollon (1999) for showing how colors may look to someone missing one cone pigment. It is an estimate on your screen. It cannot show any person's experience exactly, and screens differ.</p>
+<p class="note">Sources: Dalton, J. (1798). Extraordinary facts relating to the vision of colours: with observations. Memoirs of the Literary and Philosophical Society of Manchester, 5(1). https://archive.org/details/bim_eighteenth-century_memoirs-of-the-literary-_literary-and-philosophic_1785_5 · Mackey, D. A. (2022). What colour are your eyes? Teaching the genetics of eye colour and colour vision. Eye, 36(4), 704-715. https://doi.org/10.1038/s41433-021-01749-x · Viénot, F., Brettel, H., &amp; Mollon, J. D. (1999). Digital video colourmaps for checking the legibility of displays by dichromats. Color Research and Application, 24(4), 243-252. https://doi.org/10.1002/(SICI)1520-6378(199908)24:4&lt;243::AID-COL5&gt;3.0.CO;2-3</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg';let view='typ',light='day';
+const lin=c=>{c/=255;return c<=0.04045?c/12.92:Math.pow((c+0.055)/1.055,2.4)},gam=c=>{c=Math.max(0,Math.min(1,c));return Math.round(255*(c<=0.0031308?12.92*c:1.055*Math.pow(c,1/2.4)-0.055))};
+function sim([r,g,b]){if(view==='typ')return[r,g,b];const R=lin(r),G=lin(g),B=lin(b);
+let L=17.8824*R+43.5161*G+4.11935*B,M=3.45565*R+27.1554*G+3.86714*B,S=0.0299566*R+0.184309*G+1.46709*B;
+if(view==='deu')M=0.494207*L+1.24827*S;else L=2.02344*M-2.52581*S;
+return[gam(0.0809444479*L-0.130504409*M+0.116721066*S),gam(-0.0102485335*L+0.0540193266*M-0.113614708*S),gam(-0.000365296938*L-0.00412161469*M+0.693511405*S)];}
+const css=c=>'rgb('+c.join(',')+')';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function clear(s){while(s.childNodes.length>1)s.removeChild(s.lastChild);}
+function hsl(h,s,l){s/=100;l/=100;const k=n=>(n+h/30)%12,a=s*Math.min(l,1-l),f=n=>l-a*Math.max(-1,Math.min(k(n)-3,Math.min(9-k(n),1)));return[255*f(0),255*f(8),255*f(4)].map(Math.round);}
+const SW=[['white',[245,245,240]],['yellow',[240,200,40]],['green',[40,140,60]],['blue',[40,80,200]],['purple',[120,50,150]],['pink',[240,140,170]],['crimson',[190,20,60]]];
+function draw(){
+ const sw=document.getElementById('sw');clear(sw);SW.forEach(([n,c],i)=>{const x=10+i*101;el('rect',{x:x,y:10,width:92,height:110,rx:8,fill:css(sim(c)),stroke:'#1e2430','stroke-width':2},sw);const t=el('text',{x:x+46,y:150,'text-anchor':'middle','font-size':20,fill:'#1e2430'},sw);t.textContent=n;});
+ const sp=document.getElementById('sp');clear(sp);for(let i=0;i<140;i++){const h=i/139*270;el('rect',{x:10+i*5,y:10,width:5.4,height:70,fill:css(sim(hsl(h,95,50)))},sp);}
+ el('rect',{x:10,y:10,width:700,height:70,fill:'none',stroke:'#1e2430','stroke-width':2},sp);
+ const gr=document.getElementById('gr');clear(gr);const warm=c=>light==='candle'?[c[0]*1.0,c[1]*0.72,c[2]*0.38].map(Math.round):c;
+ [['pink flower',[240,140,170]],['leaf green',[60,130,60]]].forEach(([n,c],i)=>{const x=10+i*360;el('rect',{x:x,y:10,width:340,height:76,rx:8,fill:css(sim(warm(c))),stroke:'#1e2430','stroke-width':2},gr);const t=el('text',{x:x+170,y:112,'text-anchor':'middle','font-size':20,fill:'#1e2430'},gr);t.textContent=n;});
+ document.getElementById('now').textContent={typ:'Showing: typical color vision.',deu:'Showing: a simulation of deuteranope vision, Dalton\'s kind according to the DNA.',pro:'Showing: a simulation of protanope vision, the kind Young believed Dalton had.'}[view];}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{light=b.dataset.l;document.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+draw();
+</script></body></html>

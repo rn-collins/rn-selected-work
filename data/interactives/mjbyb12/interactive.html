@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fade and switch: why a steady smell fades | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+svg{width:100%;height:auto;display:block}.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">SMELL ADAPTATION · INTERACTIVE</p>
+<h1>Fade and switch</h1>
+<p>In one study, 68 adults breathed a steady smell for 15 minutes and rated its strength from 0 to 10 every minute (Xiao et al., 2021). The smell reached the nose one of two ways: in through the nostrils, or from the back of the mouth, the route a smell takes when you eat. Pick a smell and a route to see what was measured. Then switch the route.</p>
+<div class="row" role="group" aria-label="Choose the smell"><button data-s="rose" aria-pressed="true">Rose-like smell</button><button data-s="banana" aria-pressed="false">Banana-like smell</button></div>
+<div class="row" role="group" aria-label="Choose the route"><button data-r="nose" aria-pressed="true">Through the nostrils</button><button data-r="mouth" aria-pressed="false">From the mouth</button></div>
+<svg id="fade" viewBox="0 0 720 330" role="img" aria-labelledby="ft fd"><title id="ft">Measured strength ratings over 15 minutes for the chosen smell and route</title><desc id="fd"></desc></svg>
+<p id="say" aria-live="polite"></p>
+<div class="row"><button id="sw">Now switch the route</button></div>
+<svg id="swc" viewBox="0 0 720 150" role="img" aria-labelledby="st sd" hidden><title id="st">Strength after switching the route, against a fresh start by that route</title><desc id="sd"></desc></svg>
+<p id="say2" aria-live="polite"></p>
+
+<h2>How sure is this?</h2>
+<p><strong>The fade (one study, 68 adults):</strong> ratings fell fast, then slowly. Half the group stopped noticing the smell within about 6 to 7 minutes, and some still smelled it at 15. Only the measured points are drawn: the starting rating, minute 1 where the paper reports it, the median time to zero, and the count still smelling at 15 minutes (Xiao et al., 2021).</p>
+<p><strong>Where the fading happens (debated):</strong> in another small study of 35 adults, ratings for two of four test smells fell over ten short puffs, yet the signal recorded inside the nose did not drop significantly. The brain may do much of the fading; scientists still disagree (Mignot et al., 2022).</p>
+<p class="note">No show hall or everyday room was studied; these are lab smells delivered by mask or tube.<br>
+Sources: Xiao, W., Sun, Z., Yan, X., Gao, X., Lv, Q., &amp; Wei, Y. (2021). Differences in olfactory habituation between orthonasal and retronasal pathways. The Journal of Physiological Sciences, 71, 36. https://doi.org/10.1186/s12576-021-00822-0 · Mignot, C., Schunke, A., Sinding, C., &amp; Hummel, T. (2022). Olfactory adaptation: recordings from the human olfactory epithelium. European Archives of Oto-Rhino-Laryngology, 279(7), 3503-3510. https://doi.org/10.1007/s00405-021-07170-0</p>
+</main>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);let sm='rose',rt='nose';
+const D={rose:{nose:{start:7.5,m1:4.6,med:6.29,left:10},mouth:{start:8.0,m1:5.3,med:6.93,left:4}},banana:{nose:{start:8.1,m1:null,med:5.97,left:12},mouth:{start:8.3,m1:null,med:6.97,left:4}}};
+// after fading by one route, the other route: [strength after switch, fresh start by that route]
+const X={rose:{nose:[3.9,8.0],mouth:[2.9,7.6]},banana:{nose:[3.8,8.3],mouth:[1.6,8.1]}};
+const other=r=>r==='nose'?'mouth':'nose',rname={nose:'through the nostrils',mouth:'from the mouth'},sname={rose:'rose-like',banana:'banana-like'};
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function txt(p,x,y,s,a){const t=el('text',Object.assign({x:x,y:y,'font-size':18,fill:'#1e2430'},a||{}),p);t.textContent=s;return t;}
+const px=m=>70+m*40,py=v=>280-v*25;
+function draw(){
+ const d=D[sm][rt],s=$('fade');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ el('line',{x1:70,y1:280,x2:670,y2:280,stroke:'#1e2430','stroke-width':2},s);el('line',{x1:70,y1:30,x2:70,y2:280,stroke:'#1e2430','stroke-width':2},s);
+ [0,5,10].forEach(v=>{txt(s,58,py(v)+6,v,{'text-anchor':'end'});});[0,5,10,15].forEach(m=>txt(s,px(m),304,m+' min',{'text-anchor':'middle'}));
+ txt(s,90,22,'strength, 0 to 10',{'font-size':16,fill:'#4a5262'});
+ el('line',{x1:px(d.med),y1:40,x2:px(d.med),y2:280,stroke:'#8a6a1f','stroke-width':3,'stroke-dasharray':'8 6'},s);
+ txt(s,px(d.med)+8,58,'half the group at 0: '+d.med.toFixed(1)+' min',{'font-size':17,fill:'#8a6a1f'});
+ el('circle',{cx:px(0),cy:py(d.start),r:9,fill:'#2c5d8f'},s);txt(s,px(0)+14,py(d.start)+6,d.start.toFixed(1)+' at the start');
+ if(d.m1!==null){el('circle',{cx:px(1),cy:py(d.m1),r:9,fill:'#2c5d8f'},s);txt(s,px(1)+14,py(d.m1)+6,d.m1.toFixed(1)+' at minute 1');}
+ txt(s,px(15),py(1.4),d.left+' of 68',{'text-anchor':'end','font-size':17});txt(s,px(15),py(0.6),'still smelling it',{'text-anchor':'end','font-size':17});
+ $('fd').textContent=`${sname[sm]} smell ${rname[rt]}: ${d.start} at the start${d.m1!==null?', '+d.m1+' at minute 1':''}; half the group at zero by ${d.med.toFixed(1)} minutes; ${d.left} of 68 people still smelling it at 15 minutes.`;
+ $('say').textContent=$('fd').textContent.charAt(0).toUpperCase()+$('fd').textContent.slice(1)+(d.m1===null?' The paper does not report minute 1 for this smell, so it is not drawn.':'');
+ $('swc').hidden=true;$('say2').textContent='';$('sw').textContent='Now switch the route: send it '+rname[other(rt)];}
+$('sw').onclick=()=>{const [after,fresh]=X[sm][rt],o=other(rt),s=$('swc');s.hidden=false;while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ const W=v=>v*50;txt(s,0,40,'fresh start');el('rect',{x:160,y:22,width:W(fresh),height:26,fill:'#2c5d8f'},s);txt(s,166+W(fresh),42,fresh.toFixed(1));
+ txt(s,0,96,'after the fade');el('rect',{x:160,y:78,width:W(after),height:26,fill:'#b4532a'},s);txt(s,166+W(after),98,after.toFixed(1));
+ txt(s,160,140,'strength, 0 to 10, bars from zero',{'font-size':15,fill:'#4a5262'});
+ $('sd').textContent=`After fading ${rname[rt]}, the same smell sent ${rname[o]} rated ${after.toFixed(1)} of 10, against ${fresh.toFixed(1)} for a fresh start by that route.`;
+ $('say2').textContent=$('sd').textContent+(rt==='nose'?' It came back to about half its strength at once.':' Switched this way, it came back much less.');};
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{sm=b.dataset.s;document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{rt=b.dataset.r;document.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+draw();
+</script></body></html>
