@@ -5777,6 +5777,10 @@
       "file": "04-chart-oswald-thiol-vs-skunk-score.csv"
      }
     ]
+   },
+   "interactive": {
+    "title": "Match the smell to its terpene",
+    "file": "interactives/mj04/interactive.html"
    }
   },
   {
@@ -6417,7 +6421,11 @@
      "where": "shorts cover",
      "file": "mj05-bottom.csv"
     }
-   ]
+   ],
+   "interactive": {
+    "title": "Grade the evidence",
+    "file": "interactives/mj05/interactive.html"
+   }
   },
   {
    "slug": "fa03",
@@ -102947,6 +102955,10 @@
      "note": "Education, not medical advice. The post gives no medicines or doses; ask a doctor before using sleep aids or melatonin for travel."
     },
     "corrections": []
+   },
+   "interactive": {
+    "title": "Fly east, fly west",
+    "file": "interactives/mjbyb06/interactive.html"
    }
   },
   {

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fly east, fly west: where your body clock's low lands | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--late:#2c5d8f;--early:#b4532a;--sleep:#d9d4c7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0}input[type=range]{width:260px;max-width:100%}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:4px solid var(--late);outline-offset:3px}
+.out{display:grid;grid-template-columns:1fr 1fr;gap:12px}.box{border-top:5px solid var(--acc);padding:10px 0}
+.big{font-family:Cinzel,Georgia,serif;font-size:36px;color:var(--acc)}svg{width:100%;height:auto;display:block}
+.note{font-size:16px;color:var(--muted)}.key{display:flex;flex-wrap:wrap;gap:16px;font-size:15px;margin:6px 0}
+.sw{display:inline-block;width:14px;height:14px;border:1px solid var(--ink);vertical-align:-2px;margin-right:5px}
+@media (max-width:520px){.out{grid-template-columns:1fr}.big{font-size:30px}}
+</style></head><body><main>
+<p class="tag">JET LAG · INTERACTIVE</p>
+<h1>Fly east, fly west</h1>
+<p>Pick a direction and how many time zones you cross. You see roughly how many days your body clock takes to catch up, and where its daily low point lands on the local clock, day by day. Everything is worked out in your browser; nothing is sent anywhere.</p>
+
+<div class="row" role="group" aria-label="Direction of travel">
+<button id="east" aria-pressed="true">Fly east</button><button id="west" aria-pressed="false">Fly west</button></div>
+<div class="row"><label for="zones"><strong>Time zones crossed</strong></label>
+<input id="zones" type="range" min="1" max="10" step="1" value="8" aria-describedby="zv"><span id="zv">8</span></div>
+<div class="row"><label for="day"><strong>Day after arrival</strong></label>
+<input id="day" type="range" min="0" max="10" step="1" value="0" aria-describedby="dv"><span id="dv">arrival day</span></div>
+
+<div class="out"><div class="box"><div>Rough days to catch up</div><div class="big" id="days" aria-live="polite">8</div></div>
+<div class="box"><div>Body-clock low, local time</div><div class="big" id="low" aria-live="polite">12:00</div></div></div>
+
+<svg id="strip" viewBox="0 0 720 140" role="img" aria-labelledby="stt std"><title id="stt">A 24-hour local clock for the chosen day</title><desc id="std">Shows the 23:00 to 07:00 sleep you keep on local time, the body-clock low, and the six hours on each side of it where light pushes the clock later or earlier.</desc></svg>
+<div class="key"><span><i class="sw" style="background:var(--sleep)"></i>asleep, 23:00 to 07:00 local</span><span><i class="sw" style="background:var(--late)"></i>light here pushes the clock later</span><span><i class="sw" style="background:var(--early)"></i>light here pushes it earlier</span></div>
+<p id="say" aria-live="polite"></p>
+
+<h2>Where these numbers come from, and how sure they are</h2>
+<p><strong>Light timing (well established, decades of lab studies agree):</strong> light in the hours before your daily body temperature low pushes the clock later; light in the hours after pushes it earlier; the push is largest within about 3 to 6 hours of the low. For someone who sleeps 23:00 to 07:00, the low falls near 04:00. Flying west, the clock has to run later; flying east, earlier (Roach and Sargent, 2019). The page places the low at 04:00 home time and shades 6 hours on each side.</p>
+<p><strong>Days to catch up (a rough rule of thumb):</strong> a sports expert panel puts it at about half a day per time zone flying west (2 hours a day) and about a day per zone flying east (1 hour a day). Jet lag follows fast travel across 3 or more zones. The same panel rated the evidence for jet lag remedies in athletes as low quality, so read these days as a rough guide, not a forecast (Janse van Rensburg et al., 2021).</p>
+<p><strong>Real trips (one study so far):</strong> in 64,847 trips logged by Oura ring wearers, sleep length was back within about 2 days, but sleep timing had not recovered by day 15, and eastward trips were more disrupted. Two of the authors work with or advise Oura, which owns the data (Willoughby et al., 2025).</p>
+<p class="note">This is a teaching model: it moves the low by the panel's rule each day and assumes you keep a 23:00 to 07:00 sleep on local time. Real clocks vary from person to person. Education, not medical advice.<br>
+Sources: Roach, G. D., &amp; Sargent, C. (2019). Interventions to minimize jet lag after westward and eastward flight. Frontiers in Physiology, 10, 927. https://doi.org/10.3389/fphys.2019.00927 · Janse van Rensburg, D. C., et al. (2021). Managing travel fatigue and jet lag in athletes: a review and consensus statement. Sports Medicine, 51(10), 2029-2050. https://doi.org/10.1007/s40279-021-01502-0 · Willoughby, A. R., Vallat, R., Ong, J. L., &amp; Chee, M. W. L. (2025). Insights about travel-related sleep disruption from 1.5 million nights of data. SLEEP, 48(7), zsaf077. https://doi.org/10.1093/sleep/zsaf077</p>
+</main>
+<script>
+const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
+let dir='east';const zones=$('zones'),day=$('day');
+const X=h=>20+h*(680/24);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function band(a,b,fill,op,p){a=((a%24)+24)%24;let len=b;while(len>0){const end=Math.min(24,a+len);el('rect',{x:X(a),y:30,width:X(end)-X(a),height:60,fill:fill,opacity:op},p);len-=end-a;a=0;}}
+function hh(h){h=((h%24)+24)%24;const H=Math.floor(h),M=Math.round((h-H)*60);return String(H).padStart(2,'0')+':'+String(M).padStart(2,'0');}
+function draw(){
+ const n=+zones.value,rate=dir==='east'?1:2,need=Math.ceil(n/rate);
+ day.max=Math.max(need,1);if(+day.value>+day.max)day.value=day.max;const d=+day.value;
+ const left=Math.max(0,n-rate*d),low=dir==='east'?4+left:4-left;
+ $('zv').textContent=n;$('dv').textContent=d===0?'arrival day':'day '+d;
+ $('days').textContent=(n/rate).toFixed(n%rate?1:0);$('low').textContent=hh(low);
+ const s=$('strip');while(s.childNodes.length>2)s.removeChild(s.lastChild);
+ band(23,8,'#d9d4c7',1,s);band(low-6,6,'#2c5d8f',.55,s);band(low,6,'#b4532a',.55,s);
+ el('rect',{x:X(0),y:30,width:680,height:60,fill:'none',stroke:'#1e2430','stroke-width':2},s);
+ for(let h=0;h<=24;h+=3){el('line',{x1:X(h),y1:90,x2:X(h),y2:98,stroke:'#1e2430','stroke-width':2},s);if(h%6)continue;const t=el('text',{x:Math.min(690,Math.max(30,X(h))),y:124,'text-anchor':'middle','font-size':22,fill:'#1e2430'},s);t.textContent=String(h%24).padStart(2,'0')+':00';}
+ const lx=X(((low%24)+24)%24);el('line',{x1:lx,y1:24,x2:lx,y2:100,stroke:'#1e2430','stroke-width':4},s);
+ const lt=el('text',{x:Math.min(600,Math.max(120,lx)),y:20,'text-anchor':'middle','font-size':21,'font-weight':700,fill:'#1e2430'},s);lt.textContent='body-clock low '+hh(low);
+ // awake hours 07 to 23 local: how many fall in each window
+ let late=0,early=0;for(let h=7;h<23;h+=0.25){const r=((h-low)%24+24)%24;if(r>=18)late+=.25;else if(r<6)early+=.25;}
+ const hf=n=>n+' h '+(n===1?'falls':'fall');const want=dir==='east'?'earlier':'later',good=dir==='east'?early:late,bad=dir==='east'?late:early;
+ let msg;
+ if(left===0)msg='Caught up: the low is back near 04:00, while you sleep.';
+ else if(bad===0)msg=`Your clock needs to move ${want}. Of your waking hours, ${hf(good)} where light pushes it ${want}, and none push it the wrong way. Daylight mostly helps.`;
+ else msg=`Your clock needs to move ${want}. Of your waking hours, ${hf(good)} where light pushes it ${want}, but ${hf(bad)} where light pushes it the other way. Daylight lands on both sides of the low.`;
+ $('say').textContent=msg;}
+function setDir(v){dir=v;$('east').setAttribute('aria-pressed',v==='east');$('west').setAttribute('aria-pressed',v==='west');day.value=0;draw();}
+$('east').onclick=()=>setDir('east');$('west').onclick=()=>setDir('west');zones.addEventListener('input',()=>{day.value=0;draw();});day.addEventListener('input',draw);draw();
+</script></body></html>

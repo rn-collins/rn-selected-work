@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Match the smell to its terpene | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--ok:#2e6b3a;--no:#9a3a22;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.card{border-top:5px solid var(--acc);background:#fff;padding:12px;border-radius:0 0 10px 10px}
+.card h3{margin:0 0 8px;font-size:19px}.opts{display:flex;flex-direction:column;gap:6px}
+button{font:inherit;padding:7px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.res{font-size:16px;margin-top:8px;min-height:1.5em}.ok{color:var(--ok);font-weight:700}.no{color:var(--no);font-weight:700}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:17px}th,td{border-bottom:1px solid #c9c3b4;padding:8px 6px;text-align:left;vertical-align:top}
+.note{font-size:16px;color:var(--muted)}.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+@media (max-width:620px){.cards{grid-template-columns:1fr}}
+</style></head><body><main>
+<p class="tag">TERPENES AND SMELL · INTERACTIVE</p>
+<h1>Match the smell to its terpene</h1>
+<p>Citrus peel, lavender and pine smell nothing alike, yet part of each scent comes from terpenes. For each one, pick the terpene you think it is known for. Then check.</p>
+
+<div class="cards" id="cards"></div>
+<div class="row"><button id="check">Check my matches</button><button id="reset">Start again</button></div>
+<p id="score" aria-live="polite"></p>
+
+<h2>Same molecule, mirror forms</h2>
+<p>Limonene comes in two mirror-image forms, like a left and a right hand: (+) and (−). Plants build it with enzymes called terpene synthases. Pick a plant to see which form its limonene enzyme makes.</p>
+<div class="row" role="group" aria-label="Choose a plant enzyme">
+<button data-p="orange" aria-pressed="false">Sweet orange</button><button data-p="mint" aria-pressed="false">Spearmint</button><button data-p="cannabis" aria-pressed="false">Cannabis</button></div>
+<p id="enz" aria-live="polite">Pick a plant.</p>
+
+<h2>Where these facts come from, and how sure they are</h2>
+<table>
+<tr><th>Fact</th><th>How sure</th></tr>
+<tr><td>Citrus peel oil can be up to 95% limonene (IARC, 1993).</td><td>Measured chemistry, well established.</td></tr>
+<tr><td>Linalool is a terpene alcohol in lavender extracts (Harada et al., 2018).</td><td>Measured chemistry, well established.</td></tr>
+<tr><td>Pine and fir resin holds up to 30 monoterpenes, pinenes among them, toxic to bark beetles and their fungi (US Patent 6,429,014).</td><td>Measured in grand fir; a patent's lab work, not a review.</td></tr>
+<tr><td>The orange enzyme makes only (+)-limonene (Morehouse et al., 2017); spearmint's makes the (4S) form, which is (−) (Hyatt et al., 2007); cannabis's makes mostly (−)-limonene with small amounts of eight other monoterpenes (Wiles et al., 2025).</td><td>Each from one lab's enzyme study; the cannabis structure is the first one published.</td></tr>
+<tr><td>We have about 400 odorant receptor types, and each odor molecule fits several of them (Goodsell, PDB-101).</td><td>Well established.</td></tr>
+<tr><td>In mice, linalool odor eased anxiety-like behavior; mice with no sense of smell showed no effect. Only adult male mice were tested (Harada et al., 2018).</td><td>One mouse study. Not tested in people.</td></tr>
+<tr><td>Little rigorous research shows whether aromatherapy helps sleep (NCCIH, NIH).</td><td>The US health agency's own summary.</td></tr>
+</table>
+<p class="note">This page is about smell science only. Education, not medical advice.<br>
+Sources: IARC Monographs, Volume 56, d-Limonene. https://publications.iarc.who.int/74 · Harada, H., Kashiwadani, H., Kanmura, Y., &amp; Kuwaki, T. (2018). Linalool odor-induced anxiolytic effects in mice. Frontiers in Behavioral Neuroscience, 12, 241. https://doi.org/10.3389/fnbeh.2018.00241 · US Patent 6,429,014, monoterpene synthases from grand fir. · Morehouse, B. R., et al. (2017). Biochemistry, 56, 1706-1715 (PDB 5UV0). · Hyatt, D. C., et al. (2007). PNAS, 104, 5360-5365 (PDB 2ONG). · Wiles, D., Roest, J., Vivian, J. P., &amp; Beddoe, T. (2025). Biochem Biophys Res Commun, 777, 152271 (PDB 9OPS). · Goodsell, D. S. Molecule of the Month 282: Odorant Receptors. https://pdb101.rcsb.org/motm/282 · NCCIH, Aromatherapy. https://www.nccih.nih.gov/health/aromatherapy</p>
+</main>
+<script>
+const T=['limonene','linalool','pinenes'];
+const S=[{k:'citrus',n:'Citrus peel',a:'limonene',f:'Citrus peel oil can be up to 95% limonene.'},
+{k:'lav',n:'Lavender',a:'linalool',f:'Linalool is one of the terpene alcohols in lavender extracts.'},
+{k:'pine',n:'Pine and fir resin',a:'pinenes',f:'The resin holds up to 30 monoterpenes, pinenes among them.'}];
+const pick={},box=document.getElementById('cards');
+S.forEach(s=>{const c=document.createElement('section');c.className='card';c.setAttribute('aria-labelledby','h-'+s.k);
+c.innerHTML=`<h3 id="h-${s.k}">${s.n}</h3><div class="opts" role="group" aria-label="Terpene for ${s.n}"></div><p class="res" id="r-${s.k}" aria-live="polite"></p>`;
+const o=c.querySelector('.opts');T.forEach(t=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed','false');
+b.onclick=()=>{pick[s.k]=t;o.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('r-'+s.k).textContent='';};o.appendChild(b);});box.appendChild(c);});
+document.getElementById('check').onclick=()=>{let n=0,m=0;S.forEach(s=>{const r=document.getElementById('r-'+s.k);if(!pick[s.k]){r.textContent='Pick one first.';m++;return;}
+const ok=pick[s.k]===s.a;if(ok)n++;r.innerHTML=(ok?'<span class="ok">Yes.</span> ':'<span class="no">Not this one:</span> it is '+s.a+'. ')+s.f;});
+document.getElementById('score').textContent=m?'':(n+' of 3 matched.'+(n<3?' Each scent is a mix; these are the terpenes each is best known for.':''));};
+document.getElementById('reset').onclick=()=>{for(const k in pick)delete pick[k];document.querySelectorAll('#cards button').forEach(b=>b.setAttribute('aria-pressed','false'));document.querySelectorAll('.res').forEach(r=>r.textContent='');document.getElementById('score').textContent='';};
+const E={orange:'Sweet orange: its limonene enzyme makes only the (+) form (Morehouse et al., 2017).',
+mint:'Spearmint: its limonene enzyme makes the (4S) form, which is (−)-limonene (Hyatt et al., 2007).',
+cannabis:'Cannabis: its limonene enzyme makes mostly (−)-limonene, with small amounts of eight other monoterpenes (Wiles et al., 2025). Same molecule as the orange, opposite hand.'};
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('enz').textContent=E[b.dataset.p];});
+</script></body></html>

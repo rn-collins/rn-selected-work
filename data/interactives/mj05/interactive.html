@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ctitle%3EAsk a Neuroscientist%3C/title%3E%3Crect x='2' y='2' width='60' height='60' rx='13' fill='%230F7C80' stroke='%23123524' stroke-width='3.5'/%3E%3Cg transform='translate(-10.5 0)' fill='none' stroke='%23FFF4DC' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M41 27 C40 19 35 16 33 12 C32 10 34 9 35.5 10.5'/%3E%3Cpath d='M46 29 C51 21 56 20 57 15 C57.5 12.5 55 12 54 13.5'/%3E%3Cpath d='M38 36 C32 40 31 46 27 48'/%3E%3Cpath d='M45 37 C47 44 52 47 51 53 C50.6 55 48.5 54.6 48.5 53'/%3E%3C/g%3E%3Cellipse cx='20.5' cy='17' rx='3.6' ry='2' transform='rotate(-40 20.5 17)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Cellipse cx='43.5' cy='47' rx='3.6' ry='2' transform='rotate(35 43.5 47)' fill='%232E9E4F' stroke='%23123524' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='7.4' fill='%23F4B41A' stroke='%23123524' stroke-width='2.4'/%3E%3C/svg%3E"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grade the evidence: the 2017 cannabis and health report | Ask a Neuroscientist</title>
+<style>
+:root{--bg:#f3f1ec;--ink:#1e2430;--muted:#4a5262;--acc:#8a6a1f;--ok:#2e6b3a;--no:#9a3a22;--focus:#2c5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px}h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;margin:.2em 0}
+h2{font-size:21px;margin:1.4em 0 .3em}.tag{font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:1px;color:var(--muted)}
+ol.ladder{padding-left:1.2em}.card{border-top:5px solid var(--acc);background:#fff;padding:12px;border-radius:0 0 10px 10px;margin:12px 0}
+.card p{margin:0 0 8px}.kind{font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:1px;color:var(--muted)}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;font-size:16px;padding:6px 11px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.big{font-size:18px;padding:9px 16px}.res{font-size:16px;margin:8px 0 0;min-height:1.2em}.ok{color:var(--ok);font-weight:700}.no{color:var(--no);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}svg{width:100%;height:auto;display:block;max-width:640px}
+.note{font-size:16px;color:var(--muted)}
+</style></head><body><main>
+<p class="tag">CANNABIS RESEARCH GAPS · INTERACTIVE</p>
+<h1>Grade the evidence</h1>
+<p>In 2017, a National Academies committee read over 10,000 study abstracts on cannabis and health and graded nearly 100 conclusions. The grades, from strongest to weakest:</p>
+<ol class="ladder"><li><strong>Conclusive or substantial:</strong> strong evidence; conclusive meant randomized controlled trials with no credible opposing findings.</li>
+<li><strong>Moderate</strong></li><li><strong>Limited</strong></li>
+<li><strong>No or insufficient:</strong> no conclusion could be made. This is not the same as "shown not to work".</li></ol>
+<p>Guess the grade the committee gave each question below, then check. This is a page about how evidence is graded; it gives no doses, names no products and shows no use.</p>
+<div id="cards"></div>
+<div class="row"><button class="big" id="check">Check my grades</button><button class="big" id="reset">Start again</button></div>
+<p id="score" aria-live="polite"></p>
+
+<h2>All the conclusions at once</h2>
+<p>Our count of the report's 94 graded entries: most sit below the top grade.</p>
+<svg viewBox="0 0 640 190" role="img" aria-labelledby="gt gd"><title id="gt">The report's 94 graded entries by grade</title><desc id="gd">Top grade 12, moderate 25, limited 31, no or insufficient 26 (Ask a Neuroscientist count).</desc>
+<g font-size="17" fill="#1e2430">
+<text x="0" y="32">Top grade</text><rect x="190" y="16" width="117" height="24" fill="#2e6b3a"/><text x="314" y="34">12</text>
+<text x="0" y="72">Moderate</text><rect x="190" y="56" width="244" height="24" fill="#8a6a1f"/><text x="441" y="74">25</text>
+<text x="0" y="112">Limited</text><rect x="190" y="96" width="302" height="24" fill="#8a6a1f"/><text x="499" y="114">31</text>
+<text x="0" y="152">No or insufficient</text><rect x="190" y="136" width="254" height="24" fill="#9a3a22"/><text x="451" y="154">26</text>
+<text x="0" y="184" font-size="14" fill="#4a5262">Drawn to scale. Chart: Ask a Neuroscientist, from NASEM (2017)</text></g></svg>
+
+<h2>How sure is this page?</h2>
+<p>The grades are the committee's own, from its 2017 summary list (Box S-1). They describe the evidence in 2017. Since then, the US FDA approved one product: purified CBD for two rare forms of epilepsy (2018). A 2026 overview of 102 systematic reviews of cannabis treatment trials rated 70 of them as critically low quality (Leite Pacheco et al., 2026), so much of the evidence is still weak. A statistical link, even a strong one, does not prove that cannabis caused the outcome.</p>
+<p class="note">Education about published research, not medical advice.<br>
+Sources: National Academies of Sciences, Engineering, and Medicine (2017). The Health Effects of Cannabis and Cannabinoids: The Current State of Evidence and Recommendations for Research. Washington, DC: The National Academies Press. https://www.ncbi.nlm.nih.gov/books/NBK423845/ · National Academies news release, Jan 12, 2017. · US FDA (2018), approval of purified CBD for two rare epilepsies. · Leite Pacheco, R., et al. (2026). Efficacy and safety of cannabis derivates and their synthetic analogs: overview of systematic reviews. Phytotherapy Research, 40(11), 6112-6129. https://doi.org/10.1002/ptr.70403</p>
+</main>
+<script>
+const G=[['top','Conclusive or substantial'],['mod','Moderate'],['lim','Limited'],['none','No or insufficient']];const low={top:'conclusive or substantial',mod:'moderate',lim:'limited',none:'no or insufficient'};
+const C=[
+{k:'pain',t:'Treatment',q:'Does cannabis or a cannabinoid ease chronic pain in adults?',a:'top',f:'Substantial evidence that it is effective.'},
+{k:'nausea',t:'Treatment',q:'Do oral cannabinoids ease nausea and vomiting from chemotherapy?',a:'top',f:'Conclusive evidence that they are effective.'},
+{k:'sleep',t:'Treatment',q:'Do cannabis-derived products improve short-term sleep in people with sleep disturbance?',a:'mod',f:'Moderate evidence.'},
+{k:'hiv',t:'Treatment',q:'Do cannabinoids raise appetite and reduce weight loss in HIV/AIDS?',a:'lim',f:'Limited evidence.'},
+{k:'social',t:'Treatment',q:'Do cannabinoids ease symptoms of social anxiety disorder?',a:'lim',f:'Limited evidence.'},
+{k:'epi',t:'Treatment',q:'Is cannabis or a cannabinoid an effective treatment for epilepsy?',a:'none',f:'No or insufficient evidence in 2017. In 2018 the FDA approved purified CBD for two rare epilepsies.'},
+{k:'glioma',t:'Treatment',q:'Do cannabinoids treat cancers, including glioma?',a:'none',f:'No or insufficient evidence.'},
+{k:'crash',t:'Link',q:'Is recent cannabis use linked to motor vehicle crashes?',a:'top',f:'Substantial evidence of a statistical link.'},
+{k:'psych',t:'Link',q:'Is cannabis use linked to schizophrenia or other psychoses?',a:'top',f:'Substantial evidence of a statistical link, with the highest risk among the most frequent users.'},
+{k:'lung',t:'Link',q:'Is smoking cannabis linked to lung cancer?',a:'mod',f:'Moderate evidence of NO statistical link to lung cancer incidence. A grade can be for "no link", too.'}];
+const pick={},box=document.getElementById('cards');
+C.forEach((c,i)=>{const s=document.createElement('section');s.className='card';s.setAttribute('aria-labelledby','q-'+c.k);
+s.innerHTML=`<p class="kind">${i+1} · ${c.t.toUpperCase()}</p><p id="q-${c.k}"><strong>${c.q}</strong></p><div class="opts" role="group" aria-label="Grade for question ${i+1}"></div><p class="res" id="r-${c.k}" aria-live="polite"></p>`;
+const o=s.querySelector('.opts');G.forEach(([g,n])=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed','false');
+b.onclick=()=>{pick[c.k]=g;o.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('r-'+c.k).textContent='';};o.appendChild(b);});box.appendChild(s);});
+document.getElementById('check').onclick=()=>{let n=0,m=0;C.forEach(c=>{const r=document.getElementById('r-'+c.k);if(!pick[c.k]){r.textContent='Pick a grade first.';m++;return;}
+const ok=pick[c.k]===c.a;if(ok)n++;r.innerHTML=(ok?'<span class="ok">Same as the committee.</span> ':'<span class="no">The committee said '+low[c.a]+'.</span> ')+c.f;});
+document.getElementById('score').textContent=m?m+' still to grade.':n+' of '+C.length+' matched the committee.';};
+document.getElementById('reset').onclick=()=>{for(const k in pick)delete pick[k];document.querySelectorAll('#cards button').forEach(b=>b.setAttribute('aria-pressed','false'));document.querySelectorAll('.res').forEach(r=>r.textContent='');document.getElementById('score').textContent='';};
+</script></body></html>
