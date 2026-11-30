@@ -124,6 +124,11 @@
       "source": "/p/an-anatomist-reads-a-radio-remote",
       "destination": "/p/reading-a-radio-remote",
       "permanent": true
+    },
+    {
+      "source": "/p/what-rn-collins-missed-at-ddw26",
+      "destination": "/p/what-i-missed-at-ddw26",
+      "permanent": true
     }
   ],
   "rewrites": [
