@@ -686,7 +686,9 @@
       "why": "Pages that are gone or blocked."
      }
     ]
-   }
+   },
+   "hold": true,
+   "holdReason": "removed by RN Nov 30"
   },
   "ddw-nl-essay-archaeology-status": {
    "id": "ddw-nl-essay-archaeology-status",

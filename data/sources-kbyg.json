@@ -2955,7 +2955,7 @@
     },
     {
      "where": "Slide 4",
-     "what": "OMCCR's File a Product Complaint page, with optional name, email and phone fields, a required description box and a file upload area that allows up to 10 files.",
+     "what": "OMCCR's File a Product Complaint page, with name and phone fields marked optional, an email field, a required description box and a file upload area that allows up to 10 files.",
      "credit": "Source: OMCCR page, captured Oct. 11, 2026",
      "url": "https://health.hawaii.gov/medicalcannabis/file-a-complaint/",
      "card": false
@@ -3004,9 +3004,9 @@
     },
     {
      "where": "Slide 11",
-     "what": "The Hawaii Poison Center page with the number 1-800-222-1222, the lines 24/7/365, 100% confidential and free advice, and the 2023 totals.",
-     "credit": "Source: HI Poison Center, Oct. 11, 2026",
-     "url": "https://www.hipoisoncenter.org/",
+     "what": "A paragraph of printed text from a 2021 presidential proclamation that begins Poison control centers are a vital component of our Nation's response to poisonings, saying centers across the United States operate around the clock and respond to approximately three million calls every year.",
+     "credit": "Source: Federal Register, Proclamation 10157 (2021), public domain",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-03-24/pdf/2021-06252.pdf",
      "card": false
     },
     {

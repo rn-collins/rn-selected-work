@@ -4240,7 +4240,9 @@
      "url": "https://polymath-rn-collins.beehiiv.com/p/what-one-fact-check-changed",
      "card": false
     }
-   ]
+   ],
+   "hold": true,
+   "holdReason": "removed by RN Nov 30"
   },
   {
    "slug": "pm-rnc-35",

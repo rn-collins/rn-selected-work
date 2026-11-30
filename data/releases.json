@@ -7960,7 +7960,7 @@
   },
   {
    "id": "dda/d2017",
-   "releasedAt": "2027-02-03",
+   "releasedAt": "2026-12-29",
    "hold": false,
    "postUrls": {},
    "longFormUrl": "https://rn-selected-work.vercel.app/essays/dda/d2017",
@@ -12306,7 +12306,8 @@
   {
    "id": "polymath/pm-rnc-34",
    "releasedAt": "2026-12-29",
-   "hold": false,
+   "hold": true,
+   "holdReason": "removed by RN Nov 30",
    "postUrls": {},
    "longFormUrl": "https://polymath-rn-collins.beehiiv.com/p/what-one-fact-check-changed",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/polymath/pm-rnc-34",

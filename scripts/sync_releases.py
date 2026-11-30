@@ -89,6 +89,7 @@ def build(existing):
             "id": pid,
             "releasedAt": date or "",
             "hold": hold,
+            **({"holdReason": old["holdReason"]} if old.get("holdReason") else {}),
             **paused,
             "postUrls": old.get("postUrls", {}),
             "longFormUrl": long_form(origin, essays.get(pid)),
