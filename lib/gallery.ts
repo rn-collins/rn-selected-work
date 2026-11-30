@@ -46,16 +46,20 @@ export const guesses = {
 };
 
 // Room 3, The rabbit hole: live sites RN built. image = the site's own screenshot in /previews.
-export const sites = [ // science and design first (RN, Nov 27)
+export const sites = [ // RN, Nov 30: no content sites here; science and design first, then law, AI and learning
   { host: "color-vision-field-guide", title: "Color Vision Field Guide", medium: "2026 · interactive guide", note: "How your eyes build color, and why your colors aren’t mine.", frame: "lime", size: "c5 tilt2" },
-  { host: "ask-a-neuroscientist-fashion", title: "The Dressed Nervous System", medium: "2026 · essay site", note: "What clothes do to the body: pressure, texture, memory and rhythm.", frame: "blue", size: "c4" },
-  { host: "htw-field-kit", title: "Tech From Here: Field Kit", medium: "2026 · website", note: "Five days, five venues, five looks. I photographed it, then built the site that holds it all.", frame: "coral", size: "c7" },
-  { host: "tech-from-here-amsterdam-eindhoven", title: "Look Closer", medium: "2026 · 48 investigations", note: "Amsterdam and Eindhoven, where the technology is already in the room.", frame: "lime", size: "c6 tilt1" },
   { host: "keiki-robotics-oahu-ai", title: "Keiki Robotics, Oʻahu", medium: "2026 · parent guide", note: "How to get your kid into competitive robotics on Oʻahu.", frame: "blue", size: "c6" },
-  { host: "institutions-of-one-reader", title: "Institutions of One", medium: "2026 · reader", note: "What one person can run when they work like an institution.", frame: "coral", size: "c7" },
-  { host: "tech-from-here-fashion-week", title: "Signal / Seam", medium: "2026 · field report", note: "Fashion week, looked at as a technical system.", frame: "blue", size: "c5 tilt2" },
   { host: "entheogen-atlas", title: "Entheogen Atlas", medium: "2026 · atlas", note: "Plants, the people who used them, and the papers behind each one.", frame: "coral", size: "c4" },
-  { host: "tech-from-here-mjbizcon", title: "The Technology Is Already Governing the Plant", medium: "2026 · investigation", note: "Tags, tests and rules. How cannabis became a regulated technical system.", frame: "lime", size: "c4 tilt1" },
+  { host: "fadiman-atlas", title: "The Fadiman Knowledge Atlas", medium: "2026 · atlas", note: "Fifty-eight years of James Fadiman’s public work, 132 entries from 1968 to 2026.", frame: "blue", size: "c5" },
+  { host: "psychonaut-bookworm", title: "The Psychonaut Bookworm", medium: "2026 · research library", note: "460 items on 11 books, each showing where it came from.", frame: "coral", size: "c5" },
+  { host: "destig-toolkit", title: "Destigmatization Toolkit", medium: "2026 · toolkit", note: "Pharmacology, law and policy for plant medicine, in six paths with 222 sources.", frame: "lime", size: "c5" },
+  { host: "law-communication-library", title: "The Psychedelic Law Library", medium: "2026 · library", note: "143 plain-English articles on Oregon and Colorado psychedelic law.", frame: "blue", size: "c5" },
+  { host: "aloha-dea-tracker", title: "DEA Scheduling Monitor", medium: "2026 · monitor", note: "DEA scheduling changes, pulled straight from the Federal Register.", frame: "coral", size: "c5" },
+  { host: "aloha-creator-rights", title: "Creator Rights Issue Spotter", medium: "2026 · tool", note: "Seven questions that show what AI use raises for a creator’s rights.", frame: "lime", size: "c5" },
+  { host: "legal-risk-monitor", title: "Founder Legal Radar", medium: "2026 · tracker", note: "Early startup legal risks, each linked to its official source.", frame: "blue", size: "c5" },
+  { host: "aloha-ai-consulting", title: "Aloha AI", medium: "2026 · AI practice", note: "Where I help businesses and creators bring in AI, with 15 tools that run in your browser.", frame: "coral", size: "c5" },
+  { host: "zero-to-frontier", title: "Zero → Frontier", medium: "2026 · free guide", note: "AI literacy in 11 sections, with 237 linked resources and no account needed.", frame: "lime", size: "c5" },
+  { host: "patent-first-steps", title: "So You Have an Invention", medium: "2026 · guide", note: "What a patent is, the four tests an idea has to pass, and the first steps.", frame: "blue", size: "c5" },
 ];
 
 // Room 4, Screening room: Ask a Neuroscientist video only (RN, Nov 27; no Aloha AI reels here). The studio's motion
