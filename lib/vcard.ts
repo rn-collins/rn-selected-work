@@ -77,7 +77,7 @@ export function vcardResponse() {
     headers: {
       "Content-Type": "text/vcard; charset=utf-8",
       "Content-Disposition": 'attachment; filename="RN-Collins.vcf"',
-      "Cache-Control": "public, max-age=3600",
+      "Cache-Control": "no-store",
     },
   });
 }
