@@ -7,13 +7,16 @@ import fixes from "../data/copy-fixes.json";
 // never in the map. The fixes also go upstream, so each export can drop them in time.
 const MAP = new Map<string, string>(Object.entries(fixes as Record<string, string>));
 
+// "made for this post" is an internal phrase (word audit, Dec 1, 2026): "Graphic made for this post: X" reads
+// "Graphic I made: X" in RN's first person, wherever an export still carries it.
+const MADE = /\b made for this post\b/g;
+
 export function fixText(s: string): string {
-  if (!MAP.size) return s;
-  return MAP.get(s) ?? MAP.get(s.trim()) ?? MAP.get(s.replace(/\s+/g, " ").trim()) ?? s;
+  const out = MAP.size ? MAP.get(s) ?? MAP.get(s.trim()) ?? MAP.get(s.replace(/\s+/g, " ").trim()) ?? s : s;
+  return out.includes("made for this post") ? out.replace(MADE, " I made") : out;
 }
 
 export function fixCopy<T>(x: T): T {
-  if (!MAP.size) return x;
   if (typeof x === "string") return fixText(x) as T;
   if (Array.isArray(x)) return x.map(fixCopy) as T;
   if (x && typeof x === "object") {

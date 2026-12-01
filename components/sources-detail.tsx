@@ -70,7 +70,7 @@ export function SourcesDetail({ p, eyebrow, meta, backHref, backLabel, intro = A
                 <div key={im.where}>
                   <dt>{im.where}</dt>
                   <dd>
-                    {im.card ? <span>Number card made for this post, citing {im.credit}.</span> : <span>{firstPerson(im.what)}</span>}
+                    {im.card ? <span>Number card by Ask a Neuroscientist, citing {im.credit}.</span> : <span>{firstPerson(im.what)}</span>}
                     {!im.card && im.credit && <span className={styles.credit}>{firstPerson(im.credit)}</span>}
                     {im.url && <a href={im.url} target="_blank" rel="noreferrer">{im.card ? "The study" : "Image source"} <span aria-hidden="true">↗</span></a>}
                   </dd>

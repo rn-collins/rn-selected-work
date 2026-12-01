@@ -379,7 +379,7 @@ export async function LabBook({ p, links, brand = "aan", shortPath, page, client
                     <li key={im.where} className={s.polaroid}>
                       {slideSrc(im.where) && <img src={slideSrc(im.where)} alt={`${im.where} of the post`} width={720} height={900} loading="lazy" decoding="async" />}
                       <b>{im.where}</b>
-                      <span>{im.card ? `Number card made for this post, citing ${im.credit}.` : firstPerson(im.what)}</span>
+                      <span>{im.card ? `Number card by ${venue}, citing ${im.credit}.` : firstPerson(im.what)}</span>
                       {!im.card && im.credit && <span className={s.small}>{firstPerson(im.credit)}</span>}
                       {im.url && <Out href={im.url}>{im.card ? "The study" : brand === "rnc" ? "Source" : "Record"}</Out>}
                     </li>
