@@ -21,7 +21,7 @@
 .glskin .canonicalSection{border-top:3px solid #17251d}
 .glskin .caseImage img{border:3px solid #17251d;box-shadow:10px 10px 0 #ff826d}
 /* /work-with-me (specimen styles): bigger Playfair hero, lime-marked headline, hard-shadow rows */
-.wwm h1{font-size:clamp(3.4rem,12vw,7.5rem)}
+.wwm h1{font-size:clamp(2.5rem,8.5vw,4.8rem)}
 .wwm [class*="headline"]{font-family:'Playfair Display',serif;font-weight:800}
 .wwm [class*="row"]{border-color:#17251d}
 /* RN, Dec 1: the lime hover was "way too bright" over her contact details and stuck after a tap on phones. */

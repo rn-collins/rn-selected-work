@@ -8,16 +8,21 @@ import { postedSoFar, longDate, sourcePosts } from "../../lib/aan-sources";
 import { hawaiiToday } from "../../lib/releases";
 import s from "../../components/specimen.module.css";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
+import { pieceCount, sites } from "../../lib/gallery";
+import w from "./wwm.module.css";
 import "../gallery-skin.css";
 
 // Work with me, in the specimen design system (RN approved the brief Nov 18, 2026). Every pitch links this page.
 // Service lines come from the proposal menu (names and descriptions only: prices stay in private proposals). The DDW
 // 2026 posts show only once live, as their own slide 1 covers. RN approved the page, its wording included, on Nov 20, 2026.
+// Audit (RN, Dec 1, 2026: "audit work with me page creative direction and copy each word"): the offer leads, proof
+// (real counts and site screenshots) comes before the services, the Hawaiʻi Tech Week field kit is the live case study
+// while the DDW posts are still scheduled, and every section ends with a way to get in touch.
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Work with me",
-  description: `RN Collins, ${hub.title}. Brand direction, content strategy, production, operations and management, with a Dutch Design Week 2026 case study.`,
+  description: `RN Collins, ${hub.title}. Science content and AI integration for brands, institutions and founders: brand direction, content strategy, production, operations, management and AI as your COO.`,
   alternates: { canonical: "/work-with-me" },
 };
 
@@ -29,19 +34,19 @@ const GENERAL = showable(RAW_GENERAL) ? RAW_GENERAL : "";
 
 const SERVICES = [
   { name: "Brand direction", what: "A workshop, voice and visual direction, and a one-page brand guide for science content." },
-  { name: "Content strategy", what: "Content pillars, a 3- or 12-month calendar, a platform plan, an archive map and the measures that show it is working." },
-  { name: "Content production", what: "Carousels, single image posts, Reels, articles and newsletters, every one fact-checked and every image's license recorded. Includes on-site capture days: photo and video at your event." },
-  { name: "Content operations", what: "Posting kits, scheduling set-up, license audits, workflow design, a brand kit and templates, and training for your team." },
-  { name: "Content management", what: "Weekly running of your accounts, replies to your community on business days, scheduling and a basic monthly report." },
+  { name: "Content strategy", what: "Content pillars, a 3- or 12-month calendar, a platform plan, a map of what you already have, and the measures that show it's working." },
+  { name: "Content production", what: "Carousels, single-image posts, Reels, articles and newsletters. Every one is fact-checked, and every image's license is recorded. Includes on-site capture days: photo and video at your event." },
+  { name: "Content operations", what: "Ready-to-post kits for each platform, scheduling set-up, license audits, workflow design, a brand kit and templates, and training for your team." },
+  { name: "Content management", what: "I run your accounts each week: replies to your community on business days, scheduling and a basic monthly report." },
   { name: "AI integration, as your COO", what: "I help businesses and creators integrate AI as COO: choosing the tools, setting up the steps and the team around them, and checking what it writes against the sources before anything goes out." },
 ];
 
 const PROCESS = [
-  { step: "Brief", what: "We agree what the work is for, who it is for and what counts as done." },
+  { step: "Brief", what: "We agree what the work is for, who it's for and what counts as done." },
   { step: "Capture with consent", what: "Photo, video and interviews on site. Makers are credited by name, and no visitor is shown as a subject without their consent." },
   { step: "Science check", what: "Every claim is checked against its primary source, and each post carries a public sources page." },
   { step: "Approval", what: "You see every piece before it goes out. Nothing is posted without sign-off." },
-  { step: "Publish", what: "Posting kits for each platform, scheduled to the plan." },
+  { step: "Publish", what: "Ready-to-post kits for each platform, scheduled to the plan." },
   { step: "Report", what: "What went out, where, and how it did, with the date of every figure." },
 ];
 
@@ -55,23 +60,52 @@ export default function WorkWithMePage() {
   const ddw = postedSoFar().filter((p) => p.series === "Dutch Design Week").reverse();
   // The schedule comes from the sources data, so the dates here move when the posting calendar moves.
   const ddwAll = sourcePosts.filter((p) => p.series === "Dutch Design Week");
+  const htw = sites.find((x) => x.host === "htw-field-kit");
+  const shown = sites.filter((x) => x.host !== "htw-field-kit").slice(0, 3);
   return (
     <>
     <GalleryBar room="Work with me · Commissions open" />
     <main className={`${s.page} glskin wwm`}>
       <div className={s.wide}>
         <header className={s.plate}>
-          <p className={s.label}>Work with me</p>
-          <h1 className={s.hero}>RN Collins</h1>
+          <p className={s.label}>Work with me · RN Collins</p>
+          <h1 className={s.hero}>Science content and AI help, <em>checked to the source</em>.</h1>
           <p className={s.title}>{hub.title}</p>
-          <p className={s.lede}>{hub.bio}</p>
-          <p className={s.lede}>Science content that is accurate, credited and worth stopping for, for brands, events and institutions.</p>
+          <p className={s.lede}>I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also help small businesses and creatives integrate AI as their COO.</p>
+          <div className={w.ctas}>
+            <a className={w.cta} href="#contact">Tell me about your project</a>
+            {hasVcard() && <a className={`${w.cta} ${w.alt}`} href="/rn-collins-card.vcf" download="RN-Collins.vcf">Save my contact</a>}
+          </div>
         </header>
+
+        <section className={`${s.section} ${s.split}`} aria-labelledby="proof">
+          <h2 id="proof" className={s.label}>Proof</h2>
+          <div>
+            <p className={s.headline}>What I’ve made so far.</p>
+            <ul className={w.proof}>
+              <li><b>{sites.length}</b><span>live sites I built, from law libraries to field kits</span></li>
+              <li><b>{pieceCount}</b><span><a href="/writing">published pieces</a> across magazines and journals</span></li>
+              <li><b>{publicCodeCount}</b><span><a href={GITHUB_PROFILE} rel="noopener">public code projects</a> on GitHub</span></li>
+            </ul>
+            <ul className={w.wins}>
+              {shown.map((x) => (
+                <li key={x.host}>
+                  <a className={w.win} href={`https://${x.host}.vercel.app`} rel="noopener">
+                    <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>{x.host}.vercel.app</span></span>
+                    <img src={`/previews/${x.host}.jpg`} alt={`${x.title}, home page`} loading="lazy" decoding="async" />
+                    <span className={w.winT}>{x.title}</span>
+                    <span className={w.winN}>{x.note}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
 
         <section className={`${s.section} ${s.split}`} aria-labelledby="services">
           <h2 id="services" className={s.label}>Services</h2>
           <div>
-            <p className={s.headline}>Six lines, bought alone or together.</p>
+            <p className={s.headline}>Six services. Hire me for one, or all six.</p>
             <ol className={s.entries}>
               {SERVICES.map((x) => (
                 <li key={x.name} className={s.reveal}>
@@ -82,7 +116,7 @@ export default function WorkWithMePage() {
                 </li>
               ))}
             </ol>
-            <p className={s.evidence}>Prices are set per project, in a written proposal.</p>
+            <p className={s.evidence}>Prices are set per project, in a written proposal. <a href="#contact">Tell me about yours.</a></p>
           </div>
         </section>
 
@@ -104,14 +138,25 @@ export default function WorkWithMePage() {
         </section>
 
         <section className={`${s.section} ${s.split} ${s.aan}`} aria-labelledby="ddw">
-          <h2 id="ddw" className={s.label}>Case study</h2>
+          <h2 id="ddw" className={s.label}>Case studies</h2>
           <div className={s.prose}>
-            <p className={s.headline}>Dutch Design Week 2026, Eindhoven</p>
+            {htw && (
+              <>
+                <p className={s.headline}>{htw.title}</p>
+                <p>{htw.note}</p>
+                <a className={`${w.win} ${w.case}`} href={`https://${htw.host}.vercel.app`} rel="noopener">
+                  <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>{htw.host}.vercel.app</span></span>
+                  <img src={`/previews/${htw.host}.jpg`} alt={`${htw.title}, home page`} loading="lazy" decoding="async" />
+                  <span className={w.winT}>Open the field kit</span>
+                </a>
+              </>
+            )}
+            <p className={s.headline} style={{ marginTop: "var(--s4)" }}>Dutch Design Week 2026, Eindhoven</p>
             <p>Dutch Design Week ran from October 17 to 25, 2026. I covered it for Ask a Neuroscientist: the design, science and health work on show, explained through what it does to the brain and body, with each claim linked to its source.</p>
             <p>What I captured: photo and video on three camera cards and an iPhone, recorded interviews with makers, and stills chosen for each exhibit, across the venues of the festival.</p>
             <p>How: one shot list per venue, makers credited by name, visitors kept out of frame unless they agreed, and interviews transcribed so every quote is checked against the recording.</p>
             <p className={s.evidence}>
-              {ddwAll.length} posts, each with a public sources page, scheduled through {longDate(ddwAll[ddwAll.length - 1].date)}. They appear here as they go live.
+              {ddwAll.length} posts, each with a public sources page, start on {longDate(ddwAll[0].date)}. They appear here as they go live.
             </p>
             {ddw.length ? (
               <ul className={s.tiles}>
@@ -139,7 +184,8 @@ export default function WorkWithMePage() {
         <section className={`${s.section} ${s.split}`} aria-labelledby="contact">
           <h2 id="contact" className={s.label}>Get in touch</h2>
           <div>
-            <p className={s.headline}>Tell me about the project.</p>
+            <p className={s.headline}>Tell me about your project.</p>
+            <p className={s.evidence} style={{ marginBottom: "var(--s2)" }}>Send what it’s for, who it’s for and when you need it.</p>
             <ul className={s.rows}>
               {[...(GENERAL ? [{ label: GENERAL_LABEL, address: GENERAL }] : []), ...hub.email].map((m) => (
                 <li
@@ -170,7 +216,7 @@ export default function WorkWithMePage() {
                 </a>
               </li>
             </ul>
-            {hasVcard() && <a className={s.ghost} href="/rn-collins-card.vcf" download="RN-Collins.vcf">Save my contact</a>}
+            {hasVcard() && <a className={`${w.cta} ${w.alt}`} style={{ marginTop: 22 }} href="/rn-collins-card.vcf" download="RN-Collins.vcf">Save my contact</a>}
           </div>
         </section>
 
