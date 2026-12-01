@@ -721,6 +721,21 @@
    "path": "/posts/wotw09/",
    "releasedAt": "2027-02-01",
    "hold": false
+  },
+  "rqa06": {
+   "path": "/posts/rqa06/",
+   "releasedAt": "2027-04-04",
+   "hold": false
+  },
+  "rqa07": {
+   "path": "/posts/rqa07/",
+   "releasedAt": "2027-04-11",
+   "hold": false
+  },
+  "rqa08": {
+   "path": "/posts/rqa08/",
+   "releasedAt": "2027-04-18",
+   "hold": false
   }
  },
  "cards": {
