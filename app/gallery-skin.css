@@ -24,7 +24,9 @@
 .wwm h1{font-size:clamp(3.4rem,12vw,7.5rem)}
 .wwm [class*="headline"]{font-family:'Playfair Display',serif;font-weight:800}
 .wwm [class*="row"]{border-color:#17251d}
-.wwm [class*="row"]:hover{background:#d9ff4f}
+/* RN, Dec 1: the lime hover was "way too bright" over her contact details and stuck after a tap on phones. */
+@media (hover:hover){.wwm [class*="row"]:hover{background:#e9e3d3}}
+.wwm a{-webkit-tap-highlight-color:rgba(23,37,29,.12)}
 .wwm [class*="label"]{font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.1em;font-size:12px}
 
 /* RN's tagline, in her words (Nov 28): shown as written, lowercase. */
