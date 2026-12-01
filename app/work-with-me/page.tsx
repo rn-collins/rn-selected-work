@@ -8,7 +8,8 @@ import { postedSoFar, longDate, sourcePosts } from "../../lib/aan-sources";
 import { hawaiiToday } from "../../lib/releases";
 import s from "../../components/specimen.module.css";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
-import { pieceCount, sites } from "../../lib/gallery";
+import { outlets, pieceCount, sites } from "../../lib/gallery";
+import { journalArticles, journalName } from "../../lib/journal-articles";
 import w from "./wwm.module.css";
 import "../gallery-skin.css";
 
@@ -87,6 +88,12 @@ export default function WorkWithMePage() {
               <li><b>{pieceCount}</b><span><a href="/writing">published pieces</a> across magazines and journals</span></li>
               <li><b>{publicCodeCount}</b><span><a href={GITHUB_PROFILE} rel="noopener">public code projects</a> on GitHub</span></li>
             </ul>
+            <p className={w.pubs}>
+              <span>Published in</span>
+              {[...outlets.map(([o, n]) => ({ o, n })), { o: journalName, n: journalArticles.length }].map(({ o, n }) => (
+                <b key={o}>{o} <i>{n}</i></b>
+              ))}
+            </p>
             <ul className={w.wins}>
               {shown.map((x) => (
                 <li key={x.host}>
@@ -116,7 +123,7 @@ export default function WorkWithMePage() {
                 </li>
               ))}
             </ol>
-            <p className={s.evidence}>Prices are set per project, in a written proposal. <a href="#contact">Tell me about yours.</a></p>
+            <p className={s.evidence}>Most projects start at $3,000, and a 90-minute strategy session is $450. Each project gets a written proposal with its price. <a href="#contact">Tell me about yours.</a></p>
           </div>
         </section>
 
@@ -153,7 +160,7 @@ export default function WorkWithMePage() {
             )}
             <p className={s.headline} style={{ marginTop: "var(--s4)" }}>Dutch Design Week 2026, Eindhoven</p>
             <p>Dutch Design Week ran from October 17 to 25, 2026. I covered it for Ask a Neuroscientist: the design, science and health work on show, explained through what it does to the brain and body, with each claim linked to its source.</p>
-            <p>What I captured: photo and video on three camera cards and an iPhone, recorded interviews with makers, and stills chosen for each exhibit, across the venues of the festival.</p>
+            <p>What I captured: photo and video on my cameras and iPhone, recorded interviews with makers, and stills chosen for each exhibit, across the venues of the festival.</p>
             <p>How: one shot list per venue, makers credited by name, visitors kept out of frame unless they agreed, and interviews transcribed so every quote is checked against the recording.</p>
             <p className={s.evidence}>
               {ddwAll.length} posts, each with a public sources page, start on {longDate(ddwAll[0].date)}. They appear here as they go live.

@@ -26,3 +26,9 @@
 .winN { display: block; padding: 0 10px 12px; font-size: .85rem; opacity: .8; line-height: 1.35; }
 
 .case { display: block; text-decoration: none; color: inherit; margin: 16px 0 6px; max-width: 38rem; }
+
+/* "Published in": real outlets and counts from the writing archive (no testimonials until RN has real ones). */
+.pubs { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: baseline; margin: 18px 0 0; }
+.pubs span { font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: .12em; text-transform: uppercase; margin-right: 4px; }
+.pubs b { font: 600 .95rem Inter, sans-serif; border-bottom: 3px solid #d9ff4f; padding-bottom: 1px; }
+.pubs i { font: 500 11px 'IBM Plex Mono', monospace; font-style: normal; opacity: .7; }
