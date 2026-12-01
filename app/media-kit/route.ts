@@ -11,7 +11,21 @@ import path from "node:path";
 // studio updates the kit.
 export const dynamic = "force-static";
 
+type Audience = { asOf: string; threshold: number; networks: { brand: string; network: string; followers: number | null }[] };
+
+// The Audience row appears by itself once any network reaches the threshold in data/audience.json (updated weekly
+// from Metricool); until then the kit leads with its work and publications.
+function audienceRow(a: Audience) {
+  const shown = a.networks.filter((n) => (n.followers ?? 0) >= a.threshold).sort((x, y) => (y.followers ?? 0) - (x.followers ?? 0));
+  if (!shown.length) return "";
+  const asOf = new Date(`${a.asOf}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+  const list = shown.map((n) => `${n.brand} ${n.network}: ${(n.followers ?? 0).toLocaleString("en-US")}`).join(" · ");
+  return `<div class="row"><dt>Audience</dt><dd>${list} (followers, as of ${asOf})</dd></div>\n   `;
+}
+
 export async function GET() {
-  const body = await readFile(path.join(process.cwd(), "data", "media-kit.html"), "utf8");
+  const audience = JSON.parse(await readFile(path.join(process.cwd(), "data", "audience.json"), "utf8")) as Audience;
+  const raw = await readFile(path.join(process.cwd(), "data", "media-kit.html"), "utf8");
+  const body = raw.replace('<div class="row"><dt>Reply</dt>', `${audienceRow(audience)}<div class="row"><dt>Reply</dt>`);
   return new Response(body, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
 }
