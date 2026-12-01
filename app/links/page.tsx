@@ -149,6 +149,7 @@ export default function LinksPage() {
           </ul>
           <ul className={s.rows} style={{ borderTop: 0 }}>
             <Row e={hub.workWithMe as Entry} primary />
+            <Row e={{ label: "Media kit and rate card", url: "/media-kit", note: "Every service and price" }} />
             <Row e={{ ...hub.rn.site, note: `${sites.length} sites, research, builds and writing` }} />
             <Row e={hub.linkedin} />
             <Row e={hub.newsletter} />

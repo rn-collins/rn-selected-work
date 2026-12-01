@@ -123,7 +123,7 @@ export default function WorkWithMePage() {
                 </li>
               ))}
             </ol>
-            <p className={s.evidence}>Most projects start at $3,000, and a 90-minute strategy session is $450. Each project gets a written proposal with its price. <a href="#contact">Tell me about yours.</a></p>
+            <p className={s.evidence}>Most projects start at $3,000, and a 90-minute strategy session is $450. Each project gets a written proposal with its price. <a href="/media-kit">See every price in my media kit</a>, or <a href="#contact">tell me about yours</a>.</p>
           </div>
         </section>
 
