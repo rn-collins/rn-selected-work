@@ -83,6 +83,13 @@
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
+    },
+    {
+     "where": "Ring frame",
+     "what": "Table clock by Jan van Ceulen, The Hague, c. 1700 to 1725, Rijksmuseum (BK-15991)",
+     "credit": "Frame: Rijksmuseum, PD, cropped",
+     "url": "https://www.rijksmuseum.nl/en/collection/object/BK-15991--1635b3460e02615f997c5a9ab7bf0b8f",
+     "card": false
     }
    ]
   },
@@ -3872,9 +3879,9 @@
     },
     {
      "where": "Slide 4",
-     "what": "Code-drawn diagram of the vertebral column seen from the side, front of the body on the left: 7 cervical, 12 thoracic and 5 lumbar vertebrae with discs between them, the fused sacrum and coccyx, its four curves, and an arrow showing that it carries body weight",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 7.3, The Vertebral Column, ; DeSai et al., StatPearls 2023, Anatomy, Back, Vertebral Column",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+     "what": "Textbook figure of a human body seen from the back and from the side",
+     "credit": "Source: OpenStax A&P (2013), CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/7-3-the-vertebral-column",
      "card": false
     },
     {
@@ -5401,9 +5408,9 @@
     },
     {
      "where": "Slide 4",
-     "what": "A tall stool made of corrugated cardboard printed with recycling symbols, on a concrete floor",
-     "credit": "Photo: RN Collins",
-     "url": "",
+     "what": "A clipped line from the OpenStax textbook",
+     "credit": "Source: OpenStax A&P (2013), CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/8-3-the-pelvic-girdle-and-pelvis",
      "card": false
     },
     {
@@ -5575,9 +5582,9 @@
     },
     {
      "where": "Slide 7",
-     "what": "Code-drawn diagram of a right hand seen from the palm, thumb on the viewer's left, with the small intrinsic hand muscles highlighted in orange: the thenar group at the base of the thumb, the hypothenar group on the little-finger side, and the slender lumbricals, with the interossei marked deeper between the bones",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 11.5, Muscles of the Pectoral Girdle and Upper Limbs (Figure 11.28 and Table 11.9, Intrinsic Muscles of the Hand)",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "what": "Cropped anatomical plate of the palm of a hand",
+     "credit": "Source: Sobotta (1909), public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_283.png",
      "card": false
     },
     {
@@ -5880,23 +5887,23 @@
     },
     {
      "where": "Slide 7",
-     "what": "Code-drawn diagram: a grid of 100 squares standing for an adult body by weight, 50 filled in orange for about half and 10 more in light orange for up to 60 percent, with a note that where a person sits in that range depends on age and body fat",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against USGS Water Science School, The Water in You: Water and the Human Body",
-     "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body",
+     "what": "A clipped line from the OpenStax textbook",
+     "credit": "Source: OpenStax A&P (2013), CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/26-1-body-fluids-and-fluid-compartments",
      "card": false
     },
     {
      "where": "Slide 8",
-     "what": "Code-drawn diagram: a bar split into about 60 percent of body water inside cells and the rest outside, above a picture of cells bathed in interstitial fluid beside a capillary carrying blood plasma, each labeled",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 26.1, Body Fluids and Fluid Compartments",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments",
+     "what": "A clipped passage from the OpenStax textbook",
+     "credit": "Source: OpenStax A&P (2013), CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/26-1-body-fluids-and-fluid-compartments",
      "card": false
     },
     {
      "where": "Slide 9",
-     "what": "Code-drawn diagram: a box for the body with blue arrows for water coming in from drink and food and from metabolism in cells, and orange arrows for water leaving through the kidneys as urine, the skin by evaporation and the lungs in breath",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 26.2, Water Balance",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance",
+     "what": "A clipped passage from the OpenStax textbook",
+     "credit": "Source: OpenStax A&P (2013), CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/26-2-water-balance",
      "card": false
     },
     {
@@ -6609,13 +6616,6 @@
      "card": false
     },
     {
-     "where": "Slide 4",
-     "what": "Timeline diagram: a dream in summer 2019, years of tube work, and the finished chair shown at Building TT during Dutch Design Week 2026",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Dutch Design Week press kit 2362 (maker's text); DDW programme page",
-     "url": "",
-     "card": false
-    },
-    {
      "where": "Ring frame",
      "what": "Snake, lizard, frog and mouse, Rijksmuseum (BK-2009-79)",
      "credit": "Frame: Rijksmuseum, PD, cropped",
@@ -6661,13 +6661,6 @@
      "where": "Slide 3",
      "what": "Diagram comparing linoleum on the floor, where only the top color shows, with STILLS on the wall, where the backing, fibers, cut edges and layered colors are the composition",
      "credit": "Image: RN Collins studio, code-drawn. Checked against Dutch Design Week press kit 2483, STILLS, Studio RENS and Tarkett",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Timeline diagram: Lino Undercover research in 2023 on linoleum's hidden side, then STILLS wall works in 2026, aimed at workspaces, hospitality and homes",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Dutch Design Week press kit 2483 and programme page, STILLS",
      "url": "",
      "card": false
     },
@@ -6853,7 +6846,7 @@
     },
     {
      "where": "Slide 6",
-     "what": "A dark-tiled hotel bathroom with round mirrors ringed in blue light above two white basins",
+     "what": "A dark-tiled hotel bathroom at night",
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
@@ -6867,23 +6860,23 @@
     },
     {
      "where": "Slide 8",
-     "what": "Labeled diagram marked Diagram: a human leg and a dog hind leg side by side, seen from the side",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Yair et al. 2023, Front Vet Sci 10:1207164 (stifle); Abako et al. 2021, Animals (Basel) 11(6):1834, PMC8234438 (hock = tarsus, ankle); Miao et al. 2017, Biol Open, PMID 29170241, PMC5769641 (paw pads, digitigrade); OpenStax Anatomy and Physiology 2e, sections 8.4 and 9.6 (human knee, ankle, calcaneus). Source lines drawn on the graphic",
-     "url": "",
+     "what": "Two drawn hind-leg skeletons side by side",
+     "credit": "Source: Antoine Adam, CC0, cropped",
+     "url": "https://commons.wikimedia.org/wiki/File:Les_diff%C3%A9rents_types_de_locomotions_chez_les_amniotes.png",
      "card": false
     },
     {
      "where": "Slide 9",
-     "what": "Labeled diagram marked Diagram: a human lower leg and foot beside a dog lower hind leg, seen from the side",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Miao et al. 2017, Biol Open, PMID 29170241, PMC5769641 (dogs stand on the paw pads under the digits); Abako et al. 2021, Animals (Basel) 11(6):1834, PMC8234438 (hock = ankle). Source lines drawn on the graphic",
-     "url": "",
+     "what": "An old anatomy plate of a dog skeleton, hind legs only",
+     "credit": "Source: Ellenberger and Baum, PD, cropped",
+     "url": "https://commons.wikimedia.org/wiki/File:Dog_anatomy_lateral_skeleton_view_(full).jpg",
      "card": false
     },
     {
      "where": "Slide 10",
-     "what": "A smiling woman in a check cap stands at a tall window, red-brick buildings outside",
-     "credit": "Photo: RN Collins",
-     "url": "",
+     "what": "A clip of the Dutch national monument register",
+     "credit": "Source: RCE monument register, CC0",
+     "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/518791",
      "card": false
     },
     {
@@ -7086,20 +7079,6 @@
      "what": "The same red lamp, unlit, on a pale rail against a gray door beside a brick wall",
      "credit": "Photo: Mattia Frare",
      "url": "https://ddw.nl/en/programme/spotnik-collection",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Step diagram: observe everyday habits at home, turn those gestures into functions, let objects adapt to changing rooms, and let each piece become personal over time",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Dutch Design Week press kit 2429, Spotnik Collection, project text 'Objects Shape Space'",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Diagram listing the three kinds of parts DDW names: industrial, reclaimed and 3D-printed, with a note that the maker has not said which part is which",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Dutch Design Week programme page, Spotnik Collection (ddw.nl)",
-     "url": "",
      "card": false
     },
     {
@@ -7899,14 +7878,14 @@
     },
     {
      "where": "Slide 3",
-     "what": "The glass artist Eline Laauwen stands by the name board and glass pieces of the show Universal rhythms, tall steel-framed windows and green trees behind at dusk",
-     "credit": "Photo: RN Collins",
+     "what": "A line chart of the sun's height in Eindhoven on Saturday 17 October 2026",
+     "credit": "Chart: RN Collins, from USNO data",
      "url": "",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Colorful woven pendant shades hang from a white industrial ceiling, palm leaves at the left edge",
+     "what": "Looking up in a lounge",
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
@@ -8711,9 +8690,9 @@
     },
     {
      "where": "Slide 6",
-     "what": "A painted chair with a hanging rod, a black candelabra and a green chair stand on a wooden floor against pale blue curtains in Museum van de WWij",
-     "credit": "Photo: RN Collins",
-     "url": "",
+     "what": "A cropped screenshot of Dutch Design Week's program page for the show",
+     "credit": "Source: DDW program page, cropped",
+     "url": "https://ddw.nl/en/programme/archive/2026/woensel-west-design",
      "card": false
     },
     {
@@ -9190,14 +9169,14 @@
     },
     {
      "where": "Slide 5",
-     "what": "Tall bamboo frames hung with small speaker cones and black pots stand on a wooden deck against a blue sky with white clouds",
-     "credit": "Photo: RN Collins",
-     "url": "",
+     "what": "Labeled textbook drawing of the outer ear cut open from the side",
+     "credit": "Source: OpenStax 2013, cropped, CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "An arched bamboo pavilion stands over a wooden deck beside a lawn",
+     "what": "A tall bamboo pyramid hung with terracotta pots",
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
@@ -9500,9 +9479,9 @@
     },
     {
      "where": "Slide 7",
-     "what": "Handlebar view of a bike ride on a quiet asphalt street in Eindhoven",
-     "credit": "Photo: RN Collins",
-     "url": "",
+     "what": "Lines from Dutch Design Week's own press page",
+     "credit": "Source: DDW press page, cropped",
+     "url": "https://ddw.nl/en/press",
      "card": false
     },
     {
@@ -10408,9 +10387,9 @@
     },
     {
      "where": "Slide 5",
-     "what": "Diagram of the shoulder girdle from the front: the two collarbones highlighted in orange running from the breastbone out to the shoulders, the shoulder blades dashed at the back, and two harness straps drawn over the collarbones",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax, Anatomy and Physiology 2e, section 8.1, The Pectoral Girdle",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+     "what": "Textbook figure of the shoulder girdle",
+     "credit": "Source: OpenStax A&P (2013), CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/8-1-the-pectoral-girdle",
      "card": false
     },
     {
@@ -10757,13 +10736,6 @@
      "card": false
     },
     {
-     "where": "Slide 5b",
-     "what": "A small glow-green toy skeleton, its spine and ribs plain to see, hangs from a hook on a black curtain in the workshop",
-     "credit": "Photo: RN Collins",
-     "url": "",
-     "card": false
-    },
-    {
      "where": "Slide 6",
      "what": "An old coin vending wall with rows of small windowed compartments, under a lit sign that reads Kwartje Beun",
      "credit": "Photo: RN Collins",
@@ -10920,37 +10892,30 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Diagram of one face drawn front-on twice",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Ward B, Ward M, Fried O, Paskhover B. Nasal Distortion in Short-Distance Photographs: The Selfie Effect. JAMA Facial Plast Surg 2018;20(4):333-335, PMC5876805 (Results: about 30 percent wider at 12 in, essentially no difference at 5 ft). Source line drawn on the graphic",
+     "what": "Me, very close to the camera",
+     "credit": "Photo: RN Collins",
      "url": "",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Diagram of a head in side view facing a camera close by",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Ward B, Ward M, Fried O, Paskhover B. Nasal Distortion in Short-Distance Photographs: The Selfie Effect. JAMA Facial Plast Surg 2018;20(4):333-335, PMC5876805 (Methods: the face as planes at different distances from the camera). Source line drawn on the graphic",
-     "url": "",
+     "what": "A published figure seen from above",
+     "credit": "Cropped from Fig. 1c, Stephan 2022, CC BY 4.0",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9576648/",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Diagram of a face seen from above with a camera close and far",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Ward B, Ward M, Fried O, Paskhover B. Nasal Distortion in Short-Distance Photographs: The Selfie Effect. JAMA Facial Plast Surg 2018;20(4):333-335, PMC5876805 (distances 12 in and 5 ft; source line drawn on the graphic)",
-     "url": "",
+     "what": "Five photographs of the same person from a published figure",
+     "credit": "Cropped from Fig. 1c, Stephan 2022, CC BY 4.0",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9576648/",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Diagram of a line running away from a camera, with the same head seen from above at about 30 centimeters and at about 1.5 meters",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Ward B, Ward M, Fried O, Paskhover B. Nasal Distortion in Short-Distance Photographs: The Selfie Effect. JAMA Facial Plast Surg 2018;20(4):333-335, PMC5876805 (at 5 feet, essentially no difference). Source line drawn on the graphic",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Labeled diagram marked Diagram: three bars of modeled nose width",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Ward et al. 2018, JAMA Facial Plast Surg 20(4):333-335, PMC5876805 (Results): at 12 inches about 30 percent wider (30 percent men, 29 percent women) than distortion-free; at 5 feet essentially no difference. Source line drawn on the graphic",
-     "url": "",
+     "what": "Bar chart of the 2018 model",
+     "credit": "Chart: RN Collins, from Ward 2018 data",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876805/",
      "card": false
     },
     {
@@ -10999,44 +10964,30 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Diagram of a right ear in side view with two piercings marked: a hoop through the rim, labeled elastic cartilage, and a stud in the lobe, labeled no cartilage, fat and connective tissue",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 4.3 (elastic cartilage in the external ear); Feng et al. 2024, Biomimetics 9(6):327, PMC11202182 (helix; lobule lacks cartilage, connective tissue and fat); Wollina et al. 2025, J Cutan Aesthet Surg 18(1):7-15, PMC11866664 (earlobe lacks cartilage). Source lines drawn on the graphic",
-     "url": "",
+     "what": "An adult's ear seen from the side",
+     "credit": "Photo: wonderferret, CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Helix_piercings.jpg",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Labeled diagram of the outer ear, marked Diagram",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 4.3 (elastic cartilage in the external ear); Feng et al. 2024, Biomimetics 9(6):327, PMC11202182 (helix, antihelix, tragus, concha; lobule lacks cartilage, connective tissue and fat); Wollina et al. 2025, J Cutan Aesthet Surg 18(1):7-15, PMC11866664 (earlobe lacks cartilage). Source lines drawn on the graphic",
-     "url": "",
+     "what": "A stained microscope view of elastic cartilage",
+     "credit": "Photo: Echinaceapallida, CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cartilage_elastic1.jpg",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Labeled diagram marked Diagram: elastic cartilage from the rim and bowl of the ear, magnified",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 4.3. Source line drawn on the graphic",
-     "url": "",
+     "what": "Lines from a 2024 review on PMC",
+     "credit": "Source: Feng et al. 2024 (PMC), CC BY 4.0",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11202182/",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Labeled diagram marked Diagram: the ear sliced from the rim down to the lobe",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Wollina et al. 2025, J Cutan Aesthet Surg 18(1):7-15, PMC11866664 (earlobe lacks cartilage); Feng et al. 2024, Biomimetics 9(6):327, PMC11202182 (lobule: connective tissue and fat). Source lines drawn on the graphic",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Labeled diagram marked Diagram: a blood vessel runs in the tissue around a patch of cartilage, and dashed arrows show nutrients diffusing through the matrix to the cartilage cells",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 4.3. Source line drawn on the graphic",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Labeled diagram marked Diagram: two magnified swatches side by side",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 4.3; Wollina et al. 2025, J Cutan Aesthet Surg 18(1):7-15, PMC11866664; Feng et al. 2024, Biomimetics 9(6):327, PMC11202182. Source lines drawn on the graphic",
-     "url": "",
+     "what": "Lines from the OpenStax Anatomy and Physiology textbook",
+     "credit": "Source: OpenStax A&P (2013), CC BY 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology/pages/4-3-connective-tissue-supports-and-protects",
      "card": false
     },
     {
@@ -11530,35 +11481,21 @@
     },
     {
      "where": "Slide 2",
-     "what": "The workshop slide Activity 2: Make an Agentic Thing, with tips to think about what agentic could mean and to focus on one generative capability, on a screen above the stads lab sign",
+     "what": "Two yellow sticky notes on the workshop canvas",
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Yellow sticky notes on a workshop table reading wearable device, scan detect act, and allow to realize and take actions, beside a small LEGO figure",
+     "what": "From above: the table's LEGO model",
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "The table's finished LEGO figure wearing its white visor, the Happy Glasses, standing on a small pothole street on the canvas, with a bag of white bricks",
-     "credit": "Photo: RN Collins",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Workshop participants stand and sit around a table, laughing, as the Happy Glasses pitch ends at the share-back",
-     "credit": "Photo: RN Collins",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "A manifesto slide, 4 support community, with two points: leverage democratic precedence and ensure distributed sovereignty",
+     "what": "A wall screen with the manifesto slide 4 support community",
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
@@ -11695,35 +11632,28 @@
     },
     {
      "where": "Slide 3",
-     "what": "Diagram of a right palm with the fingers up and the thumb on the right, the pad at the base of the thumb shaded orange and labeled thenar eminence",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax, Anatomy and Physiology 2e, section 11.5, Muscles of the Pectoral Girdle and Upper Limbs",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "what": "Black-and-white anatomical drawing from Gray's Anatomy, 1918, cropped to the wrist bones and the base of a thumb, with red outlines",
+     "credit": "Source: Gray's Anatomy 1918, fig. 219, PD",
+     "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/222/mode/1up",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Diagram of a right palm with the four thenar muscles labeled: abductor pollicis brevis and flexor pollicis brevis at the surface, opponens pollicis and adductor pollicis drawn dashed because they lie deeper",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax, Anatomy and Physiology 2e, section 11.5, Muscles of the Pectoral Girdle and Upper Limbs",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "what": "Anatomical drawing from Gray's Anatomy, 1918, figure 426",
+     "credit": "Source: Gray's Anatomy 1918, fig. 426, PD",
+     "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/462/mode/1up",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Diagram of a right palm with opponens pollicis highlighted at the base of the thumb, a curved arrow and a dashed outline showing the thumb moving across the palm toward the other fingers",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax, Anatomy and Physiology 2e, section 11.5, Muscles of the Pectoral Girdle and Upper Limbs",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+     "what": "Anatomical drawing from Gray's Anatomy, 1918, figure 419",
+     "credit": "Source: Gray's Anatomy 1918, fig. 419, PD",
+     "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/453/mode/1up",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Diagram of the back of a right forearm and hand with the thumb at the top, showing extensor pollicis brevis and extensor pollicis longus in the forearm and their tendons running to the thumb",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax, Anatomy and Physiology 2e, section 11.5, Muscles of the Pectoral Girdle and Upper Limbs",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
-     "card": false
-    },
-    {
-     "where": "Slide 7",
-     "what": "A man in jeans holds a white twin-stick radio transmitter behind his back while two plywood robot platforms, one with a rider and one with heather, sit on the brick square ahead",
+     "what": "Two hands hold a white radio remote beside a plywood cart with a red seat",
      "credit": "Photo: RN Collins",
      "url": "",
      "card": false
@@ -12828,29 +12758,22 @@
     },
     {
      "where": "Slide 2",
-     "what": "Diagram card with the two lines each post uses: I walked past this and didn't go in, or I didn't get to this one",
-     "credit": "Image: RN Collins studio, code-drawn",
+     "what": "Wooden neighborhood map models with white and yellow houses on a purple table",
+     "credit": "Photo: RN Collins",
      "url": "",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Diagram listing Part 1: a design podium, a pink health cube and an hour with the press; and Part 2: three flags, a printed white house and stapled furniture on a car roof",
-     "credit": "Image: RN Collins studio, code-drawn",
+     "what": "A cardboard sign reading Sikgu",
+     "credit": "Photo: RN Collins",
      "url": "",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Diagram: Part 3 asks who decides how AI is used on your street; after it, one research-led post a week",
-     "credit": "Image: RN Collins studio, code-drawn",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Diagram: facts about what I saw come from my own footage with its time; facts about what I missed come from the makers' own words",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against Plan §3.9 block rules (own footage for what RN saw; makers' and DDW's words for what she missed)",
+     "what": "A three-row timeline from 10 a.m. to 5 p.m.",
+     "credit": "Chart: RN Collins, from field log data",
      "url": "",
      "card": false
     },
@@ -13027,36 +12950,29 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Diagram listing the three parts: porcelain made new, clay that goes back to nature, and vessels as tools",
-     "credit": "Image: RN Collins studio, code-drawn",
-     "url": "",
+     "what": "Overhead view of white cups",
+     "credit": "Photo: Haru Nakajima",
+     "url": "https://ddw.nl/en/programme/archive/2026/decomposing-values-through-urushi-lacquer",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Diagram: porcelain foamed like a batter, porcelain 3D-printed in a factory, and JOYN tableware by HAK Studio",
-     "credit": "Image: RN Collins studio, code-drawn",
-     "url": "",
+     "what": "Hands fitting white and gray hollow ceramic modules together on a white table",
+     "credit": "Image: T.-P. Kalfa",
+     "url": "https://ddw.nl/en/programme/archive/2026/porcelain-in-presence-from-discarded-sanitaryware-to-architectural-surface",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Diagram: new porcelain from crushed toilets and sinks, and a clay reef for worms fired at 1050 degrees Celsius",
-     "credit": "Image: RN Collins studio, code-drawn",
+     "what": "A long pale table with ribbed yellow and lilac plates and a black cut-grid vessel",
+     "credit": "Photo: RN Collins",
      "url": "",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Diagram: a vessel that sets the shape of a kombucha culture, five vessels from earth to AI, and objects coated in urushi lacquer",
-     "credit": "Image: RN Collins studio, code-drawn",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Diagram listing three posts from my own footage: Atelier Fig.'s tableware, the Off World ceramics at Galerie Nasty Alice, and a window full of stone",
-     "credit": "Image: RN Collins studio, code-drawn",
+     "what": "Two white plinths",
+     "credit": "Photo: RN Collins",
      "url": "",
      "card": false
     },
@@ -13117,15 +13033,15 @@
     },
     {
      "where": "Slide 3",
-     "what": "Diagram of two stacks of skin layers",
-     "credit": "Image: RN Collins studio, code-drawn. Checked against OpenStax Anatomy and Physiology 2e, section 5.1, (four-layer thin skin over most of the body; thick skin only on palms and soles, with the stratum lucidum), checked 28 Oct 2026; source printed on the graphic",
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+     "what": "An old black and white drawing of a slice of the outer skin",
+     "credit": "Source: Gray's Anatomy 1918, fig. 941",
+     "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1064/mode/1up",
      "card": false
     },
     {
      "where": "Slide 4",
      "what": "Bar chart of sweat rates by body region in male athletes",
-     "credit": "Image: RN Collins studio, code-drawn",
+     "credit": "Chart: RN Collins, from Smith 2011 data",
      "url": "",
      "card": false
     },
