@@ -4105,7 +4105,7 @@
      },
      {
       "claim": "Fringe Tableware 2.0 was produced in collaboration with Studio Zand in Amersfoort.",
-      "source": "Dutch Design Week, \"Atelier Fig. Presents Fringe,\" programme page, DDW26 (archived)",
+      "source": "Dutch Design Week, \"Atelier Fig. Presents Fringe,\" program page, DDW26 (archived)",
       "where": "programme page",
       "study": "festival listing"
      },
@@ -4141,7 +4141,7 @@
      },
      {
       "claim": "The Spode formula was 25 percent china clay, 25 percent china stone and 50 percent calcined bone.",
-      "source": "Spode Museum Trust, \"Development of Bone China.\" The live page at spodeceramics.com returned 503 for the whole site on 9 November 2026; cited from the Internet Archive capture of 21 October 2026",
+      "source": "Spode Museum Trust, \"Development of Bone China.\" Cited from the Internet Archive capture of 21 October 2026",
       "where": "Development of Bone China",
       "study": "museum trust account"
      }
@@ -4188,7 +4188,7 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "Dutch Design Week, \"Atelier Fig. Presents Fringe,\" programme page, DDW26 (archived)",
+      "source": "Dutch Design Week, \"Atelier Fig. Presents Fringe,\" program page, DDW26 (archived)",
       "doi": "https://ddw.nl/en/programme/atelier-fig-presents-fringe",
       "group": "primary",
       "note": "Supports the credits, the first full presentation, the Fringe description, the range from tableware to furniture, Fringe Tableware 2.0 with Studio Zand, the new cabinet as \"our largest work to date,\" the breakfast line and \"making the development behind the collection visible.\" Read in full.",
@@ -4207,7 +4207,7 @@
       "source": "Maison&Objet, \"Rising Talent Awards, 8 to 12 September 2022,\" press release (PDF, English edition, file dated 2 June 2022)",
       "doi": "https://edmmo.s3.amazonaws.com/Website__donwload/Press/Press_2022-06-02_Press_release_RTA_Maison%26Objet_Paris_sept_2022+-+ENG.pdf",
       "group": "primary",
-      "note": "Used here for: Primary source for the 2022 Rising Talents: the spotlight on the Netherlands, the jury, the Atelier Fig. page and the Hoogvliet quotation. Read in full (24 pages, text extracted 9 November 2026). Its account of the Gravity method is not used (package gate).",
+      "note": "Primary source for the 2022 Rising Talents: the spotlight on the Netherlands, the jury, the Atelier Fig. page and the Hoogvliet quotation. Read in full, as text (24 pages).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4215,7 +4215,7 @@
       "source": "Rebecca N. Thienes, \"Maison&Objet highlights Dutch design through Rising Talent Awards program,\" Interior Design, 11 September 2022",
       "doi": "https://interiordesign.net/designwire/maison-and-objet-dutch-design-rising-talent-awards-program/",
       "group": "primary",
-      "note": "Supports the 2022 Rising Talents drawn from Dutch design (designers educated or based in the Netherlands) and the jury names. Read in full through a page reader that summarizes; no direct quotation used.",
+      "note": "Supports the 2022 Rising Talents drawn from Dutch design (designers educated or based in the Netherlands) and the jury names. Read as a page summary, not in full; no direct quotation used.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4247,7 +4247,7 @@
       "source": "Dutch Design Week, \"Tafelwerk,\" DDW25 archive page",
       "doi": "https://ddw.nl/en/programme/archive/2025/tafelwerk",
       "group": "primary",
-      "note": "Supports the 2025 group show and the Voertaal Studio dinners. Read in full (entity sheet crawl, 22 and 24 October, and search result text 28 October).",
+      "note": "Supports the 2025 group show and the Voertaal Studio dinners. Read from collected page text and search result text.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4276,10 +4276,10 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "Spode Museum Trust, \"Development of Bone China.\" The live page at spodeceramics.com returned 503 for the whole site on 9 November 2026; cited from the Internet Archive capture of 21 October 2026",
+      "source": "Spode Museum Trust, \"Development of Bone China.\" Cited from the Internet Archive capture of 21 October 2026",
       "doi": "https://web.archive.org/web/20261021160247/www.spodeceramics.com/pottery/ceramics/development-bone-china",
       "group": "official",
-      "note": "Supports the 25/25/50 formula, marketing by 1800 and the archive note on leg bones. Read in full (capture re-read 9 November 2026; all three passages present).",
+      "note": "Supports the 25/25/50 formula, marketing by 1800 and the archive note on leg bones. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4287,7 +4287,7 @@
       "source": "The Metropolitan Museum of Art, \"Plate with rocks, flowers, and birds,\" J. Spode, about 1815, accession 1995.268.67",
       "doi": "https://www.metmuseum.org/art/collection/search/208277",
       "group": "official",
-      "note": "Supports the date, maker and material (\"Bone porcelain with colored enamels over transparent glaze\") and photo. Read in full through the Met collection API (object 208277, isPublicDomain true, checked 9 November 2026); the web page rate-limits automated reads.",
+      "note": "Supports the date, maker and material (\"Bone porcelain with colored enamels over transparent glaze\") and photo. Read in full in the Met's online collection data; the web page was not read.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4324,7 +4324,7 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "Wellcome Collection, catalogue entry for Pirogov, Anatome topographica (Petropoli: Trey, 1852 to 1859)",
+      "source": "Wellcome Collection, catalog entry for Pirogov, Anatome topographica (Petropoli: Trey, 1852 to 1859)",
       "doi": "https://wellcomecollection.org/works/snbw25qj",
       "group": "primary",
       "note": "Supports the four volumes and four atlases. Read in full through the Wellcome catalogue API; the web page rate-limits automated reads.",
@@ -4351,7 +4351,7 @@
       "source": "Skedros JG, Brand RA, \"Biographical sketch: Georg Hermann von Meyer (1815 to 1892),\" Clinical Orthopaedics and Related Research 469, no. 11 (2011): 3072 to 3076",
       "doi": "https://doi.org/10.1007/s11999-011-2040-6",
       "group": "primary",
-      "note": "Supports the 1866 Zurich meeting, Culmann's suggestion, the 1867 composite, Wolff's Law, the 1892 book and the right-angle caution. The reprint (entry 24) lists Wolff as an MD in Berlin. Read in full.",
+      "note": "Supports the 1866 Zurich meeting, Culmann's suggestion, the 1867 composite, Wolff's Law, the 1892 book and the right-angle caution. The reprint lists Wolff as an MD in Berlin. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4379,7 +4379,7 @@
       "url": "https://www.atelierfig.com/kopie-van-frame-cabinets"
      },
      {
-      "point": "The tray at breakfast may be ceramic and may be Fringe, but the studio's pages do not show it, so this piece calls it a cut grid holding food.",
+      "point": "The tray at breakfast may be ceramic and may be Fringe, but the studio's pages do not show it.",
       "source": "Atelier Fig., \"Fringe.\"",
       "url": "https://www.atelierfig.com/kopie-van-frame-cabinets"
      },
@@ -4389,8 +4389,8 @@
       "url": "https://doi.org/10.1007/s11999-011-2040-6"
      },
      {
-      "point": "The Spode note does not say which part of the bone was meant, so this piece claims no more for it than the words on the page.",
-      "source": "Spode Museum Trust, \"Development of Bone China.\" The live page at spodeceramics.com returned 503 for the whole site on 9 November 2026; cited from the Internet Archive capture of 21 October 2026",
+      "point": "The Spode note does not say which part of the bone was meant.",
+      "source": "Spode Museum Trust, \"Development of Bone China.\" Cited from the Internet Archive capture of 21 October 2026",
       "url": "https://web.archive.org/web/20261021160247/www.spodeceramics.com/pottery/ceramics/development-bone-china"
      }
     ],
@@ -4404,7 +4404,7 @@
       {
        "title": "Atelier Fig., the studio's site with its Fringe, Gravity and Frame Cabinets work",
        "url": "https://www.atelierfig.com/",
-       "why": "A primary place to read more."
+       "why": "The studio's own site."
       }
      ],
      "serious": [
@@ -4423,12 +4423,12 @@
       {
        "title": "Wolff's 1869 note in English, for the original argument in two pages",
        "url": "https://doi.org/10.1007/s11999-011-2041-5",
-       "why": "A primary place to read more."
+       "why": "Wolff's own argument, in English."
       },
       {
        "title": "Garrison-Morton-Norman's cross-sectional anatomy list, a guide to the frozen-section atlases from de Riemer onward",
        "url": "https://historyofmedicine.com/id/950",
-       "why": "A primary place to read more."
+       "why": "A guide to the atlases and who made them."
       }
      ]
     },
@@ -4504,19 +4504,19 @@
     "claims": [
      {
       "claim": "The Biodesign Warehouse was set up as a department store where making starts with growing.",
-      "source": "Dutch Design Week, \"The Biodesign Warehouse, Department Store for Life,\" programme page, DDW26 (archived)",
+      "source": "Dutch Design Week, \"The Biodesign Warehouse, Department Store for Life,\" program page, DDW26 (archived)",
       "where": "programme page",
       "study": "festival listing"
      },
      {
-      "claim": "Nick van Biezen's lab at BlueCity has fermentor systems from 2 to 20 liters.",
-      "source": "Dutch Design Week, \"The Fermentor,\" programme page, DDW26",
+      "claim": "Nick van Biezen's lab at BlueCity has fermenter systems from 2 to 20 liters.",
+      "source": "Dutch Design Week, \"The Fermentor,\" program page, DDW26",
       "where": "programme page",
       "study": "festival listing"
      },
      {
       "claim": "Fungkee's coating aims to enhance water repellency while preserving compostability.",
-      "source": "Dutch Design Week, \"Fungkee Supercoating,\" programme page, DDW26",
+      "source": "Dutch Design Week, \"Fungkee Supercoating,\" program page, DDW26",
       "where": "programme page",
       "study": "the project's own stated aim"
      },
@@ -4528,7 +4528,7 @@
      },
      {
       "claim": "Novya's platform produces blue-violet with yellow in development, shown on cotton, merino wool, bacterial cellulose and polyamide.",
-      "source": "Dutch Design Week, \"Scarves and materials dyed with yeast colourants\" (Novya Biotech), programme page, DDW26",
+      "source": "Dutch Design Week, \"Scarves and materials dyed with yeast colourants\" (Novya Biotech), program page, DDW26",
       "where": "programme page",
       "study": "festival listing"
      },
@@ -4553,7 +4553,7 @@
     ],
     "annotations": [
      {
-      "source": "Dutch Design Week, \"The Biodesign Warehouse, Department Store for Life,\" programme page, DDW26 (archived)",
+      "source": "Dutch Design Week, \"The Biodesign Warehouse, Department Store for Life,\" program page, DDW26 (archived)",
       "doi": "https://ddw.nl/en/programme/archive/2026/the-biodesign-warehouse-department-store-for-life-1",
       "group": "primary",
       "note": "Supports the store framing, entering the market, not a distant future. Read in full.",
@@ -4569,7 +4569,7 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "Dutch Design Week, \"The Fermentor,\" programme page, DDW26",
+      "source": "Dutch Design Week, \"The Fermentor,\" program page, DDW26",
       "doi": "https://ddw.nl/en/programme/archive/2026/the-fermentor",
       "group": "primary",
       "note": "Supports the heart of the warehouse line, working horses, 30 years, 2021, BlueCity, 2 to 20 liters, the project list and the living systems line. Read in full.",
@@ -4585,7 +4585,7 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "Dutch Design Week, \"Fungkee Supercoating,\" programme page, DDW26",
+      "source": "Dutch Design Week, \"Fungkee Supercoating,\" program page, DDW26",
       "doi": "https://ddw.nl/en/programme/archive/2026/fungkee-supercoating-1",
       "group": "primary",
       "note": "Supports the makers, the PFAS problem sentence, the aims, the two routes, screening of local species and the tagline. Read in full.",
@@ -4596,7 +4596,7 @@
       "source": "RIVM (National Institute for Public Health and the Environment, the Netherlands), \"PFAS.\"",
       "doi": "https://www.rivm.nl/en/pfas",
       "group": "primary",
-      "note": "Supports the definition of PFAS as human-made substances that repel water, grease and dirt. Read in full (added at the stage 2 fact check).",
+      "note": "Supports the definition of PFAS as human-made substances that repel water, grease and dirt. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4636,7 +4636,7 @@
       "source": "Moniot M, Lavergne RA, Morel T, et al., \"Hormographiella aspergillata: an emerging basidiomycete in the clinical setting? A case report and literature review,\" BMC Infectious Diseases 20 (2020): 945",
       "doi": "https://doi.org/10.1186/s12879-020-05679-z",
       "group": "review",
-      "note": "Supports the habitats, the link to Coprinopsis cinerea, horse dung, the risk in weakened immunity, and photo (figure 3, CC BY 4.0). Read in full for the introduction, discussion and figure 3 legend.",
+      "note": "Supports the habitats, the link to Coprinopsis cinerea, horse dung, the risk in weakened immunity, and the photo (figure 3, CC BY 4.0). Read in full for the introduction, discussion and figure 3 legend.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4652,7 +4652,7 @@
       "source": "Zampieri F, Wösten HAB, Scholtmeijer K, \"Creating surface properties using a palette of hydrophobins,\" Materials 3, no. 9 (2010): 4607 to 4625",
       "doi": "https://doi.org/10.3390/ma3094607",
       "group": "primary",
-      "note": "Supports hydrophobins, SC3, self-assembly, the cysteine bridges, two classes, spores, and photo (figure 2, CC BY 3.0). Read in full for the abstract, introduction, function sections and figure 2 legend.",
+      "note": "Supports hydrophobins, SC3, self-assembly, the cysteine bridges, two classes, spores, and the photo (figure 2, CC BY 3.0). Read in full for the abstract, introduction, function sections and figure 2 legend.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -4665,7 +4665,7 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "Dutch Design Week, \"Scarves and materials dyed with yeast colourants\" (Novya Biotech), programme page, DDW26",
+      "source": "Dutch Design Week, \"Scarves and materials dyed with yeast colourants\" (Novya Biotech), program page, DDW26",
       "doi": "https://ddw.nl/en/programme/archive/2026/novya-biotech-1",
       "group": "primary",
       "note": "Supports Wageningen, the colors, the four substrates, the brew line, the yeast lines, the alternative to petrochemical dyes, the bacterial cellulose, brands and manufacturers, and \"Founded in 2026.\" Read in full.",
@@ -4713,7 +4713,7 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "Dutch Design Week, \"SQIM Srl / Ephea,\" programme page, DDW26",
+      "source": "Dutch Design Week, \"SQIM Srl / Ephea,\" program page, DDW26",
       "doi": "https://ddw.nl/en/programme/archive/2026/sqim-srl-ephea",
       "group": "primary",
       "note": "Supports SQIM, soft refined materials, Montalti, Balenciaga and Bottega Veneta, and the name. Read in full.",
@@ -4788,12 +4788,12 @@
     "could_be_wrong": [
      {
       "point": "No published data could be found for the Fungkee coating's water repellency, PFAS content or compostability. The tagline calls it 100% biobased, while the longer text frames its benefits as aims.",
-      "source": "Dutch Design Week, \"Fungkee Supercoating,\" programme page, DDW26",
+      "source": "Dutch Design Week, \"Fungkee Supercoating,\" program page, DDW26",
       "url": "https://ddw.nl/en/programme/archive/2026/fungkee-supercoating-1"
      },
      {
-      "point": "The sources read here do not name the molecule, and no published data could be found on how the colorant behaves on skin.",
-      "source": "Dutch Design Week, \"Scarves and materials dyed with yeast colourants\" (Novya Biotech), programme page, DDW26",
+      "point": "The festival page and the Wageningen University & Research pages cited do not name the molecule, and no published data could be found on how the colorant behaves on skin.",
+      "source": "Dutch Design Week, \"Scarves and materials dyed with yeast colourants\" (Novya Biotech), program page, DDW26",
       "url": "https://ddw.nl/en/programme/archive/2026/novya-biotech-1"
      },
      {
@@ -4812,7 +4812,7 @@
       {
        "title": "OpenStax Biology 2e, chapter 24, on fungi",
        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi",
-       "why": "A primary place to read more."
+       "why": "A free textbook chapter on fungi."
       },
       {
        "title": "Wageningen University & Research on Novya",
@@ -4848,7 +4848,7 @@
     "listen_watch": [],
     "glossary": [
      {
-      "term": "Fermentor",
+      "term": "Fermenter",
       "plain": "A vessel that keeps a living culture at the right temperature, food and oxygen while it grows."
      },
      {
@@ -22576,7 +22576,7 @@
       "source": "Dutch Design Week, \"NEW STUDIO SUPER SHOW,\" DDW26 (archived)",
       "doi": "https://ddw.nl/en/programme/archive/2026/new-studio-super-show",
       "group": "primary",
-      "note": "Used here for: The studio address, the move in early 2026, the wood and metal workshop, the 50 chairs, the two years, the new Splitted pieces, Merijn Kavelaars and Stichting Cultuur Eindhoven. Read in full.",
+      "note": "Supports: The studio address, the move in early 2026, the wood and metal workshop, the 50 chairs, the two years, the new Splitted pieces, Merijn Kavelaars and Stichting Cultuur Eindhoven. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22584,7 +22584,7 @@
       "source": "Dutch Design Week, press kit for \"NEW STUDIO SUPER SHOW,\" DDW26 (PDF and two images)",
       "doi": "https://ddw.nl/programme/2028/press-kit.zip",
       "group": "primary",
-      "note": "Used here for: The Kavelaars installation, the cardboard world, the quotations on fast, intuitive making and the photo of three new collections. Read in full.",
+      "note": "Supports: The Kavelaars installation, the cardboard world, the quotations on fast, intuitive making and the photo of three new collections. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22592,7 +22592,7 @@
       "source": "Dezeen, Jane Englefield and Jennifer Hahn, \"Ten things to have on your radar ahead of Dutch Design Week 2026,\" 12 October 2026",
       "doi": "https://www.dezeen.com/2026/10/12/ten-exhibitions-installations-dutch-design-week-2026/",
       "group": "primary",
-      "note": "Used here for: The chair show stepping away from the split-wood style. Read in full.",
+      "note": "Supports: The chair show stepping away from the split-wood style. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22600,7 +22600,7 @@
       "source": "Dutch Design Week, \"Design by Resonance,\" DDW26 (archived)",
       "doi": "https://ddw.nl/en/programme/archive/2026/design-by-resonance",
       "group": "primary",
-      "note": "Used here for: The Hallenweg 7 show with Muziek&Ko and Harmen Brethouwer, and the colophon's misspelling. Read in full.",
+      "note": "Supports: The Hallenweg 7 show with Muziek&Ko and Harmen Brethouwer, and the colophon's misspelling. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22608,7 +22608,7 @@
       "source": "Dutch Design Week, \"Woensel-West Design,\" DDW26 (archived)",
       "doi": "https://ddw.nl/en/programme/archive/2026/woensel-west-design",
       "group": "primary",
-      "note": "Used here for: The museum's address and description, Tante Netty as host, and the show's featured makers. Read in full.",
+      "note": "Supports: The museum's address and description, Tante Netty as host, and the show's featured makers. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22616,7 +22616,7 @@
       "source": "Dutch Design Week, \"Woensel-West Design,\" entry at Klokgebouw Outside, DDW26 (archived)",
       "doi": "https://ddw.nl/en/programme/archive/2026/woensel-west-design-1",
       "group": "primary",
-      "note": "Used here for: The gallery credit to Werkplaats Buurt and Studio Woensel-West with Teun Zwets, and the image file name. Read in full; image opened for reference only.",
+      "note": "Supports: The gallery credit to Werkplaats Buurt and Studio Woensel-West with Teun Zwets, and the image file name. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22624,7 +22624,7 @@
       "source": "Dutch Design Week, \"Splitted: Wall Works,\" DDW26 (archived)",
       "doi": "https://ddw.nl/en/programme/archive/2026/splitted-wall-works",
       "group": "primary",
-      "note": "Used here for: The venue, the new presentation at Piet Hein Eek, the wall objects, the method, the lacquer, and the birth year, school, studio and shows abroad. Read in full.",
+      "note": "Supports: The venue, the new presentation at Piet Hein Eek, the wall objects, the method, the lacquer, and the birth year, school, studio and shows abroad. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22632,7 +22632,7 @@
       "source": "Dutch Design Week, \"Splitted: Wall Works,\" Dutch page, DDW26 (archived)",
       "doi": "https://ddw.nl/nl/programma/archief/2026/splitted-wall-works",
       "group": "primary",
-      "note": "Used here for: \"bij Piet Hein Eek,\" splijten and breuklijnen. Read in full.",
+      "note": "Supports: \"bij Piet Hein Eek,\" splijten and breuklijnen. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22640,7 +22640,7 @@
       "source": "Dutch Design Week, press kit for \"Splitted: Wall Works,\" DDW26 (PDF and one image)",
       "doi": "https://ddw.nl/programme/2145/press-kit.zip",
       "group": "primary",
-      "note": "Used here for: The repeated method text and the medicine cabinet image. Read in full.",
+      "note": "Supports: The repeated method text and the medicine cabinet image. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22648,7 +22648,7 @@
       "source": "Amy Frearson, \"Teun Zwets creates show home with glossy furniture and cardboard bathroom,\" Dezeen, 29 October 2024",
       "doi": "https://www.dezeen.com/2024/10/29/teun-zwets-dutch-design-week-splitted-furniture/",
       "group": "primary",
-      "note": "Used here for: Douglas fir split with an axe, the plywood panels, sanding and lacquer, the brush sanding quotation, the 2023 debut, the 2024 sofa and armchair and the Piet Hein Eek factory. Read in full.",
+      "note": "Supports: Douglas fir split with an axe, the plywood panels, sanding and lacquer, the brush sanding quotation, the 2023 debut, the 2024 sofa and armchair and the Piet Hein Eek factory. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22656,7 +22656,7 @@
       "source": "Jane Englefield, \"Six statement furniture projects by rising stars from the Dutch design scene,\" Dezeen, 28 October 2024",
       "doi": "https://www.dezeen.com/2024/10/28/six-statement-furniture-projects-rising-stars-dutch-design/",
       "group": "primary",
-      "note": "Used here for: Split Douglas fir with colored lacquer and the campfire quotation. Read in full.",
+      "note": "Supports: Split Douglas fir with colored lacquer and the campfire quotation. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22664,7 +22664,7 @@
       "source": "Kazerne, \"Teun Zwets wins Kazerne Design Award 2021,\" 17 September 2021, Internet Archive snapshot",
       "doi": "https://web.archive.org/web/20230129200024/kazerne.com/en/2021/09/17/teun-zwets-wins-kazerne-design-award-2021/",
       "group": "primary",
-      "note": "Used here for: The award, Teunland, the 5,000 euros, the eight nominees and the less-than-a-day making. Read in full.",
+      "note": "Supports: The award, Teunland, the 5,000 euros, the eight nominees and the less-than-a-day making. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22672,7 +22672,7 @@
       "source": "Fuorisalone.it, designer page \"Teun Zwets\"",
       "doi": "https://www.fuorisalone.it/en/designer/1307/Zwets-Teun",
       "group": "primary",
-      "note": "Used here for: The 2022 Dutch Atelier listing at Atelier Kondakji in Milan and the designer's own statement. Read in full.",
+      "note": "Supports: The 2022 Dutch Atelier listing at Atelier Kondakji in Milan and the designer's own statement. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22680,7 +22680,7 @@
       "source": "Dutch Design Week, \"Workshop Wanted,\" DDW25 (archived)",
       "doi": "https://ddw.nl/en/programme/archive/2025/workshop-wanted",
       "group": "primary",
-      "note": "Used here for: The trailer tour, the statement about workspace and the Sectie-C figures. Read in full.",
+      "note": "Supports: The trailer tour, the statement about workspace and the Sectie-C figures. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22688,7 +22688,7 @@
       "source": "Forest Products Laboratory, Wood Handbook, FPL-GTR-282, USDA Forest Service, 2021, chapter 3, \"Structure and Function of Wood\", Alex Wiedenhoeft and Thomas L. Eberhardt",
       "doi": "https://research.fs.usda.gov/download/treesearch/62242.pdf",
       "group": "book",
-      "note": "Used here for: The axial and radial systems, the radial plane, tracheids, rays, resin canals and figure 3-8. Structure sections read in full.",
+      "note": "Supports: The axial and radial systems, the radial plane, tracheids, rays, resin canals and figure 3-8. Structure sections read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22696,7 +22696,7 @@
       "source": "Forest Products Laboratory, Wood Handbook (2021), chapter 5, \"Mechanical Properties of Wood\"",
       "doi": "https://research.fs.usda.gov/download/treesearch/62244.pdf",
       "group": "book",
-      "note": "Used here for: Orthotropy, tension perpendicular to grain, the coast Douglas-fir values in Table 5-3a, the spiral grain test and figure 5-1. Sections on these read in full.",
+      "note": "Supports: Orthotropy, tension perpendicular to grain, the coast Douglas-fir values in Table 5-3a, the spiral grain test and figure 5-1. Sections on these read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22704,7 +22704,7 @@
       "source": "Roland Ennos and J.A. Ventura Oliveira, \"The Mechanics of Splitting Wood and the Design of Neolithic Woodworking Tools,\" EXARC Journal 2017, no. 4",
       "doi": "https://exarc.net/issue-2017-4/ea/mechanics-splitting-wood-and-design-neolithic-woodworking-tools",
       "group": "primary",
-      "note": "Used here for: The tracheid explanation, the 8 to 10 times and 50 to 100 times figures, radial against tangential splitting, splitting's history, wedges, split planks, knot-free trunks and the friction finding. Peer-reviewed, open access. Read in full.",
+      "note": "Supports: The tracheid explanation, the 8 to 10 times and 50 to 100 times figures, radial against tangential splitting, splitting's history, wedges, split planks, knot-free trunks and the friction finding. Peer-reviewed, open access. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22712,7 +22712,7 @@
       "source": "Simon A. Eugster, \"Ash stem split into staves,\" photograph, 27 June 2010, Wikimedia Commons, CC BY-SA 3.0",
       "doi": "https://commons.wikimedia.org/wiki/File:Ash_stem_split_into_staves.jpg",
       "group": "primary",
-      "note": "Used here for: The photo of split staves. File page read in full.",
+      "note": "Supports: The photo of split staves. File page read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22720,7 +22720,7 @@
       "source": "Luigi Chiesa, \"Cunei nel tronco,\" photograph, 11 June 2006, Wikimedia Commons, CC BY-SA 3.0",
       "doi": "https://commons.wikimedia.org/wiki/File:Cunei_nel_tronco.jpg",
       "group": "primary",
-      "note": "Used here for: The photo of wedges in a log. File page read in full.",
+      "note": "Supports: The photo of wedges in a log. File page read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22728,7 +22728,7 @@
       "source": "Etymologiebank (Instituut voor de Nederlandse Taal), \"splijten\"",
       "doi": "https://etymologiebank.nl/trefwoord/splijten",
       "group": "primary",
-      "note": "Used here for: The meaning, the 1240 date and the related words. Read in full.",
+      "note": "Supports: The meaning, the 1240 date and the related words. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22736,7 +22736,7 @@
       "source": "Etymologiebank, \"klieven\"",
       "doi": "https://etymologiebank.nl/trefwoord/klieven",
       "group": "primary",
-      "note": "Used here for: The 1290 date, the link to cleave, kloven, French cliver, Esperanto klivi and the 1351 medical use. Read in full.",
+      "note": "Supports: The 1290 date, the link to cleave, kloven, French cliver, Esperanto klivi and the 1351 medical use. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22744,7 +22744,7 @@
       "source": "Rijksmuseum, \"De houtklover,\" Cornelis Steffelaar, etching, 1807 to 1861, RP-P-1882-A-5416",
       "doi": "https://www.rijksmuseum.nl/en/collection/object/De-houtklover--ea33da51059376f7c86bdd254093bdb1",
       "group": "official",
-      "note": "Used here for: The title, maker, date, the museum's description and the etching. Object data read in full.",
+      "note": "Supports: The title, maker, date, the museum's description and the etching. Object data read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22752,7 +22752,7 @@
       "source": "Henry Gray, Anatomy of the Human Body (1918), figure 413, drawing credited to Henry Vandyke Carter",
       "doi": "https://commons.wikimedia.org/wiki/File:Gray413.png",
       "group": "book",
-      "note": "Used here for: The arm cross section and its labels. Viewed in full.",
+      "note": "Supports: The arm cross section and its labels. Viewed in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22760,7 +22760,7 @@
       "source": "OpenStax, Anatomy and Physiology 2e, section 10.2, \"Skeletal Muscle\"",
       "doi": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
       "group": "book",
-      "note": "Used here for: The epimysium, perimysium, endomysium and fascicles. Read in full for the connective tissue section.",
+      "note": "Supports: The epimysium, perimysium, endomysium and fascicles. Read in full for the connective tissue section.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22768,7 +22768,7 @@
       "source": "Gatt A, Agarwal S, Zito PM, \"Anatomy, Fascia Layers,\" StatPearls (2023), PMID 30252294",
       "doi": "https://europepmc.org/article/MED/30252294",
       "group": "review",
-      "note": "Used here for: The jobs of fascia and its traditional surgical use. Chapter text read in full through Europe PMC.",
+      "note": "Supports: The jobs of fascia and its traditional surgical use. Chapter text read in full through Europe PMC.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22776,7 +22776,7 @@
       "source": "Etymologiebank, \"fascia\"",
       "doi": "https://etymologiebank.nl/trefwoord/fascia",
       "group": "primary",
-      "note": "Used here for: The Latin meaning and fascis. Read in full.",
+      "note": "Supports: The Latin meaning and fascis. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22784,7 +22784,7 @@
       "source": "Etymologiebank, \"fascikel\"",
       "doi": "https://etymologiebank.nl/trefwoord/fascikel",
       "group": "primary",
-      "note": "Used here for: Fasciculus as a diminutive of fascis. Read in full.",
+      "note": "Supports: Fasciculus as a diminutive of fascis. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22793,7 +22793,7 @@
       "doi": "https://doi.org/10.1002/ca.23423",
       "open_access": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852276/",
       "group": "primary",
-      "note": "Used here for: The two definitions, the link to the Terminologia Anatomica, the scalpel criterion and the iliotibial band example. Read in full through Europe PMC.",
+      "note": "Supports: The two definitions, the link to the Terminologia Anatomica, the scalpel criterion and the iliotibial band example. Read in full through Europe PMC.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22801,7 +22801,7 @@
       "source": "FIPAT, Terminologia Anatomica, 2nd edition (2019), Part II, note 285, \"Fasciae\"",
       "doi": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
       "group": "official",
-      "note": "Used here for: The definition of fascia and how fasciae form. Note read in full.",
+      "note": "Supports: The definition of fascia and how fasciae form. Note read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -22809,14 +22809,14 @@
       "source": "Andrew Morton, \"A dissection of the groin, showing the fascia, blood-vessels and lymphatic vessels,\" lithograph, 1839, Wellcome Collection",
       "doi": "https://wellcomecollection.org/works/qkz6zae8",
       "group": "official",
-      "note": "Used here for: The dissection plate. Catalog entry read in full.",
+      "note": "Supports: The dissection plate. Catalog entry read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      }
     ],
     "could_be_wrong": [
      {
-      "point": "The speech software heard the first name on the tape as Tim in every run. The identification as Teun Zwets rests on DDW's list of makers and on the matching description, so it is very likely, not certain.",
+      "point": "The name on the tape is unclear. Automatic transcripts gave the first name as Tim every time. The identification as Teun Zwets rests on DDW's list of makers and on the matching description, so it is very likely, not certain.",
       "source": "Dutch Design Week, \"Woensel-West Design,\" DDW26 (archived)",
       "url": "https://ddw.nl/en/programme/archive/2026/woensel-west-design"
      },
@@ -22946,7 +22946,7 @@
     "start_here": {
      "summary": [
       "At Dutch Design Week 2026, the student collective Het Beun Collectief showed Heavy Metals, a show about metal, in its Eindhoven workshop.",
-      "Three steel machine parts on a bench held candles. No source names them, and the piece reads them as tool holders from the photo.",
+      "Three steel machine parts on a bench held candles. No source names them, but in the photo they look like tool holders.",
       "The show's text said society built itself with a spine of metals, a phrase the piece follows into coins, candlesticks and bones."
      ],
      "how_sure": "moderate",
@@ -23092,7 +23092,7 @@
       "source": "US Patent 5,593,258, \"Tool holder,\" filed October 3, 1995, published January 14, 1997",
       "doi": "https://patents.google.com/patent/US5593258A/en",
       "group": "primary",
-      "note": "Used here for: the tapered bore, the 7/24 taper as an international standard, the matching shank and flange, and the pull stud; Fig. 1 is a long-form image. Background, summary and first embodiment read in full.",
+      "note": "Used here for: the tapered bore, the 7/24 taper as an international standard, the matching shank and flange, and the pull stud. Background, summary and first embodiment read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23172,7 +23172,7 @@
       "source": "Rijksmuseum, \"Kwartje uit 1928 met beeldenaar van Wilhelmina in rozenrand,\" BK-2010-2-422",
       "doi": "https://www.rijksmuseum.nl/nl/collectie/object/BK-2010-2-422--a8335538b28f345ce1b5087f588a4e42",
       "group": "official",
-      "note": "Used here for: the maker, place, dates, silver, size and the Unger gift; a long-form image. Read in full.",
+      "note": "Used here for: the maker, place, dates, silver, size and the Unger gift. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23234,7 +23234,7 @@
       "url": "https://ddw.nl/en/programme/heavy-metals"
      },
      {
-      "point": "The collective does not say where its name comes from, so the piece does not link Beun to the word beunhaas.",
+      "point": "The collective does not say where its name comes from, so any link between Beun and the word beunhaas is unconfirmed.",
       "source": "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, entry \"beunhaas,\" via Etymologiebank",
       "url": "https://etymologiebank.nl/trefwoord/beunhaas"
      },
@@ -23244,7 +23244,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6339990/"
      },
      {
-      "point": "The 1907 date comes from a secondary profile. The patent's scanned text garbles the filing day, so only the month and year are used.",
+      "point": "The 1907 date comes from a secondary profile. The filing day is not readable in the patent's scanned text, so only the month and year are given.",
       "source": "L.H. Baekeland, US Patent 942,699",
       "url": "https://patents.google.com/patent/US942699A/en"
      },
@@ -23443,7 +23443,7 @@
       "source": "Dutch Design Week, \"Heavy Metals,\" DDW26 program page (archived)",
       "doi": "https://ddw.nl/en/programme/heavy-metals",
       "group": "official",
-      "note": "Used here for: the Piet Hein Eek location at Halvemaanstraat 30, the Strijp T+R area and Het Beun Collectief's description. Read in full.",
+      "note": "Supports: the Piet Hein Eek location at Halvemaanstraat 30, the Strijp T+R area and Het Beun Collectief's description. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23451,7 +23451,7 @@
       "source": "Dutch Design Week, Flickr album \"2023 | Kiwano\"",
       "doi": "https://www.flickr.com/photos/dutchdesignweekeindhoven/albums/72177720312585173",
       "group": "official",
-      "note": "Used here for: Kiwano's 2023 DDW presentation at Strijp-TR. Album page viewed; no photo from it is used.",
+      "note": "Supports: Kiwano's 2023 DDW presentation at Strijp-TR. Album page viewed.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23459,7 +23459,7 @@
       "source": "Kiwano, contact page",
       "doi": "https://kiwanoconcept.com/pages/contact-us",
       "group": "primary",
-      "note": "Used here for: the studio address. Read in full on 2 November 2026.",
+      "note": "Supports: the studio address. Read in full on 2 November 2026.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23467,7 +23467,7 @@
       "source": "Kiwano, home page",
       "doi": "https://kiwanoconcept.com/",
       "group": "primary",
-      "note": "Used here for: \"Natural Stone Decor,\" the product materials (travertine, pink marble, Rosso Levanto marble), the hospitality work and the care advice on hot or acidic items. Read in full on 2 November 2026.",
+      "note": "Supports: \"Natural Stone Decor,\" the product materials (travertine, pink marble, Rosso Levanto marble), the hospitality work and the care advice on hot or acidic items. Read in full on 2 November 2026.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23475,7 +23475,7 @@
       "source": "Kiwano, about us",
       "doi": "https://kiwanoconcept.com/pages/about-us",
       "group": "primary",
-      "note": "Used here for: the 2017 start as a multidisciplinary concept store in Strijp-S, the move to its own collections mainly in marble and travertine, and rough forms from different regions of Turkey. Read in full on 2 November 2026.",
+      "note": "Supports: the 2017 start as a multidisciplinary concept store in Strijp-S, the move to its own collections mainly in marble and travertine, and rough forms from different regions of Turkey. Read in full on 2 November 2026.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23483,7 +23483,7 @@
       "source": "Viaduct, \"Kiwano Concept,\" brand page",
       "doi": "https://www.viaduct.co.uk/brands/kiwano-concept",
       "group": "primary",
-      "note": "Used here for: the 2017 start in Strijp-S and stone sourced from Turkey, shaped and then refined and assembled in the studio. A retailer's text. Read in full.",
+      "note": "Supports: the 2017 start in Strijp-S and stone sourced from Turkey, shaped and then refined and assembled in the studio. A retailer's text. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23491,7 +23491,7 @@
       "source": "Monica T. Price, \"More about alabaster and travertine,\" Oxford University Museum of Natural History, Corsi collection, 2012",
       "doi": "https://www.oum.ox.ac.uk/corsi/files/pdf/Alabaster-travertine.pdf",
       "group": "official",
-      "note": "Used here for: the geologist's definition of marble, the uses of alabaster and onyx marble, hot-spring and river travertine, Tivoli, weathering, holes and resin, tufa, iron-tinted travertine and the Pamukkale sample. Read in full (two pages).",
+      "note": "Supports: the geologist's definition of marble, the uses of alabaster and onyx marble, hot-spring and river travertine, Tivoli, weathering, holes and resin, tufa, iron-tinted travertine and the Pamukkale sample. Read in full (two pages).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23499,7 +23499,7 @@
       "source": "The Open University, UK Virtual Microscope, \"Limestone, Purbeck marble\"",
       "doi": "https://www.virtualmicroscope.org/content/limestone-purbeck-marble",
       "group": "official",
-      "note": "Used here for: \"In geology marble implies heating and high pressure\" and the unmetamorphosed Purbeck limestone. Read in full.",
+      "note": "Supports: \"In geology marble implies heating and high pressure\" and the unmetamorphosed Purbeck limestone. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23507,7 +23507,7 @@
       "source": "The Open University, UK Virtual Microscope, \"Contact metamorphosed limestone\"",
       "doi": "https://www.virtualmicroscope.org/content/contact-metamorphosed-limestone",
       "group": "official",
-      "note": "Used here for: the Isle of Rum marble and its recrystallized calcite. Read in full.",
+      "note": "Supports: the Isle of Rum marble and its recrystallized calcite. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23515,7 +23515,7 @@
       "source": "The Open University, UK Virtual Microscope, \"Marble, Donegal\"",
       "doi": "https://www.virtualmicroscope.org/content/marble-donegal",
       "group": "official",
-      "note": "Used here for: the Donegal marble, about 480 million years old, mostly calcite. Read in full.",
+      "note": "Supports: the Donegal marble, about 480 million years old, mostly calcite. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23523,7 +23523,7 @@
       "source": "GeoDIL, sample 506, \"Marble,\" photo by Nessa Eull, Commons file page",
       "doi": "https://commons.wikimedia.org/wiki/File:Marble_(GeoDIL_number_-_506).jpg",
       "group": "official",
-      "note": "Used here for: the marble photo and the sample's description. Read in full.",
+      "note": "Supports: the marble photo and the sample's description. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23531,7 +23531,7 @@
       "source": "Dexter Perkins, Mineralogy, section 3.9, \"Reaction to Dilute Hydrochloric Acid,\" Geosciences LibreTexts",
       "doi": "https://geo.libretexts.org/Bookshelves/Geology/Mineralogy_(Perkins_et_al.)/03%3A_Mineral_Properties/3.09%3A_Reaction_to_Dilute_Hydrochloric_Acid",
       "group": "book",
-      "note": "Used here for: the calcite fizz test, the dolomite powder note and geologists carrying acid in the field. Read in full.",
+      "note": "Supports: the calcite fizz test, the dolomite powder note and geologists carrying acid in the field. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23539,7 +23539,7 @@
       "source": "Maine Geological Survey, \"Activity 20: Testing the Hardness of Common Minerals\"",
       "doi": "https://apps.web.maine.gov/dacf/mgs/education/lessons/act20.pdf",
       "group": "official",
-      "note": "Used here for: calcite at 3, a pocket knife at 5 and window glass at 5.5 on the Mohs scale. Read in full.",
+      "note": "Supports: calcite at 3, a pocket knife at 5 and window glass at 5.5 on the Mohs scale. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23547,7 +23547,7 @@
       "source": "Oxford University Museum of Natural History, Corsi collection, stone 484",
       "doi": "https://www.oum.ox.ac.uk/corsi/stones/view/484",
       "group": "official",
-      "note": "Used here for: \"the best known source of red serpentinites in Italy\" and \"misclassified it among his marbles\". Read in full.",
+      "note": "Supports: \"the best known source of red serpentinites in Italy\" and \"misclassified it among his marbles\". Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23555,7 +23555,7 @@
       "source": "GeoDIL, sample 489, \"Travertine,\" photo by Nessa Eull, Commons file page",
       "doi": "https://commons.wikimedia.org/wiki/File:Travertine_(GeoDIL_number_-_489).jpg",
       "group": "official",
-      "note": "Used here for: the travertine photo, how travertine forms and the Tivoli name. Read in full.",
+      "note": "Supports: the travertine photo, how travertine forms and the Tivoli name. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23563,7 +23563,7 @@
       "source": "Saffet Yagiz, \"Overview on geo-mechanical assessments of Denizli travertines in Turkey,\" IAEG2006 paper 384",
       "doi": "https://media.geolsoc.org.uk/iaeg2006/PAPERS/IAEG_384.PDF",
       "group": "primary",
-      "note": "Used here for: the forty quarries and fifty factories, Turkey among travertine producers, the 50% US share as of 2006, the hot-spring definition, the Ballık quarries and diamond wire saws, the colors and water absorption. Read in full (seven pages).",
+      "note": "Supports: the forty quarries and fifty factories, Turkey among travertine producers, the 50% US share as of 2006, the hot-spring definition, the Ballık quarries and diamond wire saws, the colors and water absorption. Read in full (seven pages).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23571,7 +23571,7 @@
       "source": "American Ceramic Society, \"Engineer and Scientist Resources\"",
       "doi": "https://ceramics.org/career-development/engineer-scientist-resources/",
       "group": "official",
-      "note": "Used here for: keramos, the Sanskrit root, the definition of ceramics, glass and enamel, and cement, plaster and lime. Read in full on 2 November 2026.",
+      "note": "Supports: keramos, the Sanskrit root, the definition of ceramics, glass and enamel, and cement, plaster and lime. Read in full on 2 November 2026.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23579,7 +23579,7 @@
       "source": "J.H. van Wijck, \"Klei voor de Nederlandse grofkeramische industrie,\" Grondboor & Hamer 47 (1993): 63 to 67",
       "doi": "https://natuurtijdschriften.nl/pub/405625/GenH1993047001016.pdf",
       "group": "primary",
-      "note": "Used here for: the drying loss, firing temperatures, the breakdown of clay minerals, new compounds from about 900 degrees, the glassy phase and strength. Read in full (Dutch).",
+      "note": "Supports: the drying loss, firing temperatures, the breakdown of clay minerals, new compounds from about 900 degrees, the glassy phase and strength. Read in full (Dutch).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23587,7 +23587,7 @@
       "source": "de Teel Patterson Tiller, \"The Preservation of Historic Glazed Architectural Terra-Cotta,\" Preservation Briefs 7, National Park Service, 1979",
       "doi": "https://www.nps.gov/orgs/1739/upload/preservation-brief-07-terra-cotta.pdf",
       "group": "official",
-      "note": "Used here for: \"cooked earth,\" the definition of terra-cotta, glazing before firing, glaze in imitation of stone, the Woolworth Building, the owners' surprise, crazing, the porous body, tapping, professional inspection and stone as a replacement. Read in full (eight pages).",
+      "note": "Supports: \"cooked earth,\" the definition of terra-cotta, glazing before firing, glaze in imitation of stone, the Woolworth Building, the owners' surprise, crazing, the porous body, tapping, professional inspection and stone as a replacement. Read in full (eight pages).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23595,7 +23595,7 @@
       "source": "Henk Wentink, Kalk & cement, PIE rapportenreeks 16, 1995",
       "doi": "https://www.industrieel-erfgoed.nl/sites/default/files/bijlagen/bestanden/pie_rapport_16_kalk_en_cement.pdf",
       "group": "book",
-      "note": "Used here for: the chemistry of lime, shells as the Dutch raw material, burning at about 1,000 degrees, slaking, weight and volume loss, the old Dutch kilns and the shaft kilns. Read: contents and the lime section of chapter 2 (pp. 41 to 51) in full (Dutch).",
+      "note": "Supports: the chemistry of lime, shells as the Dutch raw material, burning at about 1,000 degrees, slaking, weight and volume loss, the old Dutch kilns and the shaft kilns. Read: contents and the lime section of chapter 2 (pp. 41 to 51) in full (Dutch).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23603,7 +23603,7 @@
       "source": "KNB, \"Kalkmortel en baksteenmetselwerk,\" info 51, May 2018",
       "doi": "https://www.knb-keramiek.nl/media/266346/knb-info-51-kalkmortel-en-baksteenmetselwerk.pdf",
       "group": "official",
-      "note": "Used here for: lime from limestone or shells, shells as the usual Dutch material and air lime hardening with carbon dioxide. Read in full (Dutch).",
+      "note": "Supports: lime from limestone or shells, shells as the usual Dutch material and air lime hardening with carbon dioxide. Read in full (Dutch).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23611,7 +23611,7 @@
       "source": "Victoria and Albert Museum, object O311702, \"Monument to Sir William Hillman,\" Coade and Sealy, 1800",
       "doi": "https://api.vam.ac.uk/v2/object/O311702",
       "group": "official",
-      "note": "Used here for: Eleanor Coade's dates, the ceramic artificial stone from 1769, casting from molds, \"Often mistaken for natural stone,\" frost resistance and the end in 1843. Read in full.",
+      "note": "Supports: Eleanor Coade's dates, the ceramic artificial stone from 1769, casting from molds, \"Often mistaken for natural stone,\" frost resistance and the end in 1843. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23619,7 +23619,7 @@
       "source": "The Metropolitan Museum of Art, object 2017.239, \"Queen Elizabeth I,\" John Bacon the Elder, about 1780",
       "doi": "https://collectionapi.metmuseum.org/public/collection/v1/objects/751491",
       "group": "official",
-      "note": "Used here for: the maker, date, medium, size, weight and the public domain image. API entry read in full; the web page could not be opened.",
+      "note": "Supports: the maker, date, medium, size, weight and the public domain image. API entry read in full; the web page could not be opened.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23627,7 +23627,7 @@
       "source": "Commons file page, \"Travertine Terraces at Pamukkale - 2014.10 - panoramio.jpg,\" photo by rheins",
       "doi": "https://commons.wikimedia.org/wiki/File:Travertine_Terraces_at_Pamukkale_-_2014.10_-_panoramio.jpg",
       "group": "official",
-      "note": "Used here for: the Pamukkale photo. Viewed in full.",
+      "note": "Supports: the Pamukkale photo. Viewed in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23635,7 +23635,7 @@
       "source": "Commons file page, \"Kalkoven- toren gemeentelijk monument 22 Katwijk Noord.JPG,\" photo by Richardkiwi",
       "doi": "https://commons.wikimedia.org/wiki/File:Kalkoven-_toren_gemeentelijk_monument_22_Katwijk_Noord.JPG",
       "group": "official",
-      "note": "Used here for: the Katwijk kiln photo. Viewed in full.",
+      "note": "Supports: the Katwijk kiln photo. Viewed in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23643,7 +23643,7 @@
       "source": "Nationaal Park Hollandse Duinen and partners, \"WaterLoop\" walking route, Katwijk, 2019, stop 9",
       "doi": "https://www.nationaalparkhollandseduinen.nl/wp-content/uploads/2019/11/WaterLoop-online.pdf",
       "group": "official",
-      "note": "Used here for: the kiln as a municipal monument, the last standing in South Holland, shells heated to as much as 1,100 degrees and the closure in 1976. Read in full (Dutch).",
+      "note": "Supports: the kiln as a municipal monument, the last standing in South Holland, shells heated to as much as 1,100 degrees and the closure in 1976. Read in full (Dutch).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23651,7 +23651,7 @@
       "source": "Commons, \"Christchurch Priory, Purbeck marble font,\" Michael Garlick, 15 May 2025",
       "doi": "https://commons.wikimedia.org/wiki/File:Christchurch_Priory,_Purbeck_marble_font_-_geograph.org.uk_-_8064327.jpg",
       "group": "official",
-      "note": "Used here for: the Purbeck marble font photo. Viewed in full.",
+      "note": "Supports: the Purbeck marble font photo. Viewed in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23659,7 +23659,7 @@
       "source": "Fabio Fratini, Silvia Rescic and Daniela Pittaluga, \"Serpentinite and ophicalcite in the architecture of eastern Liguria...,\" Resources Policy 75 (2022)",
       "doi": "https://iris.cnr.it/handle/20.500.14243/418917",
       "group": "primary",
-      "note": "Used here for: serpentinite, Rosso di Levanto as ophicalcite, hematite, Montaretto and near exhaustion. Read in full (author post-print).",
+      "note": "Supports: serpentinite, Rosso di Levanto as ophicalcite, hematite, Montaretto and near exhaustion. Read in full (author post-print).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23667,7 +23667,7 @@
       "source": "Alessandro Mancini and others, \"Using stable isotopes in deciphering climate changes from travertine deposits...,\" Frontiers in Earth Science (2024)",
       "doi": "https://doi.org/10.3389/feart.2024.1355693",
       "group": "primary",
-      "note": "Used here for: Lapis Tiburtinus, Roman quarrying, the Colosseum, and the age, area and thickness of the Tivoli beds. Read in full.",
+      "note": "Supports: Lapis Tiburtinus, Roman quarrying, the Colosseum, and the age, area and thickness of the Tivoli beds. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23675,7 +23675,7 @@
       "source": "Mehmet Özkul and others, \"Denizli Travertine: A Heritage Stone Resource from Western Türkiye,\" EGU24-21803 (2024)",
       "doi": "https://doi.org/10.5194/egusphere-egu24-21803",
       "group": "primary",
-      "note": "Used here for: use since the second century BC, the 2008 geographical indication and exports. Conference abstract read in full; the full paper sat behind bot checks.",
+      "note": "Supports: use since the second century BC, the 2008 geographical indication and exports. Conference abstract read in full; the full paper was not read.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23683,7 +23683,7 @@
       "source": "U.S. Geological Survey, Mineral Commodity Summaries 2026, \"Stone (Dimension)\"",
       "doi": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-dimension.pdf",
       "group": "official",
-      "note": "Used here for: import sources, import reliance and substitutes. Read in full.",
+      "note": "Supports: import sources, import reliance and substitutes. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -23691,14 +23691,14 @@
       "source": "Francesco Pietro Campo and Mario Grosso, \"Lime Based Construction Materials as a Carbon Sink,\" Key Engineering Materials 922 (2022)",
       "doi": "https://doi.org/10.4028/p-t8k30r",
       "group": "review",
-      "note": "Used here for: calcination, carbonation and 80 to 92% carbonated after 100 years. Read in full.",
+      "note": "Supports: calcination, carbonation and 80 to 92% carbonated after 100 years. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      }
     ],
     "could_be_wrong": [
      {
-      "point": "The piece does not say which object in the window was which stone. The words \"some ceramics\" on the same clip suggest the window may have held both, and the question itself is not quoted because the transcripts do not agree on it.",
+      "point": "The piece does not say which object in the window was which stone. The words \"some ceramics\" on the same clip suggest the window may have held both, and the transcripts do not agree on the exact words of the question.",
       "source": "Kiwano, home page",
       "url": "https://kiwanoconcept.com/"
      },
@@ -23718,12 +23718,12 @@
       "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-07-terra-cotta.pdf"
      },
      {
-      "point": "The 1976 closing year for the Katwijk kiln comes from a walking-route guide. The fact check found that the photo's Commons page gives 1971, and Katwijk's own monument register is not online.",
+      "point": "The 1976 closing year for the Katwijk kiln comes from a walking-route guide. The photo's Commons page gives 1971, and Katwijk's own monument register is not online.",
       "source": "Nationaal Park Hollandse Duinen and partners, \"WaterLoop\" walking route, Katwijk, 2019, stop 9",
       "url": "https://www.nationaalparkhollandseduinen.nl/wp-content/uploads/2019/11/WaterLoop-online.pdf"
      },
      {
-      "point": "Only the conference abstract on Denizli travertine could be read, because the full paper sat behind bot checks.",
+      "point": "Only the conference abstract on Denizli travertine was read, not the full paper.",
       "source": "Mehmet Özkul and others, \"Denizli Travertine: A Heritage Stone Resource from Western Türkiye,\" EGU24-21803 (2024)",
       "url": "https://doi.org/10.5194/egusphere-egu24-21803"
      }
@@ -26986,7 +26986,7 @@
      "summary": [
       "Two shows on one Dutch Design Week press tour kept computing close to real things.",
       "Aalto University's art-ai-fact showed a dress it says was knitted from the wood of a 17th-century shipwreck, plus other physical projects.",
-      "In MU, Slow & Small AI showed small, local systems and the wider costs of computing."
+      "At MU, Slow & Small AI showed small, local systems and the wider costs of computing."
      ],
      "how_sure": "moderate",
      "how_sure_note": "The shipwreck and the deep-sea sources are solid. Many claims about the projects come from Aalto and the show's makers themselves, and the paper behind the dress's pattern tool reports a single session with one designer.",
@@ -27025,7 +27025,7 @@
      },
      {
       "claim": "The When Tree Types Matter design uses simulated annealing to optimize reinforcement braces.",
-      "source": "DDW, \"When Tree Types Matter,\" programme page",
+      "source": "DDW, \"When Tree Types Matter,\" program page",
       "where": "programme page",
       "study": "festival listing"
      },
@@ -27044,7 +27044,7 @@
     ],
     "annotations": [
      {
-      "source": "Dutch Design Week (DDW), \"art-ai-fact,\" programme page, DDW26",
+      "source": "Dutch Design Week (DDW), \"art-ai-fact,\" program page, DDW26",
       "doi": "https://ddw.nl/en/programme/art-ai-fact",
       "group": "primary",
       "note": "Used here for: Programme line, venue, hours, ticket, six projects, Fiskars Group donation. Read in full (copy saved 20 October 2026; live page in a redirect loop on 8 November).",
@@ -27052,10 +27052,10 @@
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "DDW, \"Slow & Small AI,\" programme page, DDW26",
+      "source": "DDW, \"Slow & Small AI,\" program page, DDW26",
       "doi": "https://ddw.nl/en/programme/slow-small-ai",
       "group": "primary",
-      "note": "Used here for: Venue, free entry, subtitle, description, quoted lines, partners. Read in full (saved copy, as 1).",
+      "note": "Supports: Venue, free entry, subtitle, description, quoted lines, partners. Read in full (saved copy, as 1).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27063,7 +27063,7 @@
       "source": "Aalto University, Minna Hölttä, \"The journey of a 17th-century shipwreck continues as a unique knitted dress,\" news, 20 May 2026 (updated 9 September 2026)",
       "doi": "https://www.aalto.fi/en/news/the-journey-of-a-17th-century-shipwreck-continues-as-a-unique-knitted-dress",
       "group": "primary",
-      "note": "Used here for: The find, the wood, the spare wood, the fiber process, the two dresses, the knitting, the program, and the quotes from Koivikko, Schlapp-Hackl and Leppisaari. Read in full.",
+      "note": "Supports: The find, the wood, the spare wood, the fiber process, the two dresses, the knitting, the program, and the quotes from Koivikko, Schlapp-Hackl and Leppisaari. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27071,7 +27071,7 @@
       "source": "Kaleva, Mirko Siikaluoma, report on the Hahtiperä find, 16 August 2019",
       "doi": "https://www.kaleva.fi/oulun-radisson-hotellin-tyomaalta-tehtiin-mahdolli/1692006",
       "group": "primary",
-      "note": "Used here for: Fill layers, exposed size, first dating range, the agency's view. Read in full (Finnish).",
+      "note": "Supports: Fill layers, exposed size, first dating range, the agency's view. Read in full (Finnish).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27079,7 +27079,7 @@
       "source": "Severi Uusitalo and Anna-Mari Leppisaari, \"Generative Rules as Design Material: Constitutive Agency in Co-Creative Evolutionary Knit Design,\" ICCC 2026, paper 66",
       "doi": "https://computationalcreativity.net/iccc26/papers/ICCC26_paper_66.pdf",
       "group": "primary",
-      "note": "Used here for: The tool, the session, the dating phrase and the limits, by PDF page. Read in full.",
+      "note": "Supports: The tool, the session, the dating phrase and the limits, by PDF page. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27087,7 +27087,7 @@
       "source": "Aalto University, image captions PDF, 3 pp., public media folder for the Shipwreck Dress, 19 May 2026",
       "doi": "https://drive.google.com/drive/folders/1kH4eU0NC8XspdyeojlHf5p1m6-Jty5p8",
       "group": "primary",
-      "note": "Used here for: UNESCO note, oldest wreck in Northern Finland, section size, dress weight (p. 1); photo. Read in full.",
+      "note": "Supports: UNESCO note, oldest wreck in Northern Finland, section size, dress weight (p. 1); photo. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27095,7 +27095,7 @@
       "source": "Aalto University, Finnish version of 3",
       "doi": "https://www.aalto.fi/fi/uutiset/1600-luvun-laivanhylyn-matka-jatkuu-ainutlaatuisena-neulemekkona",
       "group": "primary",
-      "note": "Used here for: Tiima in Myllytulli. Relevant paragraphs read.",
+      "note": "Supports: Tiima in Myllytulli. Relevant paragraphs read.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27103,7 +27103,7 @@
       "source": "Ioncell, Aalto University",
       "doi": "https://ioncell.fi/",
       "group": "primary",
-      "note": "Used here for: The solvent claims. Read in full.",
+      "note": "Supports: The solvent claims. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27111,7 +27111,7 @@
       "source": "Herbert Sixta and seven colleagues, \"Ioncell-F: A high-strength regenerated cellulose fibre,\" Nordic Pulp and Paper Research Journal 30, no. 1 (2015): 43 to 57, DOI 10.3183/npprj-2015-30-01-p043-057",
       "doi": "https://cris.vtt.fi/en/publications/ioncell-f-a-high-strength-regenerated-cellulose-fibre",
       "group": "primary",
-      "note": "Used here for: Process, solvent, conditions, tenacities. Abstract only (full text paywalled).",
+      "note": "Supports: Process, solvent, conditions, tenacities. Abstract only (full text paywalled).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27119,7 +27119,7 @@
       "source": "Aalto University, \"AI accelerates seamless knitwear design,\" exhibition page, 2025",
       "doi": "https://www.aalto.fi/en/events/ai-accelerates-seamless-knitwear-design",
       "group": "primary",
-      "note": "Used here for: Quotes on industrial knitwear and Salolainen. Read in full.",
+      "note": "Supports: Quotes on industrial knitwear and Salolainen. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27127,15 +27127,15 @@
       "source": "Shima Seiki, \"WHOLEGARMENT.\"",
       "doi": "https://www.shimaseiki.com/wholegarment/",
       "group": "primary",
-      "note": "Used here for: The maker's description. Read in full.",
+      "note": "Supports: The maker's description. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "DDW, \"Textile Design Meets AI,\" programme page",
+      "source": "DDW, \"Textile Design Meets AI,\" program page",
       "doi": "https://ddw.nl/en/programme/textile-design-meets-ai",
       "group": "primary",
-      "note": "Used here for: Quoted line. Read in full (saved copy).",
+      "note": "Supports: Quoted line. Read in full (saved copy).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27143,7 +27143,7 @@
       "source": "Aalto University, \"Aalto ARTS exhibiting AI-inspired designs at Dutch Design Week 2026,\" news, 7 October 2026",
       "doi": "https://www.aalto.fi/en/news/aalto-arts-exhibiting-ai-inspired-designs-at-dutch-design-week-2026",
       "group": "primary",
-      "note": "Used here for: Textile team, LUCID's makers, the stools, the fabricator. Read in full.",
+      "note": "Supports: Textile team, LUCID's makers, the stools, the fabricator. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27151,7 +27151,7 @@
       "source": "Aalto University, \"Textile Design meets AI,\" project page",
       "doi": "https://www.aalto.fi/en/research-art/textile-design-meets-ai",
       "group": "primary",
-      "note": "Used here for: ICCC acceptance. Read in full.",
+      "note": "Supports: ICCC acceptance. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27159,7 +27159,7 @@
       "source": "Aalto University, \"art-ai-fact,\" initiative page (updated 3 November 2026)",
       "doi": "https://www.aalto.fi/en/research-art/art-ai-fact",
       "group": "primary",
-      "note": "Used here for: Aims, 2027 show, donation. Read in full.",
+      "note": "Supports: Aims, 2027 show, donation. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27167,7 +27167,7 @@
       "source": "Aalto University, \"LUCID,\" project page",
       "doi": "https://www.aalto.fi/en/research-art/lucid-visual-inspiration-to-editable-geometry-and-artefacts",
       "group": "primary",
-      "note": "Used here for: Quoted line. Read in full.",
+      "note": "Supports: Quoted line. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27175,15 +27175,15 @@
       "source": "Aalto University, \"When Tree Types Matter,\" project page",
       "doi": "https://www.aalto.fi/en/research-art/when-tree-types-matter-ai-assisted-joint-design-for-diverse-wood-species",
       "group": "primary",
-      "note": "Used here for: Affiliations. Read in full.",
+      "note": "Supports: Affiliations. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "DDW, \"When Tree Types Matter,\" programme page",
+      "source": "DDW, \"When Tree Types Matter,\" program page",
       "doi": "https://ddw.nl/en/programme/when-tree-types-matter",
       "group": "primary",
-      "note": "Used here for: Simulated annealing. Read in full (saved copy).",
+      "note": "Supports: Simulated annealing. Read in full (saved copy).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27191,7 +27191,7 @@
       "source": "Ren Sato, Maria Larsson and Hironori Yoshida, \"UpJoint: Updating 3D-Printed Joints for Various Wood Species,\" ACM SCF 2025, article 12",
       "doi": "https://doi.org/10.1145/3745778.3766648",
       "group": "primary",
-      "note": "Used here for: The chair system and its tests. Abstract only (ACM PDF blocked to scripts).",
+      "note": "Supports: The chair system and its tests. Abstract only.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27199,7 +27199,7 @@
       "source": "Aalto University, \"CRAFT BOT,\" project page",
       "doi": "https://www.aalto.fi/en/research-art/craft-bot-physical-prototyping-through-large-language-models",
       "group": "primary",
-      "note": "Used here for: Author, aim, method, experiments, limit, paper status. Read in full.",
+      "note": "Supports: Author, aim, method, experiments, limit, paper status. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27207,7 +27207,7 @@
       "source": "Aalto University, \"SketchFold,\" project page",
       "doi": "https://www.aalto.fi/en/research-art/sketchfold-steel-origami-from-pen-sketch",
       "group": "primary",
-      "note": "Used here for: Makers, method, materials. Read in full.",
+      "note": "Supports: Makers, method, materials. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27215,7 +27215,7 @@
       "source": "Visual Methodologies Collective (\"VMC page\"), \"Slow & Small AI.\"",
       "doi": "https://www.visualmethodologies.org/slow-small-ai",
       "group": "primary",
-      "note": "Used here for: Founding, curators, dates, and every work's title and makers. Read in full.",
+      "note": "Supports: Founding, curators, dates, and every work's title and makers. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27223,7 +27223,7 @@
       "source": "ARIAS, \"Slow AI Symposium.\"",
       "doi": "https://www.arias.amsterdam/projects/slow-ai-symposium-practices-of-thinking-sensing-and-refusing",
       "group": "primary",
-      "note": "Used here for: Slow AI's start, initiator, partners, aim. Read in full.",
+      "note": "Supports: Slow AI's start, initiator, partners, aim. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27231,7 +27231,7 @@
       "source": "ROV KIEL 6000, GEOMAR, nodule photograph, 14 April 2015, Wikimedia Commons, CC BY 4.0",
       "doi": "https://commons.wikimedia.org/wiki/File:2015-04-14_18-20-14_Sonne_SO239_157ROV11_Logo_original.jpg",
       "group": "primary",
-      "note": "Used here for: Photo. File page read.",
+      "note": "Supports: Photo. File page read.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27239,7 +27239,7 @@
       "source": "The Pew Charitable Trusts, \"The Clarion-Clipperton Zone,\" fact sheet, 2017, archive copy of 23 September 2026",
       "doi": "https://web.archive.org/web/20260923143734/https://www.pew.org/en/research-and-analysis/fact-sheets/2017/12/the-clarion-clipperton-zone/",
       "group": "primary",
-      "note": "Used here for: Size and location. Read in full (live page bot-checked). Secondary source.",
+      "note": "Supports: Size and location. Read in full. Secondary source.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27247,7 +27247,7 @@
       "source": "Diva J. Amon and seven colleagues, \"Insights into the abundance and diversity of abyssal megafauna in a polymetallic-nodule region in the eastern Clarion-Clipperton Zone,\" Scientific Reports 6 (2016): 30492",
       "doi": "https://doi.org/10.1038/srep30492",
       "group": "primary",
-      "note": "Used here for: Size, contracts, fauna, plumes. Read in full.",
+      "note": "Supports: Size, contracts, fauna, plumes. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27255,7 +27255,7 @@
       "source": "International Seabed Authority, \"Polymetallic nodules.\"",
       "doi": "https://www.isa.org.jm/exploration-contracts/polymetallic-nodules/",
       "group": "primary",
-      "note": "Used here for: Location, sizes, metals. Read in full.",
+      "note": "Supports: Location, sizes, metals. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27263,15 +27263,15 @@
       "source": "Daniel O. B. Jones and 16 colleagues, \"Biological responses to disturbance from simulated deep-sea polymetallic nodule mining,\" PLOS ONE 12, no. 2 (2017): e0171750",
       "doi": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171750",
       "group": "primary",
-      "note": "Used here for: The eleven tests, impacts, recovery, limits. Read in full (CC0).",
+      "note": "Supports: The eleven tests, impacts, recovery, limits. Read in full (CC0).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
      {
-      "source": "DDW, \"Slow & Small AI: Banding Together and Regrouping,\" programme page",
+      "source": "DDW, \"Slow & Small AI: Banding Together and Regrouping,\" program page",
       "doi": "https://ddw.nl/en/programme/slow-small-ai-banding-together-and-regrouping",
       "group": "primary",
-      "note": "Used here for: The October 22 session. Read in full (saved copy).",
+      "note": "Supports: The October 22 session. Read in full (saved copy).",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27279,7 +27279,7 @@
       "source": "Arja-Leena Paavola, \"Hahtiperän hylky havisee historiaa,\" Kemia 7/2021, pp. 56 to 59",
       "doi": "https://www.kemiamedia.fi/wp-content/uploads/2021/12/Hahtiperan-hylky-havisee-historiaa-7-2021.pdf",
       "group": "primary",
-      "note": "Used here for: Hull size in the ground and the conservation steps, from the agency's archaeologist and the National Museum's conservator. Read in full (Finnish). Secondary source.",
+      "note": "Supports: Hull size in the ground and the conservation steps, from the agency's archaeologist and the National Museum's conservator. Read in full (Finnish). Secondary source.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      },
@@ -27287,7 +27287,7 @@
       "source": "City of Oulu, \"Oulu Museum exhibitions will open October 9, 2026,\" news, 20 November 2025",
       "doi": "https://www.ouka.fi/en/news/oulu-museum-exhibitions-will-open-october-9-2026",
       "group": "official",
-      "note": "Used here for: Tiima's opening and the wreck exhibit. Read in full.",
+      "note": "Supports: Tiima's opening and the wreck exhibit. Read in full.",
       "funding": "not stated in our notes",
       "conflicts": "not stated in our notes"
      }
@@ -27319,12 +27319,12 @@
       {
        "title": "art-ai-fact, Aalto University's initiative, with a page for each project",
        "url": "https://www.aalto.fi/en/research-art/art-ai-fact",
-       "why": "A primary place to read more."
+       "why": "Aalto's own pages on the projects."
       },
       {
        "title": "Visual Methodologies Collective, makers of Slow & Small AI",
        "url": "https://www.visualmethodologies.org/slow-small-ai",
-       "why": "A primary place to read more."
+       "why": "The makers' own site."
       }
      ],
      "serious": [
