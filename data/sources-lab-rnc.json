@@ -34756,7 +34756,7 @@
     "annotations": [
      {
       "source": "Fairey v. Associated Press, complaint (2009)",
-      "open_access": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2009cv01123/340121/1/0.pdf",
+      "open_access": "",
       "group": "primary",
       "note": "Fairey's account of making the poster and his fair use argument.",
       "funding": "not stated in our notes",
@@ -34764,7 +34764,7 @@
      },
      {
       "source": "Copyright Office public catalog",
-      "open_access": "https://publicrecords.copyright.gov",
+      "open_access": "",
       "group": "primary",
       "note": "The AP's group registration and Garcia's own registrations for the same frames.",
       "funding": "not stated in our notes",
@@ -34772,7 +34772,7 @@
      },
      {
       "source": "Copyright Office, FL-102 (2009), archived copy",
-      "open_access": "https://web.archive.org/web/20090605110640/http://www.copyright.gov/fls/fl102.pdf",
+      "open_access": "",
       "group": "primary",
       "note": "The fact sheet line on credit and permission.",
       "funding": "not stated in our notes",
@@ -34831,17 +34831,17 @@
      {
       "point": "No court decided whether Garcia was an AP employee or who owned the photograph. Garcia's claims ended by stipulation in 2010.",
       "source": "Stipulation, August 20, 2010",
-      "url": "https://dockets.justia.com/docket/new-york/nysdce/1:2009cv01123/340121"
+      "url": ""
      },
      {
       "point": "The only fair use ruling in the case was narrow: it applied to one clothing company and depended on a fact the court never found.",
       "source": "Summary order, February 2011",
-      "url": "https://dockets.justia.com/docket/new-york/nysdce/1:2009cv01123/340121"
+      "url": ""
      },
      {
       "point": "Several facts come from one party's filings, and the AP and Fairey describe the same phone call differently.",
       "source": "Complaint, para. 36; AP answer, para. 146",
-      "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2009cv01123/340121/1/0.pdf"
+      "url": ""
      }
     ],
     "go_deeper": {
@@ -34917,7 +34917,7 @@
      },
      {
       "citation": "Fairey v. Associated Press, No. 1:09-cv-01123 (S.D.N.Y.)",
-      "url": "https://dockets.justia.com/docket/new-york/nysdce/1:2009cv01123/340121",
+      "url": "",
       "status": "Closed by settlements in 2011; no ruling on ownership.",
       "as_of": "2026-11-10"
      },
