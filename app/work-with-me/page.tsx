@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { hasVcard } from "../../lib/vcard";
+import { GENERAL_LABEL, hasVcard } from "../../lib/vcard";
 import { showable } from "../../lib/private-name";
 import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 import aanSite from "../../data/aan-site.json";
@@ -141,7 +141,7 @@ export default function WorkWithMePage() {
           <div>
             <p className={s.headline}>Tell me about the project.</p>
             <ul className={s.rows}>
-              {[...(GENERAL ? [{ label: "Museums, brands, science institutions and AI work", address: GENERAL }] : []), ...hub.email].map((m) => (
+              {[...(GENERAL ? [{ label: GENERAL_LABEL, address: GENERAL }] : []), ...hub.email].map((m) => (
                 <li
                   key={m.label}
                   dangerouslySetInnerHTML={{
