@@ -6185,7 +6185,7 @@
       "file": "chart-funnel.csv"
      },
      {
-      "title": "Annex entries by grade, of 94, AaN count (slide 2)",
+      "title": "Annex entries by grade, of 94, my count (slide 2)",
       "csv": "chart-grades.csv",
       "source_table": "NASEM 2017, Summary annex of conclusions",
       "file": "chart-grades.csv"
@@ -10135,7 +10135,7 @@
      {
       "title": "Average liking of two chocolate ganaches under three sound conditions, 515 festival visitors (long form)",
       "csv": "longform-images/06-ganache-liking-chart.csv",
-      "source_table": "Swahn, Nilsen & Baptista 2026 open dataset (CC BY 4.0): means of the liking ratings by ganache and music condition, computed by AaN",
+      "source_table": "Swahn, Nilsen & Baptista 2026 open dataset (CC BY 4.0): means of the liking ratings by ganache and music condition, computed by Ask a Neuroscientist",
       "file": "06-ganache-liking-chart.csv"
      },
      {
@@ -19973,7 +19973,7 @@
      {
       "title": "Medication overuse (rebound) headache in chronic migraine chart records, current cannabis users against non-users (long form)",
       "csv": "longform-images/10-rebound-headache-chart.csv",
-      "source_table": "Zhang & Woldeamanuel 2021 preprint, Table 1 (current cannabis use by case and referent group); shares computed by AaN",
+      "source_table": "Zhang & Woldeamanuel 2021 preprint, Table 1 (current cannabis use by case and referent group); shares computed by Ask a Neuroscientist",
       "file": "10-rebound-headache-chart.csv"
      }
     ],
@@ -103138,8 +103138,8 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: AaN, from MJBizCon 2026 directory data (our count, Oct 27, 2026): booth listings, companies and exhibiting companies",
-     "credit": "MJBizCon 2026 exhibitor directory (our count, Oct 27, 2026)",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): booth listings, companies and exhibiting companies",
+     "credit": "MJBizCon 2026 exhibitor directory (my count, Oct 27, 2026)",
      "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx",
      "card": false
     },
@@ -103152,15 +103152,15 @@
     },
     {
      "where": "Slide 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: AaN, from MJBizCon 2026 directory data (our count, Oct 27, 2026): the three largest groups of booth listings",
-     "credit": "MJBizCon 2026 exhibitor directory (our count, Oct 27, 2026)",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): the three largest groups of booth listings",
+     "credit": "MJBizCon 2026 exhibitor directory (my count, Oct 27, 2026)",
      "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: AaN, from MJBizCon 2026 directory data (our count, Oct 27, 2026): lab testing, medical and research, impairment testing",
-     "credit": "MJBizCon 2026 exhibitor directory (our count, Oct 27, 2026)",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): lab testing, medical and research, impairment testing",
+     "credit": "MJBizCon 2026 exhibitor directory (my count, Oct 27, 2026)",
      "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx",
      "card": false
     },
@@ -103199,7 +103199,7 @@
     "start_here": {
      "summary": [
       "MJBizCon is the cannabis industry's big business show, December 1 to 4, 2026, at the Las Vegas Convention Center.",
-      "Our count of its official directory on Oct 27 found 428 booth listings from 424 companies; devices, cultivation and packaging were the largest groups, and science groups were tiny.",
+      "My count of its official directory on Oct 27 found 428 booth listings from 424 companies; devices, cultivation and packaging were the largest groups, and science groups were tiny.",
       "It is the first MJBizCon since an April 28, 2026 federal order moved FDA-approved marijuana drugs and state-licensed medical marijuana to Schedule III; all other marijuana stays in Schedule I."
      ],
      "how_sure": "strong",
@@ -103208,10 +103208,10 @@
     },
     "claims": [
      {
-      "claim": "MJBizCon 2026 lists 428 booth listings from 424 companies in its official directory, by our count on Oct 27.",
+      "claim": "MJBizCon 2026 lists 428 booth listings from 424 companies in its official directory, by my count on Oct 27.",
       "source": "MJBizCon. (2026). 2026 MJBizCon exhibitor list [Online directory]",
       "where": "Directory as compiled into fatnugs/mjbizcon-2026/exhibitors.csv, Oct 27, 2026",
-      "study": "our count of an official directory, 428 rows"
+      "study": "My count of an official directory, 428 rows"
      },
      {
       "claim": "It runs December 1 to 4 at the Las Vegas Convention Center: certifications on day one, then three expo days.",
@@ -103220,16 +103220,16 @@
       "study": "third-party guide; expo days also shown in the directory's meeting planner"
      },
      {
-      "claim": "By our count, the three biggest groups are consumption devices (88 listings), cultivation (86) and packaging (53).",
+      "claim": "By my count, the three biggest groups are consumption devices (88 listings), cultivation (86) and packaging (53).",
       "source": "MJBizCon. (2026). 2026 MJBizCon exhibitor list [Online directory]",
       "where": "exhibitors.csv, rn_category column (our one-category sort)",
-      "study": "our count of an official directory, 428 rows"
+      "study": "My count of an official directory, 428 rows"
      },
      {
       "claim": "The science groups are small: 5 lab-testing listings, 3 medical and research, and none for impairment testing.",
       "source": "MJBizCon. (2026). 2026 MJBizCon exhibitor list [Online directory]",
       "where": "exhibitors.csv, rn_category column; no row mentions breath, saliva, impairment or roadside testing",
-      "study": "our count of an official directory, 428 rows"
+      "study": "My count of an official directory, 428 rows"
      },
      {
       "claim": "Since April 28, 2026, FDA-approved drugs containing marijuana, and marijuana under state medical licenses, are in Schedule III.",
@@ -103272,7 +103272,7 @@
     ],
     "could_be_wrong": [
      {
-      "point": "The directory keeps growing. Our count of 428 booth listings is from Oct 27; the live list showed 461 booth links on Nov 7, so the group counts will shift by the show.",
+      "point": "The directory keeps growing. My count of 428 booth listings is from Oct 27; the live list showed 461 booth links on Nov 7, so the group counts will shift by the show.",
       "source": "MJBizCon. (2026). 2026 MJBizCon exhibitor list",
       "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx"
      },
@@ -103335,7 +103335,7 @@
      {
       "title": "Booth listings, companies and exhibiting companies (slide 1)",
       "csv": "chart-directory-totals.csv",
-      "source_table": "MJBizCon 2026 directory, our count of exhibitors.csv, Oct 27, 2026",
+      "source_table": "MJBizCon 2026 directory, my count of exhibitors.csv, Oct 27, 2026",
       "file": "chart-directory-totals.csv"
      },
      {
@@ -109653,7 +109653,7 @@
     {
      "where": "Story 1",
      "what": "Number card made for this post",
-     "credit": "Our search of PubMed, Europe PMC and the research pack, Nov 6, 2026",
+     "credit": "My search of PubMed, Europe PMC and the research pack, Nov 6, 2026",
      "url": "https://doi.org/10.1371/journal.pone.0009271",
      "card": true
     },
@@ -110374,7 +110374,7 @@
     {
      "where": "Slide 3",
      "what": "Chart drawn for this post in code by Claude, persona Ledger-book archivist (draft): our interactive's simulation with Glöckner's settings (demonstration, not data)",
-     "credit": "Chart: Ask a Neuroscientist, our simulation with Glöckner (2016) settings",
+     "credit": "Chart: Ask a Neuroscientist, my simulation with Glöckner (2016) settings",
      "url": "https://doi.org/10.1017/S1930297500004812",
      "card": false
     },
@@ -114967,14 +114967,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "AaN, worked from 1.01^365",
+     "what": "Number card by Ask a Neuroscientist",
+     "credit": "Ask a Neuroscientist, worked from 1.01^365",
      "url": "https://doi.org/10.1007/s00591-021-00306-7",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Schonger and Sele, 2021",
      "url": "https://doi.org/10.1007/s00591-021-00306-7",
      "card": true
@@ -115009,7 +115009,7 @@
      },
      {
       "claim": "1.01 multiplied by itself 365 times is 37.78, about 38 times the starting value; added up instead it would be 4.65 times; 0.99 to the 365th is about 0.03.",
-      "source": "AaN arithmetic",
+      "source": "My arithmetic",
       "where": "Worked Nov 8, 2026 and rechecked Nov 11, 2026",
       "study": "arithmetic, not measured data"
      },
@@ -115122,13 +115122,13 @@
      {
       "title": "Twelve months of one per cent, compounded (slide 1)",
       "csv": "chart-compare-claim.csv",
-      "source_table": "AaN arithmetic, 1.01^365 (charts/defs_PDSC06.py)",
+      "source_table": "My arithmetic, 1.01^365 (charts/defs_PDSC06.py)",
       "file": "chart-compare-claim.csv"
      },
      {
       "title": "Worked number cards (slides 2 and 3, Instagram single, Threads first reply, Story 3)",
       "csv": "chart-worked-numbers.csv",
-      "source_table": "AaN arithmetic (charts/defs_PDSC06.py)",
+      "source_table": "My arithmetic (charts/defs_PDSC06.py)",
       "file": "chart-worked-numbers.csv"
      },
      {
@@ -115140,7 +115140,7 @@
      {
       "title": "The sum, worked (long form)",
       "csv": "chart-longform-the-sum.csv",
-      "source_table": "AaN arithmetic",
+      "source_table": "My arithmetic",
       "file": "chart-longform-the-sum.csv"
      },
      {
@@ -115669,7 +115669,7 @@
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Gate-post scale surveyor: mean vastness and smaller-self ratings after the awe video and after the neutral video, Study 1",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Gate-post scale surveyor: mean vastness and smaller-self ratings after the awe video and after the neutral video, Study 1",
      "credit": "Chart: Ask a Neuroscientist, from Graziosi et al. (2026) data",
      "url": "https://doi.org/10.1371/journal.pone.0356728",
      "card": false
@@ -115690,21 +115690,21 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Psychedelics Design, Sphinx Gate winner page",
      "url": "https://www.psychedelics.design/award-winners/winner26-the-sphinx-gate",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Graziosi et al. (2026), PLOS One",
      "url": "https://doi.org/10.1371/journal.pone.0356728",
      "card": true
     },
     {
      "where": "Story 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Gate-post scale surveyor: mean rating of 'I felt the presence of something greater than myself' after writing about awe, pride or an everyday memory, Study 5 (values from Fig. 5: awe 5.07, pride about 4.0, everyday 3.16; the text swaps the pride and neutral labels)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Gate-post scale surveyor: mean rating of 'I felt the presence of something greater than myself' after writing about awe, pride or an everyday memory, Study 5 (values from Fig. 5: awe 5.07, pride about 4.0, everyday 3.16; the text swaps the pride and neutral labels)",
      "credit": "Chart: Ask a Neuroscientist, from Graziosi et al. (2026) Fig. 5 data",
      "url": "https://doi.org/10.1371/journal.pone.0356728",
      "card": false
@@ -115811,7 +115811,7 @@
      {
       "claim": "No one has studied the Sphinx Gate itself.",
       "source": "Graziosi, M., Chirico, A., Clifton, J. D. W., Rohde, J. S., Chhabra, R., & Yaden, D. B. (2026). A series of replication attempts of experimental awe-induction effects. PLOS One, 21(9), e0356728 (full text read Nov 7, 2026, Europe PMC PMC13537573, CC BY 4.0)",
-      "where": "AaN gap search on Nov 20, 2026 (Europe PMC: \"Sphinx Gate\" 0 hits); the paper tests lab inductions only",
+      "where": "My gap search on Nov 20, 2026 (Europe PMC: \"Sphinx Gate\" 0 hits); the paper tests lab inductions only",
       "study": "absence of evidence"
      }
     ],
@@ -122256,7 +122256,7 @@
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: one hemp-lime wall's life-cycle footprint, -15.27 to -8.92 kg CO2e per m2 with untreated hemp and +22.51 to +28.77 with coated hemp (Heidari et al., 2019, Table 5)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: one hemp-lime wall's life-cycle footprint, -15.27 to -8.92 kg CO2e per m2 with untreated hemp and +22.51 to +28.77 with coated hemp (Heidari et al., 2019, Table 5)",
      "credit": "Chart: Ask a Neuroscientist, from Heidari et al. (2019) data",
      "url": "https://doi.org/10.3390/ma12182987",
      "card": false
@@ -122270,28 +122270,28 @@
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart made for this post (the long form's chart, drawn in code by Claude): living-room relative humidity by season in one lived-in hempcrete house near Périgueux, 2012 to 2015, means 42, 50, 59 and 55 percent, with the lowest and highest readings of any year; no comparison house was measured",
+     "what": "Bar chart by Ask a Neuroscientist (the long form's chart, drawn in code by Claude): living-room relative humidity by season in one lived-in hempcrete house near Périgueux, 2012 to 2015, means 42, 50, 59 and 55 percent, with the lowest and highest readings of any year; no comparison house was measured",
      "credit": "Chart: Ask a Neuroscientist, from Moujalled et al. (2018) data",
      "url": "https://doi.org/10.1016/j.buildenv.2018.03.025",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Column chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: mean minutes of home practice over an eight-week mindfulness course: body scan 699, yoga 327, sitting 332",
+     "what": "Column chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: mean minutes of home practice over an eight-week mindfulness course: body scan 699, yoga 327, sitting 332",
      "credit": "Chart: Ask a Neuroscientist, from Hölzel et al. (2011) data",
      "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Isopescu et al. (2024), Buildings",
      "url": "https://doi.org/10.3390/buildings14103150",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Hrčka et al. (2025), Materials",
      "url": "https://doi.org/10.3390/ma18071651",
      "card": true
@@ -124450,28 +124450,28 @@
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: people in the two large trials the slide names: 2022 Wisconsin trials, 218 scanned twice (Kral et al.); 2022 MEDEX trial, 585 randomized (Lenze et al.)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: people in the two large trials the slide names: 2022 Wisconsin trials, 218 scanned twice (Kral et al.); 2022 MEDEX trial, 585 randomized (Lenze et al.)",
      "credit": "Chart: Ask a Neuroscientist, from Kral 2022 and Lenze 2022 data",
      "url": "https://doi.org/10.1126/sciadv.abk3316",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in an online survey of 342 meditators: any 25%, anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in an online survey of 342 meditators: any 25%, anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
      "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Hölzel et al. (2011), Psychiatry Research: Neuroimaging",
      "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Hölzel et al. (2011), Psychiatry Research: Neuroimaging",
      "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
      "card": true
@@ -125837,7 +125837,7 @@
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: receptor",
+     "label": "Ask a Neuroscientist glossary: receptor",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-receptor"
     },
     {
@@ -125906,14 +125906,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "UniProt P08908",
      "url": "https://www.uniprot.org/uniprotkb/P08908/entry",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "UniProt P08908",
      "url": "https://www.uniprot.org/uniprotkb/P08908/entry",
      "card": true
@@ -125988,7 +125988,7 @@
       "source": "National Cancer Institute. (n.d.). Receptor. In NCI Dictionary of Cancer Terms (entry read Nov 6, 2026 through the NCI glossary API; public domain US government text)",
       "doi": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/receptor",
       "group": "primary",
-      "note": "The definition the post and the AaN glossary use, with its pronunciation, reh-SEP-ter."
+      "note": "The definition the post and the Ask a Neuroscientist glossary use, with its pronunciation, reh-SEP-ter."
      },
      {
       "source": "UniProt Consortium. (2026). 5-hydroxytryptamine receptor 1A, human (UniProtKB P08908) (entry read Nov 6, 2026; CC BY 4.0)",
@@ -126110,28 +126110,28 @@
     },
     {
      "where": "Slide 2",
-     "what": "Column chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: studies of practice amount: 25% significant positive link, 75% not significant (Parsons et al., 2017, as reported by Britton, 2019)",
+     "what": "Column chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: studies of practice amount: 25% significant positive link, 75% not significant (Parsons et al., 2017, as reported by Britton, 2019)",
      "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in the survey: anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in the survey: anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
      "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Column chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: 16 negative-result trials: 3 (19%) reported without spin, 13 (81%) with spin (Coronado-Montoya et al., 2016)",
+     "what": "Column chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: 16 negative-result trials: 3 (19%) reported without spin, 13 (81%) with spin (Coronado-Montoya et al., 2016)",
      "credit": "Chart: Ask a Neuroscientist, from Coronado-Montoya et al. (2016) data",
      "url": "https://doi.org/10.1371/journal.pone.0153220",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: passive monitoring can underestimate adverse effects by more than 20-fold (Britton, 2019)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: passive monitoring can underestimate adverse effects by more than 20-fold (Britton, 2019)",
      "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
@@ -126145,21 +126145,21 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Britton (2019), Current Opinion in Psychology",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Britton (2019), Current Opinion in Psychology",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": true
     },
     {
      "where": "Story 3",
-     "what": "Column chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: studies of practice amount: 25% significant positive link, 75% not significant (Parsons et al., 2017, as reported by Britton, 2019) (this package's slide 2 image, reused here)",
+     "what": "Column chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: studies of practice amount: 25% significant positive link, 75% not significant (Parsons et al., 2017, as reported by Britton, 2019) (this package's slide 2 image, reused here)",
      "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
@@ -127250,13 +127250,13 @@
      "url": "https://doi.org/10.2210/pdb3eml/pdb"
     },
     {
-     "label": "Ask a Neuroscientist. (2026). Measurements made for this post from RCSB PDB coordinates 3EML and 6GDG (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
+     "label": "Ask a Neuroscientist. (2026). Measurements by Ask a Neuroscientist from RCSB PDB coordinates 3EML and 6GDG (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
      "url": "https://doi.org/10.2210/pdb6gdg/pdb"
     }
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: agonist",
+     "label": "Ask a Neuroscientist glossary: agonist",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-agonist"
     },
     {
@@ -127276,35 +127276,35 @@
     {
      "where": "Slide 1",
      "what": "Adenosine A2A receptor holding adenosine (RCSB PDB 2YDO, Lebon et al., 2011): the receptor as a green ribbon, with adenosine, the body's own agonist, as orange spheres in its pocket, drawn from its published structure",
-     "credit": "RCSB PDB 2YDO (Lebon et al., 2011), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2YDO (Lebon et al., 2011) (CC0)",
      "url": "https://doi.org/10.2210/pdb2ydo/pdb",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "Adenosine in its binding pocket (RCSB PDB 2YDO, Lebon et al., 2011): close-up with adenosine as orange balls and sticks, Ser277 and His278 of helix 7 in gold, and the other amino acids within 4 angstroms as green sticks, drawn from its published structure",
-     "credit": "RCSB PDB 2YDO (Lebon et al., 2011), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2YDO (Lebon et al., 2011) (CC0)",
      "url": "https://doi.org/10.2210/pdb2ydo/pdb",
      "card": false
     },
     {
      "where": "Slide 3",
      "what": "NECA in the same pocket (RCSB PDB 2YDV, Lebon et al., 2011): close-up of the lab-made agonist NECA as purple balls and sticks, with the receptor's amino acids within 4 angstroms as green sticks, drawn from its published structure",
-     "credit": "RCSB PDB 2YDV (Lebon et al., 2011), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2YDV (Lebon et al., 2011) (CC0)",
      "url": "https://doi.org/10.2210/pdb2ydv/pdb",
      "card": false
     },
     {
      "where": "Slide 4",
      "what": "Helix 6 off and on (RCSB PDB 6GDG, García-Nafría et al., 2018, and 3EML, Jaakola et al., 2008): the active receptor (pale green) laid over the blocked receptor bound to ZM241385 (pale gray) by their core, helix 6 orange in the active one and black in the blocked one, drawn from its published structure",
-     "credit": "RCSB PDB 6GDG (García-Nafría et al., 2018) and 3EML (Jaakola et al., 2008), rendered for this post (CC0)",
+     "credit": "RCSB PDB 6GDG (García-Nafría et al., 2018) and 3EML (Jaakola et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb6gdg/pdb",
      "card": false
     },
     {
      "where": "Slide 5",
      "what": "Adenosine A2A receptor holding a G protein (RCSB PDB 6GDG, García-Nafría et al., 2018): the active receptor (green) with the agonist NECA (orange) and the engineered G protein mini-Gs (gold), beta and gamma (sage) and the nanobody Nb35 (beige), drawn from its published structure",
-     "credit": "RCSB PDB 6GDG (García-Nafría et al., 2018), rendered for this post (CC0)",
+     "credit": "RCSB PDB 6GDG (García-Nafría et al., 2018) (CC0)",
      "url": "https://doi.org/10.2210/pdb6gdg/pdb",
      "card": false
     },
@@ -127317,14 +127317,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "García-Nafría et al. (2018), eLife",
      "url": "https://doi.org/10.7554/eLife.35946",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "García-Nafría et al. (2018), eLife",
      "url": "https://doi.org/10.7554/eLife.35946",
      "card": true
@@ -127332,7 +127332,7 @@
     {
      "where": "Story 3",
      "what": "A2A receptor and G protein as surfaces (RCSB PDB 6GDG, García-Nafría et al., 2018): receptor green, mini-Gs gold, beta and gamma sage, nanobody beige, drawn from its published structure",
-     "credit": "RCSB PDB 6GDG (García-Nafría et al., 2018), rendered for this post (CC0)",
+     "credit": "RCSB PDB 6GDG (García-Nafría et al., 2018) (CC0)",
      "url": "https://doi.org/10.2210/pdb6gdg/pdb",
      "card": false
     }
@@ -127347,7 +127347,7 @@
       "Switching on swings the inner ends of helices 5 and 6 outward, opening a cleft where a G protein binds."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "The definition is a standard dictionary entry; the switching-on pictures come from structures of one receptor, A2A, in two papers, and the helix measurement was made for this post.",
+     "how_sure_note": "The definition is a standard dictionary entry; the switching-on pictures come from structures of one receptor, A2A, in two papers, and the helix measurement is by Ask a Neuroscientist.",
      "reading_minutes": 6
     },
     "claims": [
@@ -127379,7 +127379,7 @@
       "claim": "In the two structures laid over each other for this post, the inner end of helix 6 sits 10 to 15 angstroms apart",
       "source": "Ask a Neuroscientist 2026",
       "where": "measured from PDB 3EML and 6GDG",
-      "study": "measurement made for this post"
+      "study": "measurement by Ask a Neuroscientist"
      }
     ],
     "annotations": [
@@ -127404,10 +127404,10 @@
       "note": "Used only for its deposited entry 3EML, the inactive receptor bound to the blocker ZM241385, shown as the blocked state. The paper itself was not read."
      },
      {
-      "source": "Ask a Neuroscientist. (2026). Measurements made for this post from RCSB PDB coordinates 3EML and 6GDG (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
+      "source": "Ask a Neuroscientist. (2026). Measurements by Ask a Neuroscientist from RCSB PDB coordinates 3EML and 6GDG (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
       "doi": "https://doi.org/10.2210/pdb6gdg/pdb",
       "group": "primary",
-      "note": "A measurement made for this post: after superposing 3EML and 6GDG by 220 core atoms, the inner end of helix 6 sits 10 to 15 angstroms apart. Method in packages/batch-wotw-01/render/prep.py."
+      "note": "A measurement by Ask a Neuroscientist: after superposing 3EML and 6GDG by 220 core atoms, the inner end of helix 6 sits 10 to 15 angstroms apart. Method in packages/batch-wotw-01/render/prep.py."
      }
     ],
     "glossary": [
@@ -128175,13 +128175,13 @@
      "url": "https://doi.org/10.1038/nature10136"
     },
     {
-     "label": "Ask a Neuroscientist. (2026). Measurements made for this post from RCSB PDB coordinates 5MZP and 2YDO (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
+     "label": "Ask a Neuroscientist. (2026). Measurements by Ask a Neuroscientist from RCSB PDB coordinates 5MZP and 2YDO (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
      "url": "https://doi.org/10.2210/pdb5mzp/pdb"
     }
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: antagonist",
+     "label": "Ask a Neuroscientist glossary: antagonist",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-antagonist"
     },
     {
@@ -128238,14 +128238,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "RCSB PDB 5MZP (Cheng et al., 2017)",
      "url": "https://doi.org/10.2210/pdb5mzp/pdb",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Ishibashi et al. (2022), Movement Disorders",
      "url": "https://doi.org/10.1002/mds.28897",
      "card": true
@@ -128300,7 +128300,7 @@
       "claim": "Laid over each other, caffeine sits where adenosine binds, 2.1 angstroms apart",
       "source": "Ask a Neuroscientist 2026",
       "where": "measured from PDB 5MZP and 2YDO",
-      "study": "measurement made for this post"
+      "study": "measurement by Ask a Neuroscientist"
      }
     ],
     "annotations": [
@@ -128332,10 +128332,10 @@
       "note": "Used for the A2A receptor bound to adenosine, its own agonist (PDB 2YDO), as the comparison for caffeine's position."
      },
      {
-      "source": "Ask a Neuroscientist. (2026). Measurements made for this post from RCSB PDB coordinates 5MZP and 2YDO (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
+      "source": "Ask a Neuroscientist. (2026). Measurements by Ask a Neuroscientist from RCSB PDB coordinates 5MZP and 2YDO (Nov 6, 2026; method in packages/batch-wotw-01/render/prep.py)",
       "doi": "https://doi.org/10.2210/pdb5mzp/pdb",
       "group": "primary",
-      "note": "A measurement made for this post: with 5MZP and 2YDO superposed, the caffeine and adenosine centers sit 2.1 angstroms apart. Method in packages/batch-wotw-01/render/prep.py."
+      "note": "A measurement by Ask a Neuroscientist: with 5MZP and 2YDO superposed, the caffeine and adenosine centers sit 2.1 angstroms apart. Method in packages/batch-wotw-01/render/prep.py."
      }
     ],
     "glossary": [
@@ -130189,7 +130189,7 @@
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: reuptake",
+     "label": "Ask a Neuroscientist glossary: reuptake",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-reuptake"
     },
     {
@@ -130205,35 +130205,35 @@
     {
      "where": "Slide 1",
      "what": "Serotonin transporter holding serotonin (RCSB PDB 7LIA, Yang & Gouaux, 2021): the human transporter as a dark red ribbon, with two serotonin molecules as blue spheres; the antibody fragment of the deposited complex is left out of this view",
-     "credit": "RCSB PDB 7LIA (Yang & Gouaux, 2021), rendered for this post (CC0)",
+     "credit": "RCSB PDB 7LIA (Yang & Gouaux, 2021) (CC0)",
      "url": "https://doi.org/10.2210/pdb7lia/pdb",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "One chain of 630 amino acids (RCSB PDB 7LIA, Yang & Gouaux, 2021): the serotonin transporter chain colored from its start (blue) to its end (red), so the coils that cross the membrane can be followed, serotonin in black",
-     "credit": "RCSB PDB 7LIA (Yang & Gouaux, 2021), rendered for this post (CC0)",
+     "credit": "RCSB PDB 7LIA (Yang & Gouaux, 2021) (CC0)",
      "url": "https://doi.org/10.2210/pdb7lia/pdb",
      "card": false
     },
     {
      "where": "Slide 3",
      "what": "Serotonin in the transporter's central site (RCSB PDB 7LIA, Yang & Gouaux, 2021): close-up with serotonin as blue balls and sticks, the amino acids within 4 angstroms as dark red sticks, two sodium ions violet and one chloride ion green",
-     "credit": "RCSB PDB 7LIA (Yang & Gouaux, 2021), rendered for this post (CC0)",
+     "credit": "RCSB PDB 7LIA (Yang & Gouaux, 2021) (CC0)",
      "url": "https://doi.org/10.2210/pdb7lia/pdb",
      "card": false
     },
     {
      "where": "Slide 4",
      "what": "Helix TM1a swinging open (RCSB PDB 7MGW and 7LI9, Yang & Gouaux, 2021): the occluded and inward-open structures laid over each other by 538 C-alpha atoms, pale gray; TM1a pink in the inward-open structure and gray in the occluded one, serotonin blue",
-     "credit": "RCSB PDB 7LI9 (Yang & Gouaux, 2021), rendered for this post (CC0)",
+     "credit": "RCSB PDB 7LI9 (Yang & Gouaux, 2021) (CC0)",
      "url": "https://doi.org/10.2210/pdb7li9/pdb",
      "card": false
     },
     {
      "where": "Slide 5",
      "what": "Fruit fly dopamine transporter holding dopamine (RCSB PDB 4XP1, Wang et al., 2015): the transporter as a brown ribbon, with dopamine as amber spheres in its center",
-     "credit": "RCSB PDB 4XP1 (Wang et al., 2015), rendered for this post (CC0)",
+     "credit": "RCSB PDB 4XP1 (Wang et al., 2015) (CC0)",
      "url": "https://doi.org/10.2210/pdb4xp1/pdb",
      "card": false
     },
@@ -130246,14 +130246,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "UniProt P31645",
      "url": "https://www.uniprot.org/uniprotkb/P31645/entry",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "UniProt P31645",
      "url": "https://www.uniprot.org/uniprotkb/P31645/entry",
      "card": true
@@ -130261,7 +130261,7 @@
     {
      "where": "Story 3",
      "what": "Inward-open serotonin transporter as a solid surface (RCSB PDB 7LI9, Yang & Gouaux, 2021): the transporter in the shape that lets serotonin go into the cell, drawn as a solid dark red surface",
-     "credit": "RCSB PDB 7LI9 (Yang & Gouaux, 2021), rendered for this post (CC0)",
+     "credit": "RCSB PDB 7LI9 (Yang & Gouaux, 2021) (CC0)",
      "url": "https://doi.org/10.2210/pdb7li9/pdb",
      "card": false
     }
@@ -130805,7 +130805,7 @@
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: neurotransmitter",
+     "label": "Ask a Neuroscientist glossary: neurotransmitter",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-neurotransmitter"
     },
     {
@@ -130833,14 +130833,14 @@
     {
      "where": "Slide 1",
      "what": "Muscle acetylcholine receptor holding acetylcholine (RCSB PDB 9GU3, Li et al., 2025): the five chains of the human adult receptor as indigo and blue ribbons standing around the channel, acetylcholine as gold spheres in its binding sites; the antibody fragments of the deposited complex are left out, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 9GU3 (Li et al., 2025), rendered for this post (CC0)",
+     "credit": "RCSB PDB 9GU3 (Li et al., 2025) (CC0)",
      "url": "https://doi.org/10.2210/pdb9gu3/pdb",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "Acetylcholine as it sits in the M4 receptor (RCSB PDB 7TRS, Vuckovic et al., 2023): the molecule alone, in the shape it holds inside the receptor, as balls and sticks, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 7TRS (Vuckovic et al., 2023), rendered for this post (CC0)",
+     "credit": "RCSB PDB 7TRS (Vuckovic et al., 2023) (CC0)",
      "url": "https://doi.org/10.2210/pdb7trs/pdb",
      "card": false
     },
@@ -130854,14 +130854,14 @@
     {
      "where": "Slide 4",
      "what": "M4 receptor holding acetylcholine with its G protein (RCSB PDB 7TRS, Vuckovic et al., 2023): the receptor as an indigo ribbon, acetylcholine gold, and the Gi1 protein's alpha (gold), beta (pale blue) and gamma (slate) parts below; the scFv16 fragment is left out, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 7TRS (Vuckovic et al., 2023), rendered for this post (CC0)",
+     "credit": "RCSB PDB 7TRS (Vuckovic et al., 2023) (CC0)",
      "url": "https://doi.org/10.2210/pdb7trs/pdb",
      "card": false
     },
     {
      "where": "Slide 5",
      "what": "Muscle receptor seen from outside the cell (RCSB PDB 9GU3, Li et al., 2025): looking down the channel at the ring of five chains, acetylcholine gold in its binding sites, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 9GU3 (Li et al., 2025), rendered for this post (CC0)",
+     "credit": "RCSB PDB 9GU3 (Li et al., 2025) (CC0)",
      "url": "https://doi.org/10.2210/pdb9gu3/pdb",
      "card": false
     },
@@ -130874,14 +130874,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Watanabe et al. (2013), eLife",
      "url": "https://doi.org/10.7554/eLife.00723",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "RCSB PDB 9GU3 (Li et al., 2025)",
      "url": "https://doi.org/10.2210/pdb9gu3/pdb",
      "card": true
@@ -131441,7 +131441,7 @@
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: synapse",
+     "label": "Ask a Neuroscientist glossary: synapse",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-synapse"
     },
     {
@@ -131498,14 +131498,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Peukes et al. (2025), eLife",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Peukes et al. (2025), eLife",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": true
@@ -133798,7 +133798,7 @@
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: MAO inhibitor",
+     "label": "Ask a Neuroscientist glossary: MAO inhibitor",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-mao-inhibitor-monoamine-oxidase-inhibitor"
     },
     {
@@ -133826,28 +133826,28 @@
     {
      "where": "Slide 1",
      "what": "Human MAO-A holding harmine (RCSB PDB 2Z5X, Son et al., 2008): the enzyme as a dark brown ribbon with its anchor helix below, harmine as violet spheres and FAD as yellow sticks inside, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 2Z5X (Son et al., 2008), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "MAO-A's membrane anchor helix (RCSB PDB 2Z5X, Son et al., 2008): the enzyme in pale gray with its single C-terminal helix, residues 497 to 524, in pink, FAD yellow, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 2Z5X (Son et al., 2008), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": false
     },
     {
      "where": "Slide 3",
      "what": "The FAD of MAO-A and its surroundings (RCSB PDB 2Z5X, Son et al., 2008): close-up with FAD as yellow balls and sticks and the amino acids within 3.6 angstroms as dark brown sticks, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 2Z5X (Son et al., 2008), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": false
     },
     {
      "where": "Slide 4",
      "what": "Harmine in MAO-A's cavity (RCSB PDB 2Z5X, Son et al., 2008): close-up with harmine as violet balls and sticks, the amino acids within 4 angstroms as dark brown sticks and FAD in yellow beside it, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 2Z5X (Son et al., 2008), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": false
     },
@@ -133861,20 +133861,20 @@
     {
      "where": "Slide 6",
      "what": "Harmine and FAD as measured in the crystal (RCSB PDB 2Z5X, Son et al., 2008): the two molecules alone, harmine violet and FAD yellow, as balls and sticks in their deposited positions, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 2Z5X (Son et al., 2008), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "UniProt P21397",
      "url": "https://www.uniprot.org/uniprotkb/P21397/entry",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "RCSB PDB 2Z5X (Son et al., 2008)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": true
@@ -133882,7 +133882,7 @@
     {
      "where": "Story 3",
      "what": "MAO-A as a see-through tan surface (RCSB PDB 2Z5X, Son et al., 2008): the enzyme seen from another side, harmine violet inside, drawn from the deposited coordinates",
-     "credit": "RCSB PDB 2Z5X (Son et al., 2008), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": false
     }
@@ -134071,7 +134071,7 @@
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: hormone",
+     "label": "Ask a Neuroscientist glossary: hormone",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-hormone"
     },
     {
@@ -134091,7 +134091,7 @@
     {
      "where": "Slide 1",
      "what": "Thyroxine-binding globulin holding thyroxine (RCSB PDB 2CEO, Zhou et al., 2006): the blood carrier as a deep teal ribbon, with one thyroxine as orange spheres in its pocket",
-     "credit": "RCSB PDB 2CEO (Zhou et al., 2006), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2CEO (Zhou et al., 2006) (CC0)",
      "url": "https://doi.org/10.2210/pdb2ceo/pdb",
      "card": false
     },
@@ -134105,21 +134105,21 @@
     {
      "where": "Slide 3",
      "what": "Transthyretin holding thyroxine (RCSB PDB 2ROX, Wojtczak et al., 1996): two transthyretin chains as deposited, teal and sage green, with thyroxine as orange spheres at its binding sites",
-     "credit": "RCSB PDB 2ROX (Wojtczak et al., 1996), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2ROX (Wojtczak et al., 1996) (CC0)",
      "url": "https://doi.org/10.2210/pdb2rox/pdb",
      "card": false
     },
     {
      "where": "Slide 4",
      "what": "MCT8 holding thyroxine (RCSB PDB 9FKN, Tassinari et al., 2025): the human transporter as a deep teal ribbon crossing the membrane, thyroxine as orange spheres in its center; the nanobody of the deposited complex is left out",
-     "credit": "RCSB PDB 9FKN (Tassinari et al., 2025), rendered for this post (CC0)",
+     "credit": "RCSB PDB 9FKN (Tassinari et al., 2025) (CC0)",
      "url": "https://doi.org/10.2210/pdb9fkn/pdb",
      "card": false
     },
     {
      "where": "Slide 5",
      "what": "Thyroid hormone receptor alpha holding T3 (RCSB PDB 2H79, Nascimento et al., 2006): the receptor's hormone-binding part as a green ribbon, with T3 as orange spheres inside",
-     "credit": "RCSB PDB 2H79 (Nascimento et al., 2006), rendered for this post (CC0)",
+     "credit": "RCSB PDB 2H79 (Nascimento et al., 2006) (CC0)",
      "url": "https://doi.org/10.2210/pdb2h79/pdb",
      "card": false
     },
@@ -134132,14 +134132,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "UniProt P05543",
      "url": "https://www.uniprot.org/uniprotkb/P05543/entry",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Rogers et al. (2024), Frontiers in Toxicology",
      "url": "https://doi.org/10.3389/ftox.2024.1408808",
      "card": true
@@ -135005,7 +135005,7 @@
    ],
    "other": [
     {
-     "label": "Ask a Neuroscientist Glossary: autonomic nervous system",
+     "label": "Ask a Neuroscientist glossary: autonomic nervous system",
      "url": "https://askaneuroscientist.vercel.app/terms/#t-autonomic-nervous-system-sympathetic-and-parasympathetic"
     },
     {
@@ -135062,14 +135062,14 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Pelot et al. (2020), Frontiers in Neuroscience",
      "url": "https://doi.org/10.3389/fnins.2020.601479",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
+     "what": "Number card by Ask a Neuroscientist",
      "credit": "Pelot et al. (2020), Frontiers in Neuroscience",
      "url": "https://doi.org/10.3389/fnins.2020.601479",
      "card": true
