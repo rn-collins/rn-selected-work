@@ -6,13 +6,16 @@ import aanSite from "../../data/aan-site.json";
 import { postedSoFar, longDate } from "../../lib/aan-sources";
 import { hawaiiToday } from "../../lib/releases";
 import { publicPosts } from "../../lib/post-pages";
-import { sites } from "../../lib/gallery";
+import { sites, carousels } from "../../lib/gallery";
+import { IgPhone } from "./ig-phone";
 import s from "./links.module.css";
 
 // The link hub on RN's business card (QR code and NFC; printed as /l). Redesigned Dec 1, 2026 in the Gallery look of
-// the home page (RN: "doesn't even align with our updated RN Selected Work site"). Server-rendered, no client script,
+// the home page (RN: "doesn't even align with our updated RN Selected Work site"). Server-rendered (the carousel arrows are the one client script),
 // no trackers, works with JavaScript off. Every link is in data/links-hub.json or data/social-links.json.
-// - RN Collins: her three newest public posts as their slide 1 (from /p/<slug>), and four sites she built with their
+// - Dec 4: each brand's newest post is a swipeable Instagram carousel (ig-phone.tsx, the home page's lobby phone), then
+//   five more as cover rows, like the Ask a Neuroscientist links page.
+// - RN Collins: her newest public posts (from /p/<slug>), and four sites she built with their
 //   own screenshots (lib/gallery.ts, RN's order).
 // - Ask a Neuroscientist: the three newest posts live on the AaN site, as their slide 1 covers.
 // - The dated block (MJBizCon) shows only on its Hawaii dates AND when links-hub.json "showDated" is true. RN turned it
@@ -84,9 +87,11 @@ export default function LinksPage() {
   const today = hawaiiToday();
   const dated = hub.showDated ? hub.dated.filter((d) => d.from <= today && today <= d.to) : [];
   const live = (p?: Dated) => !!p && !p.hold && p.releasedAt !== "" && p.releasedAt <= today;
-  const latest = postedSoFar().filter((p) => live(aan.posts[p.slug])).slice(-3).reverse();
+  const latest = postedSoFar().filter((p) => live(aan.posts[p.slug])).slice(-6).reverse();
   const mine = publicPosts().filter((p) => p.slides.length)
-    .sort((a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || ""))).slice(0, 3);
+    .sort((a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || ""))).slice(0, 6);
+  // AaN slides are on the AaN site; the home page keeps full slide sets for its lobby carousels (lib/gallery.ts).
+  const aanSet = latest[0] ? carousels.find((c) => c.id === latest[0].slug) : undefined;
   const built = sites.slice(0, 4);
   return (
     <main className={s.page}>
@@ -121,14 +126,14 @@ export default function LinksPage() {
           {mine.length ? (
             <>
               <p className={s.h}>New <em>posts</em></p>
-              <ul className={s.tiles}>
-                {mine.map((p) => (
-                  <li key={p.slug} className={s.tile}>
-                    <a href={`/p/${p.slug}`}>
-                      <img src={`/p/${p.slug}/slides/${p.slides[0].file}`} alt={p.slides[0].alt || `Slide 1 of the post: ${p.title}`}
-                        width={p.slides[0].w} height={p.slides[0].h} decoding="async" />
-                      <span className={s.tileT}>{p.title}</span>
-                      <span className={s.mono}>{shortDate(p.date)} · {p.series}</span>
+              <IgPhone handle="rn_collins" title={mine[0].title} href={`/p/${mine[0].slug}`}
+                slides={mine[0].slides.map((sl) => ({ src: `/p/${mine[0].slug}/slides/${sl.file}`, alt: sl.alt, w: sl.w, h: sl.h }))} />
+              <ul className={s.drops}>
+                {mine.slice(1).map((p) => (
+                  <li key={p.slug}>
+                    <a className={s.drop} href={`/p/${p.slug}`}>
+                      <img src={`/p/${p.slug}/slides/${p.slides[0].file}`} alt="" width={p.slides[0].w} height={p.slides[0].h} loading="lazy" decoding="async" />
+                      <span><span className={s.dropT}>{p.title}</span><span className={s.mono}>{shortDate(p.date)} · {p.series}</span></span>
                     </a>
                   </li>
                 ))}
@@ -164,14 +169,16 @@ export default function LinksPage() {
           {latest.length ? (
             <>
               <h3 className={s.visuallyHidden}>New posts</h3>
-              <ul className={s.tiles}>
-                {latest.map((p) => (
-                  <li key={p.slug} className={s.tile}>
-                    <a href={`${aan.base}${aan.posts[p.slug].path}`} rel="noopener">
-                      <img src={`${aan.base}${aan.posts[p.slug].path}slide-01.webp`} alt={`Cover of the post: ${p.title}`}
-                        width={720} height={900} decoding="async" />
-                      <span className={s.tileT}>{p.title}</span>
-                      <span className={s.mono}>{shortDate(p.date)}</span>
+              <IgPhone handle="ask_a_neuroscientist" title={latest[0].title} href={`${aan.base}${aan.posts[latest[0].slug].path}`} external
+                slides={aanSet
+                  ? Array.from({ length: aanSet.slides }, (_, n) => ({ src: `/gallery-slides/${aanSet.id}/slide-${String(n + 1).padStart(2, "0")}.webp`, alt: n ? "" : `Cover of the post: ${latest[0].title}`, w: 720, h: 900 }))
+                  : [{ src: `${aan.base}${aan.posts[latest[0].slug].path}slide-01.webp`, alt: `Cover of the post: ${latest[0].title}`, w: 720, h: 900 }]} />
+              <ul className={s.drops}>
+                {latest.slice(1).map((p) => (
+                  <li key={p.slug}>
+                    <a className={s.drop} href={`${aan.base}${aan.posts[p.slug].path}`} rel="noopener">
+                      <img src={`${aan.base}${aan.posts[p.slug].path}slide-01.webp`} alt="" width={720} height={900} loading="lazy" decoding="async" />
+                      <span><span className={s.dropT}>{p.title}</span><span className={s.mono}>{shortDate(p.date)}</span></span>
                     </a>
                   </li>
                 ))}
