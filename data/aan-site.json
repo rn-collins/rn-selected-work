@@ -2,6 +2,76 @@
  "note": "Written by rn-ask-a-neuroscientist scripts/import_posts.py; do not edit by hand. Each AaN page with the date it goes live (Pacific/Honolulu) and its hold; cards only once they are out. lib/aan-site.ts links a page only once it is live.",
  "base": "https://askaneuroscientist.vercel.app",
  "posts": {
+  "api082": {
+   "path": "/posts/api082/",
+   "releasedAt": "2026-12-08",
+   "hold": false
+  },
+  "api068": {
+   "path": "/posts/api068/",
+   "releasedAt": "2026-12-09",
+   "hold": false
+  },
+  "cv14": {
+   "path": "/posts/cv14/",
+   "releasedAt": "2026-12-07",
+   "hold": false
+  },
+  "ns01": {
+   "path": "/posts/ns01/",
+   "releasedAt": "2027-02-11",
+   "hold": false
+  },
+  "ni04": {
+   "path": "/posts/ni04/",
+   "releasedAt": "2026-12-13",
+   "hold": false
+  },
+  "rc17": {
+   "path": "/posts/rc17/",
+   "releasedAt": "2027-02-13",
+   "hold": false
+  },
+  "111": {
+   "path": "/posts/111/",
+   "releasedAt": "2027-02-02",
+   "hold": false
+  },
+  "ns37": {
+   "path": "/posts/ns37/",
+   "releasedAt": "2027-02-19",
+   "hold": false
+  },
+  "kb55": {
+   "path": "/posts/kb55/",
+   "releasedAt": "2027-03-24",
+   "hold": false
+  },
+  "nl01": {
+   "path": "/posts/nl01/",
+   "releasedAt": "2027-03-14",
+   "hold": false
+  },
+  "47": {
+   "path": "/posts/47/",
+   "releasedAt": "2026-12-23",
+   "hold": false
+  },
+  "eb01": {
+   "path": "/posts/eb01/",
+   "releasedAt": "2027-03-16",
+   "hold": false
+  },
+  "89": {
+   "path": "/posts/89/",
+   "releasedAt": "2027-03-12",
+   "hold": false
+  },
+  "clra5": {
+   "path": "/posts/clra5/",
+   "releasedAt": "2027-03-20",
+   "hold": false
+  },
   "mjbpre02": {
    "path": "/posts/mjbpre02/",
    "releasedAt": "2026-11-30",
