@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { releasedSourcePost, sourcePost } from "./aan-sources";
+import { releasedTfhPost, tfhPost } from "./tfh-sources";
 
 // Files that belong to one post (chart CSVs, interactive pages) are served only once that post is released, the
 // same gate as its sources page. They live under data/, not public/, so nothing can be fetched early by guessing
@@ -17,7 +18,8 @@ const FAVICON = '<link rel="icon" href="/favicon.ico" sizes="any"><link rel="ico
 
 export async function gatedFile(kind: "charts" | "interactives", slug: string, parts: string[], download = false) {
   const preview = process.env.VERCEL_ENV !== "production";
-  if (!(preview ? sourcePost(slug) : releasedSourcePost(slug))) return new Response("Not found", { status: 404 });
+  // An RN Collins Tech From Here post (data/sources-tfh-rnc.json) uses the same gate, through its tfh/<slug> release.
+  if (!(preview ? sourcePost(slug) ?? tfhPost(slug) : releasedSourcePost(slug) ?? releasedTfhPost(slug))) return new Response("Not found", { status: 404 });
   if (!/^[a-z0-9-]+$/.test(slug) || parts.some((p) => !/^[\w.-]+$/.test(p) || p.startsWith("."))) return new Response("Not found", { status: 404 });
   const file = path.join(ROOT, kind, slug, ...parts);
   if (!file.startsWith(path.join(ROOT, kind, slug) + path.sep)) return new Response("Not found", { status: 404 });
