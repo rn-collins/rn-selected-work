@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import data from "../../../data/ddw-archive.json";
-import { DdwArchive, type Archive } from "../../../components/ddw/ddw-archive";
+import { DdwArchive, type Archive, type RoomPost } from "../../../components/ddw/ddw-archive";
+import roomPostData from "../../../data/ddw-room-posts.json";
+import aanSite from "../../../data/aan-site.json";
+import { hawaiiToday } from "../../../lib/releases";
 import s from "./ddw.module.css";
 
 // DDW 26: The Archive. My Dutch Design Week 2026 portfolio (RN, Dec 7, 2026). Built from my DDW 2026 gallery
 // (rn-collins/ddw-2026-gallery) and my Netherlands field kit. docs/FIELD-KITS.md has the asset rules and roles.
+// Rebuilt hourly so each room's Ask a Neuroscientist post appears on its own date (no "coming soon" notes, RN Nov 22).
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: "Dutch Design Week 2026: The Archive",
   description: "Two days at Dutch Design Week 2026 in Eindhoven, photographed by RN Collins. Walk the route, scrub both days, or open every frame and build your own board.",
@@ -28,9 +34,19 @@ const BUILD = [
 ];
 
 export default function DdwArchivePage() {
+  const today = hawaiiToday();
+  const site = aanSite.posts as Record<string, { path: string; releasedAt: string; hold: boolean }>;
+  const roomPosts: Record<string, RoomPost[]> = {};
+  for (const [room, list] of Object.entries(roomPostData.rooms as Record<string, RoomPost[]>)) {
+    const live = list.filter((p) => p.date <= today).map((p) => {
+      const page = site[p.slug];
+      return page && !page.hold && page.releasedAt <= today ? { ...p, cover: `${aanSite.base}${page.path}slide-01.webp` } : p;
+    });
+    if (live.length) roomPosts[room] = live;
+  }
   return (
     <main className={s.page}>
-      <DdwArchive data={data as Archive} />
+      <DdwArchive data={data as Archive} roomPosts={roomPosts} />
       <section className={s.part} aria-labelledby="how">
         <p className={s.partNo}>How I work</p>
         <h2 id="how" className={s.h2}>Every frame is logged <em>before it&apos;s used.</em></h2>

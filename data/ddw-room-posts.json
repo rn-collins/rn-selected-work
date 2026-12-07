@@ -1,0 +1,82 @@
+{
+ "note": "Ask a Neuroscientist DDW posts about work shown in each room (matched by the work's own name in my captions, or its DDW location). Each shows only from its post date.",
+ "rooms": {
+  "klokgebouw": [
+   {
+    "slug": "82",
+    "title": "SOW HEMP",
+    "date": "2026-12-11"
+   },
+   {
+    "slug": "83",
+    "title": "CO2Balance Collection by ReHemptation",
+    "date": "2027-02-10"
+   },
+   {
+    "slug": "23",
+    "title": "Electric Grand: Walk inside a Piano",
+    "date": "2027-02-16"
+   },
+   {
+    "slug": "110",
+    "title": "WETHOUSE | Growing Architecture from Wetlands",
+    "date": "2027-02-21"
+   },
+   {
+    "slug": "03",
+    "title": "Gezondheid van Jezelf? / Your Own Health?",
+    "date": "2027-04-24"
+   },
+   {
+    "slug": "56",
+    "title": "FROM FIELD TO REFUGE",
+    "date": "2027-05-03"
+   }
+  ],
+  "mu": [
+   {
+    "slug": "58",
+    "title": "Navigating Stress",
+    "date": "2027-02-07"
+   },
+   {
+    "slug": "112",
+    "title": "Everything Moist Seems Alive",
+    "date": "2027-02-17"
+   },
+   {
+    "slug": "19",
+    "title": "Breathing New Energy: LongCOVID garment",
+    "date": "2027-04-23"
+   }
+  ],
+  "plugin": [
+   {
+    "slug": "08",
+    "title": "Colonic Cleansing Clinic",
+    "date": "2027-03-19"
+   }
+  ],
+  "area51": [
+   {
+    "slug": "44",
+    "title": "Philips Design. Soul & Science",
+    "date": "2027-02-12"
+   }
+  ],
+  "powerhouse": [
+   {
+    "slug": "114",
+    "title": "Design by Resonance",
+    "date": "2027-03-03"
+   }
+  ],
+  "pieteek": [
+   {
+    "slug": "89",
+    "title": "Ways of Seeing",
+    "date": "2027-03-12"
+   }
+  ]
+ }
+}

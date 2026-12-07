@@ -15,6 +15,7 @@ export type Room = {
   key: string; day: "D1" | "D2"; title: string; place: string; ll: [number, number]; lead: string; count: number;
   start: string; end: string; look: { name: string; bg: string; ink: string; accent: string };
 };
+export type RoomPost = { slug: string; title: string; date: string; cover?: string };
 export type Archive = {
   stats: { items: number; photos: number; moments: number; soundbites: number; videos: number; places: number; shown: number };
   rooms: Room[];
@@ -199,7 +200,7 @@ function RouteMap({ rooms, onPick }: { rooms: Room[]; onPick: (k: string) => voi
 }
 
 /* ---------- one room ---------- */
-function RoomSection({ room, n, assets, open }: { room: Room; n: number; assets: Asset[]; open: (list: Asset[], i: number) => void }) {
+function RoomSection({ room, n, assets, open, posts }: { room: Room; n: number; assets: Asset[]; open: (list: Asset[], i: number) => void; posts?: RoomPost[] }) {
   const [tag, setTag] = useState<string>("all");
   const [ref, seen] = useInView<HTMLElement>();
   const counts = useMemo(() => { const c: Record<string, number> = { all: assets.length }; assets.forEach((a) => (c[a.tag] = (c[a.tag] ?? 0) + 1)); return c; }, [assets]);
@@ -229,6 +230,22 @@ function RoomSection({ room, n, assets, open }: { room: Room; n: number; assets:
             </li>
           ))}
         </ul>
+        {posts && posts.length > 0 && (
+          <div className={s.science}>
+            <p className={s.when}>The science behind it · Ask a Neuroscientist</p>
+            <ul>
+              {posts.map((p) => (
+                <li key={p.slug}>
+                  <a href={`/sources/${p.slug}`}>
+                    {p.cover ? <img src={p.cover} alt={`Cover of my post: ${p.title}`} loading="lazy" decoding="async" /> : null}
+                    <b>{p.title}</b>
+                    <span className={s.mono}>Read the post →</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
     </section>
   );
@@ -343,7 +360,7 @@ function Board({ assets, rooms, open }: { assets: Asset[]; rooms: Room[]; open: 
 }
 
 /* ---------- the whole thing ---------- */
-export function DdwArchive({ data }: { data: Archive }) {
+export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?: Record<string, RoomPost[]> }) {
   const [mode, setMode] = useState<"story" | "roll" | "archive">("story");
   const [lb, setLb] = useState<{ list: Asset[]; i: number | null }>({ list: [], i: null });
   const open = useCallback((list: Asset[], i: number) => setLb({ list, i }), []);
@@ -368,7 +385,7 @@ export function DdwArchive({ data }: { data: Archive }) {
               {(i === 0 || data.rooms[i - 1].day !== r.day) && (
                 <div className={s.dayCard}><span>Day {r.day === "D1" ? "one" : "two"}</span><b>{DAY[r.day]}</b></div>
               )}
-              <RoomSection room={r} n={i + 1} assets={byRoom[r.key] ?? []} open={open} />
+              <RoomSection room={r} n={i + 1} assets={byRoom[r.key] ?? []} open={open} posts={roomPosts[r.key]} />
             </div>
           ))}
         </>
