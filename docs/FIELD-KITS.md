@@ -38,3 +38,12 @@ Links: htw-field-kit.vercel.app · wallpaper.com DDW26 highlights · designwante
   4. Two borderline frames were then cut, leaving 466.
 - Data: data/ddw-archive.json. Builder: the site-sync scratchpad's build_ddw.py (rooms, route order, colors).
 - Still needed from RN for video and audio: the original DJI and iPhone video files and the soundbite audio. The gallery only has frames and text.
+
+## Dec 7, take two: a city made of photos (RN: "did you take relevant roles to reimagine it bc it seems exactly like the htw field kit one")
+- Roles: creative director, art director, motion designer, game designer, front-end developer.
+- The page drops the Gallery look and the HTW skeleton. It's a full-screen night canvas. All 466 frames sit at their rooms' map positions (pushed apart as a diagram), scattered like prints, with the two days' routes glowing between them.
+- Navigation: drag and pinch or scroll to zoom. Tap a photo or a room badge, or use the room chips.
+- Stories: each room plays full screen, with progress, tap-through, hold to pause and swipe down to close. Finishing a room earns its sticker (kept in the viewer's browser), and the end card lists my posts from that room once each is released.
+- Games: "Which room?" uses route data. "What's it made of?" only uses frames whose caption names the material, so every answer can be checked.
+- Room posts: data/ddw-room-posts.json, covering Ask a Neuroscientist (aan), RN Collins DDW26 carousels (tfh) and RN Collins DDW26 essays (ddw26). Each is gated by data/releases.json.
+- Type: Unbounded, Space Grotesk and Space Mono (Google Fonts). Thumbnails are 200 px in m/ for the zoomed-out city.

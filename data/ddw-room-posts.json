@@ -1,81 +1,342 @@
 {
- "note": "Ask a Neuroscientist DDW posts about work shown in each room (matched by the work's own name in my captions, or its DDW location). Each shows only from its post date.",
+ "note": "Posts about work shown in each room: Ask a Neuroscientist (aan), RN Collins DDW26 carousels (tfh) and RN Collins DDW26 essays (ddw26). Matched by the work's own name in my captions, or its DDW location. Each shows only once released (data/releases.json).",
  "rooms": {
   "klokgebouw": [
    {
+    "kind": "aan",
     "slug": "82",
     "title": "SOW HEMP",
-    "date": "2026-12-11"
+    "brand": "Ask a Neuroscientist"
    },
    {
+    "kind": "aan",
     "slug": "83",
     "title": "CO2Balance Collection by ReHemptation",
-    "date": "2027-02-10"
+    "brand": "Ask a Neuroscientist"
    },
    {
+    "kind": "aan",
     "slug": "23",
     "title": "Electric Grand: Walk inside a Piano",
-    "date": "2027-02-16"
+    "brand": "Ask a Neuroscientist"
    },
    {
+    "kind": "aan",
     "slug": "110",
     "title": "WETHOUSE | Growing Architecture from Wetlands",
-    "date": "2027-02-21"
+    "brand": "Ask a Neuroscientist"
    },
    {
+    "kind": "aan",
     "slug": "03",
     "title": "Gezondheid van Jezelf? / Your Own Health?",
-    "date": "2027-04-24"
+    "brand": "Ask a Neuroscientist"
    },
    {
+    "kind": "aan",
     "slug": "56",
     "title": "FROM FIELD TO REFUGE",
-    "date": "2027-05-03"
+    "brand": "Ask a Neuroscientist"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-007",
+    "title": "Grown, not made: the Biodesign Warehouse",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-012",
+    "title": "Glass, mirror and a breathing rhythm",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-206",
+    "title": "The press tour, from the inside",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-404",
+    "title": "Shoes with archaeological heels",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-505",
+    "title": "Three exhibits used the body as their brief",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-507",
+    "title": "Field notes from an anatomist's body",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-803",
+    "title": "Who owns your health?",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-811",
+    "title": "Pain relief and a way home",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-841",
+    "title": "What were those things on Ketelhuisplein?",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-843",
+    "title": "An hour in the Klokgebouw",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-906",
+    "title": "A chair upholstered in hair",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-991",
+    "title": "A greenhouse grown from a wet field",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "ddw26",
+    "slug": "s35",
+    "title": "What if we rethink how we make, use and value materials?",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "ddw26",
+    "slug": "s39",
+    "title": "AI cures disease. AI builds bioweapons. Which future is real?",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "ddw26",
+    "slug": "s101",
+    "title": "art-ai-fact: who is the author of an object a person and an AI make together?",
+    "brand": "RN Collins"
    }
   ],
   "mu": [
    {
+    "kind": "aan",
     "slug": "58",
     "title": "Navigating Stress",
-    "date": "2027-02-07"
+    "brand": "Ask a Neuroscientist"
    },
    {
+    "kind": "aan",
     "slug": "112",
     "title": "Everything Moist Seems Alive",
-    "date": "2027-02-17"
+    "brand": "Ask a Neuroscientist"
    },
    {
+    "kind": "aan",
     "slug": "19",
     "title": "Breathing New Energy: LongCOVID garment",
-    "date": "2027-04-23"
+    "brand": "Ask a Neuroscientist"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-013",
+    "title": "Everything moist seems alive",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-1000",
+    "title": "Glass and pumps: the hidden infrastructure",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "ddw26",
+    "slug": "s121",
+    "title": "Ai, Ai, Ai: Slopject & Squishies",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "ddw26",
+    "slug": "s72",
+    "title": "CYBERAWARE: AI Surveillance & Cybersecurity",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "ddw26",
+    "slug": "s78",
+    "title": "Slow & Small AI",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "ddw26",
+    "slug": "s53",
+    "title": "Manifestations: Art, Tech, Fun, AI, Robots",
+    "brand": "RN Collins"
    }
   ],
   "plugin": [
    {
+    "kind": "aan",
     "slug": "08",
     "title": "Colonic Cleansing Clinic",
-    "date": "2027-03-19"
+    "brand": "Ask a Neuroscientist"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-002",
+    "title": "Anatomy class, but the microbes are made of clay",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-124",
+    "title": "Nothing is permanent",
+    "brand": "RN Collins"
    }
   ],
   "area51": [
    {
+    "kind": "aan",
     "slug": "44",
     "title": "Philips Design. Soul & Science",
-    "date": "2027-02-12"
+    "brand": "Ask a Neuroscientist"
    }
   ],
   "powerhouse": [
    {
+    "kind": "aan",
     "slug": "114",
     "title": "Design by Resonance",
-    "date": "2027-03-03"
+    "brand": "Ask a Neuroscientist"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-004",
+    "title": "Threat, trap, network: the Hornet Trap",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-009",
+    "title": "100 stools and your two sitting bones",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-222",
+    "title": "A spine of metals",
+    "brand": "RN Collins"
    }
   ],
   "pieteek": [
    {
+    "kind": "aan",
     "slug": "89",
     "title": "Ways of Seeing",
-    "date": "2027-03-12"
+    "brand": "Ask a Neuroscientist"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-001",
+    "title": "Reading a glass spine",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-112",
+    "title": "Dusk and daylight at Piet Hein Eek",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-223",
+    "title": "Stone or ceramic?",
+    "brand": "RN Collins"
+   }
+  ],
+  "hallenweg": [
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-005",
+    "title": "\"Experiment is always our starting point,\" Atelier Fig.'s wall text",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-1014",
+    "title": "A materials studio opens its doors",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-116",
+    "title": "Late to breakfast",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-512",
+    "title": "The ceramicist at DDW26",
+    "brand": "RN Collins"
+   }
+  ],
+  "burgers": [
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-011",
+    "title": "Frets for the notes between the notes",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-130",
+    "title": "Before opening hours",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-205",
+    "title": "The interview I wanted",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-217",
+    "title": "Inner tubes you can wear",
+    "brand": "RN Collins"
+   },
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-228",
+    "title": "Two days on one jacket",
+    "brand": "RN Collins"
+   }
+  ],
+  "cowboys": [
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-109",
+    "title": "Design week after dark",
+    "brand": "RN Collins"
+   }
+  ],
+  "wwij": [
+   {
+    "kind": "tfh",
+    "slug": "ddw26-rnc-122",
+    "title": "A museum with two Ws",
+    "brand": "RN Collins"
    }
   ]
  }
