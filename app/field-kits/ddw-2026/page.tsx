@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: "Dutch Design Week 2026: The Archive",
   description: "Two days at Dutch Design Week 2026 in Eindhoven, photographed by RN Collins. Walk the route, scrub both days, or open every frame and build your own board.",
   alternates: { canonical: "/field-kits/ddw-2026" },
+  openGraph: { images: [{ url: "/field-kits/ddw-2026/D1-V-0004-166.webp", alt: "Two designers assemble the white stand in long shafts of sunlight beside the E39 sign" }] },
 };
 
 const STEPS = [
