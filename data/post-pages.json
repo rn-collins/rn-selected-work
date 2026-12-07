@@ -36036,6 +36036,201 @@
    "legalNote": false,
    "hold": false,
    "holdReason": ""
+  },
+  {
+   "id": "tfh-mj-d2-ai-content-system",
+   "slug": "my-posts-went-out-while-i-walked-the-floor",
+   "date": "2026-12-20",
+   "time": "07:30 HST",
+   "title": "My posts went out while I walked the floor",
+   "series": "Tech From Here: MJBizCon",
+   "summary": "RN's content system, built with Claude Code and Metricool, kept posting while she walked the MJBizCon floor. AI is her day job. The suggested first step: pick one task and write its steps down.",
+   "slides": [
+    {
+     "file": "01.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins smiles wide into her phone camera in strong sun beside a chain-link fence outside the Las Vegas Convention Center, in a black puffer jacket with a blue lanyard; blue sky and the hall's grey wall behind her. Slide text: You can't post and work the room at once. AI integration is my other gig. I've got content going out right now while I'm standing here.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "02.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins looks into the camera inside the expo hall, a chain-link fence and string lights behind her and booths and visitors far in the distance, out of focus. Slide text: I built a whole content system with Claude Code and Metricool. Do I use Claude? I love Claude. I literally have Claude Code running in my room right now.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "03.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins, calm and close to the camera, stands by the pale ribbed wall of the convention center in afternoon light, a gold chain over a black top and a crossbody strap on her shoulder. Slide text: AI is my day job. So you know I'm offering to set up a waitlist. Honestly, I should have my AI agents do that.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "04.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins in close-up by the chain-link fence, the hall's high windows and a white gate behind her, sunglasses hooked on her jacket. Slide text: Pick one task to hand off first. Write the steps down once. That's how a system starts.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    }
+   ],
+   "sources": [
+    {
+     "label": "RN Collins, confirmed lines H1, H2, H11 and H18 (MJBizCon, Dec. 2, 2026; confirmed by RN Dec. 4, 2026)",
+     "url": "https://rn-selected-work.vercel.app/sources/tfh/tfh-mj-d2-ai-content-system"
+    }
+   ],
+   "sourcesPage": "/sources/tfh/tfh-mj-d2-ai-content-system",
+   "longForm": "",
+   "reel": {
+    "seconds": 32,
+    "onScreen": [],
+    "spoken": [],
+    "sound": [
+     "Music: ZZZZZ, \"You gotta move that body\" (2016), CC BY 3.0, archive.org/details/jamendo-155502",
+     "Sound effects: RN Collins foley kit, made in code (CC0)"
+    ],
+    "url": ""
+   },
+   "glossary": [],
+   "legalNote": true,
+   "hold": false,
+   "holdReason": ""
+  },
+  {
+   "id": "tfh-mj-d3-clear-your-phone",
+   "slug": "my-phone-ran-out-of-storage-mid-party",
+   "date": "2026-12-24",
+   "time": "07:30 HST",
+   "title": "My phone ran out of storage mid-party",
+   "series": "Tech From Here: MJBizCon",
+   "summary": "RN's phone ran out of storage mid-party. Note to self: clear it before you go out. The music was so good she wanted to capture more.",
+   "slides": [
+    {
+     "file": "01.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "A mirror selfie of RN Collins in a hotel hallway at night, phone raised in one hand, sunglasses on, a sheer wine dress and a blue wristband, dark doors and a purple patterned carpet behind her. Slide text: Your phone always fills up at the worst moment. Mine ran out of storage mid-party.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "02.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins grinning into her phone camera against a pale patterned wall, sunglasses on, sheer wine top. Slide text: Note to self: clear it before you go out. The music was SO good, and I wanted to capture more.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "03.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins with a small smile against a pale patterned wall, sunglasses on, a gold chain over a sheer wine top. Slide text: Check your storage before you leave. Not during the best song of the night.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    }
+   ],
+   "sources": [
+    {
+     "label": "RN Collins, confirmed line K3 (voice memo after a party, MJBizCon week; confirmed by RN Dec. 4, 2026)",
+     "url": "https://rn-selected-work.vercel.app/sources/tfh/tfh-mj-d3-clear-your-phone"
+    }
+   ],
+   "sourcesPage": "/sources/tfh/tfh-mj-d3-clear-your-phone",
+   "longForm": "",
+   "reel": {
+    "seconds": 25,
+    "onScreen": [],
+    "spoken": [],
+    "sound": [
+     "Music: FREE WAVE SYSTEM, \"Mia Zia Frenesia\" (2019), CC BY 3.0, archive.org/details/jamendo-189063",
+     "Sound effects: RN Collins foley kit, made in code (CC0)"
+    ],
+    "url": ""
+   },
+   "glossary": [],
+   "legalNote": true,
+   "hold": false,
+   "holdReason": ""
+  },
+  {
+   "id": "tfh-mj-t-eight-posts-zero-posted",
+   "slug": "eight-posts-written-zero-posted",
+   "date": "2026-12-25",
+   "time": "07:30 HST",
+   "title": "Eight posts written, zero posted",
+   "series": "Tech From Here: MJBizCon",
+   "summary": "RN wrote eight personal posts during MJBizCon week and sent none. This post pulls the best lines together. Her goal: the magazine full time by the end of next year.",
+   "slides": [
+    {
+     "file": "01.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins in the back seat of a car in bright afternoon sun, wearing tortoiseshell glasses, a pink puffer jacket over an orange top and a seat belt, light falling across her face. Slide text: Drafts pile up. Posting is the hard part. I wrote eight personal posts and sent none of them.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "02.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins in the back seat of a car on a grey morning, in a navy rain jacket, chin tilted up toward the camera with a small smile. Slide text: So now I'm posting one that pulls the best lines together. Here are three of them.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "03.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins in close-up in a car, head tipped back, one hand at her chin, the seat belt across a navy rain jacket. Slide text: Every city is amazing if you go in open. And do what you want to do there.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "04.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins smiling softly outside, in a navy rain jacket with sunglasses hooked on the zipper, big letters of a New York sign blurred behind her on an overcast day. Slide text: This week I learned to be a better videographer. Slow down and hold the moment steady.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "05.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins in a car by the window, tucking her hair behind one ear and smiling, grey sky outside. Slide text: My goal is to be doing the magazine full time. By the end of next year.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    }
+   ],
+   "sources": [
+    {
+     "label": "RN Collins, confirmed lines T3 (travel day) and L7, L9, L10 (Dec. 4 and 5, 2026; RN confirmed '1-10 ok' on Dec. 5, 2026)",
+     "url": "https://rn-selected-work.vercel.app/sources/tfh/tfh-mj-t-eight-posts-zero-posted"
+    }
+   ],
+   "sourcesPage": "/sources/tfh/tfh-mj-t-eight-posts-zero-posted",
+   "longForm": "",
+   "reel": {
+    "seconds": 35,
+    "onScreen": [],
+    "spoken": [],
+    "sound": [
+     "Music: Downhill Willows, \"Limbo\" (2016), CC BY 3.0, archive.org/details/jamendo-165772",
+     "Sound effects: RN Collins foley kit, made in code (CC0)"
+    ],
+    "url": ""
+   },
+   "glossary": [],
+   "legalNote": true,
+   "hold": false,
+   "holdReason": ""
   }
  ]
 }
