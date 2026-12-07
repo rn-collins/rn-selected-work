@@ -1,0 +1,96 @@
+/* Field kits (Dec 7, 2026). The site's Gallery voice (Playfair headlines, Plex Mono labels, Inter body, 3px ink rules,
+   hard shadows) around each section's own concept look (--bg, --ink, --acc). Phone first. */
+.page { background: #f3efe4; color: #17251d; font-family: Inter, system-ui, sans-serif; overflow-x: hidden; }
+.mono { font: 400 11px/1.4 'IBM Plex Mono', monospace; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
+
+.hero { max-width: 1180px; margin: 0 auto; padding: 28px 18px 0; }
+.kicker { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.kicker span { font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: .12em; text-transform: uppercase; border: 2px solid #17251d; padding: 5px 9px; }
+.kicker span:first-child { background: #ff826d; }
+.h1 { font: 800 clamp(2.7rem, 11vw, 7.2rem)/.92 'Playfair Display', serif; letter-spacing: -.035em; margin: 0; }
+.h1 em { font-weight: 400; font-style: italic; background: linear-gradient(transparent 62%, #d9ff4f 62%, #d9ff4f 94%, transparent 94%); }
+.intro { font-size: 1.08rem; line-height: 1.55; max-width: 38em; margin: 26px 0 22px; }
+.stats { list-style: none; padding: 0; margin: 0 0 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 10px; }
+.stats li { border: 3px solid #17251d; background: #fff; padding: 12px 12px 10px; box-shadow: 4px 4px 0 #17251d; }
+.stats b { display: block; font: 800 2.1rem/1 'Playfair Display', serif; }
+.stats span { display: block; margin-top: 6px; font: 500 10.5px/1.35 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
+.heroImg { margin: 0; border: 3px solid #17251d; box-shadow: 8px 8px 0 #ff826d; }
+.heroImg img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (min-width: 760px) { .heroImg img { aspect-ratio: 21 / 9; } }
+
+.part { max-width: 1180px; margin: 0 auto; padding: 56px 18px 28px; }
+.partNo { display: inline-block; background: #17251d; color: #f3efe4; font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: .12em; text-transform: uppercase; padding: 6px 10px; margin: 0; }
+.h2 { font: 800 clamp(2rem, 7vw, 3.8rem)/1.02 'Playfair Display', serif; letter-spacing: -.025em; margin: 14px 0 10px; }
+.h2 em { font-weight: 400; font-style: italic; }
+.dek { font-size: 1rem; line-height: 1.55; max-width: 40em; margin: 0 0 18px; }
+.tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 10px; margin-top: 18px; }
+.tabs a { display: block; text-decoration: none; color: #17251d; background: #fff; border: 3px solid #17251d; padding: 10px 12px 12px; box-shadow: 4px 4px 0 #17251d; }
+.tabs b { display: block; font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: .1em; text-transform: uppercase; }
+.tabs span { display: block; margin-top: 4px; font: 600 .95rem/1.25 Inter, sans-serif; }
+.tabs a:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #17251d; }
+
+.day { --bg: #f3efe4; --ink: #17251d; --acc: #ff826d; background: var(--bg); color: var(--ink); border-top: 6px solid var(--ink); }
+.dayIn { max-width: 1180px; margin: 0 auto; padding: 44px 18px 52px; }
+.when { font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: .1em; text-transform: uppercase; margin: 0; }
+.dayH { font: 800 clamp(2.2rem, 9vw, 5rem)/1 'Playfair Display', serif; letter-spacing: -.03em; margin: 10px 0 8px; }
+.dayH span { color: var(--acc); font-style: italic; font-weight: 400; }
+.dayDek { font-size: 1.02rem; line-height: 1.5; max-width: 40em; margin: 0 0 16px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.chip { font: 500 11.5px 'IBM Plex Mono', monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); background: transparent;
+  border: 2px solid var(--ink); padding: 8px 11px; cursor: pointer; min-height: 40px; }
+.chip b { font-weight: 400; opacity: .7; margin-left: 4px; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.chip:focus-visible, .ph:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; }
+
+.grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; gap: 8px; }
+.grid li { min-width: 0; aspect-ratio: 4 / 3; }
+.grid li.tall { grid-row: span 2; aspect-ratio: auto; }
+.grid li.big { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
+.ph { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(0, 0, 0, .12); cursor: zoom-in; }
+.ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 760px) {
+  .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .grid li.big { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+}
+@media (hover: hover) { .ph img { transition: opacity .15s; } .ph:hover img { opacity: .86; } }
+
+.vidHead { font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: .1em; text-transform: uppercase; margin: 26px 0 10px; }
+.vids { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 760px) { .vids { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.vids li { min-width: 0; }
+.vids video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #000; border: 3px solid var(--ink); }
+.vids p { margin: 6px 0 0; font-size: .85rem; line-height: 1.35; }
+
+.lb { position: fixed; inset: 0; z-index: 1000; background: rgba(10, 14, 12, .96); color: #f3efe4; display: grid; place-items: center; padding: 48px 8px 8px; }
+.lb figure { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; }
+.lb img { max-width: 100%; max-height: calc(100vh - 150px); width: auto; height: auto; object-fit: contain; }
+.lb figcaption { max-width: 46em; padding: 10px 6px 0; font-size: .95rem; line-height: 1.45; text-align: center; }
+.lb figcaption span { display: block; margin-top: 4px; }
+.lbBtn { position: absolute; top: 50%; transform: translateY(-50%); width: 46px; height: 46px; border-radius: 50%; border: 2px solid #f3efe4;
+  background: rgba(23, 37, 29, .7); color: #f3efe4; font: 700 20px/1 Inter, sans-serif; cursor: pointer; }
+.lbPrev { left: 8px; }
+.lbNext { right: 8px; }
+.lbClose { position: absolute; top: 8px; right: 8px; background: #f3efe4; color: #17251d; border: 0; font: 500 12px 'IBM Plex Mono', monospace;
+  letter-spacing: .08em; text-transform: uppercase; padding: 10px 14px; cursor: pointer; }
+
+.steps { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0; border-top: 3px solid #17251d; }
+.steps li { border-bottom: 3px solid #17251d; padding: 14px 4px; }
+.steps b { display: block; font: 800 1.35rem 'Playfair Display', serif; margin-top: 4px; }
+.steps p { margin: 4px 0 0; line-height: 1.45; }
+
+.build { background: #17251d; color: #f3efe4; max-width: none; border-top: 6px solid #d9ff4f; }
+.build > * { max-width: 1144px; margin-left: auto; margin-right: auto; }
+.build .partNo { background: #d9ff4f; color: #17251d; }
+.build .h2 em { color: #d9ff4f; }
+.cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 12px; margin-top: 10px; margin-bottom: 22px; }
+.cards li { border: 3px solid #f3efe4; padding: 14px; }
+.cards b { font: 800 1.3rem 'Playfair Display', serif; }
+.cards p { margin: 6px 0 0; line-height: 1.45; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta { display: inline-block; text-decoration: none; background: #d9ff4f; color: #17251d; border: 3px solid #d9ff4f; box-shadow: 5px 5px 0 #ff826d;
+  padding: 12px 16px; font: 500 13px 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
+.cta.alt { background: transparent; color: #f3efe4; border-color: #f3efe4; box-shadow: none; }
+
+.foot { max-width: 1180px; margin: 0 auto; padding: 26px 18px 40px; font: 400 11.5px/1.6 'IBM Plex Mono', monospace; }
+.foot a { color: inherit; margin-right: 10px; }

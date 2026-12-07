@@ -2,7 +2,7 @@ import Link from "next/link";
 import { sourcePosts } from "../../lib/aan-sources";
 import { isReleased, aanId } from "../../lib/releases";
 import {
-  accounts, carousels, samples, channels, everyAppPost, guesses, isPreviewDeploy, offers, outlets, pieceCount, shown, sites, soundCredits, tils, zines,
+  accounts, carousels, samples, channels, everyAppPost, guesses, isPreviewDeploy, offers, outlets, pieceCount, shown, siteAddr, siteHref, sites, soundCredits, tils, zines,
 } from "../../lib/gallery";
 import { GalleryClient } from "./gallery-client";
 
@@ -269,8 +269,8 @@ export function Gallery() {
           <div className="salon">
             {sites.map((s, k) => (
               <figure className={`${SALON[k % SALON.length]} reveal`} key={s.host}>
-                <a className="win" style={{ ["--fc" as string]: `var(--${s.frame})` }} href={`https://${s.host}.vercel.app/`} rel="noopener">
-                  <span className="tb"><i /><i /><i />&nbsp;{s.host}.vercel.app</span>
+                <a className="win" style={{ ["--fc" as string]: `var(--${s.frame})` }} href={siteHref(s)} rel="noopener">
+                  <span className="tb"><i /><i /><i />&nbsp;{siteAddr(s)}</span>
                   <img src={`/previews/${s.host}.jpg`} alt={`${s.title}, home page`} loading="lazy" />
                 </a>
                 <Label title={s.title} medium={s.medium}>{s.note}</Label>

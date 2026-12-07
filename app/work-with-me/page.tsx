@@ -62,7 +62,9 @@ export default function WorkWithMePage() {
   // The schedule comes from the sources data, so the dates here move when the posting calendar moves.
   const ddwAll = sourcePosts.filter((p) => p.series === "Dutch Design Week");
   const htw = sites.find((x) => x.host === "htw-field-kit");
-  const shown = sites.filter((x) => x.host !== "htw-field-kit").slice(0, 3);
+  const shown = sites.filter((x) => x.host !== "htw-field-kit" && !x.path).slice(0, 3);
+  const mjKit = sites.find((x) => x.host === "fk-mjbizcon-2026");
+  const ddwKit = sites.find((x) => x.host === "fk-ddw-2026");
   return (
     <>
     <GalleryBar room="Work with me · Commissions open" />
@@ -158,10 +160,28 @@ export default function WorkWithMePage() {
                 </a>
               </>
             )}
+            {mjKit?.path && (
+              <>
+                <p className={s.headline} style={{ marginTop: "var(--s4)" }}>{mjKit.title}</p>
+                <p>{mjKit.note}</p>
+                <a className={`${w.win} ${w.case}`} href={mjKit.path}>
+                  <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>rn-selected-work.vercel.app{mjKit.path}</span></span>
+                  <img src={`/previews/${mjKit.host}.jpg`} alt={`${mjKit.title}, top of the page`} loading="lazy" decoding="async" />
+                  <span className={w.winT}>Open the field kit</span>
+                </a>
+              </>
+            )}
             <p className={s.headline} style={{ marginTop: "var(--s4)" }}>Dutch Design Week 2026, Eindhoven</p>
             <p>Dutch Design Week ran from October 17 to 25, 2026. I covered it for Ask a Neuroscientist: the design, science and health work on show, explained through what it does to the brain and body, with each claim linked to its source.</p>
             <p>What I captured: photo and video on my cameras and iPhone, recorded interviews with makers, and stills chosen for each exhibit, across the venues of the festival.</p>
             <p>How: one shot list per venue, makers credited by name, visitors kept out of frame unless they agreed, and interviews transcribed so every quote is checked against the recording.</p>
+            {ddwKit?.path && (
+              <a className={`${w.win} ${w.case}`} href={ddwKit.path}>
+                <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>rn-selected-work.vercel.app{ddwKit.path}</span></span>
+                <img src={`/previews/${ddwKit.host}.jpg`} alt={`${ddwKit.title}, top of the page`} loading="lazy" decoding="async" />
+                <span className={w.winT}>Open the Dutch Design Week field kit</span>
+              </a>
+            )}
             <p className={s.evidence}>
               {ddwAll.length} posts, each with a public sources page, start on {longDate(ddwAll[0].date)}. They appear here as they go live.
             </p>

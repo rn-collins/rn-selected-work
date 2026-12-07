@@ -6,7 +6,7 @@ import aanSite from "../../data/aan-site.json";
 import { postedSoFar, longDate } from "../../lib/aan-sources";
 import { hawaiiToday } from "../../lib/releases";
 import { publicPosts } from "../../lib/post-pages";
-import { sites, carousels } from "../../lib/gallery";
+import { sites, carousels, siteHref, siteAddr } from "../../lib/gallery";
 import { IgPhone } from "./ig-phone";
 import s from "./links.module.css";
 
@@ -144,8 +144,8 @@ export default function LinksPage() {
           <ul className={s.sites}>
             {built.map((w) => (
               <li key={w.host}>
-                <a className={s.win} href={`https://${w.host}.vercel.app`} rel="noopener">
-                  <span className={s.chrome} aria-hidden="true"><i /><i /><i /><span>{w.host}.vercel.app</span></span>
+                <a className={s.win} href={siteHref(w)} rel="noopener">
+                  <span className={s.chrome} aria-hidden="true"><i /><i /><i /><span>{siteAddr(w)}</span></span>
                   <img src={`/previews/${w.host}.jpg`} alt={`${w.title}, home page`} loading="lazy" decoding="async" />
                   <span className={s.winT}>{w.title}</span>
                 </a>

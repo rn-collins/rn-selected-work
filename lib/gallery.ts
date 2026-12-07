@@ -48,7 +48,14 @@ export const guesses = {
 };
 
 // Room 3, The rabbit hole: live sites RN built. image = the site's own screenshot in /previews.
-export const sites = [ // RN's order (Nov 30); no content sites
+// A site with a path lives inside RN Selected Work (the field kits, Dec 7, 2026): its window links to that path, shows
+// that address, and its screenshot is /previews/<host>.jpg like the others.
+export type Site = { host: string; title: string; medium: string; note: string; frame: string; size: string; path?: string };
+export const siteHref = (x: Site) => x.path ?? `https://${x.host}.vercel.app/`;
+export const siteAddr = (x: Site) => (x.path ? `rn-selected-work.vercel.app${x.path}` : `${x.host}.vercel.app`);
+export const sites: Site[] = [ // RN's order (Nov 30); no content sites
+  { host: "fk-mjbizcon-2026", path: "/field-kits/mjbizcon-2026", title: "MJBizCon 2026: Field Kit", medium: "2026 · website", note: "Four days in Las Vegas, four looks. Every file logged and cleared before a frame went up.", frame: "lime", size: "c6" },
+  { host: "fk-ddw-2026", path: "/field-kits/ddw-2026", title: "Dutch Design Week 2026: Field Kit", medium: "2026 · website", note: "Two days in Eindhoven, seven stops, seven looks, built from my own archive.", frame: "blue", size: "c6" },
   { host: "htw-field-kit", title: "Tech From Here: Field Kit", medium: "2026 · website", note: "Five days, five venues, five looks. I photographed it, then built the site that holds it all.", frame: "coral", size: "c7" },
   { host: "law-communication-library", title: "The Psychedelic Law Library", medium: "2026 · library", note: "143 plain-English articles on Oregon and Colorado psychedelic law.", frame: "blue", size: "c5" },
   { host: "destig-toolkit", title: "Destigmatization Toolkit", medium: "2026 · toolkit", note: "Pharmacology, law and policy for plant medicine, in six paths with 222 sources.", frame: "lime", size: "c5" },
