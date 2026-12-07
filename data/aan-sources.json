@@ -23448,7 +23448,7 @@
      {
       "claim": "No trial has yet changed only the room; a 2021 pilot changed only the music, in 10 people.",
       "source": "Rowe, T., Hurzeler, T., Towers, E., Louie, E., & Morley, K. (2026). Psychedelic therapy and the role of music: A scoping review of quantitative evidence on subjective and objective outcomes. Brain and Behavior, 16(6), e71533. https://doi.org/10.1002/brb3.71533",
-      "where": "Table of included studies: Strickland et al. (2021), open-label feasibility trial, N = 10, music genre changed (Western classical vs overtone); 'no room-only trial' rests on the long form's Europe PMC and ClinicalTrials.gov searches, Nov 20, 2026 (longform-research-log.md)",
+      "where": "Table of included studies: Strickland et al. (2021), open-label feasibility trial, N = 10, music genre changed (Western classical vs overtone); 'no room-only trial' rests on the long form's Europe PMC and ClinicalTrials.gov searches, Nov 20, 2026",
       "study": "scoping review, 19 papers"
      },
      {
@@ -23785,6 +23785,10 @@
     },
     "corrections": []
    },
+   "interactive": {
+    "title": "Build the room: what the evidence says about each part of a setting",
+    "file": "interactives/fn10/interactive.html"
+   },
    "chart_csvs": [
     {
      "where": "Slide 2",
@@ -23810,11 +23814,7 @@
      "where": "Story 2",
      "file": "fn10-story-3.csv"
     }
-   ],
-   "interactive": {
-    "title": "Build the room: what the evidence says about each part of a setting",
-    "file": "interactives/fn10/interactive.html"
-   }
+   ]
   },
   {
    "slug": "87",
@@ -26427,8 +26427,8 @@
       "open_access": "https://corescholar.libraries.wright.edu/scholarship_medicine_all/76",
       "group": "primary",
       "note": "A medical student's final report: an interviewer-given survey of 68 adults leaving eight clinics in St. Mary Parish over two weeks found 43 had used herbs as medicine in the past year, and 13 of them said their provider knew. Limits named by the author: small convenience sample, one parish, recall bias; no statistical tests were run, and it is a student report, not a peer-reviewed paper.",
-      "funding": "not re-checked (Nov 20 honest-client re-read: the Wright State CORE Scholar PDF returned HTTP 403)",
-      "conflicts": "not re-checked (Nov 20 honest-client re-read: the Wright State CORE Scholar PDF returned HTTP 403)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      },
      {
       "source": "Clement, Y. N., Williams, A. F., Khan, K., Bernard, T., Bhola, S., Fortuné, M., Medupe, O., Nagee, K., & Seaforth, C. E. (2005). A gap between acceptance and knowledge of herbal remedies by physicians: The need for educational intervention. BMC Complementary and Alternative Medicine, 5, 20. https://doi.org/10.1186/1472-6882-5-20 (CC BY 2.0; read in full Nov 7, 2026, PMC open-access text and PDF, PMC1310610)",
@@ -26451,15 +26451,15 @@
       "point": "The Jamaica survey reached 68 of 278 people invited (24.5%) at clinics in one parish over two weeks, so the people who agreed may differ from those who did not. The author lists small sample, one parish and recall bias as limits.",
       "source": "Jepsen 2021",
       "url": "https://corescholar.libraries.wright.edu/scholarship_medicine_all/76",
-      "funding": "not re-checked (Nov 20 honest-client re-read: the Wright State CORE Scholar PDF returned HTTP 403)",
-      "conflicts": "not re-checked (Nov 20 honest-client re-read: the Wright State CORE Scholar PDF returned HTTP 403)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      },
      {
       "point": "In the same survey every herb user ticked aloe vera, bissy and castor nut, a result the report does not explain. It differs from a larger Jamaican survey the report cites, which the author puts down to sample size or location.",
       "source": "Jepsen 2021",
       "url": "https://corescholar.libraries.wright.edu/scholarship_medicine_all/76",
-      "funding": "not re-checked (Nov 20 honest-client re-read: the Wright State CORE Scholar PDF returned HTTP 403)",
-      "conflicts": "not re-checked (Nov 20 honest-client re-read: the Wright State CORE Scholar PDF returned HTTP 403)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      },
      {
       "point": "The Trinidad doctors were chosen by quota and convenience, not at random, and the authors warn of interviewer bias and say the sample may not be truly representative; private-practice doctors were left out.",
@@ -29027,7 +29027,7 @@
      "url": "https://hmlpubs.faculty.ucdavis.edu/wp-content/uploads/sites/214/2017/05/2017_Shields.pdf"
     },
     {
-     "label": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(6149), 976 to 980. doi:10.1126/science.1238041 (read in full Oct 2026 in the Princeton author PDF, recorded in research.md and dossier.md; that copy answered 403 on Oct 30, 2026)",
+     "label": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(6149), 976 to 980. doi:10.1126/science.1238041 (read in full Oct 2026 in the Princeton author PDF)",
      "url": "https://shafir.scholar.princeton.edu/document/9"
     },
     {
@@ -29250,11 +29250,11 @@
       "open_access": "https://hmlpubs.faculty.ucdavis.edu/wp-content/uploads/sites/214/2017/05/2017_Shields.pdf",
       "group": "review",
       "note": "Pools 113 studies with 6,216 people: stress before or during recall impaired memory, and stress before learning helped only with very short gaps and stressor-related material. Limits: lab stressors, and the size of the cortisol rise did not track the memory effects.",
-      "funding": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)",
-      "conflicts": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      },
      {
-      "source": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(6149), 976 to 980. doi:10.1126/science.1238041 (read in full Oct 2026 in the Princeton author PDF, recorded in research.md and dossier.md; that copy answered 403 on Oct 30, 2026)",
+      "source": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(6149), 976 to 980. doi:10.1126/science.1238041 (read in full Oct 2026 in the Princeton author PDF)",
       "group": "primary",
       "note": "Mall experiments where hard money scenarios lowered Raven's and control-task scores for lower income people only, and a field study of 464 sugarcane farmers who scored lower before harvest. Limits: lab-style tasks, a median income split, and later repeats of scarcity work were mixed.",
       "funding": "The authors gratefully acknowledge support from the National Science Foundation (award SES-0933497), the John Simon Guggenheim Memorial Foundation, the International Finance Corporation, and the Institute for Financial Management and Research Trust.",
@@ -29344,15 +29344,15 @@
       "point": "In the 2017 meta-analysis, the extra harm for negative material over neutral material at recall was only marginal (p = .068); the clearer difference was for positive material.",
       "source": "Shields et al. 2017",
       "url": "https://hmlpubs.faculty.ucdavis.edu/wp-content/uploads/sites/214/2017/05/2017_Shields.pdf",
-      "funding": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)",
-      "conflicts": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      },
      {
       "point": "Every stress study here used lab stressors such as ice water or a speech task, which are milder than the stress of a real eviction or court notice.",
       "source": "Shields et al. 2017; Kalia et al. 2018",
       "url": "https://hmlpubs.faculty.ucdavis.edu/wp-content/uploads/sites/214/2017/05/2017_Shields.pdf",
-      "funding": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)",
-      "conflicts": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      },
      {
       "point": "The ice-water effect on rule switching appeared in men only, a second small study found no significant difference, and a 2021 follow-up found no change in people with high chronic stress.",
@@ -29368,8 +29368,8 @@
       "point": "A large US study randomly surveyed low-income households just before or after payday and found no difference on four thinking tasks, even though it could detect an effect one tenth the size of the farmer result.",
       "source": "Carvalho et al. 2016",
       "url": "https://doi.org/10.1257/aer.20140481",
-      "funding": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)",
-      "conflicts": "not re-checked (Nov 20 honest-client re-read: Europe PMC full text HTTP 500, and NCBI was backed off after an HTTP 429)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      },
      {
       "point": "A published comment argued the mall result faded when income was treated as a continuous number; the authors replied that pooling three experiments kept the effect. The comment has no open copy, so it is known here only through the reply.",
@@ -103083,30 +103083,6 @@
    "title": "What is MJBizCon? The 2026 floor by the numbers",
    "origin": null,
    "series": "MJBizCon",
-   "sound": [
-    {
-     "where": "Animated Reel (09:00)",
-     "what": "Poznan, R2 office basement, storage room - computer rack (2014), maciej janasik (radio aporee)",
-     "credit": "Sound: maciej janasik, computer rack (2014), radio aporee / Internet Archive, Public Domain Mark",
-     "url": "https://archive.org/details/aporee_23793_27647",
-     "house_credit": "Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
-     "effects_credits": [
-      "A Clock in the Kingdom (CC0)",
-      "OR poiesis (radio aporee) (public domain)",
-      "Patrick Lauser (CC0)"
-     ]
-    },
-    {
-     "where": "Slideshow Reel (15:00)",
-     "what": "Joseph Haydn · String Quartet In DOp.645H363Lark · 04 · Finale Vivace (2012), Musopen (2012 Kickstarter release; performer not named on the IA page)",
-     "credit": "Sound: Musopen, Joseph Haydn · String Quartet In DOp.645H363Lark · 04 · Finale Vivace (2012), Internet Archive, Public Domain Mark",
-     "url": "https://archive.org/details/MusopenCollectionAsFlac",
-     "house_credit": "Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
-     "effects_credits": [
-      "Michael Mol (public domain)"
-     ]
-    }
-   ],
    "research": [
     {
      "label": "Drug Enforcement Administration. (2026). Schedules of controlled substances: Rescheduling of Food and Drug Administration approved products containing marijuana from schedule I to schedule III; corresponding change to permit requirements. Federal Register, 91(81), 22714-22723 (AG Order No. 6754-2026; govinfo.gov PDF read in full Nov 7, 2026; public domain)",
@@ -103115,7 +103091,7 @@
    ],
    "other": [
     {
-     "label": "MJBizCon. (2026). 2026 MJBizCon exhibitor list [Online directory] (official directory, compiled into fatnugs/mjbizcon-2026/exhibitors.csv on Oct 27, 2026, one row per booth listing; categories are our own one-category sort; facts only; the live list was rechecked Nov 7, 2026: 461 booth links and the Dec 2 to 4 expo days in its meeting planner)",
+     "label": "MJBizCon. (2026). 2026 MJBizCon exhibitor list [Online directory] (official directory, read Oct 27, 2026, one row per booth listing; categories are our own one-category sort; facts only; the live list was rechecked Nov 7, 2026: 461 booth links and the Dec 2 to 4 expo days in its meeting planner)",
      "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx"
     },
     {
@@ -103210,7 +103186,7 @@
      {
       "claim": "MJBizCon 2026 lists 428 booth listings from 424 companies in its official directory, by my count on Oct 27.",
       "source": "MJBizCon. (2026). 2026 MJBizCon exhibitor list [Online directory]",
-      "where": "Directory as compiled into fatnugs/mjbizcon-2026/exhibitors.csv, Oct 27, 2026",
+      "where": "Official directory as read on Oct 27, 2026",
       "study": "My count of an official directory, 428 rows"
      },
      {
@@ -103371,7 +103347,7 @@
      {
       "title": "Five ways to size the MJBizCon floor: directory booth links on three dates and two organizer figures (long form)",
       "csv": "longform-images/07-chart-floor-counts.csv",
-      "source_table": "MJBizCon directory (eventmap.aspx) booth-link counts Oct 27, Nov 7, Nov 13, 2026 (longform-research-log.md); MJBizCon About page (2026a); Emerald Holding Jan 4, 2022 press release",
+      "source_table": "MJBizCon directory (eventmap.aspx) booth-link counts Oct 27, Nov 7, Nov 13, 2026; MJBizCon About page (2026a); Emerald Holding Jan 4, 2022 press release",
       "file": "07-chart-floor-counts.csv"
      }
     ],
@@ -103441,7 +103417,31 @@
      "note": "An industry and law post, not health advice; it shows no cannabis use or products. Education, not legal advice."
     },
     "corrections": []
-   }
+   },
+   "sound": [
+    {
+     "where": "Animated Reel (09:00)",
+     "what": "Poznan, R2 office basement, storage room - computer rack (2014), maciej janasik (radio aporee)",
+     "credit": "Sound: maciej janasik, computer rack (2014), radio aporee / Internet Archive, Public Domain Mark",
+     "url": "https://archive.org/details/aporee_23793_27647",
+     "house_credit": "Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": [
+      "A Clock in the Kingdom (CC0)",
+      "OR poiesis (radio aporee) (public domain)",
+      "Patrick Lauser (CC0)"
+     ]
+    },
+    {
+     "where": "Slideshow Reel (15:00)",
+     "what": "Joseph Haydn · String Quartet In DOp.645H363Lark · 04 · Finale Vivace (2012), Musopen (2012 Kickstarter release; performer not named on the IA page)",
+     "credit": "Sound: Musopen, Joseph Haydn · String Quartet In DOp.645H363Lark · 04 · Finale Vivace (2012), Internet Archive, Public Domain Mark",
+     "url": "https://archive.org/details/MusopenCollectionAsFlac",
+     "house_credit": "Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": [
+      "Michael Mol (public domain)"
+     ]
+    }
+   ]
   },
   {
    "slug": "mjbyb07",
@@ -104252,7 +104252,7 @@
    ],
    "other": [
     {
-     "label": "Show facts: MJBizCon 2026 dates, venue and expo days, from fatnugs/mjbizcon-2026/SHOW.md, corroborated Nov 6, 2026 via official pages in search results (the live site returned HTTP 403 to direct requests and was not bypassed). Hours can change, check before you go",
+     "label": "MJBizCon 2026 show overview, the organizer's official page (dates, venue and expo days). Hours can change, check before you go",
      "url": "https://mjbizconference.com/show-overview/"
     },
     {
@@ -104390,7 +104390,7 @@
      },
      {
       "claim": "Reading or typing on a phone slowed walking and pulled people off a straight line.",
-      "source": "Show facts: MJBizCon 2026 dates, venue and expo days, from fatnugs/mjbizcon-2026/SHOW.md, corroborated Nov 6, 2026 via official pages in search results (the live site returned HTTP 403 to direct requests and was not bypassed). Hours can change, check before you go",
+      "source": "Schabrun, S. M., van den Hoorn, W., Moorcroft, A., Greenland, C., & Hodges, P. W. (2014). Texting and walking: Strategies for postural control and implications for safety. PLOS ONE, 9(1), e84312 (full text read Nov 13, 2026, Europe PMC PMC3898913, CC BY)",
       "where": "Results",
       "study": "one lab study, 26 adults"
      },
@@ -104408,7 +104408,7 @@
      },
      {
       "claim": "MJBizCon 2026 runs December 1 to 4 at the Las Vegas Convention Center.",
-      "source": "Schabrun, S. M., van den Hoorn, W., Moorcroft, A., Greenland, C., & Hodges, P. W. (2014). Texting and walking: Strategies for postural control and implications for safety. PLOS ONE, 9(1), e84312 (full text read Nov 13, 2026, Europe PMC PMC3898913, CC BY)",
+      "source": "MJBizCon 2026 show overview, the organizer's official page (dates, venue and expo days). Hours can change, check before you go",
       "where": "Show overview page",
       "study": "event listing"
      }
@@ -104469,7 +104469,7 @@
       "note": "Twelve young adults walked a 10 m path alone or with a listening or hand task while brain activity was recorded; the hand task slowed walking most. Limits: 12 people, a short walkway."
      },
      {
-      "source": "Show facts: MJBizCon 2026 dates, venue and expo days, from fatnugs/mjbizcon-2026/SHOW.md, corroborated Nov 6, 2026 via official pages in search results (the live site returned HTTP 403 to direct requests and was not bypassed). Hours can change, check before you go",
+      "source": "Schabrun, S. M., van den Hoorn, W., Moorcroft, A., Greenland, C., & Hodges, P. W. (2014). Texting and walking: Strategies for postural control and implications for safety. PLOS ONE, 9(1), e84312 (full text read Nov 13, 2026, Europe PMC PMC3898913, CC BY)",
       "doi": "https://doi.org/10.1371/journal.pone.0084312",
       "group": "primary",
       "note": "Twenty-six adults walked while reading or typing on a phone; they walked slower and less straight. Limits: a lab walkway, healthy young adults.",
@@ -104499,9 +104499,9 @@
       "conflicts": "The authors declare no conflicts of interest."
      },
      {
-      "source": "Schabrun, S. M., van den Hoorn, W., Moorcroft, A., Greenland, C., & Hodges, P. W. (2014). Texting and walking: Strategies for postural control and implications for safety. PLOS ONE, 9(1), e84312 (full text read Nov 13, 2026, Europe PMC PMC3898913, CC BY)",
+      "source": "MJBizCon 2026 show overview, the organizer's official page (dates, venue and expo days). Hours can change, check before you go",
       "group": "official",
-      "note": "The organizer's show overview with dates and venue; read through search results because the site refused direct requests. Hours can change.",
+      "note": "The organizer's show overview with dates and venue. Hours can change.",
       "funding": "not stated",
       "conflicts": "not stated"
      }
@@ -109689,7 +109689,7 @@
      {
       "claim": "Casinos are often said to hide clocks so visitors lose track of time; we searched for a study that tests this and found none.",
       "source": "Package literature search",
-      "where": "research.md and longform-research-log.md search map",
+      "where": "The literature searches for this post and its long form",
       "study": "literature search"
      },
      {
@@ -110940,12 +110940,12 @@
      },
      {
       "point": "People differ a lot. Two experiments failed to replicate the one earlier finding that predicted who is most disrupted, and the authors conclude that a measure predicting a person's disruption remains elusive.",
-      "source": "Elliott et al. 2020 (read in full for the long form; not in set.json)",
+      "source": "Elliott et al. 2020 (read in full for the long form)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6987135/"
      },
      {
       "point": "Meaning is debated. A review of the field says meaning matters little in serial recall and that backward speech disrupts almost as much as forward speech, while a 2025 study found meaningful speech cut accuracy a little more than scrambled syllables.",
-      "source": "Ellermeier and Zimmer 2014 (read in full for the long form; not in set.json)",
+      "source": "Ellermeier and Zimmer 2014 (read in full for the long form)",
       "url": "https://www.jstage.jst.go.jp/article/ast/35/1/35_E141002/_article"
      }
     ],
@@ -111682,12 +111682,12 @@
      },
      {
       "point": "Reviews are cautious. A Cochrane review of workplace lighting found only five studies and rated the evidence that high color temperature light helps alertness as very low quality, with two studies sponsored by industry.",
-      "source": "Pachito et al. 2018 (read in full for the long form; not in set.json)",
+      "source": "Pachito et al. 2018 (read in full for the long form)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6494162/"
      },
      {
       "point": "A 500 lux study room in Munich found no change in task scores or felt alertness with more melanopic light, in the morning or at 5 pm; the authors disclosed that a lighting company supplied materials and participant payments.",
-      "source": "Zauner et al. 2020 (read in full for the long form; not in set.json)",
+      "source": "Zauner et al. 2020 (read in full for the long form)",
       "url": "https://doi.org/10.1371/journal.pone.0239553"
      }
     ],
@@ -112036,12 +112036,12 @@
      },
      {
       "point": "People know when they have had water, so most studies cannot be blinded. One study that disguised dehydration with a pill and opaque bottles notes that earlier studies were not blinded, and a later review calls blinding particularly difficult.",
-      "source": "Ganio et al. 2011; Masento et al. 2014 (read in full for the long form; not in set.json)",
+      "source": "Ganio et al. 2011; Masento et al. 2014 (read in full for the long form)",
       "url": "https://doi.org/10.1017/S0007114511002005"
      },
      {
       "point": "A 2019 review of the field calls the evidence linking mild dehydration to thinking largely associative and inconsistent.",
-      "source": "Liska et al. 2019 (read in full for the long form; not in set.json)",
+      "source": "Liska et al. 2019 (read in full for the long form)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6356561/"
      }
     ],
@@ -116530,7 +116530,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Trappe, J. M., Claridge, A. W., Arora, D., & Smit, W. A. (2008). Desert truffles of the African Kalahari: Ecology, ethnomycology, and taxonomy. Economic Botany, 62(3), 521-529 (full text read Nov 8, 2026 from the copy RN's Mac downloaded through her library's JSTOR access and saved to aan-studio/sources/pd26-day2/; © 2008 The New York Botanical Garden Press, rights reserved: facts, short attributed quotes and one short quoted text crop only; no figure or photograph reproduced)",
+     "label": "Trappe, J. M., Claridge, A. W., Arora, D., & Smit, W. A. (2008). Desert truffles of the African Kalahari: Ecology, ethnomycology, and taxonomy. Economic Botany, 62(3), 521-529 (full text read Nov 8, 2026 through JSTOR library access; © 2008 The New York Botanical Garden Press, rights reserved: facts, short attributed quotes and one short quoted text crop only; no figure or photograph reproduced)",
      "url": "https://doi.org/10.1007/s12231-008-9027-6"
     },
     {
@@ -116747,7 +116747,7 @@
     ],
     "annotations": [
      {
-      "source": "Trappe, J. M., Claridge, A. W., Arora, D., & Smit, W. A. (2008). Desert truffles of the African Kalahari: Ecology, ethnomycology, and taxonomy. Economic Botany, 62(3), 521-529 (full text read Nov 8, 2026 from the copy RN's Mac downloaded through her library's JSTOR access and saved to aan-studio/sources/pd26-day2/; © 2008 The New York Botanical Garden Press, rights reserved: facts, short attributed quotes and one short quoted text crop only; no figure or photograph reproduced)",
+      "source": "Trappe, J. M., Claridge, A. W., Arora, D., & Smit, W. A. (2008). Desert truffles of the African Kalahari: Ecology, ethnomycology, and taxonomy. Economic Botany, 62(3), 521-529 (full text read Nov 8, 2026 through JSTOR library access; © 2008 The New York Botanical Garden Press, rights reserved: facts, short attributed quotes and one short quoted text crop only; no figure or photograph reproduced)",
       "doi": "https://doi.org/10.1007/s12231-008-9027-6",
       "group": "review",
       "note": "The main review of the three Kalahari desert truffles: their names, uses, rain needs, plant partners, animal diners, food value and trade. Limits: much of it is reported from older studies and accounts, and the lore and nutrition figures come second-hand.",
@@ -116985,7 +116985,7 @@
      "url": "https://doi.org/10.1177/20416695211018223"
     },
     {
-     "label": "Spence, C., & Carvalho, F. M. (2019). Assessing the influence of the coffee cup on the multisensory tasting experience. Food Quality and Preference, 75, 239-248 (accepted manuscript read in full, Oxford Research Archive; see longform-research-log.md)",
+     "label": "Spence, C., & Carvalho, F. M. (2019). Assessing the influence of the coffee cup on the multisensory tasting experience. Food Quality and Preference, 75, 239-248 (accepted manuscript read in full, Oxford Research Archive)",
      "url": "https://doi.org/10.1016/j.foodqual.2019.03.005"
     }
    ],
@@ -121405,8 +121405,8 @@
       "point": "A 2026 review rates disease avoidance the most likely of four accounts but does not call it settled; a key 2018 test of the idea could not be read in full and is known here only through two reviews.",
       "source": "Cole, Bansal and Eacott (2026), Cognition and Emotion",
       "url": "https://doi.org/10.1080/02699931.2025.2606074",
-      "funding": "not re-checked (Nov 20: the Taylor & Francis page returned a 403 bot challenge to the honest client)",
-      "conflicts": "not re-checked (Nov 20: the Taylor & Francis page returned a 403 bot challenge to the honest client)"
+      "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
+      "conflicts": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)"
      }
     ],
     "go_deeper": {
@@ -122872,7 +122872,7 @@
    ],
    "other": [
     {
-     "label": "Jorgensen, J. (2026, November 6). If fungi was your futurist [Keynote]. Psychedelics Design 2026, online. Quoted from my Granola automatic transcript of Day 1 (machine transcript, not checked against audio; line refs in fatnugs/psychedelics-design-2026/DAY1-TALKS.md)",
+     "label": "Jorgensen, J. (2026, November 6). If fungi was your futurist [Keynote]. Psychedelics Design 2026, online. Quoted from my Granola automatic transcript of Day 1 (machine transcript, not checked against audio)",
      "url": "https://www.psychedelics.design/2026-conference"
     }
    ],
@@ -122993,7 +122993,7 @@
      },
      {
       "claim": "Jorgensen warned that \"we do have to also be really careful when using nature metaphors\".",
-      "source": "Jorgensen, J. (2026, November 6). If fungi was your futurist [Keynote]. Psychedelics Design 2026, online. Quoted from my Granola automatic transcript of Day 1 (machine transcript, not checked against audio; line refs in fatnugs/psychedelics-design-2026/DAY1-TALKS.md)",
+      "source": "Jorgensen, J. (2026, November 6). If fungi was your futurist [Keynote]. Psychedelics Design 2026, online. Quoted from my Granola automatic transcript of Day 1 (machine transcript, not checked against audio)",
       "where": "Keynote, Day 1 automatic transcript (not checked against audio)",
       "study": "conference talk"
      }
@@ -123036,7 +123036,7 @@
       "conflicts": "The authors declare no conflicts of interest."
      },
      {
-      "source": "Jorgensen, J. (2026, November 6). If fungi was your futurist [Keynote]. Psychedelics Design 2026, online. Quoted from my Granola automatic transcript of Day 1 (machine transcript, not checked against audio; line refs in fatnugs/psychedelics-design-2026/DAY1-TALKS.md)",
+      "source": "Jorgensen, J. (2026, November 6). If fungi was your futurist [Keynote]. Psychedelics Design 2026, online. Quoted from my Granola automatic transcript of Day 1 (machine transcript, not checked against audio)",
       "group": "primary",
       "note": "The keynote this post responds to, quoted only from an automatic transcript of Day 1 that has not been checked against audio. Jorgensen used the inkcap and turkey tail as design metaphors and said fungi can break down plastics; the post checks those lines against the studies above.",
       "funding": "not applicable (conference talk)",
@@ -123257,7 +123257,7 @@
    ],
    "other": [
     {
-     "label": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data; saved in data/usno-pisa-honolulu.json)",
+     "label": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data)",
      "url": "https://aa.usno.navy.mil/data/api"
     }
    ],
@@ -123342,19 +123342,19 @@
     "claims": [
      {
       "claim": "Dec 21, 2026: Pisa gets 8 hours 55 minutes of daylight. Honolulu, inside the tropics, gets 10 hours 50 minutes.",
-      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data; saved in data/usno-pisa-honolulu.json)",
+      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data)",
       "where": "One-day data from the USNO API for Dec 21, 2026 (Pisa 43.72 N, Honolulu 21.31 N), queried Nov 7, 2026; sunrise and sunset",
       "study": "official astronomical data"
      },
      {
       "claim": "Through the year, Pisa's day swings by about six and a half hours. Honolulu's changes by about two and a half.",
-      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data; saved in data/usno-pisa-honolulu.json)",
+      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data)",
       "where": "USNO API one-day data for the 21st of each month of 2026 (Pisa 8 h 55 min to 15 h 27 min; Honolulu 10 h 50 min to 13 h 26 min)",
       "study": "official astronomical data"
      },
      {
       "claim": "The winter Sun stays low in Pisa: 22.8 degrees above the horizon at noon on the solstice, against 45.3 in Honolulu.",
-      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data; saved in data/usno-pisa-honolulu.json)",
+      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data)",
       "where": "USNO API celestial navigation data, local noon, Dec 21, 2026",
       "study": "official astronomical data"
      },
@@ -123372,14 +123372,14 @@
      },
      {
       "claim": "Late December to early January, Pisa's sunrise holds at 07:52 while sunset creeps from 16:49 to 16:59.",
-      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data; saved in data/usno-pisa-honolulu.json)",
+      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data)",
       "where": "USNO API one-day data for Pisa, Dec 29, 2026 to Jan 8, 2027",
       "study": "official astronomical data"
      }
     ],
     "annotations": [
      {
-      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data; saved in data/usno-pisa-honolulu.json)",
+      "source": "US Naval Observatory, Astronomical Applications Department (2026). Sun and Moon data for one day, Celestial navigation data and Earth's seasons [API v4.0.1] (queried Nov 7, 2026 for Pisa 43.72 N 10.40 E and Honolulu 21.31 N 157.86 W; US government data)",
       "doi": "https://aa.usno.navy.mil/data/api",
       "group": "official",
       "note": "The US Naval Observatory's Astronomical Applications service computes sunrise, sunset, Sun height and solstice times for any place and date. The post's day lengths and noon Sun angles for Pisa and Honolulu come from it. Limits: geometric values for a flat horizon; hills, buildings and cloud change how much light actually arrives.",
@@ -123612,16 +123612,16 @@
     },
     "corrections": []
    },
+   "interactive": {
+    "title": "The sun where you are: solstice day length by latitude",
+    "file": "interactives/psaw01/interactive.html"
+   },
    "chart_csvs": [
     {
      "where": "Slide 3",
      "file": "PSAW01-d3.csv"
     }
-   ],
-   "interactive": {
-    "title": "The sun where you are: solstice day length by latitude",
-    "file": "interactives/psaw01/interactive.html"
-   }
+   ]
   },
   {
    "slug": "pdaw06",
@@ -128167,7 +128167,7 @@
      "url": "https://doi.org/10.1002/mds.28897"
     },
     {
-     "label": "Cheng, R. K. Y., Segala, E., Robertson, N., Deflorian, F., Doré, A. S., Errey, J. C., Fiez-Vandal, C., Marshall, F. H., & Cooke, R. M. (2017). Structures of human A1 and A2A adenosine receptors with xanthines reveal determinants of selectivity. Structure, 25(8), 1275-1285. Structures: RCSB PDB 5MZP (caffeine, 2.1 angstroms) and 5MZJ (theophylline, 2.0 angstroms) (entry records read Nov 6, 2026; coordinates CC0 1.0; the paper's free PDF returned 403 to an automated request and was not worked around, so it is abstract only and only the deposited entries' own facts are used)",
+     "label": "Cheng, R. K. Y., Segala, E., Robertson, N., Deflorian, F., Doré, A. S., Errey, J. C., Fiez-Vandal, C., Marshall, F. H., & Cooke, R. M. (2017). Structures of human A1 and A2A adenosine receptors with xanthines reveal determinants of selectivity. Structure, 25(8), 1275-1285. Structures: RCSB PDB 5MZP (caffeine, 2.1 angstroms) and 5MZJ (theophylline, 2.0 angstroms) (entry records read Nov 6, 2026; coordinates CC0 1.0; the paper was)",
      "url": "https://doi.org/10.1016/j.str.2017.06.012"
     },
     {
@@ -128319,7 +128319,7 @@
       "note": "PET study in 5 people with Parkinson's disease, scanned at baseline and after coffee: caffeine occupied 52% to 69% of striatal A2A receptors. Small, with no separate control group; amounts are not used."
      },
      {
-      "source": "Cheng, R. K. Y., Segala, E., Robertson, N., Deflorian, F., Doré, A. S., Errey, J. C., Fiez-Vandal, C., Marshall, F. H., & Cooke, R. M. (2017). Structures of human A1 and A2A adenosine receptors with xanthines reveal determinants of selectivity. Structure, 25(8), 1275-1285. Structures: RCSB PDB 5MZP (caffeine, 2.1 angstroms) and 5MZJ (theophylline, 2.0 angstroms) (entry records read Nov 6, 2026; coordinates CC0 1.0; the paper's free PDF returned 403 to an automated request and was not worked around, so it is abstract only and only the deposited entries' own facts are used)",
+      "source": "Cheng, R. K. Y., Segala, E., Robertson, N., Deflorian, F., Doré, A. S., Errey, J. C., Fiez-Vandal, C., Marshall, F. H., & Cooke, R. M. (2017). Structures of human A1 and A2A adenosine receptors with xanthines reveal determinants of selectivity. Structure, 25(8), 1275-1285. Structures: RCSB PDB 5MZP (caffeine, 2.1 angstroms) and 5MZJ (theophylline, 2.0 angstroms) (entry records read Nov 6, 2026; coordinates CC0 1.0; the paper was read as an abstract only, so only the deposited entries' own facts are used)",
       "doi": "https://doi.org/10.1016/j.str.2017.06.012",
       "group": "primary",
       "note": "Used only for the deposited entries 5MZP (caffeine, 2.1 angstroms) and 5MZJ (theophylline, 2.0 angstroms). The paper's PDF was blocked to an automated request, so only the abstract was read."
@@ -131355,7 +131355,7 @@
      "url": "https://clinicaltrials.gov/study/NCT07563868"
     },
     {
-     "label": "White, J. (2026, November 6). Building models for therapy and peer support [Talk]. Psychedelics Design 2026, online. Quoted from RN's Granola automatic transcript of Day 1 (machine transcript, not checked against audio; line refs in fatnugs/psychedelics-design-2026/DAY1-TALKS.md)",
+     "label": "White, J. (2026, November 6). Building models for therapy and peer support [Talk]. Psychedelics Design 2026, online. Quoted from my Granola automatic transcript of Day 1 (machine transcript, not checked against audio)",
      "url": "https://www.psychedelics.design/2026-conference"
     }
    ],
