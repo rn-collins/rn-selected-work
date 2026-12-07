@@ -23,3 +23,18 @@ Art director, photo editor, video editor, copy editor and a stranger tester.
 - Avoid: clutter, tiny uncaptioned thumbnails, and carousels that hide the work.
 
 Links: htw-field-kit.vercel.app · wallpaper.com DDW26 highlights · designwanted.com DDW26 highlights · dezeen.com DDW26 ten · magnumphotos.com · aperture.org · booooooom.com photographer portfolios · itsnicethat.com/photography · format.com festival photos · ssense.com/en-us/editorial
+
+## Dec 7 rebuild: DDW 26, The Archive (RN: "ddw needs to step all the way up... every quality non duplicate asset")
+- The MJBizCon kit was pulled.
+- DDW is now one page at /field-kits/ddw-2026 with three modes, so no image shows twice on screen:
+  - Story: the route map and 14 rooms.
+  - Camera roll: a scrubber and flipbook.
+  - Archive: filters, a color sort and a shareable board of up to 9 frames.
+- Sources: RN's DDW 2026 gallery (rn-collins/ddw-2026-gallery, 1280 px web copies) and the planning kit (rn-collins/tech-from-here-netherlands-field-kit) for venue addresses. Map positions come from OpenStreetMap (ODbL), credited on the page.
+- The asset pass:
+  1. 1,994 unflagged frames rated 3 stars or more (iPhone photos 2 or more).
+  2. A machine pass for repeats (dHash) and softness took that to 1,350.
+  3. Four photo editors reviewed every frame by eye and kept 468, cutting repeats, soft frames, children, smoking, private details, strangers' close faces and flat copies.
+  4. Two borderline frames were then cut, leaving 466.
+- Data: data/ddw-archive.json. Builder: the site-sync scratchpad's build_ddw.py (rooms, route order, colors).
+- Still needed from RN for video and audio: the original DJI and iPhone video files and the soundbite audio. The gallery only has frames and text.
