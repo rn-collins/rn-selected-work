@@ -1,0 +1,850 @@
+{
+ "slug": "ddw-2026",
+ "no": "03",
+ "event": "Dutch Design Week 2026",
+ "title": "Two days. 7 stops. 7 looks.",
+ "dates": "Oct 17 and 18, 2026",
+ "place": "Eindhoven",
+ "heroA": "I walked the festival.",
+ "heroB": "Then I built the archive.",
+ "intro": "Dutch Design Week 2026 in Eindhoven, shot on an iPhone and a DJI camera. Every file is logged by place, time and what it shows, with a flag for anything that can't be published, so the best frames take minutes to find.",
+ "credit": "All photos: RN Collins, Dutch Design Week 2026, Eindhoven. Makers and projects are named only where their own signs or words name them. These are not official Dutch Design Week pages.",
+ "stats": [
+  {
+   "n": "1,496",
+   "label": "iPhone photos logged"
+  },
+  {
+   "n": "2,966",
+   "label": "camera moments logged"
+  },
+  {
+   "n": "904",
+   "label": "soundbites logged"
+  },
+  {
+   "n": "51",
+   "label": "places logged"
+  },
+  {
+   "n": "100",
+   "label": "photos shown"
+  }
+ ],
+ "sections": [
+  {
+   "key": "burgers",
+   "tab": "01",
+   "title": "Burgers E39",
+   "when": "Sat Oct 17, morning",
+   "dek": "A walk along the canal led to Burgers E39, where makers built stands, a guitar maker played in the garden and models rehearsed inside.",
+   "look": {
+    "name": "Burgers Yellow",
+    "bg": "#FFF4D6",
+    "ink": "#2B1A0E",
+    "accent": "#E8590C"
+   },
+   "lead": "D1-V-0004-224",
+   "photos": [
+    {
+     "id": "D1-P-0050",
+     "cap": "My big smile on the morning walk, orange wooden poles behind me",
+     "tag": "people",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-0004-142",
+     "cap": "Me at the Burgers bar with a black coffee before the first talk",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-0004-166",
+     "cap": "Two designers build a white display stand on the sunlit bar floor",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0072",
+     "cap": "One maker drills a brace while the other steadies the plywood panel",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0090",
+     "cap": "Chalkboard A-frame and pallet bench set out in the Burgers garden",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-0004-207",
+     "cap": "Makers fit a pink The Purple Show banner in the sunlit doorway",
+     "tag": "work",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-0004-224",
+     "cap": "The white Burgers building with orange lettering and yellow window frames",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0199",
+     "cap": "A red bucket lamp hanging from a steel beam against blue sky",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0203",
+     "cap": "Caro holds the red HAMZA guitar under the Burgers letters",
+     "tag": "people",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0239",
+     "cap": "A painted eye hidden on the green back of the HAMZA guitar",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0240",
+     "cap": "HAMZA close up: red flame top, pickup and gold geometric inlay",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0244",
+     "cap": "Me and Caro smiling together in the Burgers garden",
+     "tag": "people",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-0006-014",
+     "cap": "A maker sews at a Singer machine under red stage lights",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-0006-015",
+     "cap": "The needle and presser foot running through yellow-green fabric",
+     "tag": "work",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-0006-021",
+     "cap": "Models rehearse their walks between the clothing racks in the bar room",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0256",
+     "cap": "INTERLOOM woven inner-tube harness with a pink buckle, worn over crochet",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-0006-054",
+     "cap": "Leopard coat and clear raincoat on the rail at the NineLives entrance",
+     "tag": "work",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-0006-056",
+     "cap": "Orange 70s circle wallpaper and racks inside NineLives, me in the mirror",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    }
+   ]
+  },
+  {
+   "key": "klokgebouw",
+   "tab": "02",
+   "title": "Klokgebouw and Ketelhuisplein",
+   "when": "Sat Oct 17, early afternoon",
+   "dek": "The press tour went through the Klokgebouw halls of material research and product design, then out onto Ketelhuisplein.",
+   "look": {
+    "name": "Klok Steel",
+    "bg": "#1C1D21",
+    "ink": "#F2EFE8",
+    "accent": "#F5C400"
+   },
+   "lead": "D1-V-0007-050",
+   "photos": [
+    {
+     "id": "D1-V-0007-050",
+     "cap": "Hasan Alp Çelikel plays his white body-tailored guitar beside his sound sculptures",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0395",
+     "cap": "Klokgebouw entrance hall with rows of ticket banners under steel trusses",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0404",
+     "cap": "Biodesign bioreactor with pink and yellow grown samples under glass domes",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0405",
+     "cap": "We Harvest Wind: a clear turbine sphere under a yellow crane",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-IV-0408",
+     "cap": "Gradient glass columns fading from brown-black to clear and lilac",
+     "tag": "work",
+     "w": 1024,
+     "h": 1820
+    },
+    {
+     "id": "D1-P-0453",
+     "cap": "EX SITU vitrine of bone and antler necklaces in grey felt trays",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0456",
+     "cap": "Two black court shoes with wooden heels painted with find numbers",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0457",
+     "cap": "A sneaker made from medieval leather, with cream laces and orange stitching",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0460",
+     "cap": "The Shipwreck Dress on a mannequin beside a ship plank, wood powder and yarn",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-0007-126",
+     "cap": "The press group gathers around the Shipwreck Dress in the hall",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0467",
+     "cap": "SOW HEMP fiber table: braided soles, twine, raw fiber and tufts",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0471",
+     "cap": "Joy, a tufted hemp armchair by Tereza Hlaváčková in red, blue, pink and ochre",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0498",
+     "cap": "Auke Bleij's Respyre moss-on-concrete samples at different stages of growth",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0502",
+     "cap": "Buro 2040's pink house booth with its neon sign glowing at the door",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0522",
+     "cap": "Ketelhuisplein: the Trudo Vertical Forest above a red container café",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0524",
+     "cap": "Electric Grand bamboo frame against a big sky, with a crowd underneath",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    }
+   ]
+  },
+  {
+   "key": "mu-strijp",
+   "tab": "03",
+   "title": "MU and Strijp-S",
+   "when": "Sat Oct 17, late afternoon",
+   "dek": "MU Hybrid Art House showed projections, sculpture and hands-on stations, and the evening carried on across Strijp-S and VEEM.",
+   "look": {
+    "name": "Haze Navy",
+    "bg": "#0F2233",
+    "ink": "#E6F1F5",
+    "accent": "#7FD3E0"
+   },
+   "lead": "D1-V-0008-080",
+   "photos": [
+    {
+     "id": "D1-V-0008-080",
+     "cap": "Troubadour: a projected horse gallops through haze on a black wall",
+     "tag": "work",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-0008-101",
+     "cap": "Postcard station at MU: wooden trays, colored pencils and printed question cards",
+     "tag": "work",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0547",
+     "cap": "Hanging pink-beige bubbled sculpture casting a long shadow over a black stool",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-0009-004",
+     "cap": "Me at Strijp-S under string lights, with the Vertical Forest tower behind",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-0009-008",
+     "cap": "Me crossing the Strijp-S square, pavilions, a crane and a red tower behind",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0561",
+     "cap": "CITROBOT, a giant robot built from Citroën 2CV parts and lit with blue LEDs",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0566",
+     "cap": "Mountain of Perfectionism, a green sculpture with engraved text, on the grass",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0591",
+     "cap": "Me in low golden light on a wet street near VEEM",
+     "tag": "people",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0595",
+     "cap": "Me and my friend laughing cheek to cheek in the golden evening light",
+     "tag": "people",
+     "w": 768,
+     "h": 1024
+    }
+   ]
+  },
+  {
+   "key": "piet-hein-eek",
+   "tab": "04",
+   "title": "Piet Hein Eek and United Cowboys",
+   "when": "Sat Oct 17, evening",
+   "dek": "Eline Laauwen's glass work at Piet Hein Eek, then Art House United Cowboys at night.",
+   "look": {
+    "name": "Dusk Glass",
+    "bg": "#2A1620",
+    "ink": "#F6E7EC",
+    "accent": "#E05A7A"
+   },
+   "lead": "D1-V-B0001-049",
+   "photos": [
+    {
+     "id": "D1-V-B0001-049",
+     "cap": "Eline Laauwen talks about her stained-glass panel of glass wings and a purple disc",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0598",
+     "cap": "Design Rides pick-up point: a Polestar 4 with a rainbow-striped hood",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0602",
+     "cap": "The Piet Hein Eek building at dusk, its HOTEL cube sign ending in a smiley",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-B0001-036",
+     "cap": "Eline Laauwen's glass brace: a glass spine with red nerve-like lines",
+     "tag": "work",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0622",
+     "cap": "Me and Eline Laauwen smiling in front of her name board",
+     "tag": "people",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-P-0623",
+     "cap": "Vitrine of dark glazed vases and a blue-red glass bowl",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-B0002-004",
+     "cap": "Resting in the lounge with my friend among rattan chairs, a palm and basket lamps",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-P-0633",
+     "cap": "My friend hides behind the open DDW paper map in a bamboo chair",
+     "tag": "people",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D1-V-B0003-052",
+     "cap": "My friend arrives with sparkling wine and I take the first sip",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-B0003-111",
+     "cap": "The Ability to Forget hall from the balcony: heaped frames, book tower, blue projection",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-B0003-138",
+     "cap": "Me and my friend grinning in a phone selfie at United Cowboys",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D1-V-B0003-177",
+     "cap": "Amazing Something: a lit vitrine of fake food under a red neon sign",
+     "tag": "work",
+     "w": 1280,
+     "h": 720
+    }
+   ]
+  },
+  {
+   "key": "atelier-fig",
+   "tab": "05",
+   "title": "Atelier Fig and the side streets",
+   "when": "Sun Oct 18, morning",
+   "dek": "Day two started with breakfast at Atelier Fig, a look at the studio's tool room and a walk through the residential streets.",
+   "look": {
+    "name": "Fig Lilac",
+    "bg": "#ECE4F4",
+    "ink": "#241733",
+    "accent": "#C2562B"
+   },
+   "lead": "D2-V-B0006-085",
+   "photos": [
+    {
+     "id": "D2-V-B0006-085",
+     "cap": "Me and our host in the pink shirt laughing during the breakfast chat",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D2-P-0505",
+     "cap": "Me grinning under a slatted wooden canopy, red DDW flags behind",
+     "tag": "people",
+     "w": 576,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0648",
+     "cap": "The D4 location flag and Atelier Fig boards outside the brick hall",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0658",
+     "cap": "Fig dessert from above: a mousse squiggle, golden sauce, fig halves and leaves",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0670",
+     "cap": "Savory tartlets with purple petals on a glossy brown lattice ceramic tray",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0682",
+     "cap": "Breakfast plate: croissant, sourdough, seed cracker, labneh with orange oil and fig",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0687",
+     "cap": "Pain perdu with piped cream and a nasturtium leaf in a lilac scalloped bowl",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-V-B0006-167",
+     "cap": "The tool room: wooden jigs, a stone block, a red ceramic stack and wire forms",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D2-P-0868",
+     "cap": "Me smiling under chestnut leaves on the residential streets",
+     "tag": "people",
+     "w": 576,
+     "h": 1024
+    }
+   ]
+  },
+  {
+   "key": "plug-in-city",
+   "tab": "06",
+   "title": "Plug In City to Woensel-West",
+   "when": "Sun Oct 18, midday",
+   "dek": "From Strijp-S and Plug In City the route ran back through the Klokgebouw and Ketelhuisplein, then north to Museum van de WWij and Innovation Powerhouse.",
+   "look": {
+    "name": "Color Block",
+    "bg": "#FFD23F",
+    "ink": "#1A1A1A",
+    "accent": "#C81E1E"
+   },
+   "lead": "D2-V-B0008-068",
+   "photos": [
+    {
+     "id": "D2-V-B0008-068",
+     "cap": "Visitors climb into the Colonic Cleansing Clinic on Ketelhuisplein while our guide laughs",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D2-P-0089",
+     "cap": "Giant carved wooden hands, a thumbs-up and an open palm, on a brick plaza",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-V-B0007-015",
+     "cap": "At Plug In City, the artist shows a draped garment inspired by gender-affirming surgery",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D2-V-B0007-116",
+     "cap": "Me smiling during a break in a bright lounge, blue sofas behind",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D2-P-0122",
+     "cap": "Fungkee Supercoating bioreactor with orange culture, spray bottles and petri domes",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0142",
+     "cap": "A jacket made from mycelium material on a mannequin, folded pochettes beside it",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0146",
+     "cap": "Mycelium hides in black, rust and khaki hanging beside the jacket",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0156",
+     "cap": "The artist behind the Colonic Cleansing Clinic stands beside its red cross",
+     "tag": "people",
+     "w": 576,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0179",
+     "cap": "Yellow canvas belt holding test tubes of dyed fiber, close up",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0191",
+     "cap": "Glossy green dripping chair on a wood floor, blue satin behind",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0177",
+     "cap": "Carved wooden chalice with faceted blocks on a dotted plinth",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0192",
+     "cap": "Wall lamp: a green acrylic oval with a glowing tube, on blue satin",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0196",
+     "cap": "The Museum van de WWij front door standing open, red dots on the glass",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0204",
+     "cap": "Oversized color-block chair in yellow, orange and green against yellow brick",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0237",
+     "cap": "Brown hornet nest close up, comb cells showing, at Innovation Powerhouse",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0240",
+     "cap": "Trap prototypes laid out: printed parts, sketch cards and a circuit board",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    }
+   ]
+  },
+  {
+   "key": "stool-society",
+   "tab": "07",
+   "title": "Stool Society and the workshop hall",
+   "when": "Sun Oct 18, afternoon",
+   "dek": "The last stops were a workshop hall of glass, metal and furniture, the Stool Society floor, BEUN Collectief and the shopping street at dusk.",
+   "look": {
+    "name": "Concrete Tape",
+    "bg": "#DCDDD8",
+    "ink": "#161816",
+    "accent": "#1E8C45"
+   },
+   "lead": "D2-V-B0009-219",
+   "photos": [
+    {
+     "id": "D2-V-B0009-219",
+     "cap": "A glass maker in a scarf explains his work to our press guide",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D2-V-B0009-206",
+     "cap": "My hands locking the pink bike outside the workshop hall",
+     "tag": "people",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "id": "D2-IV-0258",
+     "cap": "Stacked glass goblet fountain with milky-green liquid on a teal machine",
+     "tag": "work",
+     "w": 1024,
+     "h": 1820
+    },
+    {
+     "id": "D2-P-0268",
+     "cap": "Three sculpted chairs in black and red lacquer on a workbench",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0270",
+     "cap": "Hundreds of miniature steel chairs in rows, held up with binder clips",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-IV-0274",
+     "cap": "A tumbling chain of dark-red miniature chairs used as a candleholder",
+     "tag": "work",
+     "w": 1024,
+     "h": 1820
+    },
+    {
+     "id": "D2-P-0275",
+     "cap": "Orange classic Porsche 911 with a BYBORRE label in the gallery",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0286",
+     "cap": "Wooden crate display of a twisted-handle jug, spiky vessels and branch candleholders",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0302",
+     "cap": "Shell chair lettered MADE FROM 50 ESPRESSO, by PLANQ, at Stool Society",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0305",
+     "cap": "Stool with a bread-loaf seat on baguette legs",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0317",
+     "cap": "A black wooden cone balanced on a granite rock as a stool",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0326",
+     "cap": "A rock strapped onto chrome stool legs with a red ratchet strap",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0337",
+     "cap": "Brushed-steel split seat standing on shaggy fur legs",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0338",
+     "cap": "A yellow stool built from blocks, shaped like a little figure",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0352",
+     "cap": "Yarn-spool stool: white cord wound between walnut flanges",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0359",
+     "cap": "PLANQ coffee display: pour-over, flasks of beans, grounds, flakes and granulate",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0376",
+     "cap": "Harvest installation: crates of pears, flax, beets, sunflowers and corn leaves",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0401",
+     "cap": "KWARTJE BEUN, a lit vending machine with every compartment filled",
+     "tag": "work",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-P-0409",
+     "cap": "Purple and blue LED star lamps across the ceiling at BEUN Collectief",
+     "tag": "space",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "id": "D2-V-B0011-005",
+     "cap": "The shopping street at dusk on the way back, shop windows lit",
+     "tag": "space",
+     "w": 1280,
+     "h": 720
+    }
+   ]
+  }
+ ],
+ "heroPos": "50% 55%",
+ "note": "For this festival that meant 5,446 logged items across 51 places, each rated and flagged, before a single frame was chosen."
+}
