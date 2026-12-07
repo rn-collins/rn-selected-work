@@ -1,7 +1,6 @@
 // Field kits (RN, Nov 30, 2026): portfolio galleries of events RN shot, modeled on her Hawaiʻi Tech Week field kit.
 // Each kit is one JSON file in data/field-kits/. Images live in public/field-kits/<kit>/ (full), .../t/ (grid) and
 // .../v/ (clips and their posters).
-import mjbizcon from "../data/field-kits/mjbizcon-2026.json";
 import ddw from "../data/field-kits/ddw-2026.json";
 
 export type KitPhoto = { id: string; cap: string; tag: "space" | "work" | "people"; w: number; h: number; credit?: string };
@@ -37,7 +36,7 @@ export type Kit = {
   heroPos?: string;
 };
 
-export const KITS: Kit[] = [mjbizcon as Kit, ddw as Kit];
+export const KITS: Kit[] = [ddw as Kit];
 
 export function getKit(slug: string): Kit | undefined {
   return KITS.find((k) => k.slug === slug);
