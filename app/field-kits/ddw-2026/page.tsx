@@ -57,7 +57,8 @@ export default function DdwArchivePage() {
         <div className={s.creditsIn}>
           <p className={s.kick}>End credits</p>
           <h2 id="credits-h">Shot, logged and built <em>by RN Collins.</em></h2>
-          <p>I photographed Dutch Design Week 2026 on my own, then turned 5,446 files into a city you can walk. Here&apos;s how, and what I can make for you.</p>
+          {/* My own words, confirmed by me on Dec 7, 2026 (aan-studio/ddw/DDW-RN-WORDS-DRAFT-2026-12-07.md, X00 master intro): verbatim, no quote marks. */}
+          <p>A friend was coming to Holland, so I googled how to make the most of the trip, and that&apos;s how I found Dutch Design Week. It really was an entire weekend of awe and wonder, with the coolest, chillest, most creative people. This is everything I saw, day by day. Next year I&apos;m staying the full nine days.</p>
           <ol className={s.how}>
             {HOW.map((x) => <li key={x.t}><b>{x.t}</b><span>{x.d}</span></li>)}
           </ol>
