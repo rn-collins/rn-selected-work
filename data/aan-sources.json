@@ -1415,16 +1415,16 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chellappa et al. (2011), Figure 2: spectral composition of the 6500K, 2500K and 3000K evening lamps",
-     "credit": "Chellappa, Steiner, Blattner, Oelhafen, Götz and Cajochen (2011), PLoS ONE, doi:10.1371/journal.pone.0016429, CC BY",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3027693",
+     "what": "Illuminated Overgrowth lamps lit in a row on a dark cloth, photo Saniya Chand / DDW press kit",
+     "credit": "Photo: Saniya Chand, DDW press kit",
+     "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Illuminated Overgrowth lamps, photo Saniya Chand / DDW press kit",
-     "credit": "Photo: Saniya Chand, DDW press kit",
-     "url": "https://ddw.nl/programme/2709/press-kit.zip",
+     "what": "Common duckweed (Lemna minor) on water, photo Chris Ecroyd / iNaturalist",
+     "credit": "Photo: Chris Ecroyd, iNaturalist, CC BY 4.0",
+     "url": "https://www.inaturalist.org/observations/28176698",
      "card": false
     },
     {
@@ -1464,16 +1464,16 @@
     },
     {
      "where": "Slide 8",
-     "what": "The lamps lit in a row, photo Saniya Chand / DDW press kit",
+     "what": "One Illuminated Overgrowth lamp lit from inside, photo Saniya Chand / DDW press kit",
      "credit": "Photo: Saniya Chand, DDW press kit",
      "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 9",
-     "what": "Chellappa et al. (2011), Fig. 6, right panel: melatonin change under each lamp color, smallest rise under the 6500 K lamp, larger under 3000 K and 2500 K",
-     "credit": "Chellappa et al. (2011), cropped from Fig. 6, CC BY",
-     "url": "https://doi.org/10.1371/journal.pone.0016429",
+     "what": "Five Illuminated Overgrowth lamps, photo Saniya Chand / DDW press kit",
+     "credit": "Photo: Saniya Chand, DDW press kit",
+     "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
     },
     {
@@ -4491,7 +4491,7 @@
     },
     {
      "label": "Image record: Image from the RCSB PDB (RCSB.org) of PDB ID 5UV0 (Morehouse et al., 2017), CC BY 4.0",
-     "url": "https://pdbj.org/mine/summary/5UV0"
+     "url": "https://pdbj.org/mine/summary/5UV0 (RCSB page: https://www.rcsb.org/structure/5UV0)"
     },
     {
      "label": "Image record: NCBI PubChem, compound 443158 (public domain)",
@@ -4582,7 +4582,7 @@
      "where": "Slide 4",
      "what": "(+)-Limonene synthase from sweet orange (Citrus sinensis), PDB 5UV0, assembly image",
      "credit": "Image from the RCSB PDB (RCSB.org) of PDB ID 5UV0 (Morehouse et al., 2017), CC BY 4.0",
-     "url": "https://pdbj.org/mine/summary/5UV0",
+     "url": "https://pdbj.org/mine/summary/5UV0 (RCSB page: https://www.rcsb.org/structure/5UV0)",
      "card": false
     },
     {
@@ -29238,7 +29238,7 @@
     },
     {
      "label": "Seattle Office of Labor Standards. Secure Scheduling Ordinance fact sheet.",
-     "url": "https://seattle.gov/documents/Departments/LaborStandards/21_0405_Fact%20Sheet_SSO.pdf"
+     "url": "https://seattle.gov/documents/Departments/LaborStandards/21_0405_Fact Sheet_SSO.pdf"
     },
     {
      "label": "University of Pennsylvania, Unit for Experimental Psychiatry: Mathias Basner faculty page.",
@@ -47627,7 +47627,7 @@
     },
     {
      "label": "WHO (2009), Global prevalence of vitamin A deficiency in populations at risk 1995-2005, WHO Global Database on Vitamin A Deficiency (PDF copy hosted by GiveWell; full text read Oct 30, 2026)",
-     "url": "https://files.givewell.org/files/DWDA%202009/Interventions/Vitamin%20A/WHO%202009.pdf"
+     "url": "https://files.givewell.org/files/DWDA 2009/Interventions/Vitamin A/WHO 2009.pdf"
     },
     {
      "label": "RCSB PDB 1F88 (Palczewski et al., 2000, Science 289:739-745)",
@@ -47734,7 +47734,7 @@
      "where": "Slide 8",
      "what": "Chart drawn to scale for this post: night blindness in 5.2 million preschool children and 9.8 million pregnant women, 1995 to 2005, from WHO (2009), which says the second count may run high",
      "credit": "WHO (2009), Global prevalence of vitamin A deficiency in populations at risk 1995-2005",
-     "url": "https://files.givewell.org/files/DWDA%202009/Interventions/Vitamin%20A/WHO%202009.pdf",
+     "url": "https://files.givewell.org/files/DWDA 2009/Interventions/Vitamin A/WHO 2009.pdf",
      "card": false
     },
     {
