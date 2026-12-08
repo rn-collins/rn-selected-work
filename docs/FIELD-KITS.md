@@ -47,3 +47,8 @@ Links: htw-field-kit.vercel.app · wallpaper.com DDW26 highlights · designwante
 - Games: "Which room?" uses route data. "What's it made of?" only uses frames whose caption names the material, so every answer can be checked.
 - Room posts: data/ddw-room-posts.json, covering Ask a Neuroscientist (aan), RN Collins DDW26 carousels (tfh) and RN Collins DDW26 essays (ddw26). Each is gated by data/releases.json.
 - Type: Unbounded, Space Grotesk and Space Mono (Google Fonts). Thumbnails are 200 px in m/ for the zoomed-out city.
+
+## Dec 8: photos only (RN: "why do i see stills from the videos as images")
+- The 204 stills taken from video frames (DJI "camera shots" and iPhone video stills) were removed. The archive now shows RN's 262 iPhone photos in the same 14 rooms.
+- Video plays as video: clips from RN's iPhone and DJI Osmo Nano originals go into the room Stories once RN shares them by iCloud link. Never use stills.
+- Deploy note: Vercel has failed three times on commits that add or delete hundreds of files under public/ (the local build passes each time), and the next commit has then deployed. Follow such a commit with a small real one.
