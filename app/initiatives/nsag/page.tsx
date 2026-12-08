@@ -85,7 +85,7 @@ export default function Page() {
               <Link className="button" href="/work/neurocognitive-systems-advisory-group">
                 Read the NSAG case study →
               </Link>
-              <Link className="button secondary" href="/builds#retired">
+              <Link className="button secondary" href="/builds">
                 See the old addresses →
               </Link>
             </div>

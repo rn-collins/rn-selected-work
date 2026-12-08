@@ -67,7 +67,7 @@ export default function Culturalyst() {
               Work site is the verified portfolio layer; RN Builds remains in
               development.
             </p>
-            <Link className="inlineCaseLink" href="/#build-atlas">Explore the current build atlas →</Link>
+            <Link className="inlineCaseLink" href="/work#build-atlas">Explore the current build atlas →</Link>
           </section>
           <section>
             <p className="eyebrow">NSAG</p>
