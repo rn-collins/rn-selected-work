@@ -16,14 +16,14 @@ export const metadata: Metadata = {
   title: "Dutch Design Week 2026: The Archive",
   description: "Two days at Dutch Design Week 2026 in Eindhoven as a city made of photos: walk my route, play each stop as Stories, collect the stickers. Photographed and built by RN Collins.",
   alternates: { canonical: "/field-kits/ddw-2026" },
-  openGraph: { images: [{ url: "/field-kits/ddw-2026/D1-V-0004-166.webp", alt: "Two designers assemble the white stand in long shafts of sunlight beside the E39 sign" }] },
+  openGraph: { images: [{ url: "/field-kits/ddw-2026/D1-P-0212.webp", alt: "Close detail of the HAMZA guitar: crocheted checkerboard top, woven red strap, flamed body" }] },
 };
 
 type Entry = { kind: "aan" | "tfh" | "ddw26"; slug: string; title: string; brand: string };
 const HOW = [
   { t: "Capture", d: "iPhone and a DJI camera, on foot, both days." },
   { t: "Log", d: "5,446 files, each with a time, a place, what it shows and a flag for anything that can't run." },
-  { t: "Edit", d: "Repeats and soft frames out, by machine and then by eye: 466 frames left." },
+  { t: "Edit", d: `Repeats and soft frames out, by machine and then by eye: ${data.stats.shown} photos left. Video plays as video, never as stills.` },
   { t: "Clear", d: "No children, smoking, private details or strangers' close faces." },
   { t: "Build", d: "One record feeds the posts, the Stories and this city." },
 ];

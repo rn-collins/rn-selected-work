@@ -146,7 +146,7 @@ function Stories({ rooms, byRoom, start, onClose, onDone, posts, got }: {
           <p className={s.kick}>{got.includes(room) ? "Sticker collected" : "New sticker"}</p>
           <Sticker room={R} n={ri + 1} on big />
           <h3>{R.title}, done.</h3>
-          <p>{list.length} frames, {R.place}.</p>
+          <p>{list.length} photos, {R.place}.</p>
           {posts[room]?.length ? (
             <div className={s.stPosts}>
               <p className={s.kick}>My posts from this room</p>
@@ -199,7 +199,7 @@ function Play({ rooms, assets, onClose }: { rooms: Room[]; assets: Asset[]; onCl
       {!game && (
         <div className={s.playPick}>
           <p className={s.kick}>Play the archive</p>
-          <h3>Two games, ten frames each.</h3>
+          <h3>Two games, ten photos each.</h3>
           <button type="button" onClick={() => reset("room")}><b>Which room?</b><span>See a frame, name the stop on my route.</span></button>
           <button type="button" onClick={() => reset("mat")} disabled={matPool.length < 10}><b>What&apos;s it made of?</b><span>Mycelium, glass, wool, wood: guess the material.</span></button>
         </div>
@@ -337,7 +337,7 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
               <button key={r.key} type="button" data-room={r.key} className={`${s.label} ${view.k > 0.34 ? s.labelFull : ""}`}
                 style={{ left: center[r.key][0], top: center[r.key][1] - rad[r.key] - 20, "--acc": r.look.accent, "--ik": Math.max(1, Math.min(7, 1 / view.k)) } as React.CSSProperties}
                 aria-label={`Go to room ${i + 1}, ${r.title}`}>
-                <b>{i + 1}</b><span>{r.title}<small>{DAY[r.day].slice(0, 3)} {r.start} · {r.count} frames</small></span>
+                <b>{i + 1}</b><span>{r.title}<small>{DAY[r.day].slice(0, 3)} {r.start} · {r.count} photos</small></span>
               </button>
             ))}
             {placed.map((p, i) => (
@@ -348,7 +348,7 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
             ))}
           </div>
           <div className={`${s.intro} ${ready ? s.introOut : ""}`} aria-hidden="true">
-            <b>{data.stats.shown} frames.</b><b>2 days.</b><b>1 city.</b>
+            <b>{data.stats.shown} photos.</b><b>2 days.</b><b>1 city.</b>
           </div>
           <div className={s.zoom}>
             <button type="button" onClick={() => { const r = box.current!.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, 1.4); }} aria-label="Zoom in">+</button>
