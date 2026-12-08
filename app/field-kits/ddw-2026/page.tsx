@@ -52,7 +52,7 @@ export default function DdwArchivePage() {
   return (
     <main className={s.page}>
       <link rel="stylesheet" precedence="default" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" />
-      <DdwArchive data={data as Archive} roomPosts={roomPosts} />
+      <DdwArchive data={data as unknown as Archive} roomPosts={roomPosts} />
       <section id="hire" className={s.credits} aria-labelledby="credits-h">
         <div className={s.creditsIn}>
           <p className={s.kick}>End credits</p>

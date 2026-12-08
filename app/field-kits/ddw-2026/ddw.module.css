@@ -95,6 +95,14 @@
 .stBtns button, .playPick button, .reveal button, .bookClose { font: 700 13px 'Space Grotesk', sans-serif; border: 0; border-radius: 999px; padding: 11px 16px; cursor: pointer; background: #fff; color: #0a0a0d; min-height: 42px; }
 .stBtns button:first-child { background: linear-gradient(90deg, #ff6a3d, #ff2e88); color: #fff; }
 
+.stIntro { position: relative; z-index: 3; grid-row: 2 / 4; display: grid; align-content: center; padding: 20px 26px 60px; overflow-y: auto; }
+.stIntro h3 { font: 900 clamp(2rem, 9vw, 4.2rem)/.95 Unbounded, sans-serif; letter-spacing: -.04em; margin: 4px 0 18px; }
+.words p { font: 500 clamp(1.1rem, 4.6vw, 1.5rem)/1.35 'Space Grotesk', sans-serif; margin: 0 0 12px; max-width: 30em; opacity: 0; animation: wordIn .6s forwards; }
+.words p:nth-child(2) { animation-delay: .5s; } .words p:nth-child(3) { animation-delay: 1s; } .words p:nth-child(4) { animation-delay: 1.5s; }
+.words p:first-child { font-weight: 700; }
+@keyframes wordIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.stIntro .stNext { top: 0; bottom: 0; width: 100%; right: 0; }
+
 /* stickers */
 .sticker { --acc: #ff2e88; display: inline-grid; place-items: center; align-content: center; width: 84px; height: 84px; border-radius: 50%; background: rgba(255, 255, 255, .06);
   border: 2px dashed rgba(255, 255, 255, .3); color: rgba(255, 255, 255, .4); transform: rotate(-6deg); }
@@ -158,4 +166,5 @@
   .ph, .label, .intro, .world.fly { transition: none !important; }
   .r1, .r2 { animation: none !important; stroke-dashoffset: 0; }
   .intro b, .stFig, .quiz, .stickerBig { animation: none !important; }
+  .words p { animation: none !important; opacity: 1; }
 }

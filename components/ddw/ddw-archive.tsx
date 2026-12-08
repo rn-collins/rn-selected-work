@@ -13,6 +13,7 @@ export type Asset = {
 export type Room = {
   key: string; day: "D1" | "D2"; title: string; place: string; ll: [number, number]; lead: string; count: number;
   start: string; end: string; look: { name: string; bg: string; ink: string; accent: string };
+  words?: string[]; // my own confirmed lines, recorded in this room (DDW-RN-WORDS-DRAFT-2026-12-07.md)
 };
 export type RoomPost = { slug: string; title: string; brand: string; href: string; cover?: string };
 export type Archive = {
@@ -90,16 +91,17 @@ function Stories({ rooms, byRoom, start, onClose, onDone, posts, got }: {
   posts: Record<string, RoomPost[]>; got: string[];
 }) {
   const [room, setRoom] = useState(start.room);
-  const [i, setI] = useState(start.i);
+  const hasWords = (r: string) => (rooms.find((x) => x.key === r)?.words?.length ?? 0) > 0;
+  const [i, setI] = useState(start.i === 0 && hasWords(start.room) ? -1 : start.i);
   const [paused, setPaused] = useState(false);
   const [t, setT] = useState(0);
   const list = byRoom[room] ?? [];
   const ri = rooms.findIndex((r) => r.key === room);
   const R = rooms[ri];
   const end = i >= list.length;
-  const DUR = 3800;
+  const DUR = i === -1 ? 7000 : 3800;
   const next = useCallback(() => { setT(0); setI((x) => x + 1); }, []);
-  const prev = useCallback(() => { setT(0); setI((x) => Math.max(0, x - 1)); }, []);
+  const prev = useCallback(() => { setT(0); setI((x) => Math.max(hasWords(room) ? -1 : 0, x - 1)); }, [room]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (end) onDone(room); }, [end, room, onDone]);
   useEffect(() => {
     if (paused || end) return;
@@ -114,8 +116,8 @@ function Stories({ rooms, byRoom, start, onClose, onDone, posts, got }: {
     document.addEventListener("keydown", k); document.body.style.overflow = "hidden";
     return () => { document.removeEventListener("keydown", k); document.body.style.overflow = ""; };
   }, [onClose, next, prev]);
-  const goRoom = (d: number) => { const nr = rooms[(ri + d + rooms.length) % rooms.length]; setRoom(nr.key); setI(0); setT(0); };
-  const a = list[Math.min(i, list.length - 1)];
+  const goRoom = (d: number) => { const nr = rooms[(ri + d + rooms.length) % rooms.length]; setRoom(nr.key); setI(nr.words?.length ? -1 : 0); setT(0); };
+  const a = list[Math.max(0, Math.min(i, list.length - 1))];
   const y0 = useRef<number | null>(null);
   return (
     <div className={s.stories} role="dialog" aria-modal="true" aria-label={`Stories: ${R.title}`}
@@ -123,15 +125,24 @@ function Stories({ rooms, byRoom, start, onClose, onDone, posts, got }: {
       onTouchStart={(e) => (y0.current = e.touches[0].clientY)}
       onTouchEnd={(e) => { if (y0.current !== null && e.changedTouches[0].clientY - y0.current > 90) onClose(); y0.current = null; }}>
       <div className={s.stTop}>
-        <div className={s.stBar} aria-hidden="true"><i style={{ width: `${end ? 100 : ((i + t / DUR) / list.length) * 100}%` }} /></div>
+        <div className={s.stBar} aria-hidden="true"><i style={{ width: `${end ? 100 : i < 0 ? 0 : ((i + t / DUR) / list.length) * 100}%` }} /></div>
         <div className={s.stHead}>
           <span className={s.stNo}>{String(ri + 1).padStart(2, "0")}</span>
-          <span><b>{R.title}</b><small>{DAY[R.day]} · {end ? `${R.start} to ${R.end}` : a?.tm} · {end ? list.length : i + 1} / {list.length}</small></span>
+          <span><b>{R.title}</b><small>{DAY[R.day]} · {end || i < 0 ? `${R.start} to ${R.end}` : a?.tm} · {i < 0 ? `${list.length} photos` : `${end ? list.length : i + 1} / ${list.length}`}</small></span>
           <button type="button" onClick={() => setPaused((p) => !p)} aria-label={paused ? "Play" : "Pause"} className={s.stIcon}>{paused ? "▶" : "❚❚"}</button>
           <button type="button" onClick={onClose} aria-label="Close stories" className={s.stIcon}>✕</button>
         </div>
       </div>
-      {!end && a && (
+      {i === -1 && (
+        <div className={s.stIntro} style={{ color: R.look.ink, background: R.look.bg }}>
+          <p className={s.kick}>Room {String(ri + 1).padStart(2, "0")} · {R.place}</p>
+          <h3>{R.title}</h3>
+          {/* My own words from my recordings in this room, confirmed by me; no quote marks (rule 6). */}
+          <div className={s.words}>{R.words!.map((w) => <p key={w}>{w}</p>)}</div>
+          <button type="button" className={s.stNext} onClick={next} aria-label="Start the photos" />
+        </div>
+      )}
+      {!end && i >= 0 && a && (
         <>
           <figure className={s.stFig} key={a.id}>
             <img src={pic(a.id, "f")} alt={a.cap} width={a.w} height={a.h} />
@@ -159,7 +170,7 @@ function Stories({ rooms, byRoom, start, onClose, onDone, posts, got }: {
           ) : null}
           <div className={s.stBtns}>
             <button type="button" onClick={() => goRoom(1)}>Next room →</button>
-            <button type="button" onClick={() => { setI(0); setT(0); }}>Replay</button>
+            <button type="button" onClick={() => { setI(R.words?.length ? -1 : 0); setT(0); }}>Replay</button>
             <button type="button" onClick={onClose}>Back to the city</button>
           </div>
         </div>
