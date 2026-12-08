@@ -52,3 +52,4 @@ Links: htw-field-kit.vercel.app · wallpaper.com DDW26 highlights · designwante
 - The 204 stills taken from video frames (DJI "camera shots" and iPhone video stills) were removed. The archive now shows RN's 262 iPhone photos in the same 14 rooms.
 - Video plays as video: clips from RN's iPhone and DJI Osmo Nano originals go into the room Stories once RN shares them by iCloud link. Never use stills.
 - Deploy note: Vercel has failed three times on commits that add or delete hundreds of files under public/ (the local build passes each time), and the next commit has then deployed. Follow such a commit with a small real one.
+- Words: the archive intro uses RN's three confirmed X00 lines (aan-studio/ddw/DDW-RN-WORDS-DRAFT-2026-12-07.md), verbatim and without quote marks. The gallery's 904 soundbites mix RN's voice with makers' and hosts' voices and carry no speaker label, so none is used unless it's on RN's confirmed list.
