@@ -7,14 +7,14 @@ import { DdwArchive, type Archive, type RoomPost } from "../../../components/ddw
 import { isReleased, hawaiiToday } from "../../../lib/releases";
 import s from "./ddw.module.css";
 
-// DDW 26: The Archive. My Dutch Design Week 2026 portfolio (RN, Dec 7, 2026), reimagined as a city made of photos.
+// DDW 26: The Archive. My Dutch Design Week 2026 portfolio (RN, Dec 7, 2026), a scroll story (RN chose it Dec 8, 2026).
 // Built from my DDW 2026 gallery (rn-collins/ddw-2026-gallery) and my Netherlands field kit. docs/FIELD-KITS.md has the
 // asset rules and roles. Rebuilt hourly so each room's posts appear on their own release dates (no "coming soon").
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Dutch Design Week 2026: The Archive",
-  description: "Two days at Dutch Design Week 2026 in Eindhoven as a city made of photos: walk my route, play each stop as Stories, collect the stickers. Photographed and built by RN Collins.",
+  description: "Two days at Dutch Design Week 2026 in Eindhoven as a scroll story: walk my route stop by stop, swipe through every photo, collect the stickers. Photographed and built by RN Collins.",
   alternates: { canonical: "/field-kits/ddw-2026" },
   openGraph: { images: [{ url: "/field-kits/ddw-2026/D1-P-0212.webp", alt: "Close detail of the HAMZA guitar: crocheted checkerboard top, woven red strap, flamed body" }] },
 };
@@ -25,11 +25,11 @@ const HOW = [
   { t: "Log", d: "5,446 files, each with a time, a place, what it shows and a flag for anything that can't run." },
   { t: "Edit", d: `Repeats and soft frames out, by machine and then by eye: ${data.stats.shown} photos left. Video plays as video, never as stills.` },
   { t: "Clear", d: "No children, smoking, private details or strangers' close faces." },
-  { t: "Build", d: "One record feeds the posts, the Stories and this city." },
+  { t: "Build", d: "One record feeds the posts, the captions and this archive." },
 ];
 const OFFER = [
   { t: "Event coverage", d: "Photo and video at your event, logged so any frame takes a minute to find." },
-  { t: "An archive like this", d: "Your event as a site people play with: a map, Stories, stickers and games." },
+  { t: "An archive like this", d: "Your event as a story people scroll, swipe and play: every stop, every photo, captioned." },
   { t: "Posts from the floor", d: "Fact-checked carousels, Reels and newsletters for each platform, with every image licensed." },
   { t: "AI as your COO", d: "The logging, editing and publishing workflows behind this archive, set up for your team." },
 ];
@@ -57,8 +57,7 @@ export default function DdwArchivePage() {
         <div className={s.creditsIn}>
           <p className={s.kick}>End credits</p>
           <h2 id="credits-h">Shot, logged and built <em>by RN Collins.</em></h2>
-          {/* My own words, confirmed by me on Dec 7, 2026 (aan-studio/ddw/DDW-RN-WORDS-DRAFT-2026-12-07.md, X00 master intro): verbatim, no quote marks. */}
-          <p>A friend was coming to Holland, so I googled how to make the most of the trip, and that&apos;s how I found Dutch Design Week. It really was an entire weekend of awe and wonder, with the coolest, chillest, most creative people. This is everything I saw, day by day. Next year I&apos;m staying the full nine days.</p>
+          <p>Every photo here is mine. Here&apos;s how I made this archive, and what I can make for you.</p>
           <ol className={s.how}>
             {HOW.map((x) => <li key={x.t}><b>{x.t}</b><span>{x.d}</span></li>)}
           </ol>

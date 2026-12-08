@@ -54,3 +54,8 @@ Links: htw-field-kit.vercel.app · wallpaper.com DDW26 highlights · designwante
 - Deploy note: Vercel has failed three times on commits that add or delete hundreds of files under public/ (the local build passes each time), and the next commit has then deployed. Follow such a commit with a small real one.
 - Words: the archive intro uses RN's three confirmed X00 lines (aan-studio/ddw/DDW-RN-WORDS-DRAFT-2026-12-07.md), verbatim and without quote marks. The gallery's 904 soundbites mix RN's voice with makers' and hosts' voices and carry no speaker label, so none is used unless it's on RN's confirmed list.
 - Room words (RN, Dec 8: "yes reuse my confirmed lines in the rooms"): each room's Stories opens on a title card holding RN's confirmed lines that were recorded in that room. They're placed by source clip and listed in data/ddw-archive.json rooms[].wordsRef by line number. Oct 19 lines (Stadslab, Amsterdam) stay out because that day isn't in the archive. No quote marks.
+
+## Dec 8, take three: a scroll story (RN: "i dont think the ddw gallery makes sense... im confused"; she chose "Scroll story")
+- The hero holds RN's three confirmed intro lines and the counts. Then there's one full screen per room in route order: the room's own colors, RN's confirmed lines recorded there, a sideways strip of big photos with captions (tap for full screen), and her released posts from that room.
+- A sticky route bar shows the current stop. Each stop's dot fills in, and its sticker is collected, as you scroll past it. The sticker book and the two games ("Which room?", "What's it made of?") come at the end, then the end credits.
+- The pan-and-zoom city and the Stories overlay are gone. The m/ thumbnails were removed.
