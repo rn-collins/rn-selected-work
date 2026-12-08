@@ -1,17 +1,17 @@
 {
  "note": "Audience numbers for /media-kit (RN, Dec 1, 2026). Written from Metricool by the site-sync weekly job (Mondays). A network shows on the media kit only once its followers reach 'threshold', so small early numbers never undercut the rates. Brand ids: RN Collins 8278405, Ask a Neuroscientist 7748598. Metricool fieldIds: Instagram IGEV01, TikTok TKEV07, YouTube YTEV01, Bluesky BKEV01, Pinterest PIEV09 (take the latest non-null day).",
- "asOf": "2026-12-01",
+ "asOf": "2026-12-07",
  "threshold": 1000,
  "networks": [
-  { "brand": "RN Collins", "network": "Instagram", "followers": 1 },
+  { "brand": "RN Collins", "network": "Instagram", "followers": 5 },
   { "brand": "RN Collins", "network": "TikTok", "followers": 0 },
   { "brand": "RN Collins", "network": "YouTube", "followers": 0 },
-  { "brand": "RN Collins", "network": "Bluesky", "followers": 13 },
+  { "brand": "RN Collins", "network": "Bluesky", "followers": 14 },
   { "brand": "RN Collins", "network": "Pinterest", "followers": 0 },
-  { "brand": "Ask a Neuroscientist", "network": "Instagram", "followers": null },
+  { "brand": "Ask a Neuroscientist", "network": "Instagram", "followers": 23 },
   { "brand": "Ask a Neuroscientist", "network": "TikTok", "followers": 0 },
   { "brand": "Ask a Neuroscientist", "network": "YouTube", "followers": 0 },
-  { "brand": "Ask a Neuroscientist", "network": "Bluesky", "followers": 10 },
+  { "brand": "Ask a Neuroscientist", "network": "Bluesky", "followers": 11 },
   { "brand": "Ask a Neuroscientist", "network": "Pinterest", "followers": 0 }
  ]
 }
