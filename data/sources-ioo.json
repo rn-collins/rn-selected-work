@@ -2907,114 +2907,107 @@
    "images": [
     {
      "where": "Slide 1a",
-     "what": "A handheld game console playing Big Buck Bunny, with the rabbit on screen",
-     "credit": "Photo: AOMAF2024",
-     "url": "https://commons.wikimedia.org/wiki/File:Nintendoswitcholedplayingbbb.jpg",
+     "what": "A frame from Big Buck Bunny, taken at 1:15 from the Blender Foundation's own 1080p release file and cropped to a close-up of the large gray cartoon rabbit's smiling face.",
+     "credit": "(c) 2008 Blender Foundation, CC BY 3.0",
+     "url": "https://peach.blender.org/about/",
      "card": false
     },
     {
      "where": "Slide 1b",
-     "what": "Illustrative photo: a living-room television showing the YouTube logo",
-     "credit": "Photo: Ajay Suresh, CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:YouTube_Streaming_(33935136898).jpg",
+     "what": "Page 8 of the Ninth Circuit's 2023 opinion in Hunley v. Instagram, cropped to a passage that includes: Importantly, the embedding website does not store a copy of the underlying image.",
+     "credit": "Source: 9th Cir., public domain",
+     "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/17/22-15293.pdf",
      "card": false
     },
     {
-     "where": "Slide 2a",
-     "what": "The entrance of Studio/K in Amsterdam with a red carpet and a bunny cutout on the evening of the Big Buck Bunny premiere, 10 April 2008",
-     "credit": "Photo: William Maanders",
-     "url": "https://peach.blender.org/2008/04/photos-premiere/",
+     "where": "Slide 2",
+     "what": "The license card from the film's closing credits, at 9:39: white capital letters on a streaked brown background read Licensed as Creative Commons Attribute 3.0, and below it, www.bigbuckbunny.org. It is the license notice the film itself carries.",
+     "credit": "(c) 2008 Blender Foundation, CC BY 3.0",
+     "url": "https://peach.blender.org/about/",
      "card": false
     },
     {
-     "where": "Slide 2b",
-     "what": "The Creative Commons logo projected as light onto a paved floor at the organization's 10th birthday celebration",
-     "credit": "Photo: Timothy Vollmer",
-     "url": "https://commons.wikimedia.org/wiki/File:Creative_Commons_10th_Birthday_Celebration_Light.jpg",
-     "card": false
-    },
-    {
-     "where": "Slide 3a",
-     "what": "Illustrative photo: a free community book box on a tree in Caledon East, Ontario, where anyone may take and share books",
-     "credit": "Photo: Kingstoken",
-     "url": "https://commons.wikimedia.org/wiki/File:Free_Little_Library_Caledon_East.jpg",
-     "card": false
-    },
-    {
-     "where": "Slide 3b",
-     "what": "Illustrative photo: the Blender Foundation's office entrance in Amsterdam, the licensor of Big Buck Bunny, where the credit under CC BY is owed",
-     "credit": "Photo: Blender Foundation",
-     "url": "https://commons.wikimedia.org/wiki/File:Blender_Foundation_headquarters.jpg",
+     "where": "Slide 3",
+     "what": "Section 4(b) of the Creative Commons Attribution 3.0 legal code, cropped tight to the credit clause: keep intact all copyright notices for the Work and provide, reasonable to the medium or means you are utilizing, the name of the original author.",
+     "credit": "Source: Creative Commons, CC0",
+     "url": "https://creativecommons.org/licenses/by/3.0/legalcode",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Illustrative photo: the exterior of a Google data center at The Dalles, Oregon, with hills behind it",
-     "credit": "Photo: Tony Webster, CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Google_Datacenter_-_The_Dalles,_Oregon_(17832143871).jpg",
-     "card": false
-    },
-    {
-     "where": "Slide 5a",
-     "what": "Illustrative photo: the entrance of YouTube's headquarters at 901 Cherry Avenue in San Bruno, California, with the YouTube sign",
+     "what": "The entrance of YouTube's headquarters at 901 Cherry Avenue in San Bruno, California, with a YouTube sign on a hedge-covered wall, photographed August 9, 2010. The photo does not show where any file is stored.",
      "credit": "Photo: BrokenSphere, CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:YouTube_HQ_10.JPG",
      "card": false
     },
     {
+     "where": "Slide 5a",
+     "what": "Page 9 of the Ninth Circuit's opinion in Hunley v. Instagram: the host server can control whether embedding is available and can delete or replace the image, and the browser shows whatever the host server supplies. It is the court's account of an embed showing the host's own copy on another page.",
+     "credit": "Source: 9th Cir., public domain",
+     "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/17/22-15293.pdf",
+     "card": false
+    },
+    {
      "where": "Slide 5b",
-     "what": "Illustrative photo: a laptop on a desk whose screen shows a photo of the same laptop, a screen inside a screen",
-     "credit": "Photo: Pittigrilli, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Image_with_nested_realities_of_a_laptop_showing_the_image_of_the_same_laptop_showing_a_Wikimedia_Commons_image_of_the_laptop.jpeg",
+     "what": "Page 34 of the Ninth Circuit's opinion in Hunley v. Instagram, cropped to the passage that says BuzzFeed and Time embedded but did not store the underlying photographs, so they did not directly infringe. It is the court applying the point that an embed makes no new copy of the file.",
+     "credit": "Source: 9th Cir., public domain",
+     "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/17/22-15293.pdf",
      "card": false
     },
     {
      "where": "Slide 6a",
-     "what": "Illustrative photo: a USB flash drive plugged into the side of a laptop",
-     "credit": "Photo: Shixart1985",
-     "url": "https://commons.wikimedia.org/wiki/File:Usb_flash_drive_on_a_laptop_closeup.jpg",
+     "what": "A chart titled Each upload is a new file, with three boxes: the YouTube upload of May 29, 2008 (9:57, license in the description only), the 4K YouTube upload of Nov 10, 2014 (YouTube's CC BY label), and the same 4K version on Blender's PeerTube site, Oct 27, 2018 (license field Attribution). The chart shows one film as several separate uploaded files.",
+     "credit": "Chart: RN Collins, from YouTube data",
+     "url": "https://peach.blender.org/about/",
      "card": false
     },
     {
      "where": "Slide 6b",
-     "what": "Illustrative photo: a large office photocopier",
-     "credit": "Photo: Baron Maddock, CC BY 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Sharp_MX-7500_photocopier.jpg",
+     "what": "Paragraph 44 of the EU Court of Justice's 2018 Renckhoff judgment: posting a work on another website gives rise to a new communication, independent of the one first authorized, which may stay available after the author removes the original. It is the court's statement that a repost is a separate copy needing its own permission.",
+     "credit": "Source: CJEU via EUR-Lex, (c) EU",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0161",
      "card": false
     },
     {
      "where": "Slide 7a",
-     "what": "Illustrative photo: a brass maker's plate on a Westinghouse marine motor, giving the maker's name and serial number",
-     "credit": "Photo: Kaylee La Spisa, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Nameplate_for_one_of_Fireboat_Firefighter_'s_600V_DC_Marine_Motors.jpg",
+     "what": "Section 4(a) of the Creative Commons Attribution 3.0 legal code, cropped tight to the clause: you must include a copy of, or the Uniform Resource Identifier (URI) for, this License with every copy of the work you distribute or publicly perform.",
+     "credit": "Source: Creative Commons, CC0",
+     "url": "https://creativecommons.org/licenses/by/3.0/legalcode",
      "card": false
     },
     {
      "where": "Slide 7b",
-     "what": "Illustrative photo: rows of wooden card-catalog drawers with name cards",
-     "credit": "Photo: Watty62, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Card_Filing_Cabinet.jpg",
+     "what": "Section 3(b) of the Creative Commons Attribution 3.0 legal code, cropped tight to the clause: an adaptation takes reasonable steps to clearly label, demarcate or otherwise identify that changes were made to the original work. Captions and transcripts are not license terms and are not shown.",
+     "credit": "Source: Creative Commons, CC0",
+     "url": "https://creativecommons.org/licenses/by/3.0/legalcode",
      "card": false
     },
     {
      "where": "Slide 8a",
-     "what": "Illustrative photo: a wooden signpost on a hiking trail with arrows pointing different ways",
-     "credit": "Photo: EverydayMapper, CC BY 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:CAI_806_-_Sentieri_Valdesi_-_Galera_-_Fuscaldo_01.jpg",
+     "what": "A chart titled Host, embed or repost, with three boxes. Host: the file is on YouTube's servers, allowed by the uploader's license to YouTube. Embed: the file stays on YouTube and the page holds code that calls the player, allowed by YouTube's Terms. Repost: a separate copy that may outlast the original, allowed for this film by CC BY 3.0 and its conditions.",
+     "credit": "Chart: RN Collins, from source data",
+     "url": "https://support.google.com/youtube/answer/171780?hl=en",
      "card": false
     },
     {
      "where": "Slide 8b",
-     "what": "Illustrative photo: ticket gates in the concourse of a Korean railway station",
-     "credit": "Photo: LandAndTree, CC0",
-     "url": "https://commons.wikimedia.org/wiki/File:Singiloncheon_Station_Ticket_Gate_Turnstile_20240719.jpg",
+     "what": "Page 36 of the Second Circuit's April 2026 opinion in Richardson v. Townsquare Media, quoting the License to Other Users clause of YouTube's terms, which covers use only as enabled by a feature of the service, such as video playback or embeds. It is the permission that comes with the embed route.",
+     "credit": "Source: 2d Cir., public domain",
+     "url": "https://cases.justia.com/federal/appellate-courts/ca2/25-291/25-291-2026-04-23.pdf",
      "card": false
     },
     {
      "where": "Slide 8c",
-     "what": "Illustrative photo: a rusty padlock fastening a bolt latch on a wooden gate",
-     "credit": "Photo: Partonez, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Squire_Old_English_Padlock_and_Latch.jpg",
+     "what": "Section 106 of Title 17 of the United States Code, Exclusive rights in copyrighted works, from the 2023 edition printed by the Government Publishing Office, cropped to the heading and the first three rights: to reproduce, to prepare derivative works and to distribute copies. These are the owner's rights that still apply when a file is not openly licensed.",
+     "credit": "Source: GovInfo, public domain",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/pdf/USCODE-2023-title17-chap1-sec106.pdf",
+     "card": false
+    },
+    {
+     "where": "Frame",
+     "what": "NCR 12 electromechanical adding machine, Ridai Museum of Modern Science, Tokyo",
+     "credit": "Frame: Daderot, CC0, cropped",
+     "url": "https://commons.wikimedia.org/wiki/File:NCR_12_electromechanical_adding_machine_-_Ridai_Museum_of_Modern_Science,_Tokyo_-_DSC07565.JPG",
      "card": false
     }
    ]

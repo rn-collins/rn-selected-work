@@ -12838,8 +12838,8 @@
      "file": "09.jpg",
      "w": 720,
      "h": 900,
-     "alt": "The Hawaiʻi Department of Health Medical Providers Fees page, which says the certification fee under Act 241 is capped at three times the state registration fee and that providers must tell patients the fees before the evaluation.",
-     "credit": "Source: Hawaiʻi DOH, OMCCR fees page",
+     "alt": "The Hawaiʻi Department of Health Medical Providers Fees page as captured December 9, 2026: under Act 241, certification fees are capped at $105 for 1-year certifications and $315 for 3-year certifications, and may not exceed three times the Department of Health registration fee.",
+     "credit": "Source: Hawaiʻi DOH, OMCCR fees page, captured Dec 9, 2026",
      "url": "https://health.hawaii.gov/medicalcannabisregistry/fees/"
     },
     {
@@ -13127,7 +13127,7 @@
      "file": "01.jpg",
      "w": 720,
      "h": 900,
-     "alt": "A frame from Big Buck Bunny, taken at 1:15 from the Blender Foundation's own 1080p release file: the large gray cartoon rabbit smiles behind white flowers in a meadow. It is the free, Creative Commons licensed film the sentence names.",
+     "alt": "A frame from Big Buck Bunny, taken at 1:15 from the Blender Foundation's own 1080p release file and cropped to a close-up of the large gray cartoon rabbit's smiling face.",
      "credit": "(c) 2008 Blender Foundation, CC BY 3.0",
      "url": "https://peach.blender.org/about/"
     },
@@ -13135,7 +13135,7 @@
      "file": "02.jpg",
      "w": 720,
      "h": 900,
-     "alt": "Page 8 of the Ninth Circuit's 2023 opinion in Hunley v. Instagram, cropped to the paragraph that ends: Importantly, the embedding website does not store a copy of the underlying image. It is the court's own statement that an embed is not a new copy.",
+     "alt": "Page 8 of the Ninth Circuit's 2023 opinion in Hunley v. Instagram, cropped to a passage that includes: Importantly, the embedding website does not store a copy of the underlying image.",
      "credit": "Source: 9th Cir., public domain",
      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/17/22-15293.pdf"
     },
@@ -13143,44 +13143,28 @@
      "file": "03.jpg",
      "w": 720,
      "h": 900,
-     "alt": "The entrance of the Studio/K cinema in Amsterdam on April 10, 2008, the premiere night of Big Buck Bunny: a red carpet between chrome posts and red ropes, a tall white rabbit cutout by the doors and bicycles parked to the right. It is the launch of the 2008 release the sentence describes.",
-     "credit": "Photo: William Maanders, CC BY 3.0 NL",
-     "url": "https://peach.blender.org/2008/04/photos-premiere/"
-    },
-    {
-     "file": "04.jpg",
-     "w": 720,
-     "h": 900,
      "alt": "The license card from the film's closing credits, at 9:39: white capital letters on a streaked brown background read Licensed as Creative Commons Attribute 3.0, and below it, www.bigbuckbunny.org. It is the license notice the film itself carries.",
      "credit": "(c) 2008 Blender Foundation, CC BY 3.0",
      "url": "https://peach.blender.org/about/"
     },
     {
+     "file": "04.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "Section 4(b) of the Creative Commons Attribution 3.0 legal code, cropped tight to the credit clause: keep intact all copyright notices for the Work and provide, reasonable to the medium or means you are utilizing, the name of the original author.",
+     "credit": "Source: Creative Commons, CC0",
+     "url": "https://creativecommons.org/licenses/by/3.0/legalcode"
+    },
+    {
      "file": "05.jpg",
      "w": 720,
      "h": 900,
-     "alt": "Section 3, License Grant, of the Creative Commons Attribution 3.0 legal code: a worldwide, royalty-free, non-exclusive, perpetual license to reproduce the work and include it in collections. It is the clause that permits the broad reuse the sentence names.",
-     "credit": "Source: Creative Commons, CC0",
-     "url": "https://creativecommons.org/licenses/by/3.0/legalcode"
-    },
-    {
-     "file": "06.jpg",
-     "w": 720,
-     "h": 900,
-     "alt": "The start of section 4(b) of the Creative Commons Attribution 3.0 legal code, the credit clause: anyone who distributes or performs the work must keep intact all copyright notices and give credit reasonable to the medium, beginning with the name of the original author. It is the attribution condition the sentence says must be followed.",
-     "credit": "Source: Creative Commons, CC0",
-     "url": "https://creativecommons.org/licenses/by/3.0/legalcode"
-    },
-    {
-     "file": "07.jpg",
-     "w": 720,
-     "h": 900,
-     "alt": "The entrance of YouTube's headquarters at 901 Cherry Avenue in San Bruno, California, with a YouTube sign on a hedge-covered wall, photographed August 9, 2010. It is the company that hosts uploaded copies on its own servers, the host the sentence names. It does not show where any file is stored.",
+     "alt": "The entrance of YouTube's headquarters at 901 Cherry Avenue in San Bruno, California, with a YouTube sign on a hedge-covered wall, photographed August 9, 2010. The photo does not show where any file is stored.",
      "credit": "Photo: BrokenSphere, CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:YouTube_HQ_10.JPG"
     },
     {
-     "file": "08.jpg",
+     "file": "06.jpg",
      "w": 720,
      "h": 900,
      "alt": "Page 9 of the Ninth Circuit's opinion in Hunley v. Instagram: the host server can control whether embedding is available and can delete or replace the image, and the browser shows whatever the host server supplies. It is the court's account of an embed showing the host's own copy on another page.",
@@ -13188,7 +13172,7 @@
      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/17/22-15293.pdf"
     },
     {
-     "file": "09.jpg",
+     "file": "07.jpg",
      "w": 720,
      "h": 900,
      "alt": "Page 34 of the Ninth Circuit's opinion in Hunley v. Instagram, cropped to the passage that says BuzzFeed and Time embedded but did not store the underlying photographs, so they did not directly infringe. It is the court applying the point that an embed makes no new copy of the file.",
@@ -13196,15 +13180,15 @@
      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/17/22-15293.pdf"
     },
     {
-     "file": "10.jpg",
+     "file": "08.jpg",
      "w": 720,
      "h": 900,
-     "alt": "A chart titled Each upload is a new file, with three boxes: the YouTube upload of May 29, 2008 (9:57, license in the description only), the 4K YouTube upload of Nov 10, 2014 (YouTube's CC BY label), and the same 4K version on Blender's PeerTube site, Oct 27, 2018 (license field Attribution). It shows one film as several separate uploaded files, as the sentence says a repost is.",
+     "alt": "A chart titled Each upload is a new file, with three boxes: the YouTube upload of May 29, 2008 (9:57, license in the description only), the 4K YouTube upload of Nov 10, 2014 (YouTube's CC BY label), and the same 4K version on Blender's PeerTube site, Oct 27, 2018 (license field Attribution). The chart shows one film as several separate uploaded files.",
      "credit": "Chart: RN Collins, from YouTube data",
      "url": "https://peach.blender.org/about/"
     },
     {
-     "file": "11.jpg",
+     "file": "09.jpg",
      "w": 720,
      "h": 900,
      "alt": "Paragraph 44 of the EU Court of Justice's 2018 Renckhoff judgment: posting a work on another website gives rise to a new communication, independent of the one first authorized, which may stay available after the author removes the original. It is the court's statement that a repost is a separate copy needing its own permission.",
@@ -13212,31 +13196,31 @@
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0161"
     },
     {
+     "file": "10.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "Section 4(a) of the Creative Commons Attribution 3.0 legal code, cropped tight to the clause: you must include a copy of, or the Uniform Resource Identifier (URI) for, this License with every copy of the work you distribute or publicly perform.",
+     "credit": "Source: Creative Commons, CC0",
+     "url": "https://creativecommons.org/licenses/by/3.0/legalcode"
+    },
+    {
+     "file": "11.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "Section 3(b) of the Creative Commons Attribution 3.0 legal code, cropped tight to the clause: an adaptation takes reasonable steps to clearly label, demarcate or otherwise identify that changes were made to the original work. Captions and transcripts are not license terms and are not shown.",
+     "credit": "Source: Creative Commons, CC0",
+     "url": "https://creativecommons.org/licenses/by/3.0/legalcode"
+    },
+    {
      "file": "12.jpg",
      "w": 720,
      "h": 900,
-     "alt": "Section 4(a) of the Creative Commons Attribution 3.0 legal code: you must include a copy of, or the web address for, this License with every copy of the work you distribute or perform. It is the license link the sentence says to keep with the file.",
-     "credit": "Source: Creative Commons, CC0",
-     "url": "https://creativecommons.org/licenses/by/3.0/legalcode"
-    },
-    {
-     "file": "13.jpg",
-     "w": 720,
-     "h": 900,
-     "alt": "Section 3(b) of the Creative Commons Attribution 3.0 legal code: an adaptation must clearly label that changes were made, for example with the line The original work has been modified. It is the modification note the sentence asks for. Captions and transcripts are not license terms and are not shown.",
-     "credit": "Source: Creative Commons, CC0",
-     "url": "https://creativecommons.org/licenses/by/3.0/legalcode"
-    },
-    {
-     "file": "14.jpg",
-     "w": 720,
-     "h": 900,
-     "alt": "A chart titled Host, embed or repost, with three boxes. Host: the file is on YouTube's servers, allowed by the uploader's license to YouTube. Embed: the file stays on YouTube and the page holds code that calls the player, allowed by YouTube's Terms. Repost: a separate copy that may outlast the original, allowed for this film by CC BY 3.0 and its conditions. It lays out the route choice the sentence asks for.",
+     "alt": "A chart titled Host, embed or repost, with three boxes. Host: the file is on YouTube's servers, allowed by the uploader's license to YouTube. Embed: the file stays on YouTube and the page holds code that calls the player, allowed by YouTube's Terms. Repost: a separate copy that may outlast the original, allowed for this film by CC BY 3.0 and its conditions.",
      "credit": "Chart: RN Collins, from source data",
      "url": "https://support.google.com/youtube/answer/171780?hl=en"
     },
     {
-     "file": "15.jpg",
+     "file": "13.jpg",
      "w": 720,
      "h": 900,
      "alt": "Page 36 of the Second Circuit's April 2026 opinion in Richardson v. Townsquare Media, quoting the License to Other Users clause of YouTube's terms, which covers use only as enabled by a feature of the service, such as video playback or embeds. It is the permission that comes with the embed route.",
@@ -13244,7 +13228,7 @@
      "url": "https://cases.justia.com/federal/appellate-courts/ca2/25-291/25-291-2026-04-23.pdf"
     },
     {
-     "file": "16.jpg",
+     "file": "14.jpg",
      "w": 720,
      "h": 900,
      "alt": "Section 106 of Title 17 of the United States Code, Exclusive rights in copyrighted works, from the 2023 edition printed by the Government Publishing Office, cropped to the heading and the first three rights: to reproduce, to prepare derivative works and to distribute copies. These are the owner's rights that still apply when a file is not openly licensed.",
@@ -13541,14 +13525,14 @@
    "sourcesPage": "/sources/ioo/c01-p09",
    "longForm": "",
    "reel": {
-    "seconds": 69,
+    "seconds": 65,
     "onScreen": [
-     "Big Buck Bunny is a free, CC-licensed film, a clean teaching example:",
-     "embedding a YouTube video is not the same act as uploading a new copy.",
-     "The Blender Foundation released Big Buck Bunny in 2008 through its open-movie project,",
-     "under a Creative Commons BY 3.0 license.",
-     "Big Buck Bunny's CC BY 3.0 license permits broad reuse,",
-     "but only when its attribution conditions are followed."
+     "Embed, host or repost? Not the same act.",
+     "Even with Big Buck Bunny, a free CC-licensed film, an embed is not a new copy.",
+     "The Blender Foundation released Big Buck Bunny in 2008 under a Creative Commons BY 3.0 license.",
+     "CC BY 3.0 permits broad reuse, but only when its attribution conditions are followed.",
+     "What We Actually Know",
+     "Embedding displays YouTube's own hosted player for Big Buck Bunny on another page,"
     ],
     "spoken": [],
     "sound": [
