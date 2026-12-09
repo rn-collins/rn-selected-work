@@ -904,9 +904,9 @@
     },
     {
      "where": "Slide 1b",
-     "what": "Two computer monitors running Adobe Premiere Pro, a video editor: the project panel and timeline of an open edit on the left screen, the program monitor on the right. This is the kind of project file that sits behind a finished video",
-     "credit": "Photo: Punya, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Adobe_Premiere_Pro_01.jpg",
+     "what": "Screenshot from the Kdenlive manual of the File menu of the open-source video editor Kdenlive: New, Open, Save, Save As, Save Copy, Archive Project and Render",
+     "credit": "Source: Kdenlive Manual, CC BY-SA 4.0",
+     "url": "https://docs.kdenlive.org/en/user_interface/menu/file_menu.html",
      "card": false
     },
     {
@@ -925,9 +925,9 @@
     },
     {
      "where": "Slide 3b",
-     "what": "Screenshot of the open-source video editor Kdenlive with a project file named Editing.kdenlive open: two source video clips in the project bin, color effects in the effect stack, and a timeline of many cuts on video and audio tracks",
-     "credit": "Screenshot: Ddeepeshkumar, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Kdenlive_20.04.1.png",
+     "what": "Screenshot from the Kdenlive manual of the Archive Project dialog in the open-source video editor Kdenlive",
+     "credit": "Source: Kdenlive Manual, CC BY-SA 4.0",
+     "url": "https://docs.kdenlive.org/en/project_and_asset_management/file_management/archiving.html",
      "card": false
     },
     {
@@ -939,9 +939,9 @@
     },
     {
      "where": "Slide 4b",
-     "what": "The Kdenlive manual page Project File Details: for most media, such as video, audio and images, Kdenlive stores only a reference in a project, not the media itself",
+     "what": "Screenshot from the Kdenlive manual of the Clip Problems dialog in the open-source video editor Kdenlive: two clips marked Missing, and the note The project contains: 2 missing clips",
      "credit": "Source: Kdenlive Manual, CC BY-SA 4.0",
-     "url": "https://docs.kdenlive.org/en/project_and_asset_management/file_management/project_files.html",
+     "url": "https://docs.kdenlive.org/en/project_and_asset_management/file_management/archiving.html",
      "card": false
     },
     {

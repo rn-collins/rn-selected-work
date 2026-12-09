@@ -7144,9 +7144,9 @@
      "file": "02.jpg",
      "w": 720,
      "h": 900,
-     "alt": "Two computer monitors running Adobe Premiere Pro, a video editor: the project panel and timeline of an open edit on the left screen, the program monitor on the right. This is the kind of project file that sits behind a finished video.",
-     "credit": "Photo: Punya, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Adobe_Premiere_Pro_01.jpg"
+     "alt": "Screenshot from the Kdenlive manual of the File menu of the open-source video editor Kdenlive: New, Open, Save, Save As, Save Copy, Archive Project and Render. Save As writes the editable project file; Render makes the finished video.",
+     "credit": "Source: Kdenlive Manual, CC BY-SA 4.0",
+     "url": "https://docs.kdenlive.org/en/user_interface/menu/file_menu.html"
     },
     {
      "file": "03.jpg",
@@ -7168,9 +7168,9 @@
      "file": "05.jpg",
      "w": 720,
      "h": 900,
-     "alt": "Screenshot of the open-source video editor Kdenlive with a project file named Editing.kdenlive open: two source video clips in the project bin, color effects in the effect stack, and a timeline of many cuts on video and audio tracks.",
-     "credit": "Screenshot: Ddeepeshkumar, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Kdenlive_20.04.1.png"
+     "alt": "Screenshot from the Kdenlive manual of the Archive Project dialog in the open-source video editor Kdenlive. It lists what the project needs besides its own file: two video clips, one audio clip and one image, 4 files and 23.1 MiB to archive.",
+     "credit": "Source: Kdenlive Manual, CC BY-SA 4.0",
+     "url": "https://docs.kdenlive.org/en/project_and_asset_management/file_management/archiving.html"
     },
     {
      "file": "06.jpg",
@@ -7184,9 +7184,9 @@
      "file": "07.jpg",
      "w": 720,
      "h": 900,
-     "alt": "The Kdenlive manual page Project File Details: for most media, such as video, audio and images, Kdenlive stores only a reference in a project, not the media itself.",
+     "alt": "Screenshot from the Kdenlive manual of the Clip Problems dialog in the open-source video editor Kdenlive: two clips marked Missing, and the note The project contains: 2 missing clips. It appears when a project is opened without the files it links to.",
      "credit": "Source: Kdenlive Manual, CC BY-SA 4.0",
-     "url": "https://docs.kdenlive.org/en/project_and_asset_management/file_management/project_files.html"
+     "url": "https://docs.kdenlive.org/en/project_and_asset_management/file_management/archiving.html"
     },
     {
      "file": "08.jpg",
