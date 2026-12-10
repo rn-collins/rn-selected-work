@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CanonicalPage } from "../../components/canonical-page";
 import { projects } from "../../lib/portfolio";
+import { isReleased, pieceId } from "../../lib/releases";
+import aanFashionSources from "../../data/sources-aan-f.json";
+import iooFashionSources from "../../data/sources-ioo-fashion.json";
 import { builds, inventoryGeneratedAt, populatedCategories, projectCountLine } from "../../lib/builds";
 
 export const metadata: Metadata = {
@@ -10,7 +13,30 @@ export const metadata: Metadata = {
   description: "My case studies and live tools: research, guides, proposals and working projects.",
 };
 
+// Each spotlight depends on the existing source record and its release status.
+const fashionSourceRecords = { "aan-f": aanFashionSources.posts, "ioo-fashion": iooFashionSources.posts };
+const fashionExamples = [
+  {
+    account: "aan-f", slug: "aan-f-003",
+    title: "Sensory Textile Field Map", label: "Sensory observation tool",
+    description: "Record how a garment feels in a specific setting and make a personal observation card. The tool does not make health assessments.",
+    tool: "https://ask-a-neuroscientist-fashion.vercel.app/lab/textile-sensory-map/",
+  },
+  {
+    account: "ioo-fashion", slug: "co03",
+    title: "Runway Image Rights Envelope", label: "Image permissions worksheet",
+    description: "Record the source of a fashion image, its intended use, and any permissions that still need checking. The worksheet does not clear an image for release.",
+    tool: "https://institutions-of-one-fashion.vercel.app/tools#co03-tool",
+  },
+] as const;
+
 export default function Page() {
+  const publishedFashionExamples = fashionExamples.filter(example =>
+    isReleased(pieceId(example.account, example.slug)) &&
+    fashionSourceRecords[example.account].some(post =>
+      post.slug === example.slug && post.other.some(link => link.url === example.tool),
+    ),
+  );
   const inventoryDate = new Intl.DateTimeFormat("en-US", {
     month: "long", day: "numeric", year: "numeric", timeZone: "UTC",
   }).format(new Date(inventoryGeneratedAt));
@@ -23,6 +49,7 @@ export default function Page() {
       <div className="canonicalActions">
         <Link className="button" href="#primary-cases">Start with the case studies →</Link>
         <Link className="button secondary" href="#build-atlas">Browse all the tools and guides →</Link>
+        {publishedFashionExamples.length > 0 && <Link className="textlink" href="#fashion-tools">Try the fashion research tools →</Link>}
         <Link className="button secondary" href="/writing">Read my published writing →</Link>
       </div>
     </header>
@@ -40,6 +67,20 @@ export default function Page() {
         </div>
       </article>)}</div>
     </section>
+    {publishedFashionExamples.length > 0 && <section id="fashion-tools" className="canonicalSection shell" aria-labelledby="fashion-tools-title">
+      <div className="canonicalSectionHead">
+        <div><p className="eyebrow">Fashion research in use</p><h2 id="fashion-tools-title">Try the tools behind the work</h2></div>
+      </div>
+      <div className="canonicalCards">{publishedFashionExamples.map(example => <article key={example.slug}>
+        <p className="eyebrow">{example.label}</p>
+        <h3>{example.title}</h3>
+        <p>{example.description}</p>
+        <div className="atlasActions">
+          <a href={example.tool}>Open the {example.title}</a>
+          <Link href={`/sources/${example.account}/${example.slug}`}>See sources for the {example.title}</Link>
+        </div>
+      </article>)}</div>
+    </section>}
     <section id="build-atlas" className="canonicalBand">
       <div className="shell">
         <div className="canonicalSectionHead">
