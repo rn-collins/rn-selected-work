@@ -14,6 +14,19 @@ export const tfhPosts: SourcePost[] = fixCopy([...(data.posts as SourcePost[]), 
 // Beyond DDW posts (bey-NNN) are not Dutch Design Week posts.
 export const isBeyond = (p: { slug: string }) => p.slug.startsWith("bey-");
 
+// The event a post was made at, for page descriptions and labels (desks 9, 7, 11, Dec 9, 2026). MJBizCon posts
+// (tfh-mj-*) were at MJBizCon 2026; only the Tech From Here: NL sets were at Dutch Design Week 2026. Beyond DDW and
+// other series (e.g. Tech From Here: Hawaiʻi) name no event.
+export function tfhEvent(p: { slug: string; series?: string }): string | undefined {
+  if (p.slug.startsWith("tfh-mj-")) return "MJBizCon 2026";
+  if (isBeyond(p)) return undefined;
+  return p.series === "Tech From Here: NL" ? "Dutch Design Week 2026" : undefined;
+}
+
+// Index label: the event, else "Beyond Dutch Design Week" for bey-*, else the series' place (e.g. "Hawaiʻi").
+export const tfhHost = (p: { slug: string; series?: string }) =>
+  tfhEvent(p) ?? (isBeyond(p) ? "Beyond Dutch Design Week" : (p.series ?? "").replace(/^Tech From Here: /, ""));
+
 export function tfhPost(slug: string) {
   return tfhPosts.find((p) => p.slug === slug);
 }
