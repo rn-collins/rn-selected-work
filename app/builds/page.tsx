@@ -8,7 +8,6 @@ import {
   categoriesFor,
   excludedFromIndex,
   shelfCounts,
-  shelfGeneratedAt,
   shippedBuilds,
   statusLabels,
   studioBuilds,
@@ -23,12 +22,6 @@ export const metadata: Metadata = {
     "Every live tool, guide and tracker RN Collins has built: what each one does, who it’s for and its current status.",
   alternates: { canonical: "/builds" },
 };
-
-const generated = new Date(shelfGeneratedAt).toLocaleDateString("en-GB", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-});
 
 // Copy audit (Nov 27, 2026): on this index the "Built on" line is cut where it was only a tech-stack
 // detail. Each project page (/builds/[repo]) still shows it.
@@ -61,7 +54,7 @@ export default function BuildIndexPage() {
   return (
     <CanonicalPage>
       <header className="canonicalSubhero shell">
-        <p className="eyebrow">{shippedBuilds.length} live · {studioBuilds.length} in progress · updated {generated}</p>
+        <p className="eyebrow">{shippedBuilds.length} live projects · {studioBuilds.length} in progress</p>
         <h1>
           Everything I’ve built,
           <br />
