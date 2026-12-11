@@ -43,8 +43,13 @@
  "workWithMe": {
   "label": "Work with me",
   "url": "/work-with-me",
-  "note": "Services and the DDW 2026 case study",
+  "note": "Services, prices and how I work",
   "confirm": false
+ },
+ "ddwCase": {
+  "label": "Dutch Design Week 2026 case study",
+  "url": "/work/ddw-2026",
+  "note": "Three days filmed, months of posts"
  },
  "email": [
   {

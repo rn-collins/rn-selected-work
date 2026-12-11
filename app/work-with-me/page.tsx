@@ -2,10 +2,7 @@ import type { Metadata } from "next";
 import { GENERAL_LABEL, hasVcard } from "../../lib/vcard";
 import { showable } from "../../lib/private-name";
 import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
-import aanSite from "../../data/aan-site.json";
 import hub from "../../data/links-hub.json";
-import { postedSoFar, longDate, sourcePosts } from "../../lib/aan-sources";
-import { hawaiiToday } from "../../lib/releases";
 import s from "../../components/specimen.module.css";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
 import { outlets, pieceCount, sites } from "../../lib/gallery";
@@ -15,7 +12,7 @@ import "../gallery-skin.css";
 
 // Work with me, in the specimen design system (RN approved the brief Nov 18, 2026). Every pitch links this page.
 // Service lines come from the proposal menu (names and descriptions only: prices stay in private proposals). The DDW
-// 2026 posts show only once live, as their own slide 1 covers. RN approved the page, its wording included, on Nov 20, 2026.
+// 2026 case study now has its own page, /work/ddw-2026 (RN, Dec 10, 2026); the #ddw section is a short teaser that links it. RN approved the page, its wording included, on Nov 20, 2026.
 // Audit (RN, Dec 1, 2026: "audit work with me page creative direction and copy each word"): the offer leads, proof
 // (real counts and site screenshots) comes before the services, the Hawaiʻi Tech Week field kit is the live case study
 // while the DDW posts are still scheduled, and every section ends with a way to get in touch.
@@ -51,16 +48,9 @@ const PROCESS = [
   { step: "Report", what: "What went out, where, and how it did, with the date of every figure." },
 ];
 
-type Dated = { releasedAt: string; hold: boolean; path: string };
-const aan = aanSite as unknown as { base: string; posts: Record<string, Dated> };
 const entities = (t: string) => Array.from(t, (c) => `&#${c.codePointAt(0)};`).join("");
 
 export default function WorkWithMePage() {
-  const today = hawaiiToday();
-  const live = (p?: Dated) => !!p && !p.hold && p.releasedAt !== "" && p.releasedAt <= today;
-  const ddw = postedSoFar().filter((p) => p.series === "Dutch Design Week").reverse();
-  // The schedule comes from the sources data, so the dates here move when the posting calendar moves.
-  const ddwAll = sourcePosts.filter((p) => p.series === "Dutch Design Week");
   const htw = sites.find((x) => x.host === "htw-field-kit");
   const shown = sites.filter((x) => x.host !== "htw-field-kit").slice(0, 3);
   return (
@@ -159,32 +149,8 @@ export default function WorkWithMePage() {
               </>
             )}
             <p className={s.headline} style={{ marginTop: "var(--s4)" }}>Dutch Design Week 2026, Eindhoven</p>
-            <p>Dutch Design Week ran from October 17 to 25, 2026. I covered it for Ask a Neuroscientist: the design, science and health work on show, explained through what it does to the brain and body, with each claim linked to its source.</p>
-            <p>What I captured: photo and video on my cameras and iPhone, recorded interviews with makers, and stills chosen for each exhibit, across the venues of the festival.</p>
-            <p>How: one shot list per venue, makers credited by name, visitors kept out of frame unless they agreed, and interviews transcribed so every quote is checked against the recording.</p>
-            <p className={s.evidence}>
-              {ddwAll.length} posts, each with a public sources page, start on {longDate(ddwAll[0].date)}. They appear here as they go live.
-            </p>
-            {ddw.length ? (
-              <ul className={s.tiles}>
-                {ddw.map((p) => {
-                  const page = aan.posts[p.slug];
-                  const onAan = live(page);
-                  const href = onAan ? `${aan.base}${page.path}` : `/sources/${p.slug}`;
-                  return (
-                    <li key={p.slug} className={s.tile}>
-                      <a href={href} {...(onAan ? { rel: "noopener" } : {})}>
-                        {onAan ? (
-                          <img src={`${aan.base}${page.path}slide-01.webp`} alt={`Cover of the post: ${p.title}`} width={720} height={900} loading="lazy" decoding="async" />
-                        ) : null}
-                        <span className={s.tileTitle}>{p.title}</span>
-                        <span className={s.credit}>{longDate(p.date)}{onAan ? " · slide 1, Ask a Neuroscientist" : " · sources"}</span>
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            ) : null}
+            <p>I filmed three days of Dutch Design Week. It became months of posts for two brands and maker interviews, with films next and every claim sourced.</p>
+            <a className={`${w.cta} ${w.alt}`} href="/work/ddw-2026">Read the case study</a>
           </div>
         </section>
 

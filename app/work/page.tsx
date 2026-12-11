@@ -58,7 +58,14 @@ export default function Page() {
         <div><p className="eyebrow">Case studies</p><h2>How I got from the question<br/>to the result</h2></div>
         
       </div>
-      <div className="canonicalCards">{projects.map(project => <article key={project.slug}>
+      <div className="canonicalCards">
+        {/* Event coverage case study (RN, Dec 10, 2026: "Give DDW its own page"). */}
+        <article>
+          <p className="eyebrow">Event coverage · Dutch Design Week 2026</p>
+          <h2>I filmed three days of Dutch Design Week</h2><p>Field footage, maker interviews and posts for two brands, with films next. Every claim sourced.</p>
+          <div className="atlasActions"><Link href="/work/ddw-2026">Read the case study →</Link></div>
+        </article>
+        {projects.map(project => <article key={project.slug}>
         <p className="eyebrow">{project.kind} · {project.status}</p>
         <h2>{project.shortTitle}</h2><p>{project.thesis}</p>
         <div className="atlasActions">
