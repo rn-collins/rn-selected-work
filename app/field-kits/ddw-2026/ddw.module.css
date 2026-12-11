@@ -179,3 +179,8 @@
   .hero .h1 > *, .heroWords p, .words p, .room .strip li { animation: none !important; opacity: 1 !important; transform: none !important; }
   .heroBg img, .roomBg img, .stickerOn, .viewer figure, .quiz { animation: none !important; transition: none !important; transform: none !important; }
 }
+
+/* The site-wide brand sheet (app/brand.css, Dec 2026) restyles every h1/h2 em as an italic lime highlight; this page keeps
+   its own display type and gradient, so those rules are switched off here. */
+.page .h1 em { font: 700 var(--l)/1.1 var(--display) !important; font-style: normal !important; color: inherit !important; background: none !important; padding: 0 !important; }
+.page .credits h2 em { font-style: normal !important; font-weight: inherit !important; color: transparent !important; background: var(--pop) !important; -webkit-background-clip: text !important; background-clip: text !important; padding: 0 !important; }
