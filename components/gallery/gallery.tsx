@@ -100,6 +100,8 @@ export function Gallery() {
             <span className="tix">
               <Link href="/work">Work</Link><Link href="/writing">Writing</Link><Link href="/about">About</Link><Link href="/archive">Archive</Link>
               <button type="button" className="snd" aria-pressed="false">Sound off</button>
+              {/* Links: handles, media kit and contact card in one place (RN, Dec 10, 2026). */}
+              <Link href="/links">Links</Link>
               <Link className="h" href="/work-with-me">Work with me</Link>
             </span>
           </nav>

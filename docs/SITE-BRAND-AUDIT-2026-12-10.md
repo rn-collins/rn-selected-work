@@ -135,6 +135,15 @@ Graph and X/Bluesky cards; checked on the second preview. Signed: social desk, D
 - [RN to check] Client line on `/for-organizations` (Dec 10 wording). Placement rules keep it off sources and essay
   pages only, so this page is allowed, but site pages have not carried it before.
 
+## 6b. Links in the top nav (RN, Dec 10, 2026)
+
+RN: "should we have the links page linked at the top too? as that as my handles and media kit right". Desk 9 put
+"Links" just before "Work with me" on every page, the home included (the home's nav is the only home change):
+Work, Writing, About, Archive, (Sound off on the home), Links, Work with me. At 390 px the home nav still wraps to three
+rows and the inner-page band to two, the same height as before. Desk 2: /links was already in the brand look (lime
+header, italic Playfair logo, mono plaques, dashed tickets, ink-bordered cards, home colours only), so it was not
+re-skinned; its content and email rows are unchanged. Signed: web, art direction and growth desks, Dec 10.
+
 ## 7. Left for later
 
 - `/ideas` keeps its own dark concept-gallery design under the lime band. It is a set of RN's project titles; it was

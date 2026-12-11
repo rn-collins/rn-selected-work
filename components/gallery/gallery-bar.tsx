@@ -3,7 +3,7 @@ import Link from "next/link";
 // The Gallery's top band for inner pages (/about, /work-with-me), so they read as the same site as the home
 // (stranger test, Nov 27). Same logo, menu and "Work with me" button as the home lobby.
 // Since Dec 10, 2026 every inner page shows it (components/portfolio-wayfinding.tsx); `current` marks the page you are on.
-const LINKS = [["Work", "/work"], ["Writing", "/writing"], ["About", "/about"], ["Archive", "/archive"]] as const;
+const LINKS = [["Work", "/work"], ["Writing", "/writing"], ["About", "/about"], ["Archive", "/archive"], ["Links", "/links"]] as const; // Links added Dec 10, 2026 (RN)
 export function GalleryBar({ room, current }: { room: string; current?: string }) {
   const on = (href: string) => (current && (current === href || current.startsWith(href + "/")) ? "page" : undefined);
   return (
