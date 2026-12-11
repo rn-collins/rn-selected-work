@@ -825,9 +825,9 @@
     },
     {
      "where": "Slide 5",
-     "what": "The SpectraWear wrist light sensor from above, photo Didikoglu and colleagues / PNAS paper",
-     "credit": "Photo: Didikoglu et al. (2023), PNAS, SI Fig. S3, CC BY 4.0",
-     "url": "https://doi.org/10.1073/pnas.2301608120",
+     "what": "Akgun et al. (2026), Fig. 2B: heatmap of week-long light measures against Fitbit sleep measures in 89 UK adults",
+     "credit": "Akgun et al. (2026), cropped from Fig. 2B, CC BY 4.0",
+     "url": "https://doi.org/10.1038/s44323-026-00087-z",
      "card": false
     },
     {
@@ -839,22 +839,22 @@
     },
     {
      "where": "Story 1",
-     "what": "Text: Bae et al. (2026), What the classroom trial tested",
-     "credit": "Text: Bae et al. (2026), Clocks & Sleep 8:6, CC BY 4.0",
+     "what": "Published figure from the 2026 classroom trial: the light spectra of the blue-enriched lighting and the control lighting (rule 18 rebuild, Dec 10, 2026: replaces the Story's text crop; RN, Dec 11: Stories need a real picture)",
+     "credit": "Bae et al. (2026), Fig. 2, CC BY 4.0",
      "url": "https://doi.org/10.3390/clockssleep8010006",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Text: Siraji et al. (2023), The title they gave their report",
-     "credit": "Text: Siraji et al. (2023), Scientific Reports 13:12425, CC BY 4.0",
+     "what": "The two morning lights compared. 1,000 lux bright light against 300 lux office light, as Siraji et al. report He et al",
+     "credit": "Chart: Ask a Neuroscientist, from Siraji et al. (2023) data",
      "url": "https://doi.org/10.1038/s41598-023-39636-y",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Text: Akgun et al. (2026), How much bright light adults got",
-     "credit": "Text: Akgun et al. (2026), npj Biological Timing and Sleep, CC BY 4.0",
+     "what": "A week of light at eye level in 89 UK adults",
+     "credit": "Akgun et al. (2026), cropped from Fig. 1A, CC BY 4.0",
      "url": "https://doi.org/10.1038/s44323-026-00087-z",
      "card": false
     }
@@ -6851,16 +6851,16 @@
     },
     {
      "where": "Story 2",
-     "what": "DeFelipe (2025), sentence on Cajal and Kölliker in Berlin: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0, quoting van Gehuchten (1913)): van Gehuchten's memory of Cajal taking Kölliker aside into a corner of the demonstration hall in Berlin, 1889",
-     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0, quoting van Gehuchten (1913)",
-     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "what": "Albert von Kölliker, Portrait photograph of the histologist Cajal convinced in Berlin in 1889, head and shoulders, as a young man (NLM photoprint B016676)",
+     "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+     "url": "http://resource.nlm.nih.gov/101420730",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "DeFelipe (2025), sentence on electron microscopy in the 1950s: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0): the introduction of electron microscopy in the 1950s, with new methods to prepare nervous tissue for fine structural analysis",
-     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "what": "Electron micrograph of a synapse in the molecular layer of the mouse cerebellum (fast perfusion-fixed brain): vesicles in the sending terminal, a uniform cleft between the two membranes, solid arrows at the edges of a normal cleft",
+     "credit": "Tao-Cheng et al. (2023), cropped from Fig. 4C, CC BY",
+     "url": "https://doi.org/10.3389/fnsyn.2023.1239098",
      "card": false
     }
    ],
@@ -18830,9 +18830,9 @@
     },
     {
      "where": "Story 3",
-     "what": "European starlings in flight, iNaturalist observation 392679339 by ivychordata, Pinery Provincial Park, Ontario, Aug 18, 2026",
-     "credit": "Photo: ivychordata, iNaturalist (CC0)",
-     "url": "https://www.inaturalist.org/observations/392679339",
+     "what": "A starling flock against the evening sky between pines in Rome, a portrait-format photo of iNaturalist observation 100087850 by Valentina Caviglia, Rome, Nov 2, 2021",
+     "credit": "Photo: Valentina Caviglia, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/100087850",
      "card": false
     }
    ],
@@ -20692,7 +20692,7 @@
    "slug": "hdz01",
    "date": "2027-01-02",
    "id": "HDZ01",
-   "title": "Hadza foragers walk all day. Do they burn more energy than office workers?",
+   "title": "Hadza foragers walk all day. Do they burn more energy than Western adults?",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "research": [
@@ -24871,10 +24871,10 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Duthoo et al. (2025), Beilstein Journal of Nanotechnology",
+     "what": "Duthoo et al. (2025), Figure 1, panel E only: a photograph of a honeycomb worm that extended its tube with glass beads in the lab (cropped from the 2790 px Fig. 1 embedded in the Beilstein article PDF, Dec 8, 2026)",
+     "credit": "Duthoo et al. (2025), Beilstein Journal of Nanotechnology, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3762/bjnano.16.138",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -26647,16 +26647,16 @@
     },
     {
      "where": "Story 2",
-     "what": "From the DDW 2025 listing, on where the bacteria live",
-     "credit": "Text: DDW 2025 listing, Fit-to-farm Models for Biomanufacturing",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/fit-to-farm-models-for-biomanufacturing",
+     "what": "Bacteria-dyed cloth over a Frisian meadow, Textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
+     "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "From the DDW 2025 listing, on what fed them",
-     "credit": "Text: DDW 2025 listing, Fit-to-farm Models for Biomanufacturing",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/fit-to-farm-models-for-biomanufacturing",
+     "what": "Gomes et al. (2025), Fig. 8B only: swatches of polyamide fabric dyed with the bacterial pigment violacein, in shades from pale to deep purple after 24 to 168 hours of incubation",
+     "credit": "Gomes et al. (2025), cropped from Fig. 8B (adapted from Kanelli et al., 2018), CC BY",
+     "url": "https://doi.org/10.3390/antibiotics14050520",
      "card": false
     }
    ],
@@ -28573,16 +28573,16 @@
     },
     {
      "where": "Slide 4",
-     "what": "Feng and Zhou (2019) Fig. 2, panel C only: accuracy for the trained, look-alike and pinene pairs (panel cropped from eLife's full-size file of the CC BY figure; no other change)",
+     "what": "Feng and Zhou (2019) Fig. 2, panel C, re-cropped Dec 11 from eLife's full-size file (1929 x 2337, iiif v1) with the whole 'C' label",
      "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.7554/eLife.41296",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Low et al. (2024) Fig. 2, color photograph only: superior view of the anterior cranial fossa of a body donor (case A1147, University of Auckland Human Body Bequest Programme), the left and right olfactory bulbs on the cribriform plate either side of the crista galli",
-     "credit": "Low et al. (2024), cropped from Fig. 2, CC BY",
-     "url": "https://doi.org/10.1038/s42003-024-07017-4",
+     "what": "Feng and Zhou (2019) Fig. 2, figure supplement 1: each Experiment 2 participant's accuracy before and after training, trained and untrained nostril (replaces the soft Low et al. Fig. 2 bulbs photo, Dec 11)",
+     "credit": "Feng & Zhou (2019), eLife, Fig. 2, figure supplement 1, CC BY",
+     "url": "https://doi.org/10.7554/eLife.41296",
      "card": false
     },
     {
@@ -33585,7 +33585,7 @@
     },
     {
      "where": "Slide 2",
-     "what": "Rogers et al. (2024), Figure 1, cropped: panel B: haematoxylin and eosin stained sections, top and middle, through a 3D microtissue of human thyroid cells, each a ring of cells around an empty center, a follicle-like structure; 50 micrometer scale bars (Frontiers in Toxicology)",
+     "what": "Rogers et al. (2024), Figure 1, cropped: panel B: haematoxylin and eosin stained sections, top and middle, through a 3D microtissue of human thyroid cells, each a ring of cells around an empty center, a follicle-like structure; 50 micrometer scale bars (Frontiers in Toxicology) Round 6, Dec 11, 2026: the two sections only (publisher's largest copy, 552 x 254 native), no panel letter or Top/Middle labels, never enlarged",
      "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1, CC BY 4.0",
      "url": "https://doi.org/10.3389/ftox.2024.1408808",
      "card": false
@@ -33613,7 +33613,7 @@
     },
     {
      "where": "Slide 6",
-     "what": "Rogers et al. (2024), Figure 1, cropped: panel E: thyroxine levels measured in the medium of human thyroid cells in 2D and 3D culture without and with TSH; only the 3D microtissues with TSH show a tall bar (Frontiers in Toxicology)",
+     "what": "Rogers et al. (2024), Figure 1, cropped: panel E: thyroxine levels measured in the medium of human thyroid cells in 2D and 3D culture without and with TSH; only the 3D microtissues with TSH show a tall bar (Frontiers in Toxicology) Round 6, Dec 11, 2026: panel letter E cropped off",
      "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1, CC BY 4.0",
      "url": "https://doi.org/10.3389/ftox.2024.1408808",
      "card": false
@@ -112484,15 +112484,15 @@
     },
     {
      "where": "Story 2",
-     "what": "Smooth sand dunes and a busy forest canopy, photos Brokentaco and runneralan2004 / Flickr",
-     "credit": "Photos: Brokentaco and runneralan2004, Flickr (CC BY 2.0)",
-     "url": "https://www.flickr.com/photos/92024986@N00/2605178507",
+     "what": "Spehar et al. (2016), Figure 8, panel A only (grayscale), cropped at full resolution (622 x 495 px of the 2008 x 495 px figure in the PMC open-access PDF, PMC4937063), shown at its own pixels (native, never enlarged), with a key added beside it naming the three curves as the paper labels them: Intermediate, Sharp, Smooth",
+     "credit": "Spehar et al. (2016), cropped from Fig. 8, CC BY; key added",
+     "url": "https://doi.org/10.3389/fnhum.2016.00350",
      "card": false
     },
     {
      "where": "Story 3",
      "what": "Expedition 74, photograph, 2026-05-20, iss074e0603570 (NASA): snow-capped Himalayan ridges between Nepal and China, from the ISS; cropped (0, 0, 0.62, 0.80)",
-     "credit": "NASA, ISS Expedition 74 (NASA image, public domain)",
+     "credit": "NASA/Jessica Meir (NASA image, public domain)",
      "url": "https://images.nasa.gov/details/iss074e0603570",
      "card": false
     }
@@ -121939,6 +121939,14 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
+     "label": "Knoth, R., Singec, I., Ditter, M., Pantazis, G., Capetian, P., Meyer, R. P., Horvat, V., Volk, B., & Kempermann, G. (2010). Murine features of neurogenesis in the human hippocampus across the lifespan from 0 to 100 years. PLoS ONE, 5(1), e8809 (full text read, PMC2813284, CC BY)",
+     "url": "https://doi.org/10.1371/journal.pone.0008809"
+    },
+    {
+     "label": "Gallardo-Caballero, M., Rodríguez-Moreno, C. B., Álvarez-Méndez, L., Terreros-Roncal, J., Flor-García, M., Moreno-Jiménez, E. P., Rábano, A., & Llorens-Martín, M. (2023). Prolonged fixation and post-mortem delay impede the study of adult neurogenesis in mice. Communications Biology, 6(1), 978 (full text read, PMC10517969, CC BY)",
+     "url": "https://doi.org/10.1038/s42003-023-05367-z"
+    },
+    {
      "label": "Sorrells, S. F., Paredes, M. F., Cebrian-Silla, A., Sandoval, K., Qi, D., Kelley, K. W., et al., & Alvarez-Buylla, A. (2018). Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults. Nature, 555(7696), 377-381 (full text read Nov 6, 2026, Europe PMC PMC6179355, author manuscript; facts only)",
      "url": "https://doi.org/10.1038/nature25975"
     },
@@ -121971,66 +121979,52 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Knoth et al. (2010) Fig. 4, rows C and D: DCX-positive cells in human dentate gyrus at 45 and 65 years (panel labels), cut from the PLOS original (1162 px wide)",
+     "what": "Knoth et al. (2010) Fig. 4, panels C and D: DCX-positive cells in human dentate gyrus at 45 and 65 years, cut from the PLOS original (1162 px wide)",
      "credit": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0008809",
      "card": false
     },
     {
      "where": "Slide 2",
+     "what": "Knoth et al. (2010) Fig. 9: density of DCX-positive cells per square mm in the human dentate gyrus against age (1 day to 94 years, log scales), whole",
+     "credit": "Knoth et al. (2010), PLoS ONE, Fig. 9, CC BY",
+     "url": "https://doi.org/10.1371/journal.pone.0008809",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
      "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: young-neuron density by age",
      "credit": "Chart: Ask a Neuroscientist, from Sorrells et al. (2018) data",
      "url": "https://doi.org/10.1038/nature25975",
      "card": false
     },
     {
-     "where": "Slide 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: Spearman rho of four genes with age in 26 adults",
-     "credit": "Chart: Ask a Neuroscientist, from Mathews et al. (2017) data",
-     "url": "https://doi.org/10.1111/acel.12641",
-     "card": false
-    },
-    {
      "where": "Slide 4",
-     "what": "Chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: Spalding et al. (2013) carbon-14 values, about 700 new neurons a day in the adult hippocampus, about one third of its neurons in the renewing fraction, 1.75% of that fraction a year",
-     "credit": "Chart: Ask a Neuroscientist, from Spalding et al. 2013 data",
-     "url": "https://doi.org/10.1016/j.cell.2013.05.002",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
      "what": "Gallardo-Caballero et al. (2023), Figure 1, panels b and e: the same mouse dentate gyrus stained for DCX (magenta), after 24 hours in paraformaldehyde (b, many stained young neurons) and after 2 months in formalin (e, almost none)",
      "credit": "Gallardo-Caballero et al. (2023), Commun. Biol., cropped from Fig. 1 (b, e), CC BY 4.0",
      "url": "https://doi.org/10.1038/s42003-023-05367-z",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Log-scale chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: neuroblasts as a share of granule cells by species",
      "credit": "Chart: Ask a Neuroscientist, from Franjic et al. (2022) data",
      "url": "https://doi.org/10.1016/j.neuron.2021.10.036",
      "card": false
     },
     {
-     "where": "Slide 7",
-     "what": "Log-scale chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: earlier human estimates against the 2022 gene-reading count",
-     "credit": "Chart: Ask a Neuroscientist, from Franjic et al. (2022) data",
-     "url": "https://doi.org/10.1016/j.neuron.2021.10.036",
+     "where": "Story 1",
+     "what": "Knoth et al. (2010) Fig. 3, panels A and B: DCX mRNA staining in the human hippocampus at 1 day and 28 years",
+     "credit": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 3, CC BY",
+     "url": "https://doi.org/10.1371/journal.pone.0008809",
      "card": false
     },
     {
-     "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Sorrells et al. (2018), Nature",
-     "url": "https://doi.org/10.1038/nature25975",
-     "card": true
-    },
-    {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Franjic et al. (2022), Neuron",
-     "url": "https://doi.org/10.1016/j.neuron.2021.10.036",
-     "card": true
+     "what": "Tian & Zhao (2026) Fig. 1: the adult neurogenic lineage, stem cell to neuron, with the marker ranges (DCX, PSA-NCAM and others)",
+     "credit": "Tian & Zhao (2026), Biomolecules, Fig. 1, CC BY",
+     "url": "https://doi.org/10.3390/biom16020331",
+     "card": false
     },
     {
      "where": "Story 3",
