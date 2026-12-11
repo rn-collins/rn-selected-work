@@ -956,7 +956,7 @@ export const buildNotes: BuildNote[] = [
     repo: "aloha-ai-consulting",
     title: "Aloha AI",
     category: "practice",
-    status: "Live · practice platform, active development",
+    status: "Live · AI strategy site, active development",
     statusKind: "live",
     problem:
       "Organizations get pushed from a vague wish to use AI straight to picking a vendor. The skipped step: what exactly is the problem, what are the non-AI options, who’s affected, who owns it, and what would make a pilot stop.",
@@ -1027,7 +1027,7 @@ export const buildNotes: BuildNote[] = [
   },
   {
     repo: "rn-portfolio",
-    title: "RN Builds",
+    title: "Builds exhibition",
     category: "practice",
     status: "Live · public exhibition of my builds",
     statusKind: "live",
