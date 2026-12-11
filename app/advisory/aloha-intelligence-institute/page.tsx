@@ -153,7 +153,7 @@ export default function AiiCase() {
             Download PDF ↓
           </a>
           <Link className="textlink" href="/">
-            Return to selected work →
+            Back to the home page →
           </Link>
         </div>
       </article>

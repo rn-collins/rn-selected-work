@@ -1,0 +1,146 @@
+# RN Selected Work: one brand on every page (Dec 10, 2026)
+
+RN, Dec 10: "how come my work site is so fucking different on each page like the homepage is a completely different
+brand than the work, writing, archive, etc pages and i hate the for organizations page and the start a conversation
+pages that needs complete review of copy as well creative design like all the other site pages except for home page"
+
+Branch `brand-unify-2026-12-10`, preview only. Nothing merges or goes to production without RN's yes.
+
+## 1. What was checked
+
+28 routes, each at 390 px (phone) and 1280 px (desktop), on the live site before and on the branch after:
+`/`, `/work`, `/work/ask-a-neuroscientist`, `/writing`, `/writing/dutch-design-week`, a Journal of Biophilic Design
+article, `/archive`, `/about`, `/for-organizations`, `/contact`, `/work-with-me`, `/connect`, `/essays`, `/sources`,
+`/sources/kbyg/kb17`, `/p`, a `/p/<slug>` post, `/builds`, a `/builds/<repo>` page, `/initiatives`,
+`/initiatives/aloha-ai`, `/practice`, `/ideas`, `/explore`, `/advisory/aloha-intelligence-institute`, `/journal`,
+`/links`, `/for/culturalyst`. The two rewritten pages are full-length screenshots, kept in
+`docs/brand-audit-2026-12-10/` (`<page>-before-<width>.jpg`, `<page>-after-<width>.jpg`). The rest sit in the studio
+scratchpad and are re-shot on the Vercel preview.
+
+## 2. Tokens and components: home compared with the inner pages (before)
+
+| Part | Home (`components/gallery`, `app/gallery.css`) | Inner pages (`app/globals.css`, page modules) |
+|---|---|---|
+| Colours | ink `#17251d`, paper `#f3efe4`, lime `#d9ff4f`, blue `#abc9ff`, coral `#ff826d`, REC red `#ff3b2f` | same ink and paper, plus old red accents `#9c3d2f`, `#db5c48`, `#df5d48` on headlines, numbers and links |
+| Headlines | Playfair Display 800, second voice italic 400 | Playfair Display 400 to 500, thin, second line red italic |
+| Ledes | Inter 600 | Playfair body copy (`.bigcopy`, `.thesis`, ledes) |
+| Labels | mono plaques: ink with paper text, room name in lime ("ROOM 4 · THE RABBIT HOLE") | tiny Inter 800 caps eyebrows with no box |
+| Buttons | lime fill, 3 px ink border, hard ink shadow, sentence case | dark ink pill or outlined box, 12 px |
+| Navigation | lime band: italic logo with coral star, dashed mono tickets, ink "Work with me" | cream bar "RN / Selected Works", plus a second "RN↗" nav on several pages |
+| Frame | TV screen with REC dot, timecode, scanlines | none |
+| Tape | ink band with a lime mono crawl | none |
+| Cards | paper with 3 px ink border and 8 px hard shadow; white placards with italic Playfair titles and mono meta | hairline grids |
+| Numbers | mono, timecode style | Playfair numerals in red |
+| Motion | reveal, REC blink, tape crawl; all off under reduced motion | none |
+| Themes | light only | light, except `/work-with-me`, whose dark tokens left grey text on cream |
+
+## 3. Off-brand elements found (before)
+
+1. Cream top bar "RN / Selected Works" on every inner page; the home, `/about` and `/work-with-me` had the lime band.
+2. A second, older nav ("RN↗ · Work · Writing") under the bar on `/archive`, `/writing`, `/connect`, `/advisory/*`,
+   `/work/<slug>`, `/for/culturalyst/*`.
+3. Red italic second lines on `/work`, `/writing`, `/archive`, `/builds`, `/practice`, `/initiatives`, `/explore`,
+   `/for-organizations`, `/contact`, `/connect`, `/about` (red on top of the lime highlighter).
+4. Thin Playfair 400 to 500 headings and titles on every inner page and the sources, posts, essays, journal and DDW
+   modules.
+5. Red Playfair numerals (`.stageList`, `.collectionIndex`, `.collectionHead`) and red links (`.atlasActions`).
+6. Dark pill buttons (`.button`) and outlined boxes instead of the lime hard-shadow button.
+7. Unboxed eyebrows instead of mono plaques.
+8. Hairline card grids instead of ink-bordered cards.
+9. "Where next?" and the footer in a different type system from the home.
+10. `/work-with-me` in dark mode: light grey text on cream.
+11. `/for-organizations`: no offer, no price, no "strategy, content, operations", abstract copy ("a gap, hidden constraint
+    or missed opportunity"), headline about "what is actually happening".
+12. `/contact`: a heading built as a question, four stacked questions, no reply time, two equal-weight routes.
+13. Copy: "systems", "gallery connects the question" on `/work`; "located publication records", "the total counts
+    records" on `/writing` (the word "record" is banned in brand copy); "Return to selected work" on five pages; em
+    dashes and "genuinely" on the Culturalyst pages.
+
+## 4. What changed
+
+- **One stylesheet for the brand:** `app/brand.css`, imported in `app/layout.tsx` after `globals.css`. Tokens
+  (`--rb-*`), the lime band (moved from `gallery-skin.css`), and shared parts `.rb-plaque`, `.rb-btn`, `.rb-card`,
+  `.rb-label`, `.rb-tape`, `.rb-frame` with `.rb-rec` and `.rb-tc`, `.rb-hl`, plus page sections `.rb-sec`
+  (paper, lime, blue, ink). React parts: `components/brand/brand-parts.tsx` (`Tape`, `RecFrame`, `Plaque`).
+- **Every inner page gets the home's lime band** with a room plaque ("WORK · CASE STUDIES · RN COLLINS") and the
+  current page marked (`components/portfolio-wayfinding.tsx`, `components/gallery/gallery-bar.tsx`). The old second
+  nav is hidden where the band shows.
+- **Type and colour rules rewritten in place** by `scripts/brand_unify_css.py` (run once, idempotent): Playfair
+  headings to 800, Playfair body copy to Inter 600, Playfair counters to Plex Mono, the three reds to ink. It never
+  opens `app/gallery.css` and skips the three class names the home shares with `globals.css` (`.nav`, `.note`,
+  `.lede`) and the site-wide focus ring. Module titles (sources, posts, essays, journal, DDW) and the specimen page
+  headings went to 800 by hand.
+- **Re-skin of shared classes**, scoped `html:not(:has(.gl))` so the home can't pick them up: italic second voice in
+  ink on the lime highlighter (lime on dark surfaces), eyebrows as mono plaques, `.button` as the lime hard-shadow
+  button, ink-bordered cards, mono step numbers, dashed mono tags, "Where next?" as a lime band with dashed tickets,
+  footer headline 800 with a lime top rule.
+- **Home unchanged:** full-page screenshots of `/` at 390 and 1280 before and after are pixel-identical except the
+  running timecode in the TV.
+- **Themes:** the site is light only, like the home. `/work-with-me` is pinned to its light tokens in dark mode.
+- **Content kept:** every page's content, sources, release dates and holds are untouched (no data files or release
+  logic changed). The Culturalyst example and the professional-limits lines carry into the new `/for-organizations`.
+
+## 5. Desk findings and sign-off (desks acted before each choice)
+
+**1 Brand and creative direction (lead).** The home is the brand; the inner pages inherit its parts rather than a new
+look. One accent at a time per section, as the home does: lime, blue or ink bands alternate. Playfair stays the display
+face (brand book section 2), now at the home's 800. Signed: brand desk, Dec 10.
+
+**2 Art direction and design.** The rewritten pages open in the REC frame on the lime lobby, then the tape, then
+numbered room plaques (01 to 05), the same rhythm as the home's rooms. Cards are the home's AMA cards; the Culturalyst
+example is the home's white placard. Signed: design desk, Dec 10.
+
+**5 Copy.** Both pages rewritten in RN's "I", hook first, each line set up by the one before. Her own lines are reused
+where they exist (the bio line, the Dec 10 client line, "I build in the open", "I write a lot"). Anti-AI-tell audit on
+all new copy: no em dashes, no hard-ban words, no "not X, it's Y", no question-as-subheader in the H2s, button labels in
+sentence case that say what happens. Signed: copy desk, Dec 10.
+
+**9 Web and SEO.** New titles and descriptions on both pages, canonical kept, the site-wide `opengraph-image.png`
+(lime REC frame, on brand) carries through. `next build` passes, including the favicon check on 1,335 pages and the
+legal-name check. Signed: web desk, Dec 10.
+
+**12 Legal and accessibility.** Contrast: ink on lime 13.9:1, ink on paper 13.9:1, ink on blue 9.5:1, lime on ink
+13.9:1, mono meta `#4b554d` on blue 4.6:1 and on paper 6.8:1. Lime is never used as text on cream (1.0:1); it is
+a background behind ink text, or text on ink. Focus: 3 px ink outline plus a coral ring, visible on every surface.
+Motion: the tape and REC blink stop under `prefers-reduced-motion`. The tape's moving copy is hidden from screen
+readers and its words are read once. No email, phone or legal name on either page. Signed: legal and accessibility
+desk, Dec 10.
+
+**8 Growth and conversion.** Each rewritten page has one primary action, repeated at the top and the end: "Tell me
+about your project" on `/for-organizations`, "Message me on Instagram" on `/contact`. Price appears before the ask, so
+the reader self-qualifies. Signed: growth desk, Dec 10.
+
+**10 Partnerships and revenue.** Every price is a Dec 1 media kit line: strategy session $450, advisory retainer
+$2,000 a month, launch bundle $3,500, AI integration as your COO $3,500 setup then $2,000 a month, sites from $2,500
+(resource page), "Most projects start at $3,000". No euro menu, no Oct 1 kit. The process steps are the kit's own.
+Signed: revenue desk, Dec 10.
+
+**13 Strategy.** "Strategy, content, operations" leads, matching the Dec 10 client line and the "Storytelling
+strategist" title. The contact route stays as decided: Instagram DMs first, LinkedIn for introductions; the email rows
+on `/work-with-me` (RN's Nov 28 and Dec 1 choices) are untouched. Signed: strategy desk, Dec 10.
+
+**3 Photo.** No new images. Existing site previews, portraits and slide images are unchanged. Signed: photo desk, Dec 10.
+
+**7 Social.** Link cards: both pages inherit the on-brand site card. To check on the preview: `og:image` resolves on
+both pages. Signed: social desk, Dec 10.
+
+## 6. For RN to check (not on the live page)
+
+- [RN to check] `/work` lede: "Every case study starts with a question I couldn’t leave alone." It paraphrases the
+  About headline ("I follow a question wherever it leads") but is new wording about you.
+- [RN to check] `/for-organizations` hero: "Your team knows more than your feed shows." New hook.
+- [RN to check] `/contact` hero: "Send me what’s stuck. You’ll get a straight answer." New hook.
+- [RN to check] `/for-organizations` strategy card: "Want me in your corner every month?" New line framing the
+  advisory retainer.
+- [RN to check] Client line on `/for-organizations` (Dec 10 wording). Placement rules keep it off sources and essay
+  pages only, so this page is allowed, but site pages have not carried it before.
+
+## 7. Left for later
+
+- `/ideas` keeps its own dark concept-gallery design under the lime band. It is a set of RN's project titles; it was
+  not redesigned.
+- `/media-kit` is RN's Dec 1 kit served as its own HTML file; it was already in the gallery look and is unchanged.
+- `/links` keeps its own lime business-card layout (no band, by design).
+- Copy review beyond heroes and navigation on long pages (case studies, build notes, sources pages) was limited to the
+  AI-tell scan; those strings come from `lib/build-notes.ts` and the sources data, which other sessions own.
+- "ecosystem" stays on the Culturalyst pages: it is Culturalyst's own word for its field.

@@ -2,7 +2,10 @@ import Link from "next/link";
 
 // The Gallery's top band for inner pages (/about, /work-with-me), so they read as the same site as the home
 // (stranger test, Nov 27). Same logo, menu and "Work with me" button as the home lobby.
-export function GalleryBar({ room }: { room: string }) {
+// Since Dec 10, 2026 every inner page shows it (components/portfolio-wayfinding.tsx); `current` marks the page you are on.
+const LINKS = [["Work", "/work"], ["Writing", "/writing"], ["About", "/about"], ["Archive", "/archive"]] as const;
+export function GalleryBar({ room, current }: { room: string; current?: string }) {
+  const on = (href: string) => (current && (current === href || current.startsWith(href + "/")) ? "page" : undefined);
   return (
     <div className="glbar">
       <nav aria-label="Main">
@@ -11,8 +14,8 @@ export function GalleryBar({ room }: { room: string }) {
           RN Collins
         </Link>
         <span className="glbar-tix">
-          <Link href="/work">Work</Link><Link href="/writing">Writing</Link><Link href="/about">About</Link><Link href="/archive">Archive</Link>
-          <Link className="h" href="/work-with-me">Work with me</Link>
+          {LINKS.map(([label, href]) => <Link key={href} href={href} aria-current={on(href)}>{label}</Link>)}
+          <Link className="h" href="/work-with-me" aria-current={on("/work-with-me")}>Work with me</Link>
         </span>
       </nav>
       <p className="glbar-plaque">{room}</p>

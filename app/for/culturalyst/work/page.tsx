@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "For Culturalyst — Selected work",
+  title: "For Culturalyst · Selected work",
   description: "Work selected for its relevance to Culturalyst's ecosystem questions.",
   alternates: { canonical: "/for/culturalyst/work" },
 };
@@ -11,7 +11,7 @@ import { projects } from "../../../../lib/portfolio";
 const selections = [
   {
     slug: "ownership-platform",
-    why: "Institutions of One examines how independent capability, relationships, evidence, and intellectual assets become visible, portable, and cumulative—directly adjacent to Culturalyst's work on discoverability, connection, support, and funding.",
+    why: "Institutions of One examines how independent capability, relationships, evidence, and intellectual assets become visible, portable, and cumulative. That sits right next to Culturalyst's work on discoverability, connection, support, and funding.",
   },
   {
     slug: "flexjd-resource-hub",

@@ -45,7 +45,7 @@ export default function Page() {
     <header className="canonicalSubhero shell">
       <p className="eyebrow">Selected Work</p>
       <h1>See the problem.<br/><em>See what I made.</em></h1>
-      <p>Explore the work across research, writing, systems, and independent practice. Each project keeps its own home; this gallery connects the question, the work, and its current status.</p>
+      <p>Every case study starts with a question I couldn’t leave alone. Each one shows the question, what I made and where it stands today, and links to the live site.</p>
       <div className="canonicalActions">
         <Link className="button" href="#primary-cases">Start with the case studies →</Link>
         <Link className="button secondary" href="#build-atlas">Browse all the tools and guides →</Link>

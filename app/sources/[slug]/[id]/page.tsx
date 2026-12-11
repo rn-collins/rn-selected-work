@@ -48,7 +48,7 @@ function Links({ items }: { items: SourceLink[] }) {
       {items.flatMap((s) => {
         const targets = sourceLinkTargets(s.url);
         return targets.length > 1
-          ? targets.map((url, index) => ({ url, label: `${s.label} — source ${index + 1} of ${targets.length}` }))
+          ? targets.map((url, index) => ({ url, label: `${s.label}, source ${index + 1} of ${targets.length}` }))
           : [s];
       }).map((s) => ({ ...s, ...imageSourceLink(s.url) })).map((s, i) => (
         <li key={s.url || `${i}-${s.label}`}>

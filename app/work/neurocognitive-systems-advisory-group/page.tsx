@@ -123,7 +123,7 @@ export default function NSAGCaseStudy() {
         </div>
       </section>
 
-      <footer className="footer"><div className="shell footergrid"><div><p className="eyebrow">Next step</p><h2>See NSAG<br /><em>in use.</em></h2></div><div className="contact"><a href="https://nsag-site.vercel.app/" target="_blank" rel="noreferrer">Explore NSAG ↗</a><Link href="/">Return to selected work →</Link></div></div></footer>
+      <footer className="footer"><div className="shell footergrid"><div><p className="eyebrow">Next step</p><h2>See NSAG<br /><em>in use.</em></h2></div><div className="contact"><a href="https://nsag-site.vercel.app/" target="_blank" rel="noreferrer">Explore NSAG ↗</a><Link href="/">Back to the home page →</Link></div></div></footer>
     </main>
   );
 }

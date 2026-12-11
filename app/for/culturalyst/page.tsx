@@ -37,7 +37,7 @@ export default function Culturalyst() {
           and supportable.
         </h1>
         <p>
-          A guided view into my work—ordered around ecosystem
+          A guided view into my work, ordered around ecosystem
           infrastructure, Hawaiʻi-grounded audience design, and the question of
           why meaningful work can remain difficult for institutions to find and
           fund.
@@ -133,7 +133,7 @@ export default function Culturalyst() {
             <p className="eyebrow">How it could travel</p>
             <p>
               Through a public visual explainer, a practical self-assessment, an
-              article on institutional invisibility, and—if useful—an
+              article on institutional invisibility, and, if useful, an
               interactive route to appropriate next steps. Distribution could
               include LinkedIn, my developing public resources, and
               Culturalyst's own channels, with the canonical destination and
@@ -169,7 +169,7 @@ export default function Culturalyst() {
                 governance modules, evidence, assessments, intelligence
                 products, education, and applied systems, it asks how the
                 ordinary machinery of institutions shapes human cognitive and
-                physiological conditions—and how those effects can become
+                physiological conditions, and how those effects can become
                 visible and governable.
               </p>
               <p>
