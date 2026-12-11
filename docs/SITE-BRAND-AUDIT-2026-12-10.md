@@ -204,6 +204,28 @@ highlighter breaking cleanly across lines. Cards stay four, so the grid is uncha
 to the new hero. The Vercel preview build passes, including the favicon and legal-name checks. Signed: web desk,
 Dec 10.
 
+## 6d. Merged and live (RN, Dec 10, 2026)
+
+RN's answers, in chat on Dec 10:
+
+- Merge: "Yes, merge it (Recommended)", for PR #43, "One brand on every page".
+- `/connect`: "Point it to /contact (Recommended)".
+
+**9 Web.** `/connect` is now a permanent redirect (308) to `/contact` in `vercel.json` (commit `02d5980`). The old
+page, its sitemap entry and its wayfinding label are removed; it had no sub-paths and nothing on the site linked to
+it. This closes the "Seen but not changed" note in 6c. PR #43 was merged into main with a merge commit (`eeb3a70`),
+and Vercel deployed it to production on its own. Checked on https://rn-selected-work.vercel.app: `/`, `/work`,
+`/writing`, `/about`, `/archive`, `/links`, `/contact`, `/for-organizations` and `/work-with-me` return 200,
+`/connect` lands on `/contact`, Links is in the top nav, and the `/contact` hero reads "Bring me the idea, the project
+or the problem." `/sources/polymath/pm-rnc-09` returns 404 until its release day (Dec 30, 2026); its data already
+points to effortless-for-whom-the-paper-trail. Signed: web desk, Dec 10.
+
+**2 Art direction.** Production home checked as full-page screenshots at 390 px and 1280 px. Signed: art direction
+desk, Dec 10.
+
+**5 Copy.** No copy changed in this step; the `/contact` copy signed in 6c is what visitors from `/connect` now read.
+Signed: copy desk, Dec 10.
+
 ## 7. Left for later
 
 - `/ideas` keeps its own dark concept-gallery design under the lime band. It is a set of RN's project titles; it was
