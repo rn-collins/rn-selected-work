@@ -3,7 +3,7 @@ import social from "../data/social-links.json";
 import { showable } from "./private-name";
 import { VCARD_PHOTO } from "./vcard-photo";
 
-// "Save contact" vCard for RN's card (/links, /connect, /work-with-me). Coordinator spec, Nov 22 (RN: "all"):
+// "Save contact" vCard for RN's card (/links, /work-with-me). Coordinator spec, Nov 22 (RN: "all"):
 // name "RN Collins" only (never her legal name), no phone, every card email with its label, and the links for both
 // brands. The emails live ONLY in the Vercel env var VCARD_EMAILS, as JSON [{"label":"...","email":"..."}], never
 // in git. With no valid value the card is not offered: the routes 404 and the buttons are hidden.
