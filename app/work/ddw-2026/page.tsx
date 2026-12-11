@@ -2,18 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CanonicalPage } from "../../../components/canonical-page";
 import { Tape } from "../../../components/brand/brand-parts";
-import { CaseFigures, CaseHero, CaseSection, CaseStats, CaseTiles, type CaseFigure } from "../../../components/case-study";
 import { publicPosts, longDate as postDate } from "../../../lib/post-pages";
 import { sourcePosts, longDate } from "../../../lib/aan-sources";
 import { releasedDdwEssays } from "../../../lib/ddw-essays";
 import { hawaiiToday } from "../../../lib/releases";
 import aanSite from "../../../data/aan-site.json";
 
-// Dutch Design Week 2026 case study (RN, Dec 10, 2026, multiple choice: "Give DDW its own page (Recommended)", then
-// "what is the ddw case study?? make sure it gets fulll content desk audit + full site desks audit"). It covers RN's
-// whole DDW body of work so a client can see what to hire her for. Every number has a source in the studio report
-// reports/for_rn/DDW-CASE-STUDY-AUDIT-2026-12-10.md. Counts that change (AaN posts, live posts, essays) come from the
-// site's own data, so they move with the schedule. Only RN's own photos are used; no DDW Flickr or press photos.
+// Dutch Design Week 2026 case study, redone (RN, Dec 10, 2026: "im not impressed with the ddw site at all"; she ticked
+// not visual enough, reads like a report, doesn't sell, off-brand). She picked "all 3 in order of A REC Rolling, B contact
+// sheet and then C 3 days in eindhoven photo essay" (directions in the studio: reports/for_rn/ddw-case-study-2026-12-10/
+// DIRECTIONS.html). So the page runs A (film first, REC viewfinder), then B (contact sheet and maker stamps), then C (a
+// photo essay by day), and ends on one ask with a receipt of the numbers.
+//
+// Section A shows still frames from the body camera for now. Each REC frame names the clip and timecode its loop will be
+// cut from once the SSD originals are plugged in (RN's rule 10: real clips from full-quality originals, never stills dressed
+// as video). Every number has a source in the studio audit (DDW-CASE-STUDY-AUDIT-2026-12-10.md, section 1). Only RN's own
+// photos are used, each cleared in its package's SELECTS.md (edited copies where the select asks for a blur or crop).
 export const revalidate = 3600;
 
 const description =
@@ -30,198 +34,322 @@ export const metadata: Metadata = {
 };
 
 const IMG = "/work/ddw-2026";
-const PHOTO = "Photo: RN Collins";
-const FIGURES: CaseFigure[] = [
-  {
-    src: `${IMG}/biodesign-warehouse.jpg`, w: 900, h: 1200, credit: PHOTO,
-    alt: "A crowd of visitors in a dark hall under scaffolding and ducts. Signs read Welcome to the Biodesign Warehouse and Microbial Service Desk, above shelves of glass jars.",
-    caption: "The Biodesign Warehouse, curated by Emma van der Leest and designed by Hilde Koenders.",
-  },
-  {
-    src: `${IMG}/novya-flask.jpg`, w: 900, h: 1200, credit: PHOTO,
-    alt: "A large lab flask of purple liquid and two spools of lilac-dyed yarn on a white table, under clear domes, with a printed card in front.",
-    caption: "Novya Biotech’s purple-blue color, made by engineered yeast.",
-  },
-  {
-    src: `${IMG}/atelier-fig-tartlets.jpg`, w: 900, h: 1200, credit: PHOTO,
-    alt: "Small tartlets topped with violet petals and curls of green on a glossy brown tray cut into a lattice.",
-    caption: "Tartlets on a cut grid at Atelier Fig.’s breakfast inside Fringe.",
-  },
-  {
-    src: `${IMG}/when-tree-types-matter.jpg`, w: 900, h: 1200, credit: PHOTO,
-    alt: "Three wooden stools, each braced differently: one on a white plinth with blue braces, two on the wall above with green and yellow braces. The plinth label reads When Tree Types Matter, Hironori Yoshida and Maria Larsson.",
-    caption: "When Tree Types Matter, by Hironori Yoshida and Maria Larsson.",
-  },
-];
+type Pic = { src: string; w: number; h: number; alt: string; pos?: string };
 
-const ELINE: CaseFigure = {
-  src: `${IMG}/eline-laauwen-glass-brace.jpg`, w: 1280, h: 720, credit: "Photo: RN Collins, a frame from my body camera",
-  alt: "Glass artist Eline Laauwen, in black with a red belt, talks with open hands beside a clear glass back brace with branching red lines on a metal stand. A white board of small glass pieces under her name stands behind her.",
-  caption: "Eline Laauwen beside her glass back brace at Piet Hein Eek.",
+// Titles and slugs are the published posts' own (data/post-pages.json); a post links only once it is public.
+// A. Frames from the body camera (DJI Osmo Nano). Card and timecode are the clip each loop will come from.
+const HERO: Pic & { card: string; tc: string } = {
+  src: `${IMG}/rec-ketelhuisplein.jpg`, w: 1920, h: 1080, card: "Card 01 · clip 0007", tc: "00:17:10",
+  alt: "A wide body-camera view of Ketelhuisplein in Eindhoven: a long pale green sculpture with porthole windows and red crosses on the paving, glass pavilions at the left, a crane and red and white towers against a grey sky.",
 };
 
-// RN Collins DDW lane posts shown as covers: ones the photo desk checked for this page (no children in frame). A cover
-// shows only once its /p page is public.
-const FEATURED = [
-  "glass-spine-cost-of-standing-still", "two-days-on-one-jacket", "made-to-be-held",
-  "a-spine-of-metals", "a-cut-grid-at-breakfast", "anatomy-class-microbes-made-of-clay", "kill-release-or-tag-hornet-trap",
+type Cut = Pic & { card: string; tc: string; postId: string; slug: string; title: string; who: string };
+const CUTS: Cut[] = [
+  {
+    src: `${IMG}/cut-eline-laauwen.jpg`, w: 1280, h: 720, card: "Card 01", tc: "00:08:51",
+    alt: "Glass artist Eline Laauwen, in black with a red belt, talks with open hands beside a clear glass back brace with branching red lines on a metal stand. A white board of small glass pieces under her name stands behind her.",
+    postId: "001", slug: "glass-spine-cost-of-standing-still", title: "Reading a glass spine", who: "Eline Laauwen, Universal rhythms",
+  },
+  {
+    src: `${IMG}/cut-hamza-guitar.jpg`, w: 1280, h: 720, card: "Card 02", tc: "00:52:30",
+    alt: "Caro Repr, with long locs and a checkered vest, sits in a garden holding the red HAMZA guitar with its gold star inlay, a picnic table and trees behind.",
+    postId: "011", slug: "hamza-guitar-frets-between-the-notes", title: "Frets for the notes between the notes", who: "Caro Repr, The HAMZA Guitar, at The Purple Show",
+  },
+  {
+    src: `${IMG}/cut-ex-situ.jpg`, w: 1280, h: 720, card: "Card 02", tc: "00:34:40",
+    alt: "On a press tour, an archaeological adviser in glasses and a lanyard explains a find at a low vitrine while visitors with notebooks listen around him.",
+    postId: "404", slug: "shoes-with-archaeological-heels", title: "Shoes with archaeological heels", who: "EX SITU, TERRA FIRMA, Judith Sanders",
+  },
 ];
 
-const STEPS: [string, string][] = [
-  ["I went as accredited press.", "Dutch Design Week gave me a press pass. There was no payment, and no one at the festival reviewed the posts."],
-  ["Everyone I filmed agreed to it.", "Makers are credited by name."],
-  ["Every file went into one ledger.", "Each photo and clip has its day and what it shows, so any post traces back to the file it came from."],
-  ["Every claim has a source.", "Each one is checked against its primary source, and each post links a public sources page."],
-  ["Design and science went to different brands.", "The makers and materials ran on RN Collins. The brain and body ran on Ask a Neuroscientist."],
+// B. The contact sheet: iPhone photos from the media ledger, each one used in a post.
+const SHEET: (Pic & { id: string; day: string })[] = [
+  { id: "ip0711", day: "Sat 17", src: `${IMG}/sheet-ip0711.jpg`, w: 450, h: 600, alt: "A black leather pump whose heel is a block of weathered old wood, on a white plinth." },
+  { id: "ip1607", day: "Sun 18", src: `${IMG}/sheet-ip1607.jpg`, w: 450, h: 600, alt: "An intact grey paper hornet nest hanging in a glass vitrine above a white panel." },
+  { id: "ip1746", day: "Sun 18", src: `${IMG}/sheet-ip1746.jpg`, w: 450, h: 600, alt: "The words Stool Society in green tape on a concrete wall." },
+  { id: "ip0497", day: "Sat 17", src: `${IMG}/sheet-ip0497.jpg`, w: 450, h: 600, alt: "Close-up of a red flame-top guitar body with a gold star-shaped inlay and black pickups." },
+  { id: "ip1572", day: "Sun 18", src: `${IMG}/sheet-ip1572.jpg`, w: 450, h: 600, alt: "A glossy green chair coated in resin, drips running down its legs, on a wooden floor before pale blue fabric." },
+  { id: "ip0804", day: "Sat 17", src: `${IMG}/sheet-ip0804.jpg`, w: 450, h: 600, alt: "An elongated hanging form covered in clustered tan nodules against a dark wall." },
+  { id: "ip1670", day: "Sun 18", src: `${IMG}/sheet-ip1670.jpg`, w: 450, h: 600, alt: "Glossy glazed vases in blue, green, black, orange and red along a white shelf by a window." },
+  { id: "ip1622", day: "Sun 18", src: `${IMG}/sheet-ip1622.jpg`, w: 450, h: 600, alt: "Prototype parts on a white table: funnels, mesh, 3D-printed housings and sketch cards." },
+  { id: "ip0784", day: "Sat 17", src: `${IMG}/sheet-ip0784.jpg`, w: 450, h: 600, alt: "A dark wall with the title Maison the Faux, Everything Moist Seems Alive, in white serif letters." },
+  { id: "ip2088", day: "Mon 19", src: `${IMG}/sheet-ip2088.jpg`, w: 450, h: 600, alt: "A white Cities of Things flag with a three-cube logo pinned to a brown curtain." },
+];
+
+// B. Makers as stamps. The number is the post that features them.
+const STAMPS: (Pic & { n: string; maker: string; work: string })[] = [
+  { n: "308", maker: "Hironori Yoshida and Maria Larsson", work: "When Tree Types Matter", src: `${IMG}/stamp-tree-types.jpg`, w: 600, h: 800,
+    alt: "Three wooden stools, each braced differently: one on a white plinth with blue braces, two on the wall above with green and yellow braces." },
+  { n: "007", maker: "Novya Biotech", work: "Color made by engineered yeast", src: `${IMG}/stamp-novya.jpg`, w: 600, h: 800,
+    alt: "A large lab flask of purple liquid and two spools of lilac-dyed yarn on a white table, under clear domes." },
+  { n: "405", maker: "Planq", work: "Bakkie", src: `${IMG}/stamp-planq.jpg`, w: 600, h: 800,
+    alt: "A dark shell chair lettered Planq on the seat, on a grey floor by a window rail." },
+  { n: "803", maker: "Medical Delta", work: "Your Own Health?", src: `${IMG}/stamp-your-own-health.jpg`, w: 600, h: 800,
+    alt: "A pink house-shaped cube with a window opening and a neon sign at its base, in a white hall." },
+];
+
+// C. The photo essay, by day (days from the media ledger).
+type Shot = Pic & { cap: string };
+const DAYS: { n: string; day: string; title: string; second: string; bleed: Shot; pair?: [Shot, Shot] }[] = [
+  {
+    n: "01", day: "Saturday, October 17", title: "Day one,", second: "from the warehouse to an interview after hours.",
+    bleed: { src: `${IMG}/essay-biodesign-warehouse.jpg`, w: 1200, h: 1600, cap: "The Biodesign Warehouse, curated by Emma van der Leest and designed by Hilde Koenders.",
+      alt: "A crowd of visitors in a dark hall under scaffolding and ducts. Signs read Welcome to the Biodesign Warehouse and Microbial Service Desk, above shelves of glass jars." },
+    pair: [
+      { src: `${IMG}/essay-shipwreck-dress.jpg`, w: 750, h: 1000, cap: "Shipwreck Dress at art-ai-fact, Aalto University.",
+        alt: "A beige knitted dress on a mannequin above a white plinth with wood and yarn samples, a red art-ai-fact banner at the right." },
+      { src: `${IMG}/essay-electric-grand.jpg`, w: 750, h: 1000, cap: "Bamboo frames hung with speakers at Electric Grand.",
+        alt: "Bamboo tensegrity frames hung with small terracotta speaker cones and black pots against a blue sky, visitors in the distance." },
+    ],
+  },
+  {
+    n: "02", day: "Sunday, October 18", title: "Day two,", second: "breakfast, materials and a museum with two Ws.",
+    bleed: { src: `${IMG}/essay-fig-tartlets.jpg`, w: 1200, h: 1600, cap: "Tartlets on a cut grid at Atelier Fig.’s breakfast inside Fringe.",
+      alt: "Small tartlets topped with violet petals and curls of green on a glossy brown tray cut into a lattice." },
+    pair: [
+      { src: `${IMG}/essay-fig-plate.jpg`, w: 750, h: 1000, cap: "A fig plate from the same breakfast.",
+        alt: "Overhead of a white plate: a piped white curve, a yellow sauce, fig quarters and small leaves." },
+      { src: `${IMG}/essay-wwij.jpg`, w: 750, h: 1000, cap: "Museum van de WWij, an exhibition space for the neighborhood.",
+        alt: "A yellow fascia reading Museum van de WWij with the number 123 over glass doors with red dots and opening hours." },
+    ],
+  },
+  {
+    n: "03", day: "Monday, October 19", title: "Day three,", second: "a workshop with Cities of Things at Stadslab.",
+    bleed: { src: `${IMG}/essay-cardboard-robot.jpg`, w: 1200, h: 1600, pos: "50% 22%", cap: "A participant drives a robot built from taped cardboard boxes on a wooden base at the Cities of Things workshop.",
+      alt: "Hands hold a white remote control above a robot made of taped cardboard boxes on a wooden wheeled base, on a carpet of colored squares." },
+  },
 ];
 
 type Dated = { releasedAt: string; hold: boolean; path: string };
 const aan = aanSite as unknown as { base: string; posts: Record<string, Dated> };
 
+function Img({ p, className, sizes, eager }: { p: Pic; className?: string; sizes?: string; eager?: boolean }) {
+  return (
+    <img className={className} src={p.src} width={p.w} height={p.h} alt={p.alt} sizes={sizes}
+      loading={eager ? "eager" : "lazy"} decoding="async" style={p.pos ? { objectPosition: p.pos } : undefined} {...(eager ? { fetchPriority: "high" as const } : {})} />
+  );
+}
+
 export default function Page() {
   const today = hawaiiToday();
   const lane = publicPosts().filter((p) => p.series === "Tech From Here: NL");
-  const tiles = FEATURED.map((slug) => lane.find((p) => p.slug === slug))
-    .filter((p): p is NonNullable<typeof p> => !!p)
-    .map((p) => ({
-      href: `/p/${p.slug}`, img: `/p/${p.slug}/slides/${p.slides[0].file}`, w: p.slides[0].w, h: p.slides[0].h,
-      alt: p.slides[0].alt, title: p.title, meta: postDate(p.date),
-    }));
+  const live = (slug: string) => (slug ? lane.find((p) => p.slug === slug) : undefined);
   const aanAll = sourcePosts.filter((p) => p.series === "Dutch Design Week");
   const aanLive = aanAll
     .map((p) => ({ p, page: aan.posts[p.slug] }))
     .filter(({ page }) => page && !page.hold && page.releasedAt !== "" && page.releasedAt <= today)
     .sort((a, b) => b.page.releasedAt.localeCompare(a.page.releasedAt));
+  const firstAan = aanLive[aanLive.length - 1];
   const essays = releasedDdwEssays();
 
   return (
     <CanonicalPage>
-      <div className="rb-page">
-        <CaseHero
-          plaque="Case study · Dutch Design Week 2026"
-          code="17.10.26"
-          title="I filmed three days of Dutch Design Week."
-          highlight="It became months of posts."
-          lede="In October 2026 I covered Dutch Design Week in Eindhoven with a body camera and an iPhone. The footage became posts for two brands and maker interviews. Films come next."
-          disclosure="Press pass provided by Dutch Design Week. No payment, no review of this page."
-          actions={
-            <>
+      <div className="rb-page ddw">
+        {/* A. REC Rolling: the hook over footage. */}
+        <header className="ddw-rec" aria-labelledby="ddw-h1">
+          <Img p={HERO} className="ddw-rec-media" eager />
+          <i className="ddw-corner tl" aria-hidden="true" /><i className="ddw-corner tr" aria-hidden="true" />
+          <i className="ddw-corner bl" aria-hidden="true" /><i className="ddw-corner br" aria-hidden="true" />
+          <span className="ddw-stamp rec" aria-hidden="true"><i />REC</span>
+          <span className="ddw-stamp tc" aria-hidden="true">{HERO.tc}:00</span>
+          <span className="ddw-stamp clip" aria-hidden="true">{HERO.card}</span>
+          <div className="ddw-rec-in">
+            <p className="rb-plaque lime">Case study · <b>Dutch Design Week 2026</b></p>
+            <h1 id="ddw-h1">I filmed three days of Dutch Design Week. <span className="ddw-hl">It became months of posts.</span></h1>
+            <p className="ddw-rec-lede">
+              In October 2026 I covered Dutch Design Week in Eindhoven with a body camera and an iPhone. The footage became posts
+              for two brands and maker interviews. Films come next.
+            </p>
+            <p className="ddw-disclosure">Press pass provided by Dutch Design Week. No payment, no review of this page.</p>
+            <div className="rb-actions">
               <Link className="rb-btn" href="/contact">Bring me to your event →</Link>
-              <a className="rb-link" style={{ color: "var(--rb-lime)" }} href="/work-with-me">See every service →</a>
-            </>
-          }
-        />
+              <a className="rb-link" href="/work-with-me">See every service →</a>
+            </div>
+          </div>
+        </header>
+        <p className="ddw-readout">
+          October 17 to 19 · 15.6 h body-camera video · 1,893 photos · 553 sound bites
+        </p>
 
-        <Tape words={["Field footage", "Posts for two brands", "Maker interviews", "Films", "Every claim sourced"]} />
-
-        <CaseSection id="captured" n="01" plaque="What I captured" title="Three days," second="logged file by file." tone="lime">
-          <div className="rb-case-prose">
-            <p>
-              The festival ran from October 17 to 25, 2026. I covered its first three days, from the Saturday to a Monday
-              workshop with Cities of Things at Stadslab.
+        <section className="ddw-sec ddw-dark" aria-labelledby="ddw-cut">
+          <div className="rb-w">
+            <p className="rb-plaque lime">01 · <b>Cut to</b></p>
+            <h2 id="ddw-cut">From the floor <span className="ddw-hl">to the feed.</span></h2>
+            <p className="ddw-prose">
+              The design side runs on RN Collins: 70 posts, one a day, from November 30, 2026 to February 7, 2027. Each is a
+              carousel and a Reel, with its own page on this site and a public sources page.
             </p>
+            <ol className="ddw-cuts">
+              {CUTS.map((c) => {
+                const post = live(c.slug);
+                return (
+                  <li key={c.postId}>
+                    <figure className="ddw-frame">
+                      <Img p={c} sizes="(max-width: 700px) 100vw, 60vw" />
+                      <figcaption className="ddw-stamp-cap">{c.card} · {c.tc}</figcaption>
+                    </figure>
+                    <span className="ddw-cutto" aria-hidden="true">Cut to</span>
+                    <div className="ddw-post">
+                      <b>{c.title}</b>
+                      <span>{c.who}</span>
+                      {post ? (
+                        <Link className="rb-link" href={`/p/${post.slug}`}>Read the post, {postDate(post.date)} →</Link>
+                      ) : (
+                        <span className="ddw-soon">On the schedule</span>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+            <div className="rb-actions">
+              <Link className="rb-btn alt" href="/p">See every post →</Link>
+            </div>
           </div>
-          <CaseStats
-            stats={[
-              { n: "3", what: "festival days I covered, October 17 to 19" },
-              { n: "15.6", what: "hours of body-camera video" },
-              { n: "1,893", what: "photos, each logged with its day and what it shows" },
-              { n: "553", what: "sound bites, each logged with its speaker and timecode" },
-            ]}
-          />
-          <CaseFigures figures={FIGURES} />
-        </CaseSection>
+        </section>
 
-        <CaseSection id="rn-collins" n="02" plaque="The RN Collins posts" title="70 posts," second="one a day.">
-          <div className="rb-case-prose">
-            <p>
-              The design side runs on RN Collins: the makers, the materials and what I saw on the floor. The 70 posts go out
-              one a day from November 30, 2026 to February 7, 2027. Each is a carousel and a Reel, with its own page on this
-              site and a public sources page.
-            </p>
+        <section className="ddw-sec ddw-dark ddw-slate-sec" aria-labelledby="ddw-films">
+          <div className="rb-w ddw-slate-wrap">
+            <div>
+              <p className="rb-plaque lime">02 · <b>Next on the schedule</b></p>
+              <h2 id="ddw-films">One master film, <span className="ddw-hl">three day films.</span></h2>
+              <p className="ddw-prose">
+                The footage is planned as films for my YouTube channel, each three months after the day it shows.
+                Each RN Collins post also has a long form written for The Polymath, my newsletter.
+                {essays.length > 0 && (
+                  <>
+                    {" "}My {essays.length === 1 ? "essay" : `${essays.length} essays`} on the festival’s makers, venues and
+                    editions {essays.length === 1 ? "is" : "are"} on <a className="inline" href="/writing/dutch-design-week">this site</a>.
+                  </>
+                )}
+              </p>
+            </div>
+            <dl className="ddw-slate">
+              <div><dt>Day film · October 17</dt><dd>Jan 17, 2027</dd></div>
+              <div><dt>Day film · October 18</dt><dd>Jan 18, 2027</dd></div>
+              <div><dt>Day film · October 19</dt><dd>Jan 19, 2027</dd></div>
+              <div><dt>Master film · 35 to 40 min</dt><dd>Jan 25, 2027</dd></div>
+            </dl>
           </div>
-          {tiles.length > 0 && <CaseTiles tiles={tiles} />}
-          <div className="rb-actions">
-            <Link className="rb-btn alt" href="/p">See every post →</Link>
-          </div>
-        </CaseSection>
+        </section>
 
-        <CaseSection id="aan" n="03" plaque="The science posts" title="The science ran on" second="Ask a Neuroscientist." tone="blue">
-          <div className="rb-case-prose">
-            <p>
-              {aanAll.length} posts on Ask a Neuroscientist, my science brand, explain what work shown at the festival does to
-              the brain, the senses, the body and living materials. They started on {longDate(aanAll[0].date)}, and each one has a public
-              sources page.
+        <Tape words={["Field footage", "Contact sheet", "Makers credited by name", "Posts for two brands", "Every claim sourced"]} />
+
+        {/* B. The contact sheet and the makers. */}
+        <section className="ddw-sec ddw-kraft" aria-labelledby="ddw-sheet">
+          <div className="rb-w">
+            <p className="rb-plaque">03 · <b>The contact sheet</b></p>
+            <h2 id="ddw-sheet">Ten of 1,893 photos. <span className="ddw-hl">Each one went into a post.</span></h2>
+            <p className="ddw-prose">
+              Every photo is logged with its day and what it shows, so any post traces back to the file it came from.
             </p>
-          </div>
-          {aanLive.length > 0 && (
-            <ul className="rb-rows">
-              {aanLive.map(({ p, page }) => (
-                <li key={p.slug}>
-                  <a href={`${aan.base}${page.path}`} rel="noopener">
-                    <b>{p.title}</b>
-                    <span>{longDate(page.releasedAt)} · Ask a Neuroscientist</span>
-                    <i aria-hidden="true">→</i>
+            <ul className="ddw-sheet">
+              {SHEET.map((s) => (
+                <li key={s.id}>
+                  <a href={s.src} aria-label={`Open photo ${s.id} full size`}>
+                    <Img p={s} sizes="(max-width: 700px) 50vw, 20vw" />
                   </a>
+                  <span>{s.id} · {s.day}</span>
                 </li>
               ))}
             </ul>
-          )}
-        </CaseSection>
-
-        <CaseSection id="interviews" n="04" plaque="Maker interviews" title="Makers," second="in their own words.">
-          <div className="rb-case-prose">
-            <p>
-              On my first evening I recorded an after-hours interview with glass artist Eline Laauwen at her Universal rhythms
-              stand at Piet Hein Eek. Over the three days I also recorded makers, curators and guides at their stands and on
-              press tours.
-            </p>
-            <p>Every quote is checked against the recording before it runs.</p>
           </div>
-          <CaseFigures figures={[ELINE]} />
-        </CaseSection>
+        </section>
 
-        <CaseSection id="films" n="05" plaque="The films" title="One master film," second="three day films." tone="lime">
-          <div className="rb-case-prose">
-            <p>
-              The footage is planned as films for my YouTube channel. A film for each day I was there is set for January 17,
-              18 and 19, 2027, three months after each day. A 35 to 40 minute master film with everything I filmed is set for
-              January 25, 2027.
+        <section className="ddw-sec ddw-kraft ddw-tight" aria-labelledby="ddw-makers">
+          <div className="rb-w">
+            <p className="rb-plaque">04 · <b>Makers</b></p>
+            <h2 id="ddw-makers">The makers, <span className="ddw-hl">credited by name.</span></h2>
+            <p className="ddw-prose">
+              Everyone I filmed agreed to it. Every quote is checked against my footage before it runs.
             </p>
+            <ul className="ddw-stamps">
+              {STAMPS.map((s) => (
+                <li key={s.n}>
+                  <div className="ddw-stamp-card">
+                    <Img p={s} sizes="(max-width: 700px) 50vw, 25vw" />
+                    <span className="ddw-stamp-n" aria-hidden="true">{s.n}</span>
+                    <b>{s.maker}</b>
+                    <span>{s.work}</span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* C. Three days in Eindhoven: the photo essay. */}
+        <section className="ddw-essay" aria-labelledby="ddw-days">
+          <div className="rb-w">
+            <p className="rb-plaque">05 · <b>Three days in Eindhoven</b></p>
+            <h2 id="ddw-days">The festival ran October 17 to 25. <span className="ddw-hl">I covered the first three days.</span></h2>
+          </div>
+          {DAYS.map((d) => (
+            <article key={d.n} className="ddw-day" aria-labelledby={`ddw-day-${d.n}`}>
+              <div className="rb-w ddw-chap">
+                <span className="ddw-chap-n" aria-hidden="true">{d.n}</span>
+                <h3 id={`ddw-day-${d.n}`}><small>{d.day}</small>{d.title} <i>{d.second}</i></h3>
+              </div>
+              <figure className="ddw-bleed">
+                <Img p={d.bleed} sizes="100vw" />
+                <figcaption className="rb-w">{d.bleed.cap} <span>Photo: RN Collins</span></figcaption>
+              </figure>
+              {d.pair && (
+                <div className="rb-w ddw-pair">
+                  {d.pair.map((p) => (
+                    <figure key={p.src}>
+                      <Img p={p} sizes="(max-width: 700px) 100vw, 50vw" />
+                      <figcaption>{p.cap} <span>Photo: RN Collins</span></figcaption>
+                    </figure>
+                  ))}
+                </div>
+              )}
+            </article>
+          ))}
+          <div className="rb-w ddw-aan">
             <p>
-              Each RN Collins post also has a long form written for The Polymath, my newsletter.
-              {essays.length > 0 && (
+              The science ran on Ask a Neuroscientist, my science brand: {aanAll.length} posts on what work shown at the festival
+              does to the brain, the senses, the body and living materials, from {longDate(aanAll[0].date)}. Each one has a public
+              sources page.
+              {firstAan && (
                 <>
-                  {" "}My {essays.length === 1 ? "essay" : `${essays.length} essays`} on the festival’s makers, venues and
-                  editions {essays.length === 1 ? "is" : "are"} on <a className="inline" href="/writing/dutch-design-week">this site</a>.
+                  {" "}<a className="inline" href={`${aan.base}${firstAan.page.path}`} rel="noopener">Read the first one →</a>
                 </>
               )}
             </p>
           </div>
-        </CaseSection>
+        </section>
 
-        <CaseSection id="method" n="06" plaque="How I worked" title="Checked before" second="it went out.">
-          <ol className="rb-steps">
-            {STEPS.map(([step, detail]) => (
-              <li key={step}>
-                <span>
-                  <b>{step}</b> {detail}
-                </span>
-              </li>
-            ))}
-          </ol>
-        </CaseSection>
-
-        <CaseSection id="hire" n="07" plaque="Work with me" title="Bring me to" second="your event." tone="ink">
-          <p className="rb-lede">
-            I do the same for clients: photo and video on site, posts for every platform, sources pages and films. Most
-            projects start at $3,000.
-          </p>
-          <div className="rb-actions">
-            <Link className="rb-btn" href="/contact">Tell me about your event →</Link>
-            <a className="rb-link" style={{ color: "var(--rb-lime)" }} href="/media-kit">See every price →</a>
+        {/* The ask, with B's receipt. */}
+        <section className="ddw-sec ddw-dark ddw-hire" aria-labelledby="ddw-hire">
+          <div className="rb-w ddw-hire-wrap">
+            <div>
+              <p className="rb-plaque lime">06 · <b>Work with me</b></p>
+              <h2 id="ddw-hire">Bring me to <span className="ddw-hl">your event.</span></h2>
+              <p className="ddw-prose big">
+                I do the same for clients: photo and video on site, posts for every platform, sources pages and films. Most
+                projects start at $3,000.
+              </p>
+              <div className="rb-actions">
+                <Link className="rb-btn" href="/contact">Tell me about your event →</Link>
+                <a className="rb-link" href="/media-kit">See every price →</a>
+              </div>
+            </div>
+            <div className="ddw-receipt" role="group" aria-label="What three days at Dutch Design Week 2026 became">
+              <p className="ddw-receipt-head">RN Collins · DDW 2026</p>
+              <dl>
+                <div><dt>Festival days covered</dt><dd>3</dd></div>
+                <div><dt>Body-camera video</dt><dd>15.6 h</dd></div>
+                <div><dt>Photos, each logged</dt><dd>1,893</dd></div>
+                <div><dt>Sound bites, each logged</dt><dd>553</dd></div>
+                <div><dt>RN Collins posts</dt><dd>70</dd></div>
+                <div><dt>Ask a Neuroscientist posts</dt><dd>{aanAll.length}</dd></div>
+                <div><dt>Day films and a master film</dt><dd>Jan 2027</dd></div>
+                <div className="total"><dt>Most projects start at</dt><dd>$3,000</dd></div>
+              </dl>
+            </div>
           </div>
-        </CaseSection>
+        </section>
       </div>
     </CanonicalPage>
   );

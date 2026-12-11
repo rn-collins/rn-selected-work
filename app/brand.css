@@ -159,3 +159,130 @@ html:not(:has(.gl)){color-scheme:light}
 @media(max-width:900px){.rb-case-figs,.rb-page .rb-case-stats{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.rb-case-figs{grid-template-columns:1fr}.rb-case-figs figure.wide{grid-column:auto}.rb-case-stats li{padding:14px}.rb-case-stats b{font-size:40px}.rb-case-stats span{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.rb-case-tiles a:hover{transform:none}}
+
+/* 8. Dutch Design Week case study, redone (RN, Dec 10, 2026: "all 3 in order of A REC Rolling, B contact sheet and then
+   C 3 days in eindhoven photo essay"). Photos and footage first, lime only as the highlighter, buttons and plaques.
+   A = .ddw-rec and .ddw-cuts (REC viewfinder), B = .ddw-sheet and .ddw-stamps (contact sheet, maker stamps),
+   C = .ddw-essay (full-bleed photo essay by day). Scoped to .ddw. */
+.ddw{--ddw-kraft:#e9e1d0;--ddw-kline:#d6ccb6;--ddw-graphite:#2b2d31}
+.ddw .ddw-hl{font-style:italic;font-weight:800;color:var(--rb-ink);background:linear-gradient(transparent 14%,var(--rb-lime) 14%,var(--rb-lime) 90%,transparent 90%);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ddw h2{line-height:1.1}
+.ddw .rb-link{color:inherit}
+.ddw-sec{padding:clamp(56px,8vw,96px) 0}
+.ddw-tight{padding-top:0}
+.ddw-dark{background:#111;color:var(--rb-paper)}
+.ddw-dark h2{color:var(--rb-paper)}
+.ddw-kraft{background:var(--ddw-kraft)}
+.ddw-prose{max-width:60ch;font-size:18px;line-height:1.55;margin:0 0 8px}
+.ddw-prose.big{font:600 clamp(18px,1.7vw,22px)/1.45 var(--rb-text)}
+
+/* A. The REC viewfinder hero: one full-bleed frame from the body camera, REC dot, timecode, card and clip. */
+.ddw-rec{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#111}
+.ddw-rec-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ddw-rec::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),transparent 26%,transparent 40%,rgba(0,0,0,.82));pointer-events:none}
+.ddw-corner{position:absolute;z-index:2;width:44px;height:44px;border:3px solid #fff}
+.ddw-corner.tl{top:22px;left:22px;border-right:0;border-bottom:0}.ddw-corner.tr{top:22px;right:22px;border-left:0;border-bottom:0}
+.ddw-corner.bl{bottom:22px;left:22px;border-right:0;border-top:0}.ddw-corner.br{bottom:22px;right:22px;border-left:0;border-top:0}
+.ddw-stamp{position:absolute;z-index:3;font:600 15px var(--rb-mono);letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 0 2px #000,0 0 6px rgba(0,0,0,.8)}
+.ddw-stamp.rec{top:36px;left:82px;display:flex;gap:8px;align-items:center}
+.ddw-stamp.rec i{width:12px;height:12px;border-radius:50%;background:var(--rb-rec);box-shadow:0 0 10px var(--rb-rec);animation:rbblink 1.2s steps(2) infinite}
+.ddw-stamp.tc{top:36px;right:82px}
+.ddw-stamp.clip{bottom:36px;right:82px;font-size:12px}
+.ddw-rec-in{position:relative;z-index:3;max-width:1300px;width:100%;margin:0 auto;padding:120px clamp(24px,6vw,82px) clamp(72px,9vw,96px)}
+.ddw-rec h1{font:800 clamp(40px,6.2vw,88px)/1.06 var(--rb-display);letter-spacing:-.03em;color:#fff;margin:6px 0 18px;max-width:15ch}
+.ddw-rec-lede{font:600 clamp(17px,1.6vw,21px)/1.45 var(--rb-text);max-width:44ch;margin:0 0 10px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.ddw-disclosure{font:500 13px/1.5 var(--rb-mono);letter-spacing:.03em;margin:0;max-width:60ch}
+.ddw-rec .rb-link{color:var(--rb-lime)}
+.ddw-readout{margin:0;background:#111;color:var(--rb-lime);font:500 14px/1.5 var(--rb-mono);letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:16px clamp(18px,4vw,28px);border-top:1px solid #2a2a2a}
+
+/* A. Cut to: a body-camera frame beside the post it became. */
+.ddw-cuts{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:26px}
+.ddw-cuts li{display:grid;grid-template-columns:minmax(0,1.5fr) 70px minmax(0,1fr);align-items:center}
+.ddw-frame{position:relative;margin:0;border:2px solid #2f2f2f}
+.ddw-frame img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.ddw-stamp-cap{position:absolute;left:12px;top:12px;font:600 12px var(--rb-mono);letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 0 2px #000,0 0 6px rgba(0,0,0,.8)}
+.ddw-cutto{font:500 12px var(--rb-mono);text-transform:uppercase;letter-spacing:.08em;color:#bdbdbd;text-align:center}
+.ddw-post{background:var(--rb-paper);color:var(--rb-ink);border:3px solid var(--rb-ink);box-shadow:6px 6px 0 var(--rb-lime);padding:20px}
+.ddw-post b{display:block;font:800 clamp(22px,2.2vw,28px)/1.15 var(--rb-display);margin:0 0 8px}
+.ddw-post span{display:block;font:500 12px/1.5 var(--rb-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--rb-muted);margin:0 0 12px}
+.ddw-post .ddw-soon{margin:0;color:var(--rb-ink)}
+.ddw-dark .rb-btn.alt{box-shadow:6px 6px 0 var(--rb-lime)}
+
+/* A. The film slate. */
+.ddw-slate-sec{padding-top:0}
+.ddw-slate-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;border-top:1px solid #2f2f2f;padding-top:clamp(48px,6vw,72px)}
+.ddw-slate{margin:0;border:2px solid var(--rb-paper);font:500 14px var(--rb-mono);text-transform:uppercase;letter-spacing:.04em}
+.ddw-slate div{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border-bottom:1px solid #444}
+.ddw-slate div:last-child{border-bottom:0}
+.ddw-slate dt{margin:0}.ddw-slate dd{margin:0;color:var(--rb-lime);white-space:nowrap}
+.ddw-dark a.inline{color:var(--rb-lime)}
+
+/* B. The contact sheet: frames on black film with their ledger number and day. */
+.ddw-sheet{list-style:none;margin:32px 0 0;padding:clamp(12px,2vw,22px);display:grid;grid-template-columns:repeat(5,1fr);gap:10px;background:#1a1a1a}
+.ddw-sheet li{background:#000;padding:6px 6px 8px;position:relative}
+.ddw-sheet a{display:block}
+.ddw-sheet img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.ddw-sheet span{display:block;margin-top:6px;font:500 11px var(--rb-mono);letter-spacing:.04em;text-transform:uppercase;color:#ffb347}
+.ddw-sheet span::after{content:" → post";color:var(--rb-lime)}
+.ddw-sheet a:focus-visible img,.ddw-sheet a:hover img{outline:3px solid var(--rb-lime);outline-offset:-3px}
+
+/* B. Makers as perforated stamps. */
+.ddw-stamps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ddw-stamp-card{position:relative;background:#fff;padding:12px 12px 16px;border:7px dotted var(--ddw-kraft);outline:2px solid #fff;outline-offset:-9px;box-shadow:0 8px 16px rgba(0,0,0,.14)}
+.ddw-stamp-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.ddw-stamp-n{position:absolute;top:18px;right:20px;font:800 28px var(--rb-display);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+.ddw-stamp-card b{display:block;margin:10px 0 2px;font:800 16px/1.25 var(--rb-text)}
+.ddw-stamp-card span:not(.ddw-stamp-n){display:block;font:500 12px/1.4 var(--rb-mono);text-transform:uppercase;letter-spacing:.03em;color:var(--rb-muted)}
+
+/* C. The photo essay: numbered days, one full-bleed photo each, then a pair. */
+.ddw-essay{padding:clamp(56px,8vw,96px) 0 clamp(40px,6vw,72px)}
+.ddw-day{margin-top:clamp(40px,6vw,72px)}
+.ddw-chap{display:grid;grid-template-columns:110px 1fr;gap:24px;align-items:baseline;border-top:3px solid var(--rb-ink);padding-top:24px;margin-bottom:24px}
+.ddw-chap-n{font:800 clamp(48px,6vw,76px)/1 var(--rb-display)}
+.ddw .ddw-chap h3{font:800 clamp(28px,3.6vw,46px)/1.05 var(--rb-display);letter-spacing:-.02em;margin:0}
+.ddw-chap h3 i{font-weight:400}
+.ddw-chap small{display:block;font:500 12px var(--rb-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--rb-muted);margin-bottom:10px}
+.ddw-bleed{margin:0}
+.ddw-bleed img{display:block;width:100%;height:min(86vh,820px);object-fit:cover}
+.ddw-bleed figcaption,.ddw-pair figcaption{font:500 12px/1.5 var(--rb-mono);letter-spacing:.03em;text-transform:uppercase;color:var(--rb-muted);padding-top:10px}
+.ddw-bleed figcaption span,.ddw-pair figcaption span{color:var(--rb-ink)}
+.ddw-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.ddw-pair figure{margin:0}
+.ddw-pair img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.ddw-aan{margin-top:clamp(48px,6vw,72px)}
+.ddw-aan p{font:800 clamp(22px,2.6vw,32px)/1.25 var(--rb-display);max-width:34ch;margin:0}
+.ddw-aan a.inline{font:500 14px var(--rb-mono);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+
+/* The ask with the receipt. */
+.ddw-hire-wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+.ddw-receipt{background:#fff;color:var(--rb-ink);padding:24px 22px 32px;font:500 13px var(--rb-mono);text-transform:uppercase;letter-spacing:.03em;transform:rotate(1.5deg);position:relative;box-shadow:0 10px 22px rgba(0,0,0,.35)}
+.ddw-receipt::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:linear-gradient(-45deg,transparent 7px,#fff 0) 0 0/14px 14px,linear-gradient(45deg,transparent 7px,#fff 0) 0 0/14px 14px}
+.ddw-receipt-head{text-align:center;margin:0 0 12px}
+.ddw-receipt dl{margin:0}
+.ddw-receipt div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed #b9b9b9}
+.ddw-receipt dt,.ddw-receipt dd{margin:0}
+.ddw-receipt .total{border-bottom:0;font-weight:700;padding-top:12px}
+
+@media(max-width:900px){
+  .ddw-sheet{grid-template-columns:repeat(3,1fr)}
+  .ddw-stamps{grid-template-columns:1fr 1fr}
+  .ddw-slate-wrap,.ddw-hire-wrap{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .ddw-rec{min-height:760px}
+  .ddw-corner{width:28px;height:28px}
+  .ddw-corner.tl,.ddw-corner.tr{top:14px}.ddw-corner.bl,.ddw-corner.br{bottom:14px}
+  .ddw-corner.tl,.ddw-corner.bl{left:14px}.ddw-corner.tr,.ddw-corner.br{right:14px}
+  .ddw-stamp{font-size:12px}.ddw-stamp.rec{top:22px;left:50px}.ddw-stamp.tc{top:22px;right:50px}.ddw-stamp.clip{bottom:22px;right:50px;font-size:10px}
+  .ddw-rec-in{padding:110px 22px 64px}
+  .ddw-readout{font-size:12px}
+  .ddw-cuts li{grid-template-columns:1fr;gap:10px}
+  .ddw-cutto{text-align:left}
+  .ddw-sheet{grid-template-columns:1fr 1fr;gap:8px}
+  .ddw-stamps{gap:14px}
+  .ddw-stamp-card{padding:8px 8px 12px;border-width:5px}
+  .ddw-chap{grid-template-columns:56px 1fr;gap:12px}
+  .ddw-bleed img{height:min(78vh,620px)}
+  .ddw-pair{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.ddw-stamp.rec i{animation:none}}
