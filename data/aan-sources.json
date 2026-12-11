@@ -569,6 +569,14 @@
      {
       "term": "Meta-analysis",
       "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "OPN1LW (long-wave opsin gene)",
+      "plain": "The gene for the eye's long-wave (red-sensitive) color pigment. It sits near the tip of the X chromosome, at Xq28, next to the middle-wave gene."
+     },
+     {
+      "term": "OPN1MW (middle-wave opsin gene)",
+      "plain": "The gene for the eye's middle-wave (green-sensitive) color pigment, beside OPN1LW on the X chromosome. DNA showed Dalton lacked this pigment, making him a deuteranope."
      }
     ]
    },
@@ -901,6 +909,14 @@
      {
       "term": "Systematic review",
       "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Cone",
+      "plain": "One of the light-sensing cells at the back of the eye that let you see color and see in daylight."
+     },
+     {
+      "term": "Lux",
+      "plain": "How much light lands on a surface, like a desk or the front of your eye. In the study people cite here, office light was 300 lux and the bright morning light was 1,000 lux."
      }
     ]
    },
@@ -1336,6 +1352,62 @@
      {
       "term": "Sleep-wake disorder (non-24-hour sleep-wake disorder)",
       "plain": "A circadian rhythm sleep disorder, treated with tasimelteon in people who are blind, in which the body clock does not lock on to the 24-hour day."
+     },
+     {
+      "term": "Amygdala",
+      "plain": "An almond-shaped structure in the temporal lobe, part of the limbic system, that is important for emotional memory, such as learning to fear something. THC reduced its response to threatening faces in one study."
+     },
+     {
+      "term": "Antidepressant",
+      "plain": "A drug used to treat depression. Trazodone is one example."
+     },
+     {
+      "term": "Circadian rhythm",
+      "plain": "The body's roughly 24-hour cycle of physical, mental and behavior changes, which lines up sleep, body temperature and hormones such as melatonin with day and night. A small area of the hypothalamus called the suprachiasmatic nucleus (SCN) runs it, using light signals from the eyes."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Hippocampus",
+      "plain": "A brain structure in the limbic system that is essential for learning and for forming new memories of facts and events. People with damage to the hippocampus have great difficulty forming new memories of this kind."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Hypothalamus",
+      "plain": "A brain area that controls body temperature, hunger and thirst and links the nervous system to the hormone system. It holds the body's main clock for sleep and wake cycles (the suprachiasmatic nucleus) and starts the hormonal stress response."
+     },
+     {
+      "term": "Insomnia",
+      "plain": "Ongoing trouble falling asleep or getting enough sleep."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Odds ratio",
+      "plain": "A way of comparing how likely something is in one group with how likely it is in another. An odds ratio of 1 means no difference; above 1 means higher odds in the first group. It is often used in backward-looking (case-control) studies and shows a link, not a cause."
+     },
+     {
+      "term": "Phenotype",
+      "plain": "The traits you can observe, such as aroma or height, shaped by both genotype and environment."
+     },
+     {
+      "term": "Serotonin",
+      "plain": "A chemical messenger involved in mood, perception, sleep and many body functions; most of the body's serotonin is in the gut."
+     },
+     {
+      "term": "Thalamus",
+      "plain": "A relay station deep in the brain that passes information from the senses on to other brain areas."
      }
     ],
     "safety": {
@@ -3388,6 +3460,14 @@
      {
       "term": "Synapse",
       "plain": "The tiny gap between the end of one nerve cell and the next cell, where neurotransmitters carry the signal across."
+     },
+     {
+      "term": "Cannabinoid receptors",
+      "plain": "Receptors that respond to THC and the body's own cannabinoids. The two identified so far are CB1, common throughout the brain, and CB2, found mainly in the immune system."
+     },
+     {
+      "term": "G protein-coupled receptor (GPCR)",
+      "plain": "A large family of receptors that sit in the cell's outer membrane and pass signals inward through partner proteins called G proteins. CB1 is the most abundant one in the brain."
      }
     ],
     "safety": {
@@ -4344,6 +4424,18 @@
      {
       "term": "Executive order",
       "plain": "A written directive from the President to federal agencies. Executive Order 14370 of December 18, 2025 told the Attorney General to finish rescheduling marijuana to Schedule III; it states that it creates no enforceable rights."
+     },
+     {
+      "term": "Cannabinoid receptors",
+      "plain": "Receptors, called CB1 and CB2, that respond to THC and the body's own cannabinoids. The FDA label says CBD does not appear to fight seizures through them."
+     },
+     {
+      "term": "Tuberous sclerosis complex (tuberous sclerosis, TSC)",
+      "plain": "A rare genetic condition that causes noncancerous growths in the brain and other organs and often causes seizures. It is one of three conditions on the CBD medicine's label."
+     },
+     {
+      "term": "TRPV2 (transient receptor potential vanilloid 2) channel",
+      "plain": "An ion channel: a pore in the cell membrane that opens to let charged particles through. 2019 lab structures of rat TRPV2 show where CBD can sit inside it."
      }
     ],
     "law_policy": [
@@ -4898,6 +4990,34 @@
      {
       "term": "Trichomes",
       "plain": "Tiny hair-like glands on cannabis flowers and leaves. The glandular ones make and store most of the plant's cannabinoids and terpenes."
+     },
+     {
+      "term": "Cannabinoid receptors",
+      "plain": "The receptors CB1 and CB2, which respond to THC. In lab tests on cells, common terpenes did not change how these receptors responded to THC."
+     },
+     {
+      "term": "CB2 receptor (CB2)",
+      "plain": "The second cannabinoid receptor, found mainly in the immune system. In lab tests, one terpene, beta-caryophyllene, showed at most a possible weak interaction with it."
+     },
+     {
+      "term": "Genome",
+      "plain": "All of an organism's DNA. A 2021 genome-wide study found samples labeled Sativa and Indica were genetically indistinct."
+     },
+     {
+      "term": "IARC (International Agency for Research on Cancer)",
+      "plain": "The World Health Organization's cancer research agency. Its Monographs volume 56 is this post's source for limonene making up to 95% of citrus peel oil."
+     },
+     {
+      "term": "Odorant receptor (odor receptor, smell receptor)",
+      "plain": "A receptor on smell neurons high inside the nose that binds odor molecules. People have about 400 types, and each binds several similar molecules."
+     },
+     {
+      "term": "Paranoid",
+      "plain": "Feeling suspicious or mistrustful of others without good reason. In a 2024 trial, 20 adults rated how anxious and paranoid they felt."
+     },
+     {
+      "term": "Terpene synthases",
+      "plain": "Plant enzymes that build terpenes. Orange, spearmint and cannabis each have one that makes limonene."
      }
     ],
     "safety": {
@@ -5506,6 +5626,14 @@
      {
       "term": "Executive order",
       "plain": "A written directive from the President to federal agencies. Executive Order 14370 of December 18, 2025 told the Attorney General to finish rescheduling marijuana to Schedule III; it states that it creates no enforceable rights."
+     },
+     {
+      "term": "ALS (amyotrophic lateral sclerosis)",
+      "plain": "A disease that destroys the nerve cells that control muscles, causing worsening weakness. The 2017 National Academies review found too little evidence to judge cannabinoids as treatment for it."
+     },
+     {
+      "term": "Ulcerative colitis",
+      "plain": "A long-lasting disease in which the lining of the large intestine becomes inflamed. A 2026 review of reviews found low to moderate certainty of benefit for it."
      }
     ],
     "safety": {
@@ -5996,6 +6124,10 @@
      {
       "term": "Crossover study",
       "plain": "A trial in which every participant gets each treatment, in a different order, so people act as their own comparison."
+     },
+     {
+      "term": "Allergenic (allergen)",
+      "plain": "Able to cause an allergic reaction. An EU textile rule asked for a study of a possible \"indication of allergenic substances\" on labels."
      }
     ],
     "safety": {
@@ -6460,6 +6592,38 @@
      {
       "term": "Effect size (Hedges' g)",
       "plain": "A standard way to say how big a difference is; values near 1 are large."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Dopamine",
+      "plain": "A neurotransmitter tied to reward and motivation. It drives the brain's reward pathway and helps make music pleasurable."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Nucleus accumbens",
+      "plain": "A reward area deep in the brain that is part of the dopamine reward pathway."
+     },
+     {
+      "term": "Randomized controlled trial",
+      "plain": "A study that assigns people by chance to different treatments, such as a drug or a placebo, so the groups can be compared fairly."
+     },
+     {
+      "term": "Rumination",
+      "plain": "Repetitive negative thinking about yourself or your problems."
+     },
+     {
+      "term": "Ventral striatum",
+      "plain": "A reward hub deep in the brain that responds to music and other rewards."
+     },
+     {
+      "term": "Reward prediction error (RPE)",
+      "plain": "The gap between the reward you expected and the reward you actually got."
      }
     ],
     "safety": {
@@ -6678,6 +6842,34 @@
      {
       "term": "Federal Register",
       "plain": "The U.S. government's daily publication of rules, proposed rules and notices."
+     },
+     {
+      "term": "CBD (cannabidiol)",
+      "plain": "A non-intoxicating cannabis compound that acts on several targets, including the 5-HT1A receptor."
+     },
+     {
+      "term": "Dependence (physical dependence)",
+      "plain": "A state in which the body has adjusted to a drug taken over time, so unpleasant physical symptoms appear if the drug is stopped suddenly or cut back."
+     },
+     {
+      "term": "THC (delta-9-tetrahydrocannabinol)",
+      "plain": "The main intoxicating compound in cannabis."
+     },
+     {
+      "term": "Controlled Substances Act (CSA)",
+      "plain": "The federal law, 21 U.S.C. 801 and following, that sorts drugs into five schedules and generally makes growing, distributing and possessing marijuana a federal crime."
+     },
+     {
+      "term": "Executive Order 14370",
+      "plain": "President Trump's December 18, 2025 order that told the Attorney General to finish rescheduling marijuana to Schedule III \"in the most expeditious manner in accordance with Federal law.\""
+     },
+     {
+      "term": "Executive order",
+      "plain": "A written directive from the President to federal agencies. Executive Order 14370 of December 18, 2025 told the Attorney General to finish rescheduling marijuana to Schedule III; it states that it creates no enforceable rights."
+     },
+     {
+      "term": "Section 280E",
+      "plain": "A federal tax rule that bars businesses trafficking in Schedule I or II drugs from deducting business expenses. The April 2026 order says state medical licensees are no longer subject to it, while making no tax ruling."
      }
     ],
     "safety": {
@@ -6817,7 +7009,7 @@
     {
      "where": "Slide 5",
      "what": "Wilhelm Waldeyer, Portrait of the Berlin anatomist who named the neuron in 1891, about 1890",
-     "credit": "Wilhelm Waldeyer, photograph about 1890, Courtesy of the National Library of Medicine. Public domain (photograph about 1890; NLM public domain statement)",
+     "credit": "Wilhelm Waldeyer, photograph about 1890, Courtesy of the National Library of Medicine. Public domain",
      "url": "http://resource.nlm.nih.gov/101431406",
      "card": false
     },
@@ -7478,6 +7670,10 @@
      {
       "term": "Working memory",
       "plain": "The short-term mental workspace that holds and handles information."
+     },
+     {
+      "term": "ADHD (attention-deficit/hyperactivity disorder)",
+      "plain": "A condition marked by ongoing trouble with attention, restlessness or acting on impulse; the 2025 study cited here looked at college students with more ADHD symptoms and how note-taking helped them learn."
      }
     ],
     "corrections": []
@@ -7828,6 +8024,10 @@
      {
       "term": "Phenotype",
       "plain": "The traits you can observe, such as aroma or height, shaped by both genotype and environment."
+     },
+     {
+      "term": "MRI (magnetic resonance imaging)",
+      "plain": "A scanner that uses strong magnets and radio waves to make pictures of the body; this study used resting-state functional MRI to map how 7,266 brain regions connect in 1,011 people."
      }
     ],
     "history_culture": [
@@ -8770,6 +8970,10 @@
      {
       "term": "Receptor",
       "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "Mu receptor (mu opioid receptor)",
+      "plain": "One of four families of opioid receptors on nerve cells; mice bred without it got no pain relief or reward from morphine, showing it is morphine's main target."
      }
     ],
     "safety": {
@@ -9152,6 +9356,10 @@
      {
       "term": "Bioplastic",
       "plain": "A plastic made from plant material rather than oil."
+     },
+     {
+      "term": "Toluidine blue",
+      "plain": "A blue dye used to stain thin slices of plant tissue so the different cells show up under a microscope; Behr and colleagues used it to show hemp stems' bast fibers."
      }
     ],
     "safety": {
@@ -9643,6 +9851,10 @@
      {
       "term": "Opioids",
       "plain": "A class of pain-relieving drugs, made from the opium poppy or in a lab, that block pain signals by binding to opioid receptors. They can be highly addictive."
+     },
+     {
+      "term": "Eating disorder",
+      "plain": "A mental health condition in which eating, weight or body shape cause serious distress or harm to health; the 2025 Therabot trial included adults at high risk of one."
      }
     ],
     "safety": {
@@ -9737,8 +9949,8 @@
     },
     {
      "where": "Slide 6",
-     "what": "From the discussion of the 2023 robot study by Kawai and colleagues",
-     "credit": "Text: Kawai et al. (2023), Scientific Reports, CC BY",
+     "what": "Kawai et al. (2023) Fig. 6, panel b (robot): perceived Experience after the game predicts relative responsibility attribution (.20); replaces the quote card (rule 18: no quote cards), Dec 11, 2026",
+     "credit": "Kawai et al. (2023), Scientific Reports, cropped from Fig. 6, CC BY",
      "url": "https://doi.org/10.1038/s41598-023-39435-5",
      "card": false
     },
@@ -10376,6 +10588,14 @@
      {
       "term": "Systematic review",
       "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "MRI (magnetic resonance imaging)",
+      "plain": "A scanner that uses strong magnets and radio waves to picture the body; the 2026 study here used functional MRI to watch brain activity while 28 adults tasted solutions."
+     },
+     {
+      "term": "Taste cortex (gustatory cortex)",
+      "plain": "The parts of the brain's outer layer that first process taste; in the 2026 scan study, taste with music raised activity there more than taste alone."
      }
     ],
     "history_culture": [
@@ -16295,17 +16515,17 @@
     },
     {
      "where": "Story 2",
-     "what": "From Willander et al.'s 2015 results",
-     "credit": "Text: Willander, Sikström and Karlsson (2015), Frontiers in Psychology 6:1681 (CC BY)",
+     "what": "Willander et al. (2015) Fig. 1: the share of memories from each age band by cue; olfactory cues peak at ages 6 to 10, visual and auditory at 21 to 25",
+     "credit": "Willander, Sikström and Karlsson (2015), Frontiers in Psychology 6:1681, Fig. 1 (CC BY)",
      "url": "https://doi.org/10.3389/fpsyg.2015.01681",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Number card made for this post: BioArt Laboratories, Eindhoven, where The Smelling Brain was shown during Dutch Design Week 2026 (DDW program, 2026)",
-     "credit": "DDW programme (2026), The Smelling Brain",
+     "what": "The Smelling Brain, DDW press kit photo 01 (portrait cut, as used in the videos): a glass vessel of golden perfume and a hand seen through a round lens",
+     "credit": "Mario Antoniazzi, DDW 2026 press kit (The Smelling Brain)",
      "url": "https://app-api.ddw.nl/programme/2392/press-kit.zip",
-     "card": true
+     "card": false
     }
    ],
    "region": "olfactory",
@@ -16671,14 +16891,14 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Fabian et al. (2024), Nature Communications",
+     "what": "Bar chart drawn to scale for this post: share of field videos with at least one odd flight motif (orbit, stall or flip) by lighting set-up, from Fabian et al. (2024) Table 1 (100 minus the share with no behaviour): no light 3 of 41 (7%), lit sheet above 15%, UV bulb up 83%, lit sheet below 91%, UV tube 94%, UV bulb down 98%",
+     "credit": "Chart: Ask a Neuroscientist, from Fabian et al. (2024) data",
      "url": "https://doi.org/10.1038/s41467-024-44785-3",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Fabian et al. (2024), Figure 4b: field photograph with tracked flights under an upward-facing light; insects fly right side up",
+     "what": "Fabian et al. (2024), Figure 4b: field photograph with tracked flights under a white sheet lit from below by an upward-facing UV tube, so the light comes from above them; insects fly right side up (Fig. 4 legend) Round 6, Dec 11, 2026: panel letter b cropped off",
      "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.1038/s41467-024-44785-3",
      "card": false
@@ -19216,6 +19436,10 @@
      {
       "term": "Meta-analysis",
       "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
      }
     ],
     "safety": {
@@ -19351,24 +19575,24 @@
     },
     {
      "where": "Story 1",
-     "what": "The installation's three vertical screens, photo Gjorgji Despodov / DDW press kit (a crop of slide 2's photo)",
-     "credit": "Gjorgji Despodov, DDW 2026 press kit (The Reward Feedback Loop Engine; photographer as named on the DDW listing)",
-     "url": "https://app-api.ddw.nl/programme/2179/press-kit.zip",
+     "what": "Ryūryūkyo Shinsai, Roll of Cloth for an Obi and Tortoise-shell Hair Ornaments (“Presents for One’s Beloved”), from the Butterfly Series, from Spring Rain Surimono Album (Harusame surimono-jō, vol. 3), Privately published woodblock prints (surimono) mounted in an album; ink and color on paper, ca. 1805 to 10, JP2296 (The Metropolitan Museum of Art)",
+     "credit": "Ryūryūkyo Shinsai, The Metropolitan Museum of Art, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929 (public domain)",
+     "url": "https://www.metmuseum.org/art/collection/search/54069",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post: 29%, of 188 dopamine neurons rose before 50/50 odds, in monkeys (Fiorillo, Tobler and Schultz (2003), Science)",
-     "credit": "Fiorillo, Tobler and Schultz (2003), Science",
+     "what": "Chart of Fiorillo et al. (2003): 29% of 188 dopamine neurons showed a sustained increase before a 50% chance of reward, 9% before a certain reward",
+     "credit": "Chart: Ask a Neuroscientist, from Fiorillo et al. (2003) data",
      "url": "https://doi.org/10.1126/science.1077349",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Number card made for this post: VEEM floor 8, Strijp-S, Eindhoven, Dutch Design Week 2026 (DDW program (2026))",
-     "credit": "DDW programme (2026)",
+     "what": "The whole installation, photo Gjorgji Despodov / DDW press kit, white-balanced (RN, Dec 8), shown whole: a racing-style seat facing three vertical screens",
+     "credit": "Gjorgji Despodov, DDW 2026 press kit (The Reward Feedback Loop Engine; photographer as named on the DDW listing)",
      "url": "https://app-api.ddw.nl/programme/2179/press-kit.zip",
-     "card": true
+     "card": false
     }
    ],
    "region": "reward",
@@ -19732,6 +19956,62 @@
      {
       "term": "Habit model (HP)",
       "plain": "The computer model in the Turner 2026 study that explained posting as pure habit, repeating past behavior; it fit worse than the mixed models."
+     },
+     {
+      "term": "Amygdala",
+      "plain": "An almond-shaped structure in the temporal lobe, part of the limbic system, that is important for emotional memory, such as learning to fear something. THC reduced its response to threatening faces in one study."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Hybrid (cannabis)",
+      "plain": "The offspring of two genetically different parents. Breeders make hybrids by crossing plants, for example a sativa type with an indica type."
+     },
+     {
+      "term": "Insula",
+      "plain": "A deep fold of the cortex that helps process signals from inside the body."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Nucleus accumbens",
+      "plain": "A reward area deep in the brain that is part of the dopamine reward pathway."
+     },
+     {
+      "term": "Pilot study",
+      "plain": "A first, usually small study of a new method or treatment, run to see whether a larger study is worth doing."
+     },
+     {
+      "term": "Prefrontal cortex",
+      "plain": "The front part of the cortex, involved in mood, thinking and perception. The strongest psychedelic effects are linked to activity here."
+     },
+     {
+      "term": "Receptor",
+      "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "Self-report (patient-reported outcome)",
+      "plain": "Information that comes straight from the person, such as how they rate their own pain or sleep, rather than from a lab test or device."
+     },
+     {
+      "term": "Ventral striatum",
+      "plain": "A reward hub deep in the brain that responds to music and other rewards."
      }
     ],
     "safety": {
@@ -20135,6 +20415,78 @@
      {
       "term": "OA (older adults)",
       "plain": "The label for the older adult group in the Kim et al. 2025 attention trial of a month of app-guided meditation, shown beside young (YA) and middle-aged (mA) adults in its Figure 4B."
+     },
+     {
+      "term": "Amygdala",
+      "plain": "An almond-shaped structure in the temporal lobe, part of the limbic system, that is important for emotional memory, such as learning to fear something. THC reduced its response to threatening faces in one study."
+     },
+     {
+      "term": "Body scan",
+      "plain": "A meditation practice of slowly moving attention through each part of the body, noticing how it feels and letting tension ease. It can help bring attention back to the present moment."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Breathwork (breathing exercises)",
+      "plain": "Exercises, used as therapy, that deepen breathing in or out or change the rate and rhythm of breathing."
+     },
+     {
+      "term": "Cerebellum",
+      "plain": "A brain region at the back of the head that coordinates movement and balance. It is rich in CB1 receptors."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Effect size",
+      "plain": "How big a difference or link is, not just whether it exists. It is one of the main things that decide whether a result matters in practice."
+     },
+     {
+      "term": "Emotion regulation",
+      "plain": "The ways people raise, lower or reshape the strength, length or expression of their emotions, on purpose or without thinking about it."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Mindfulness",
+      "plain": "Awareness of present-moment experience with a kind, non-judging attitude. Mindfulness-Based Stress Reduction (MBSR) is an eight-week course built on it."
+     },
+     {
+      "term": "Music therapy",
+      "plain": "A therapy that uses making, singing, moving to or listening to music to improve health and well-being. It is used alongside other care to ease stress, pain, anxiety and depression."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Post-traumatic stress disorder (PTSD)",
+      "plain": "A mental health disorder that can follow a frightening event, with symptoms such as flashbacks, nightmares and frightening thoughts."
+     },
+     {
+      "term": "Posterior cingulate cortex (PCC)",
+      "plain": "A hub of the default mode network near the back of the brain's midline. With the medial prefrontal cortex, it is one of the network's main centers."
+     },
+     {
+      "term": "Prefrontal cortex",
+      "plain": "The front part of the cortex, involved in mood, thinking and perception. The strongest psychedelic effects are linked to activity here."
+     },
+     {
+      "term": "Working memory",
+      "plain": "The short-term mental workspace that holds and handles information."
      }
     ],
     "clinical": [
@@ -20984,6 +21336,22 @@
      {
       "term": "Thyroid hormone",
       "plain": "A hormone that sets part of the body's resting energy use; in 38 women in Shenzhen, the more active women had lower thyroid hormone levels, but their resting energy did not drop."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Doubly labeled water",
+      "plain": "Water tagged with rare forms of hydrogen and oxygen; how fast they leave the body in urine shows how much energy was burned."
+     },
+     {
+      "term": "CO2 (carbon dioxide)",
+      "plain": "Carbon dioxide, a gas."
+     },
+     {
+      "term": "Thyroid",
+      "plain": "A gland that makes thyroid hormones."
      }
     ],
     "safety": {
@@ -22281,6 +22649,22 @@
      {
       "term": "Stress hormone (cortisol)",
       "plain": "Cortisol, a hormone measured in saliva; in the snake-and-shock study it rose with the shocks, which showed the task was a real stressor."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Self-report (patient-reported outcome)",
+      "plain": "Information that comes straight from the person, such as how they rate their own pain or sleep, rather than from a lab test or device."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
      }
     ],
     "law_policy": [
@@ -24749,6 +25133,14 @@
      {
       "term": "Expectation effect",
       "plain": "When what you believe about a food or drink, such as its price or origin, changes how it tastes to you."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Mindfulness",
+      "plain": "Awareness of present-moment experience with a kind, non-judging attitude. Mindfulness-Based Stress Reduction (MBSR) is an eight-week course built on it."
      }
     ],
     "safety": {
@@ -24843,7 +25235,7 @@
     },
     {
      "where": "Slide 4",
-     "what": "Duthoo et al. (2025), Figure 1, panel E only: a photograph of a honeycomb worm that extended its tube with glass beads in the lab (cropped from the 2790 px Fig. 1 embedded in the Beilstein article PDF, Dec 8, 2026)",
+     "what": "Duthoo et al. (2025), Figure 1, panel E only: a photograph of a honeycomb worm that extended its tube with glass beads in the lab (cropped from the 2790 px Fig. 1 embedded in the Beilstein article PDF, Dec 8, 2026) Panel letter E and the scale bar cropped off (round 7, Dec 11, 2026)",
      "credit": "Duthoo et al. (2025), Beilstein Journal of Nanotechnology, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3762/bjnano.16.138",
      "card": false
@@ -25545,6 +25937,10 @@
      {
       "term": "Exploratory analysis",
       "plain": "An analysis not planned in advance, useful for ideas but weaker as evidence until tested again."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
      }
     ],
     "corrections": []
@@ -25975,6 +26371,18 @@
      {
       "term": "Frontal lobes",
       "plain": "The front parts of the brain; in an 1827 engraving of the brain's underside, the olfactory bulbs and tracts run along beneath them."
+     },
+     {
+      "term": "Cannabinoids",
+      "plain": "Chemicals that act on the body's cannabinoid system. Plant cannabinoids (phytocannabinoids) such as THC and CBD come mostly from the resin in the female flowers of the cannabis plant."
+     },
+     {
+      "term": "Receptor",
+      "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "Synapse",
+      "plain": "The tiny gap between the end of one nerve cell and the next cell, where neurotransmitters carry the signal across."
      }
     ],
     "safety": {
@@ -26549,6 +26957,14 @@
      {
       "term": "Active and passive distraction",
       "plain": "Active distraction means the child does something, such as play a game; passive means the child only watches or listens."
+     },
+     {
+      "term": "Post-traumatic stress disorder (PTSD)",
+      "plain": "A mental health disorder that can follow a frightening event, with symptoms such as flashbacks, nightmares and frightening thoughts."
+     },
+     {
+      "term": "Quality of life",
+      "plain": "A person's overall enjoyment of life, including well-being and the ability to carry out daily activities. Many trials measure it as an outcome."
      }
     ],
     "history_culture": [
@@ -27285,6 +27701,34 @@
      {
       "term": "Systematic review",
       "plain": "A study that searches for every paper on a question using set rules and then summarises what they found."
+     },
+     {
+      "term": "Ayahuasca",
+      "plain": "A brew from the Amazon made from a DMT-containing plant and the Banisteriopsis caapi vine, whose harmine and harmaline block MAO so the DMT can act."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Confounding (and correlation vs. causation)",
+      "plain": "A confounder is a third factor linked to both things being compared, which can make them look connected when one does not cause the other. For example, in one analysis heavy cannabis smoking was linked to lung cancer, but the link disappeared once cigarette smoking was taken into account."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "LSD (lysergic acid diethylamide)",
+      "plain": "A potent classic psychedelic that acts mainly on 5-HT2A receptors."
+     },
+     {
+      "term": "Pilot study",
+      "plain": "A first, usually small study of a new method or treatment, run to see whether a larger study is worth doing."
+     },
+     {
+      "term": "Set and setting",
+      "plain": "A person's mindset and expectations (set) and their physical, social and cultural surroundings (setting), both of which shape a drug experience."
      }
     ],
     "safety": {
@@ -27767,6 +28211,14 @@
      {
       "term": "Touch cortex (somatosensory cortex)",
       "plain": "The part of the cortex that processes touch signals sent up from the skin through the spinal cord and thalamus; in Cohen's 1997 study, pulses there disturbed Braille less than pulses over the visual cortex."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Visual cortex",
+      "plain": "The part of the cortex in the occipital lobe, at the back of the brain, that processes what the eyes see."
      }
     ],
     "corrections": [],
@@ -28503,6 +28955,18 @@
      {
       "term": "Support clique",
       "plain": "The small circle of close friends and family a person can rely on in a crisis, about five people on average."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Peer review",
+      "plain": "The checking of a study by other experts in the same field before a journal publishes it."
      }
     ],
     "history_culture": [
@@ -29174,6 +29638,34 @@
      {
       "term": "Stress hormone",
       "plain": "A hormone the body releases under stress, such as cortisol; the study's score left stress hormone markers out, though the original idea of allostatic load put them at its center."
+     },
+     {
+      "term": "Brainstem",
+      "plain": "The stalk at the base of the brain that connects to the spinal cord and runs vital functions such as breathing and heart rate. The medulla is its lowest part."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Hippocampus",
+      "plain": "A brain structure in the limbic system that is essential for learning and for forming new memories of facts and events. People with damage to the hippocampus have great difficulty forming new memories of this kind."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Inflammation",
+      "plain": "The body's protective response to injury or infection, which brings redness, swelling, heat and pain."
+     },
+     {
+      "term": "Post-traumatic stress disorder (PTSD)",
+      "plain": "A mental health disorder that can follow a frightening event, with symptoms such as flashbacks, nightmares and frightening thoughts."
+     },
+     {
+      "term": "Working memory",
+      "plain": "The short-term mental workspace that holds and handles information."
      }
     ],
     "safety": {
@@ -29966,6 +30458,18 @@
      {
       "term": "Chronic traumatic encephalopathy (CTE)",
       "plain": "A brain disease studied in people with repeated head impacts; a 2026 study found press releases on CTE research were often more certain about cause than the papers."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Effect size",
+      "plain": "How big a difference or link is, not just whether it exists. It is one of the main things that decide whether a result matters in practice."
+     },
+     {
+      "term": "Working memory",
+      "plain": "The short-term mental workspace that holds and handles information."
      }
     ],
     "history_culture": [
@@ -30415,6 +30919,22 @@
      {
       "term": "Approach motivation",
       "plain": "The urge to move toward or get something you want, such as a dessert."
+     },
+     {
+      "term": "Amygdala",
+      "plain": "An almond-shaped structure in the temporal lobe, part of the limbic system, that is important for emotional memory, such as learning to fear something. THC reduced its response to threatening faces in one study."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Effect size",
+      "plain": "How big a difference or link is, not just whether it exists. It is one of the main things that decide whether a result matters in practice."
+     },
+     {
+      "term": "Time perception",
+      "plain": "How the brain judges how much time has passed. In a lab study, THC made people overestimate elapsed time, less so in people who use cannabis frequently."
      }
     ],
     "safety": {
@@ -30489,13 +31009,6 @@
      "card": false
     },
     {
-     "where": "Slide 6",
-     "what": "Peukes et al. (2025), Figure 1, cropped: panel B, top row: a frozen grid square seen by fluorescence (cryoFM, green Psd95-GFP spots) and the same square by electron microscopy (cryoEM) (eLife)",
-     "credit": "Peukes et al. (2025), cropped from Fig. 1, CC BY",
-     "url": "https://doi.org/10.7554/eLife.100335",
-     "card": false
-    },
-    {
      "where": "Story 1",
      "what": "A second tomogram slice from the study: one tomogram slice of an ultra-fresh synapse, vesicles on the sending side and blue and green arrows at the two membranes, red box where density was measured (eLife); the unlabelled white scale square at the bottom right cut off (round 5)",
      "credit": "Peukes et al. (2025), eLife, cropped from Fig. 1, figure supplement 3 (CC BY 4.0)",
@@ -30511,8 +31024,8 @@
     },
     {
      "where": "Story 3",
-     "what": "Peukes et al. (2025), Figure 3, cropped: panel C, upper image: tomogram slice with many round vesicles on the sending side and the PreSM and PoSM labels at the gap, a polyhedral vesicle shaded orange (eLife); cut below the cryoCLEM inset and its unlabelled scale bar (round 5)",
-     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 3 (CC BY 4.0)",
+     "what": "Peukes et al. (2025), Figure 2, cropped: panel C, a tomographic slice through frozen mouse brain tissue: the sending membrane (PreSM, blue) and receiving membrane (PoSM, green) across the gap; 1026x740 at native size, panel letter and scale bar cropped off (eLife) (type: an electron micrograph)",
+     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 2 (CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     }
@@ -30615,6 +31128,10 @@
      {
       "term": "MAO inhibitor (monoamine oxidase inhibitor)",
       "plain": "Something that blocks monoamine oxidase (MAO), an enzyme that breaks down serotonin, dopamine and norepinephrine. Some antidepressants are MAO inhibitors."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
      }
     ],
     "could_be_wrong": [
@@ -30681,7 +31198,7 @@
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart drawn to scale for this post with packages/tools/chart.mjs from Moon et al. (2011), Fig. 3 and results: six months or more after bereavement, the pooled relative risk of death for widowed against married people was 1.15 (married = 1)",
+     "what": "Bar chart drawn to scale for this post with packages/tools/chart.mjs from Moon et al. (2011), Fig. 3 and results: six months or more after bereavement, the pooled relative risk of death for widowed against married people was 1.14 (married = 1)",
      "credit": "Chart: Ask a Neuroscientist, from Moon et al. (2011) data",
      "url": "https://doi.org/10.1371/journal.pone.0023465",
      "card": false
@@ -31286,6 +31803,10 @@
      {
       "term": "Cirrhosis",
       "plain": "A serious long-term liver disease; the 2022 review reports that about 18 percent of cases in a late 20th century Jamaican series were attributed to bush tea."
+     },
+     {
+      "term": "Alkaloids",
+      "plain": "A large group of nitrogen-containing compounds made by plants and some fungi. Caffeine and nicotine are alkaloids, and so are the active compounds in ayahuasca."
      }
     ],
     "safety": {
@@ -31841,6 +32362,14 @@
      {
       "term": "Human-family receptor (consensus OR52)",
       "plain": "An engineered receptor built from the shared pattern of one human odorant receptor family, OR52, which let scientists see the shape of a smell receptor holding octanoic acid."
+     },
+     {
+      "term": "Receptor",
+      "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "Odorant receptor (smell receptor, olfactory receptor)",
+      "plain": "A receptor on smell-sensing cells in the nose that detects odor molecules; each smell-sensing cell carries only one type, and each type detects a limited number of odors."
      }
     ],
     "history_culture": [
@@ -31942,8 +32471,8 @@
     },
     {
      "where": "Story 2",
-     "what": "Waziry et al. (2023) Fig. 2, bottom right panel only: mean change in DunedinPACE at 12 and 24 months with 95% CIs, eating less (CR, red triangles) below zero and usual diet (AL, blue circles) above",
-     "credit": "Waziry et al. (2023), Nature Aging, cropped from Fig. 2, CC BY",
+     "what": "Bar chart made for this post with chart.mjs: in the CALERIE trial, eating less (145 adults) slowed DunedinPACE about 2 to 3% over 2 years; usual diet (75) showed no clear change (Waziry et al., 2023)",
+     "credit": "Chart: Ask a Neuroscientist, from Waziry et al. (2023) data",
      "url": "https://doi.org/10.1038/s43587-022-00357-y",
      "card": false
     },
@@ -32542,6 +33071,14 @@
      {
       "term": "CRISPR gene editing",
       "plain": "A method of editing genes; it was one of three unfamiliar topics students had 35 minutes to learn, with or without ChatGPT, before a test."
+     },
+     {
+      "term": "Blockchain",
+      "plain": "A shared digital record of transactions, kept across many computers instead of by one central owner, so entries are very hard to change later."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
      }
     ],
     "corrections": [
@@ -33076,6 +33613,14 @@
      {
       "term": "Thyroid",
       "plain": "A gland whose health doctors check with a thyroid test; amiodarone, a heart rhythm drug, can harm it, so the hospital alert told doctors to order that test."
+     },
+     {
+      "term": "Drug interaction",
+      "plain": "A change in how a drug works when it is taken with certain other drugs, herbs or foods, or by people with certain conditions. It can make the drug stronger, weaker or cause unexpected effects."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
      }
     ],
     "law_policy": [
@@ -33526,6 +34071,46 @@
      {
       "term": "Stress hormone",
       "plain": "A hormone the body releases under stress, such as cortisol; in one small study, women hugging a phone cushion while talking showed a larger drop in it."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Cortisol",
+      "plain": "A hormone made by the adrenal glands and released in larger amounts during stress. It helps the body use sugar, protein and fat."
+     },
+     {
+      "term": "Crossover study",
+      "plain": "A trial in which every participant gets each treatment, in a different order, so people act as their own comparison."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Salience",
+      "plain": "How much something stands out from everything else and draws attention. Emotional salience is standing out because of emotional weight. A brain network centered on the insula and the anterior cingulate cortex picks out salient signals from inside and outside the body."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Virtual reality (VR)",
+      "plain": "Computer-made surroundings that feel like a real place. A group VR study produced ego-dissolving, connected states that scored like published psychedelic studies on its measures."
+     },
+     {
+      "term": "C-tactile afferents (CT, CTs)",
+      "plain": "Thin, slow nerve fibers in hairy skin that lack the fatty insulation called myelin and appear to be specialized for a caress."
      }
     ],
     "corrections": []
@@ -33771,6 +34356,14 @@
      {
       "term": "Autonomic nervous system: sympathetic and parasympathetic",
       "plain": "The automatic control system for heart rate, breathing and digestion. The sympathetic side speeds things up for action (fight or flight); the parasympathetic side slows the heart and supports rest and digestion."
+     },
+     {
+      "term": "TSH (thyroid stimulating hormone)",
+      "plain": "The pituitary's signal to the thyroid, telling it to release thyroid hormone."
+     },
+     {
+      "term": "Melatonin",
+      "plain": "A hormone whose evening rise marks the start of the body's night, so light studies use it to track the body clock."
      }
     ],
     "could_be_wrong": [
@@ -34213,6 +34806,46 @@
      {
       "term": "Moderate certainty",
       "plain": "A rating meaning the true effect is probably close to the estimate, though it could be quite different."
+     },
+     {
+      "term": "Chemotherapy",
+      "plain": "Treatment that uses drugs to stop the growth of cancer cells, by killing them or stopping them from dividing."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Evidence-based medicine",
+      "plain": "Care in which health workers combine the best research evidence with their own clinical experience and the patient's values to make decisions."
+     },
+     {
+      "term": "Hybrid (cannabis)",
+      "plain": "The offspring of two genetically different parents. Breeders make hybrids by crossing plants, for example a sativa type with an indica type."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Observational study",
+      "plain": "A study that watches and measures what happens without assigning a treatment. It can show links but not prove cause."
+     },
+     {
+      "term": "Odds ratio",
+      "plain": "A way of comparing how likely something is in one group with how likely it is in another. An odds ratio of 1 means no difference; above 1 means higher odds in the first group. It is often used in backward-looking (case-control) studies and shows a link, not a cause."
+     },
+     {
+      "term": "Peer review",
+      "plain": "The checking of a study by other experts in the same field before a journal publishes it."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Systemic",
+      "plain": "Affecting the whole body."
      }
     ],
     "law_policy": [
@@ -35131,6 +35764,34 @@
      {
       "term": "Stress hormone (cortisol)",
       "plain": "Cortisol, a hormone the body releases under stress; it rose reliably in stress studies, but the size of the rise did not predict the size of the memory effect."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Practice effect",
+      "plain": "Doing better on a test the second time simply because you have taken it before. It can make repeated testing look like improvement."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Working memory",
+      "plain": "The short-term mental workspace that holds and handles information."
+     },
+     {
+      "term": "COVID (COVID-19)",
+      "plain": "The disease behind the COVID-19 pandemic."
+     },
+     {
+      "term": "SNAP (food assistance)",
+      "plain": "The US Supplemental Nutrition Assistance Program, which helps people buy food."
      }
     ],
     "law_policy": [
@@ -35731,6 +36392,18 @@
      {
       "term": "Posterior superior temporal sulcus (pSTS)",
       "plain": "An area along the side of the brain that, with the dorsal medial prefrontal cortex, is tied to thinking about others; both were more active during joint attention in 32 people."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Prefrontal cortex",
+      "plain": "The front part of the cortex, involved in mood, thinking and perception. The strongest psychedelic effects are linked to activity here."
+     },
+     {
+      "term": "Virtual reality (VR)",
+      "plain": "Computer-made surroundings that feel like a real place. A group VR study produced ego-dissolving, connected states that scored like published psychedelic studies on its measures."
      }
     ],
     "corrections": [],
@@ -36162,6 +36835,10 @@
      {
       "term": "Haptic",
       "plain": "To do with touch and the feel of objects in the hand or mouth."
+     },
+     {
+      "term": "Effect size",
+      "plain": "How big a difference or link is, not just whether it exists. It is one of the main things that decide whether a result matters in practice."
      }
     ],
     "corrections": []
@@ -37033,6 +37710,34 @@
      {
       "term": "Obsessive-compulsive disorder (OCD)",
       "plain": "A mental disorder that, in a meta-analysis of 192 studies on when disorders first start, tends to begin in the late teens."
+     },
+     {
+      "term": "Comorbidity",
+      "plain": "Having two or more health conditions at the same time, such as a heart condition alongside a substance use disorder."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Facilitator (sitter)",
+      "plain": "A trained person who prepares, stays with and supports someone through a psychedelic session, as in clinical trials and group ceremonies."
+     },
+     {
+      "term": "General excise tax (GET)",
+      "plain": "Hawaii's general excise tax. Medical cannabis bought at licensed dispensaries carries the 4% rate; Honolulu, Kauai and Hawaii counties add a 0.5% surcharge, and Maui County does not."
+     },
+     {
+      "term": "Mindfulness",
+      "plain": "Awareness of present-moment experience with a kind, non-judging attitude. Mindfulness-Based Stress Reduction (MBSR) is an eight-week course built on it."
+     },
+     {
+      "term": "Self-report (patient-reported outcome)",
+      "plain": "Information that comes straight from the person, such as how they rate their own pain or sleep, rather than from a lab test or device."
      }
     ],
     "safety": {
@@ -37492,6 +38197,34 @@
      {
       "term": "ADHD",
       "plain": "A condition with inattentive traits, hyperactive or impulsive traits, or both; in a study of 43 children with ADHD, white noise helped the more inattentive and hurt the more hyperactive or impulsive."
+     },
+     {
+      "term": "Attention restoration theory (soft fascination)",
+      "plain": "The idea that time in nature can restore the ability to concentrate, because natural settings hold attention gently (soft fascination) and let effortful focus rest. A systematic review found only partial support."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Efficacy",
+      "plain": "How well a treatment, such as a drug or surgery, produces the helpful effect it is meant to have."
+     },
+     {
+      "term": "Pilot study",
+      "plain": "A first, usually small study of a new method or treatment, run to see whether a larger study is worth doing."
+     },
+     {
+      "term": "Post-traumatic stress disorder (PTSD)",
+      "plain": "A mental health disorder that can follow a frightening event, with symptoms such as flashbacks, nightmares and frightening thoughts."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Virtual reality (VR)",
+      "plain": "Computer-made surroundings that feel like a real place. A group VR study produced ego-dissolving, connected states that scored like published psychedelic studies on its measures."
      }
     ],
     "clinical": [
@@ -37968,6 +38701,30 @@
      {
       "term": "Bronchitis",
       "plain": "An illness of the airways; it is another of the complaints the same nineteenth-century menthol inhaler card listed."
+     },
+     {
+      "term": "Inflammation",
+      "plain": "The body's protective response to injury or infection, which brings redness, swelling, heat and pain."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Migraine",
+      "plain": "A recurring type of headache with moderate to severe throbbing pain, often on one side of the head, that can come with nausea and sensitivity to light and sound."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Receptor",
+      "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "Trigeminal nerve",
+      "plain": "The fifth cranial nerve, the main sensory nerve of the face and head. Migraine pain runs through its pain pathways."
      }
     ],
     "clinical": [
@@ -38435,6 +39192,54 @@
      {
       "term": "Constructionist theory of emotion",
       "plain": "The idea that the brain builds emotions from body signals and learned concepts, including emotion words."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Effect size",
+      "plain": "How big a difference or link is, not just whether it exists. It is one of the main things that decide whether a result matters in practice."
+     },
+     {
+      "term": "Emotion regulation",
+      "plain": "The ways people raise, lower or reshape the strength, length or expression of their emotions, on purpose or without thinking about it."
+     },
+     {
+      "term": "Facilitator (sitter)",
+      "plain": "A trained person who prepares, stays with and supports someone through a psychedelic session, as in clinical trials and group ceremonies."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Peer review",
+      "plain": "The checking of a study by other experts in the same field before a journal publishes it."
+     },
+     {
+      "term": "Post-traumatic stress disorder (PTSD)",
+      "plain": "A mental health disorder that can follow a frightening event, with symptoms such as flashbacks, nightmares and frightening thoughts."
+     },
+     {
+      "term": "Prefrontal cortex",
+      "plain": "The front part of the cortex, involved in mood, thinking and perception. The strongest psychedelic effects are linked to activity here."
+     },
+     {
+      "term": "Randomized controlled trial",
+      "plain": "A study that assigns people by chance to different treatments, such as a drug or a placebo, so the groups can be compared fairly."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
      }
     ],
     "clinical": [
@@ -38918,6 +39723,30 @@
      {
       "term": "MRI scanner",
       "plain": "The large scanner people lie in while it images the brain; in the Ganzfeld study it ran as functional MRI (fMRI) for 25 minutes and showed that the link between the thalamus and the visual cortex weakened."
+     },
+     {
+      "term": "Heart rate variability (HRV)",
+      "plain": "The beat-to-beat changes in heart rate, used to estimate vagal tone."
+     },
+     {
+      "term": "Migraine",
+      "plain": "A recurring type of headache with moderate to severe throbbing pain, often on one side of the head, that can come with nausea and sensitivity to light and sound."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Thalamus",
+      "plain": "A relay station deep in the brain that passes information from the senses on to other brain areas."
+     },
+     {
+      "term": "Virtual reality (VR)",
+      "plain": "Computer-made surroundings that feel like a real place. A group VR study produced ego-dissolving, connected states that scored like published psychedelic studies on its measures."
+     },
+     {
+      "term": "Visual cortex",
+      "plain": "The part of the cortex in the occipital lobe, at the back of the brain, that processes what the eyes see."
      }
     ],
     "safety": {
@@ -39324,6 +40153,26 @@
      {
       "term": "CH4",
       "plain": "The chemical formula for methane; in the minus one, plus one diagram it is one of the carbon gases, with CO2 and CO, booked as leaving a product at the end of its life."
+     },
+     {
+      "term": "Carbon dioxide equivalent (CO2e)",
+      "plain": "A way to add up the warming effect of different greenhouse gases by counting each as the amount of carbon dioxide that would warm the planet as much. Carbon footprints are given in this unit."
+     },
+     {
+      "term": "Hurds (shiv)",
+      "plain": "The chopped woody pieces of the hemp stalk (also called shive). Mixed with lime, they form hempcrete."
+     },
+     {
+      "term": "Lab accreditation (ISO/IEC 17025)",
+      "plain": "Certification that a testing lab meets a set standard for competence and quality. ISO/IEC 17025 is the international lab standard that New York and many other states require of cannabis testing labs."
+     },
+     {
+      "term": "Runoff (nutrient runoff)",
+      "plain": "Rain or irrigation water that flows off land into streams, lakes and the ocean. It can carry fertilizer with it."
+     },
+     {
+      "term": "Withdrawal",
+      "plain": "The physical and mental symptoms some people have when they suddenly stop or cut back a substance they have used heavily. Cannabis withdrawal can include sleep problems."
      }
     ],
     "law_policy": [
@@ -40172,6 +41021,26 @@
      {
       "term": "MRI scanner",
       "plain": "The large scanner people lie in while it images the brain; in its functional mode (fMRI) it tracks blood flow, which is how the blinking-squares study found a signal along the motion path."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Thalamus",
+      "plain": "A relay station deep in the brain that passes information from the senses on to other brain areas."
+     },
+     {
+      "term": "Visual cortex",
+      "plain": "The part of the cortex in the occipital lobe, at the back of the brain, that processes what the eyes see."
      }
     ],
     "history_culture": [
@@ -43147,6 +44016,10 @@
      {
       "term": "Circadian rhythm",
       "plain": "The body's roughly 24-hour cycle, set mainly by light and dark."
+     },
+     {
+      "term": "Observational study",
+      "plain": "A study that watches and measures what happens without assigning a treatment. It can show links but not prove cause."
      }
     ],
     "safety": {
@@ -43581,6 +44454,14 @@
      {
       "term": "Heterogeneity",
       "plain": "How much the results of the pooled studies differ from one another."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
      }
     ],
     "corrections": []
@@ -108202,6 +109083,10 @@
      {
       "term": "Trigeminal nerve",
       "plain": "The fifth cranial nerve, the main sensory nerve of the face and head. Migraine pain runs through its pain pathways."
+     },
+     {
+      "term": "Olfactory cortex (primary olfactory cortex)",
+      "plain": "The main smell area of the brain's outer layer, which receives smell signals relayed from the nose. Brain imaging has found its response fades quickly during a steady smell."
      }
     ],
     "safety": {
@@ -109284,6 +110169,10 @@
      {
       "term": "Systematic review",
       "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Suprachiasmatic nucleus (SCN)",
+      "plain": "A small cluster of brain cells that acts as the body's master clock, timing sleepiness, alertness, hunger and body temperature. Its natural cycle runs a little longer than a day."
      }
     ],
     "safety": {
@@ -110255,6 +111144,14 @@
      {
       "term": "LSD (lysergic acid diethylamide)",
       "plain": "A potent classic psychedelic that acts mainly on 5-HT2A receptors."
+     },
+     {
+      "term": "Fusiform gyrus",
+      "plain": "A ridge of brain tissue on the underside of the brain that holds the fusiform face area. Electrodes there picked up responses to face-like objects about 136 ms after they appeared."
+     },
+     {
+      "term": "MRI (magnetic resonance imaging)",
+      "plain": "A scanner that uses a strong magnet and radio waves to picture the inside of the body. Functional MRI (fMRI) tracks blood flow to show where the brain responds."
      }
     ],
     "safety": {
@@ -110775,6 +111672,14 @@
      {
       "term": "Systematic review",
       "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Temporal lobe (medial temporal lobe)",
+      "plain": "The part of each side of the brain near the ear. Its inner part, the medial temporal lobe, holds the brain's maps of space, where slow waves grew stronger near walls."
+     },
+     {
+      "term": "Gray matter",
+      "plain": "The parts of the brain and spinal cord that are rich in nerve cell bodies, such as the cortex. They look darker than white matter, which is mostly insulated nerve fibers (axons)."
      }
     ],
     "corrections": [
@@ -111236,6 +112141,26 @@
      {
       "term": "Ventral striatum",
       "plain": "A reward hub deep in the brain that responds to music and other rewards."
+     },
+     {
+      "term": "Dopamine receptor",
+      "plain": "A receptor that dopamine binds to. In a 2026 PET study of 15 people, a tracer for these receptors bound less in the striatum during music than in silence."
+     },
+     {
+      "term": "Identical twins (MZ, monozygotic)",
+      "plain": "Twins from one fertilized egg, who share nearly all their genes. In 9,169 Swedish twins, identical pairs were more alike than fraternal pairs in how much reward music gave them."
+     },
+     {
+      "term": "Fraternal twins (DZ, dizygotic)",
+      "plain": "Twins from two fertilized eggs, who share about half their genes on average, like other siblings. Comparing them with identical twins shows how much genes matter."
+     },
+     {
+      "term": "Opioid receptor",
+      "plain": "A receptor that the body's own opioids and opioid drugs bind to. A 2025 PET study found changes in its binding in reward regions during pleasurable music."
+     },
+     {
+      "term": "Orbitofrontal cortex",
+      "plain": "The part of the frontal lobe just above the eyes, involved in judging reward. Its blood flow rose as music chills grew stronger."
      }
     ],
     "safety": {
@@ -111671,6 +112596,14 @@
      {
       "term": "Virtual reality (VR)",
       "plain": "Computer-made surroundings that feel like a real place. A group VR study produced ego-dissolving, connected states that scored like published psychedelic studies on its measures."
+     },
+     {
+      "term": "Long COVID",
+      "plain": "Health problems that last for months after a COVID-19 infection; one trial cited here taught online awe sessions to 68 adults living with it."
+     },
+     {
+      "term": "Middle temporal gyrus",
+      "plain": "A ridge of brain tissue on the side of the head that helps match events to what we already know; in a 2022 scan study, awe clips lowered its activity."
      }
     ],
     "safety": {
@@ -111948,6 +112881,42 @@
      {
       "term": "Full-length receptor",
       "plain": "The whole receptor protein, not just one piece of it; Uchikawa and colleagues mapped the full-length insulin receptor with insulin bound at 3.2 angstroms."
+     },
+     {
+      "term": "Agonist",
+      "plain": "A molecule that binds to a receptor and turns it on, causing the same kind of action as the body's own messenger."
+     },
+     {
+      "term": "Antagonist",
+      "plain": "A molecule that binds to a receptor and blocks it, so the body's own messenger cannot act there."
+     },
+     {
+      "term": "Enzyme",
+      "plain": "A protein that speeds up a chemical reaction in the body, such as building or breaking down a messenger."
+     },
+     {
+      "term": "MAO inhibitor (monoamine oxidase inhibitor)",
+      "plain": "Something that blocks monoamine oxidase (MAO), an enzyme that breaks down serotonin, dopamine, norepinephrine and DMT. Some antidepressants are MAO inhibitors."
+     },
+     {
+      "term": "Metabolism",
+      "plain": "The chemical changes in cells and the body that make energy and the materials cells need, and that help clear toxic substances."
+     },
+     {
+      "term": "Reuptake",
+      "plain": "How a nerve cell pulls a chemical messenger back in after sending it, using a transporter protein. Blocking reuptake leaves more messenger in the gap between cells (the synapse)."
+     },
+     {
+      "term": "Real receptors",
+      "plain": "In this post, receptors shown from actual measurements (atomic structures in the Protein Data Bank or a published micrograph) rather than a drawn lock and key; they change shape when their messenger binds."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Adenylate cyclase",
+      "plain": "An enzyme further down the line from many G protein receptors; UniProt names it as one of the proteins whose activity the 5-HT1A receptor changes."
      }
     ],
     "corrections": []
@@ -112344,6 +113313,10 @@
      {
       "term": "Systematic review",
       "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Gaming disorder",
+      "plain": "A diagnosis for video gaming that a person cannot control and that harms daily life; it is listed in the World Health Organization's ICD-11, as Montag and colleagues note."
      }
     ],
     "safety": {
@@ -113508,89 +114481,51 @@
    "date": "2027-02-02",
    "time": "09:00 HST",
    "id": "PDAW06",
-   "title": "Layers of the earth: what striped patterns do to the eye",
+   "title": "What striped patterns do to the eye",
    "origin": {
     "kind": "main",
     "label": "The main source this post is built on",
-    "url": "https://www.psychedelics.design/award-winners/winner26-tractor-beam"
+    "url": "https://doi.org/10.3389/fnhum.2025.1723675"
    },
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
-   "research": [
-    {
-     "label": "Meidan, R., & Bonneh, Y. S. (2026). Pattern-induced visual discomfort and its cumulative effects revealed by pupillary measures. Frontiers in Human Neuroscience, 19, 1723675 (full text read Nov 8, 2026, Europe PMC PMC12819818, CC BY 4.0)",
-     "url": "https://doi.org/10.3389/fnhum.2025.1723675"
-    }
-   ],
-   "other": [
-    {
-     "label": "Psychedelics Design 2026, Day 2 awards session, my cleaned transcript (read Nov 8, 2026; machine-made)",
-     "url": "https://psychedelics.design/winners-gallery-2026"
-    }
-   ],
+   "research": [],
+   "other": [],
    "images": [
     {
      "where": "Slide 1",
-     "what": "A. Scott (USGS), Sedimentary rocks and stratigraphy in Capitol Reef National Park, Utah: red, gray and purple rock layers stacked in a cliff, the layers of the earth the founders named",
-     "credit": "Photo: A. Scott, USGS (public domain)",
-     "url": "https://www.usgs.gov/media/images/sedimentary-rocks-and-stratigraphy-capitol-reef-national-park",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
-     "what": "The organizer's winner page on Tractor Beam's founding editors",
-     "credit": "Text: Psychedelics Design, Tractor Beam winner page, all rights reserved (one sentence quoted)",
-     "url": "https://www.psychedelics.design/award-winners/winner26-tractor-beam",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Meidan & Bonneh (2026), Figure 1b, trace panel: pupil size over time while 70 adults viewed black stripes on brown at five widths, 0.36 to 4.97 cycles per degree (cpd); the finest stripes give the deepest dip",
-     "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 1, CC BY",
+     "what": "Meidan & Bonneh (2026), Figure 1, row b: the study's drawing of the stimuli (black stripes on brown, shown 2.5 s, with 1.5 s dark gaps) and pupil size over time for five stripe widths, 0.36 to 4.97 cycles per degree (cpd), 70 adults; the finest stripes give the deepest dip",
+     "credit": "Meidan & Bonneh (2026), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
     },
     {
-     "where": "Slide 4",
+     "where": "Slide 2",
      "what": "Discomfort rating (VD, 0 to 5) and pupil size change against stripe width (spatial frequency, log units) and against striped-area width: both rise in discomfort and pupil tightening",
      "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
     },
     {
-     "where": "Slide 5",
-     "what": "Meidan and Bonneh on pattern versus brightness in their discussion",
-     "credit": "Text: Meidan & Bonneh (2026), Frontiers in Human Neuroscience, CC BY 4.0",
-     "url": "https://doi.org/10.3389/fnhum.2025.1723675",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Meidan & Bonneh (2026), Figure 4, rows a and b: visual discomfort and resting (pre-stimulus) pupil size across repeated trials in the pilot and the main stripe-width test; discomfort rises and the pupil shrinks",
+     "where": "Slide 3",
+     "what": "Meidan & Bonneh (2026), Figure 4, rows c and d (the plots only), with its x axis (trial number): over repeated viewings of a striped screen, visual discomfort rose and the resting pupil shrank; cut at native size from the largest copy the journal serves (2209 px wide); panel letter cropped off",
      "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
     },
     {
-     "where": "Slide 7",
-     "what": "Meidan and Bonneh on the brown background in their methods",
-     "credit": "Text: Meidan & Bonneh (2026), Frontiers in Human Neuroscience, CC BY 4.0",
-     "url": "https://doi.org/10.3389/fnhum.2025.1723675",
-     "card": false
-    },
-    {
      "where": "Story 1",
-     "what": "Carol M. Highsmith, Cliffs of Capitol Reef National Park, Utah, photograph, between 1980 and 2006 (Library of Congress LC-HS503-675): red, white and purple rock layers stacked in a cliff, the layers of the earth",
-     "credit": "Photo: Carol M. Highsmith, Library of Congress",
-     "url": "https://www.loc.gov/item/2011630132/",
+     "what": "Meidan & Bonneh (2026), Figure 1b, the study's own drawing of the stimuli: black stripes on brown at three widths, each shown 2.5 s with 1.5 s dark gaps between",
+     "credit": "Meidan & Bonneh (2026), cropped from Fig. 1, CC BY",
+     "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience",
+     "what": "Meidan & Bonneh (2026), Figure 1b, trace panel: pupil size over time while 70 adults viewed black stripes on brown at five widths, 0.36 to 4.97 cycles per degree (cpd); the finest stripes give the deepest dip",
+     "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -113840,6 +114775,34 @@
      {
       "term": "Strata",
       "plain": "Layers of rock or soil laid down one on top of another over time."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Confidence interval",
+      "plain": "A range of values, worked out from study data, that is likely to hold the true value. A 95% confidence interval comes from a method that would capture the true value 95% of the time if the study were repeated many times. The interval also shows how uncertain the estimate is."
+     },
+     {
+      "term": "Effect size",
+      "plain": "How big a difference or link is, not just whether it exists. It is one of the main things that decide whether a result matters in practice."
+     },
+     {
+      "term": "Magnetoencephalography (MEG)",
+      "plain": "A brain-imaging method that records the tiny magnetic fields made by the brain's electrical activity, moment by moment."
+     },
+     {
+      "term": "Migraine",
+      "plain": "A recurring type of headache with moderate to severe throbbing pain, often on one side of the head, that can come with nausea and sensitivity to light and sound."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Visual cortex",
+      "plain": "The part of the cortex in the occipital lobe, at the back of the brain, that processes what the eyes see."
      }
     ],
     "safety": {
@@ -114956,6 +115919,10 @@
      {
       "term": "Systematic review",
       "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Genome (genomes)",
+      "plain": "An organism's full set of genes."
      }
     ],
     "safety": {
@@ -116593,6 +117560,14 @@
      {
       "term": "Co-creation",
       "plain": "A design method in which the people a project is about help make it."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Oral (edibles and capsules)",
+      "plain": "Taken by mouth and swallowed. Swallowed cannabis acts slowly and unevenly, because it is absorbed through the gut and processed by the liver first."
      }
     ],
     "corrections": [],
@@ -118387,6 +119362,10 @@
      {
       "term": "Synapse",
       "plain": "The tiny gap between the end of one nerve cell and the next cell, where neurotransmitters carry the signal across."
+     },
+     {
+      "term": "MAO inhibitor (monoamine oxidase inhibitor)",
+      "plain": "Something that blocks monoamine oxidase (MAO), an enzyme that breaks down serotonin, dopamine, norepinephrine and DMT. Some antidepressants are MAO inhibitors."
      }
     ],
     "corrections": []
@@ -119608,6 +120587,10 @@
      {
       "term": "Suprachiasmatic nuclei",
       "plain": "A pair of tiny clusters of cells in the hypothalamus that serve as the body's master clock and receive input from the melanopsin cells."
+     },
+     {
+      "term": "Cone",
+      "plain": "A light-sensing cell in the eye used for color and daylight vision."
      }
     ],
     "safety": {
@@ -120133,6 +121116,10 @@
      {
       "term": "REM sleep (dream sleep)",
       "plain": "The stage of sleep with rapid eye movements, when most dreaming happens; after long eastward trips, ring data showed its share of the night dropped for five to six days."
+     },
+     {
+      "term": "Lux",
+      "plain": "A measure of how much light reaches the eyes."
      }
     ],
     "safety": {
@@ -120493,6 +121480,10 @@
      {
       "term": "Hemp (legal definition)",
       "plain": "Under federal law, cannabis with no more than 0.3 percent THC. A 2025 law changes the test to total THC, including THCA, and excludes some intoxicating products. Part took effect November 12, 2026; the rest starts December 11, 2026."
+     },
+     {
+      "term": "Melatonin",
+      "plain": "A hormone whose evening rise marks the start of the body's night, so light studies use it to track the body clock."
      }
     ],
     "law_policy": [
@@ -120849,6 +121840,10 @@
      {
       "term": "Self-report (patient-reported outcome)",
       "plain": "Information that comes straight from the person, such as how they rate their own pain or sleep, rather than from a lab test or device."
+     },
+     {
+      "term": "COVID (COVID-19)",
+      "plain": "The disease behind the COVID-19 pandemic."
      }
     ],
     "safety": {
@@ -121218,6 +122213,34 @@
      {
       "term": "Quantitative review",
       "plain": "A review that counts and summarises the results of many studies on the same question."
+     },
+     {
+      "term": "Efficacy",
+      "plain": "How well a treatment, such as a drug or surgery, produces the helpful effect it is meant to have."
+     },
+     {
+      "term": "Grow lights (HPS, CMH and LED)",
+      "plain": "Lamps used to grow plants indoors. High-pressure sodium (HPS) lamps are cheap but hot and give mostly red and orange light; ceramic metal halide (CMH) lamps are another type; LEDs use less electricity and can be tuned."
+     },
+     {
+      "term": "Hybrid (cannabis)",
+      "plain": "The offspring of two genetically different parents. Breeders make hybrids by crossing plants, for example a sativa type with an indica type."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Photosynthesis",
+      "plain": "The process in which plants use light to turn water and carbon dioxide into sugars, giving off oxygen."
+     },
+     {
+      "term": "Synergy (synergistic)",
+      "plain": "When two or more drugs act together so that their combined effect is greater than the sum of their separate effects."
+     },
+     {
+      "term": "CO2 (carbon dioxide)",
+      "plain": "Carbon dioxide, a gas."
      }
     ],
     "history_culture": [
@@ -121617,6 +122640,26 @@
      {
       "term": "Long COVID",
       "plain": "Health problems that last after a COVID infection; the 2025 awe trial enrolled 68 adults across the United States who met the CDC criteria for it."
+     },
+     {
+      "term": "Chills (musical frisson)",
+      "plain": "Shivers or goosebumps during intensely moving music. They come with changes in heart rate, breathing and activity in the brain's reward areas."
+     },
+     {
+      "term": "Dance/movement therapy",
+      "plain": "The use of dance and movement as a form of therapy."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Virtual reality (VR)",
+      "plain": "Computer-made surroundings that feel like a real place. A group VR study produced ego-dissolving, connected states that scored like published psychedelic studies on its measures."
      }
     ],
     "safety": {
@@ -122672,6 +123715,10 @@
      {
       "term": "Bias correction",
       "plain": "A statistical method that tries to estimate what the average would be if the missing studies had been published."
+     },
+     {
+      "term": "Mantra",
+      "plain": "A word or phrase repeated in some kinds of meditation to hold the mind's focus."
      }
     ],
     "corrections": [],
@@ -123079,6 +124126,14 @@
      {
       "term": "Genome",
       "plain": "An organism's full set of genes; reading the Kalahari truffle's genome showed it alone among desert truffles carries both versions of the mating-type genes."
+     },
+     {
+      "term": "Fruiting body",
+      "plain": "The part of a fungus that grows above ground and holds its spores; as food it is called a mushroom."
+     },
+     {
+      "term": "Psychoactive",
+      "plain": "Describes a substance that changes mood, thinking or perception. Antidepressants, hallucinogens and anti-anxiety drugs are examples."
      }
     ],
     "safety": {
@@ -123425,6 +124480,14 @@
      {
       "term": "Umami",
       "plain": "The savoury taste, one of the five basic taste words in the colour matching study."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
      }
     ],
     "corrections": [],
@@ -123799,6 +124862,18 @@
      {
       "term": "Genome",
       "plain": "An organism's full set of genes; a 2022 genome study of the lacquer tree describes it as native to China and the Indian subcontinent."
+     },
+     {
+      "term": "Enzyme",
+      "plain": "A protein that speeds up a chemical reaction in the body, such as building or breaking down a messenger."
+     },
+     {
+      "term": "Oxidation",
+      "plain": "A chemical reaction that happens when a substance meets oxygen, such as rust or a cut apple turning brown. It breaks down THC and terpenes over time."
+     },
+     {
+      "term": "Systemic",
+      "plain": "Affecting the whole body."
      }
     ],
     "corrections": [],
@@ -124073,6 +125148,18 @@
      {
       "term": "G protein receptors (protein receptors)",
       "plain": "Receptors that pass their signal to a G protein inside the cell instead of opening a channel. The M4 acetylcholine receptor is one."
+     },
+     {
+      "term": "MAO inhibitor (monoamine oxidase inhibitor)",
+      "plain": "Something that blocks monoamine oxidase (MAO), an enzyme that breaks down serotonin, dopamine, norepinephrine and DMT. Some antidepressants are MAO inhibitors."
+     },
+     {
+      "term": "Serotonin",
+      "plain": "A chemical messenger involved in mood, perception, sleep and many body functions; most of the body's serotonin is in the gut."
+     },
+     {
+      "term": "Monoamine oxidase (MAO, oxidase)",
+      "plain": "An enzyme in the outer membrane of mitochondria that breaks down messengers such as serotonin, norepinephrine and dopamine."
      }
     ],
     "corrections": []
@@ -124930,6 +126017,74 @@
      {
       "term": "Chills",
       "plain": "Shivering and feeling cold. In the placebo-controlled myasthenia gravis trial, chills were one of the side effects seen on infusion days, with fever and headache."
+     },
+     {
+      "term": "Acetylcholine",
+      "plain": "A chemical messenger that nerve cells use to signal muscles, glands and other nerve cells; it is what tells skeletal muscles to contract."
+     },
+     {
+      "term": "Adverse event",
+      "plain": "An unwanted effect of a drug or other treatment. It can range from mild to life-threatening. Also called an adverse effect."
+     },
+     {
+      "term": "Case series",
+      "plain": "A report on a group of patients who were given a similar treatment, with details on each one. It has no comparison group."
+     },
+     {
+      "term": "Central nervous system (CNS)",
+      "plain": "The brain and spinal cord."
+     },
+     {
+      "term": "Cerebellum",
+      "plain": "A brain region at the back of the head that coordinates movement and balance."
+     },
+     {
+      "term": "Chemotherapy",
+      "plain": "Treatment that uses drugs to stop the growth of cancer cells, by killing them or stopping them from dividing."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Efficacy",
+      "plain": "How well a treatment, such as a drug or surgery, produces the helpful effect it is meant to have."
+     },
+     {
+      "term": "Enzyme",
+      "plain": "A protein that speeds up a chemical reaction in the body, such as building or breaking down a messenger."
+     },
+     {
+      "term": "Inflammation",
+      "plain": "The body's protective response to injury or infection, which brings redness, swelling, heat and pain."
+     },
+     {
+      "term": "Neuromuscular junction",
+      "plain": "The synapse where a nerve cell connects with a muscle."
+     },
+     {
+      "term": "Pilot study",
+      "plain": "A first, usually small study of a new method or treatment, run to see whether a larger study is worth doing."
+     },
+     {
+      "term": "Receptor",
+      "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Systemic",
+      "plain": "Affecting the whole body."
+     },
+     {
+      "term": "Multiple sclerosis (MS)",
+      "plain": "A disease of the brain and spinal cord that damages myelin, the protective coating around nerve cells, which slows or blocks nerve messages."
+     },
+     {
+      "term": "Natural experiment",
+      "plain": "A real-world event, such as a change in law in one place, that lets researchers compare before and after without running a controlled trial. Hawaii's market study used Guam's 2019 legalization this way."
      }
     ],
     "safety": {
@@ -125435,6 +126590,74 @@
      {
       "term": "Gray matter",
       "plain": "The parts of the brain and spinal cord that are rich in nerve cell bodies, such as the cortex. They look darker than white matter, which is mostly insulated nerve fibers (axons)."
+     },
+     {
+      "term": "Amygdala",
+      "plain": "An almond-shaped structure in the temporal lobe, part of the limbic system, that is important for emotional memory, such as learning to fear something."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Dendritic spines",
+      "plain": "Small knobs on a nerve cell's branches where connections (synapses) with other cells form."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Dopamine",
+      "plain": "A neurotransmitter tied to reward and motivation. It drives the brain's reward pathway."
+     },
+     {
+      "term": "Estrogen",
+      "plain": "A hormone that helps develop and maintain female sex characteristics. Its levels rise and fall across the menstrual cycle."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Hypothalamus",
+      "plain": "A brain area that controls body temperature, hunger and thirst and links the nervous system to the hormone system. It holds the body's main clock for sleep and wake cycles (the suprachiasmatic nucleus) and starts the hormonal stress response."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Oxytocin",
+      "plain": "A hormone and brain messenger made in the hypothalamus that is released during touch and closeness and is linked to social bonding and calm."
+     },
+     {
+      "term": "Receptor",
+      "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "Systemic",
+      "plain": "Affecting the whole body."
+     },
+     {
+      "term": "Working memory",
+      "plain": "The short-term mental workspace that holds and handles information."
+     },
+     {
+      "term": "Natural experiment",
+      "plain": "A real-world event, such as a change in law in one place, that lets researchers compare before and after without running a controlled trial. Hawaii's market study used Guam's 2019 legalization this way."
+     },
+     {
+      "term": "Cortical thickness (thin cortex, thick cortex)",
+      "plain": "How deep the cortex is from its surface to the white matter below."
+     },
+     {
+      "term": "Thyroid",
+      "plain": "A gland that makes thyroid hormones."
      }
     ],
     "safety": {
@@ -125799,6 +127022,18 @@
      {
       "term": "Attentional drift-diffusion model",
       "plain": "A maths model of choice in which evidence for each option builds up over time and builds faster for the option being looked at."
+     },
+     {
+      "term": "Observational study",
+      "plain": "A study that watches and measures what happens without assigning a treatment. It can show links but not prove cause."
+     },
+     {
+      "term": "Salience",
+      "plain": "How much something stands out from everything else and draws attention. Emotional salience is standing out because of emotional weight. A brain network centered on the insula and the anterior cingulate cortex picks out salient signals from inside and outside the body."
+     },
+     {
+      "term": "Pilot study",
+      "plain": "A first, usually small study of a new method or treatment, run to see whether a larger study is worth doing."
      }
     ],
     "history_culture": [
@@ -126368,6 +127603,50 @@
      {
       "term": "Diphenhydramine",
       "plain": "A drug given with metoclopramide as an IV mix in a Bronx emergency department trial, where the mix eased pain more than placebo within an hour, with more side effects."
+     },
+     {
+      "term": "Acupuncture",
+      "plain": "Inserting thin needles through the skin at specific points on the body to ease pain and other symptoms. It is a type of complementary medicine."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "CGRP (calcitonin gene-related peptide)",
+      "plain": "A signaling molecule released by nerves that is a main target of newer migraine medicines."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Effect size",
+      "plain": "How big a difference or link is, not just whether it exists. It is one of the main things that decide whether a result matters in practice."
+     },
+     {
+      "term": "Enzyme",
+      "plain": "A protein that speeds up a chemical reaction in the body, such as building or breaking down a messenger."
+     },
+     {
+      "term": "Hempcrete",
+      "plain": "An insulating building material made of hemp hurds and a binder, usually lime. It takes up and gives off moisture, which helps even out indoor humidity."
+     },
+     {
+      "term": "Odds ratio",
+      "plain": "A way of comparing how likely something is in one group with how likely it is in another. An odds ratio of 1 means no difference; above 1 means higher odds in the first group. It is often used in backward-looking (case-control) studies and shows a link, not a cause."
+     },
+     {
+      "term": "Open-label study",
+      "plain": "A study in which both the researchers and the participants know which treatment is being given. It is also called nonblinded."
+     },
+     {
+      "term": "Traumatic brain injury (TBI)",
+      "plain": "Damage to the brain caused by a sudden blow, jolt or other trauma. A concussion is one kind."
+     },
+     {
+      "term": "C-tactile fibers (C-tactile afferents, CT)",
+      "plain": "Nerve fibers in the skin that carry affective touch and respond best to gentle strokes at medium speed."
      }
     ],
     "clinical": [
@@ -127033,6 +128312,26 @@
      {
       "term": "Stress hormone",
       "plain": "A hormone the body releases under stress; cortisol is the main one, and fish given a slow-release cortisol implant kept raised blood levels for about a month."
+     },
+     {
+      "term": "Control group",
+      "plain": "In a study, the group that does not get the treatment being tested, so its results can be compared with the group that does. In a placebo-controlled study, the control group gets a placebo."
+     },
+     {
+      "term": "Dopamine",
+      "plain": "A neurotransmitter tied to reward and motivation. It drives the brain's reward pathway and helps make music pleasurable."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Neuron (nerve cell)",
+      "plain": "A cell that receives and sends messages through the nervous system using small electrical signals and chemical messengers."
+     },
+     {
+      "term": "Norepinephrine",
+      "plain": "A chemical that works as both a neurotransmitter and a hormone. It is linked to alertness and arousal and is released in response to stress."
      }
     ],
     "corrections": []
@@ -127448,6 +128747,42 @@
      {
       "term": "COVID (COVID-19)",
       "plain": "The COVID-19 pandemic; during it, some airline crews turned around after layovers of only 3 to 4 hours and in 2020 basketball teams played in an Orlando bubble where no team traveled."
+     },
+     {
+      "term": "Cortisol",
+      "plain": "A hormone made by the adrenal glands and released in larger amounts during stress. It helps the body use sugar, protein and fat."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Meta-analysis",
+      "plain": "A method that pools data from many studies on the same question to get a stronger overall answer."
+     },
+     {
+      "term": "Pilot study",
+      "plain": "A first, usually small study of a new method or treatment, run to see whether a larger study is worth doing."
+     },
+     {
+      "term": "Receptor",
+      "plain": "A molecule, usually a protein, on or inside a cell that a specific chemical messenger binds to, which sets off an effect in the cell. It is often pictured as a lock that only certain keys fit."
+     },
+     {
+      "term": "REM sleep",
+      "plain": "The sleep stage with rapid eye movements and the most vivid dreams. THC reduces it in the short term."
+     },
+     {
+      "term": "Serotonin",
+      "plain": "A chemical messenger involved in mood, perception, sleep and many body functions; most of the body's serotonin is in the gut."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Melatonin",
+      "plain": "A hormone whose evening rise marks the start of the body's night, so light studies use it to track the body clock."
      }
     ],
     "law_policy": [
@@ -127917,6 +129252,14 @@
      {
       "term": "Late positive potential",
       "plain": "A slow brain-wave over the top of the head that grows when a picture holds our attention because it matters to us."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Trypophobic (trypophobia)",
+      "plain": "Describes a person who scores above 31 on the Trypophobia Questionnaire, a 17-item scale of reactions to images of clustered holes."
      }
     ],
     "history_culture": [
@@ -128334,6 +129677,38 @@
      {
       "term": "MoMA PS1",
       "plain": "The New York museum space where the team showed a poster and prototype at the Biodesign Challenge summit in June 2025."
+     },
+     {
+      "term": "Chromosome",
+      "plain": "A thread-like package of DNA inside a cell. In cannabis and other plants with separate sexes, sex chromosomes help decide whether a plant is male or female."
+     },
+     {
+      "term": "Enzyme",
+      "plain": "A protein that speeds up a chemical reaction in the body, such as building or breaking down a messenger."
+     },
+     {
+      "term": "Metabolite",
+      "plain": "A substance made when the body breaks down a drug, food or its own tissue."
+     },
+     {
+      "term": "Mycelium",
+      "plain": "The root-like, growing body of a fungus. It can be grown through farm or paper waste to bind it into building materials."
+     },
+     {
+      "term": "Mycotoxins",
+      "plain": "Toxic chemicals made by some molds, which can contaminate cannabis that was grown or stored badly."
+     },
+     {
+      "term": "pH",
+      "plain": "A measure, on a scale of 0 to 14, of how acidic or basic something is. A pH of 7 is neutral; lower is more acidic and higher is more basic."
+     },
+     {
+      "term": "Relative humidity",
+      "plain": "How much water vapor the air holds compared with the most it could hold at that temperature, given as a percent."
+     },
+     {
+      "term": "Substrate (growing medium)",
+      "plain": "The material that plant roots or fungi grow in, such as soil, coco coir (coconut husk fiber), perlite or farm waste."
      }
     ],
     "law_policy": [
@@ -128965,6 +130340,22 @@
      {
       "term": "Infill",
       "plain": "Material packed between the parts of a frame that carries no weight of its own."
+     },
+     {
+      "term": "Carbon sequestration (carbon-negative)",
+      "plain": "Capturing carbon dioxide and storing it, for example in soil, forests or building materials, so it stays out of the air. A material is called carbon-negative when it stores more carbon than was released to make it."
+     },
+     {
+      "term": "Compressive strength",
+      "plain": "The most squeezing force a material can take before it fails, often given in megapascals (MPa). Hempcrete's is low, so it is used for insulation and infill walls, not to hold up a building."
+     },
+     {
+      "term": "Relative humidity",
+      "plain": "How much water vapor the air holds compared with the most it could hold at that temperature, given as a percent."
+     },
+     {
+      "term": "CO2 (carbon dioxide)",
+      "plain": "Carbon dioxide, a gas."
      }
     ],
     "law_policy": [
@@ -129564,6 +130955,62 @@
      {
       "term": "Acridine",
       "plain": "A breakdown product that fungi made from the epilepsy drug carbamazepine in treated biosolids; it scored as more hazardous than the drug it came from."
+     },
+     {
+      "term": "Anti-inflammatory drugs (NSAIDs)",
+      "plain": "Medicines that reduce inflammation. Nonsteroidal anti-inflammatory drugs (NSAIDs), such as aspirin and ibuprofen, ease pain, swelling and fever; side effects can include bleeding and stomach, kidney and heart problems."
+     },
+     {
+      "term": "Antidepressant",
+      "plain": "A drug used to treat depression. Trazodone is one example."
+     },
+     {
+      "term": "Enzyme",
+      "plain": "A protein that speeds up a chemical reaction in the body, such as building or breaking down a messenger."
+     },
+     {
+      "term": "Fruiting body",
+      "plain": "The part of a fungus that grows above ground and holds its spores; as food it is called a mushroom."
+     },
+     {
+      "term": "Heavy metals",
+      "plain": "Metals such as lead and cadmium. Cannabis plants can soak them up and store them throughout the plant, so labs test for them."
+     },
+     {
+      "term": "Mycelium",
+      "plain": "The root-like, growing body of a fungus. It can be grown through farm or paper waste to bind it into building materials."
+     },
+     {
+      "term": "Pesticides",
+      "plain": "Chemicals used to kill insects and other pests. Labs test cannabis for pesticide residues, which can carry into extracts and oils."
+     },
+     {
+      "term": "Pleurotus ostreatus (oyster mushroom)",
+      "plain": "An edible mushroom that grows in shelf-like layers on logs and stumps. It does not make psilocybin and is used to grow mycelium materials."
+     },
+     {
+      "term": "Psychoactive",
+      "plain": "Describes a substance that changes mood, thinking or perception. Antidepressants, hallucinogens and anti-anxiety drugs are examples."
+     },
+     {
+      "term": "Remediation",
+      "plain": "Treating a failed batch, for example with radiation, so it can pass a microbial test."
+     },
+     {
+      "term": "Soil organic matter",
+      "plain": "The part of soil made of plant and animal remains at different stages of decay, plus soil organisms. It helps soil hold water."
+     },
+     {
+      "term": "Substrate (growing medium)",
+      "plain": "The material that plant roots or fungi grow in, such as soil, coco coir (coconut husk fiber), perlite or farm waste."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "CO2 (carbon dioxide)",
+      "plain": "Carbon dioxide, a gas."
      }
     ],
     "safety": {
@@ -129936,6 +131383,38 @@
      {
       "term": "Retinal ganglion cells (melanopsin-containing)",
       "plain": "A sparse set of cells in the retina, not the rods and cones, that hold the pigment melanopsin and carry most of the light signal to the body clock."
+     },
+     {
+      "term": "Depression (major depressive disorder)",
+      "plain": "A mental health condition with ongoing sadness, loss of energy and loss of pleasure that makes daily life hard. It can also bring feelings of worthlessness, changes in sleep or eating, and thoughts of death."
+     },
+     {
+      "term": "Hormone",
+      "plain": "A substance made by a gland that travels in the blood and changes how certain cells or organs work. Cortisol and melatonin are hormones."
+     },
+     {
+      "term": "Hypothalamus",
+      "plain": "A brain area that controls body temperature, hunger and thirst and links the nervous system to the hormone system. It holds the body's main clock for sleep and wake cycles (the suprachiasmatic nucleus) and starts the hormonal stress response."
+     },
+     {
+      "term": "Insomnia",
+      "plain": "Ongoing trouble falling asleep or getting enough sleep."
+     },
+     {
+      "term": "Serotonin",
+      "plain": "A chemical messenger involved in mood, perception, sleep and many body functions; most of the body's serotonin is in the gut."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Cone",
+      "plain": "A light-sensing cell in the eye used for color and daylight vision."
+     },
+     {
+      "term": "Melatonin",
+      "plain": "A hormone whose evening rise marks the start of the body's night, so light studies use it to track the body clock."
      }
     ],
     "safety": {
