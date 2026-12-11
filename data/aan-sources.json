@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-11",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -13766,13 +13766,6 @@
     },
     {
      "where": "Slide 7",
-     "what": "Harlow (1958), The Nature of Love, on the wire and cloth mother surrogates",
-     "credit": "Text: Harlow (1958), American Psychologist, via Classics in the History of Psychology, public domain",
-     "url": "https://psychclassics.yorku.ca/Harlow/love.htm",
-     "card": false
-    },
-    {
-     "where": "Slide 8",
      "what": "Master MZ, The Embrace, engraving on laid paper, 1503, accession 1943.3.182",
      "credit": "Master MZ, National Gallery of Art, Washington, Rosenwald Collection (public domain)",
      "url": "https://www.nga.gov/artworks/3394-embrace",
@@ -13787,8 +13780,8 @@
     },
     {
      "where": "Story 2",
-     "what": "Packheiser et al. (2024), Figure 1: the review's search flow, from the records screened to the 137 studies in the systematic review",
-     "credit": "Packheiser et al. (2024), Nature Human Behaviour, Fig. 1, CC BY",
+     "what": "Chart drawn to scale from Packheiser et al. (2024): in adults, touch from a familiar person (Hedges' g 0.51) and from a health care professional (0.50) helped about equally, against no touch",
+     "credit": "Chart: Ask a Neuroscientist, from Packheiser et al. (2024) data",
      "url": "https://doi.org/10.1038/s41562-024-01841-8",
      "card": false
     },
@@ -18774,7 +18767,7 @@
      "url": "https://www.inaturalist.org/observations/103850384"
     },
     {
-     "label": "iNaturalist observations 69016594 (Zac Peterson), 37201380 (Andrea Poggi) and 154178280 (Sergey Khm), photos CC BY (records read Dec 8, 2026)",
+     "label": "iNaturalist observations 69016594 (Zac Peterson) and 100087850 (Valentina Caviglia), photos CC BY (records read Dec 8, 2026)",
      "url": "https://www.inaturalist.org/observations/69016594"
     }
    ],
@@ -18788,41 +18781,34 @@
     },
     {
      "where": "Slide 2",
-     "what": "A European starling on a lawn of daisies, iNaturalist observation 154178280 by Sergey Khm, Quartiere Pinciano, Rome, Apr 7, 2023 (photo 266368818, 906 x 680 original, shown at its true size or smaller; a starling in Rome, not the Termini roost the team filmed)",
-     "credit": "Photo: Sergey Khm, iNaturalist (CC BY)",
-     "url": "https://www.inaturalist.org/observations/154178280",
+     "what": "A starling flock in flight over pines in Rome, photo 166999600 of iNaturalist observation 100087850 by Valentina Caviglia, Rome, Nov 2, 2021",
+     "credit": "Photo: Valentina Caviglia, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/100087850",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "A tight winter flock of European starlings, iNaturalist observation 37201380 by Andrea Poggi, Sapienza University, Rome, Jan 2, 2020",
-     "credit": "Photo: Andrea Poggi, iNaturalist (CC BY)",
-     "url": "https://www.inaturalist.org/observations/37201380",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "European starlings in flight, iNaturalist observation 392679339 by ivychordata, Pinery Provincial Park, Ontario, Aug 18, 2026",
      "credit": "Photo: ivychordata, iNaturalist (CC0)",
      "url": "https://www.inaturalist.org/observations/392679339",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "A starling flock over Rome, iNaturalist observation 103850384 by andrawaag, Colonna, Rome, Dec 28, 2021",
      "credit": "Photo: andrawaag, iNaturalist (CC0)",
      "url": "https://www.inaturalist.org/observations/103850384",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Bar chart drawn to scale for this post from Ballerini et al. (2008) Fig. 4, every value labelled: stragglers as a share of all the groups the flock ended up in after a simulated attack, 43% under a distance rule and 5% under a fixed-number rule",
      "credit": "Chart: Ask a Neuroscientist, from Ballerini et al. (2008) data",
      "url": "https://doi.org/10.1073/pnas.0711437105",
      "card": false
     },
     {
-     "where": "Slide 7",
+     "where": "Slide 6",
      "what": "A starling flock at dusk, iNaturalist observation 199914805 by bitsandbugs, Bedford, England, Feb 20, 2024",
      "credit": "Photo: bitsandbugs, iNaturalist (CC0)",
      "url": "https://www.inaturalist.org/observations/199914805",
@@ -18837,10 +18823,10 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Ballerini et al. (2008), PNAS 105(4):1232",
+     "what": "Bar chart drawn to scale for this post from Ballerini et al. (2008) Fig. 4, every value labelled: stragglers as a share of all the groups the flock ended up in after a simulated attack, 43% under a distance rule and 5% under a fixed-number rule",
+     "credit": "Chart: Ask a Neuroscientist, from Ballerini et al. (2008) data",
      "url": "https://doi.org/10.1073/pnas.0711437105",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -20754,10 +20740,10 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Pontzer et al. (2012), PLOS ONE",
+     "what": "Bar chart drawn to scale for this post, every value labelled: activity level (PAL) of Hadza men 2.26 and Western men 1.81, Hadza women 1.78 and Western women 1.68, from the study's results text",
+     "credit": "Chart: Ask a Neuroscientist, from Pontzer et al. (2012) data",
      "url": "https://doi.org/10.1371/journal.pone.0040503",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -27878,15 +27864,15 @@
     },
     {
      "where": "Story 2",
-     "what": "From the highlights of Duan and colleagues' 2026 study",
-     "credit": "Text: Duan et al. (2026), Brain Sciences, CC BY",
+     "what": "Duan et al. (2026) Fig. 4, P300 amplitude panel, the box plots only: P300 amplitude for tone, own-name and reversed-speech deviants in 38 adults, with the own name highest; the panel title, the statistics line and the significance bracket are cropped off (Dec 8, 2026)",
+     "credit": "Duan et al. (2026), Brain Sciences, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.3390/brainsci16060608",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Williamson, Bailey and Ward (2025) Fig. 3: sound-color synaesthesia prevalence in musicians and non-musicians at one to four cut-offs, from about 7.3% to 1.3% and 2.6% to 0.3% (the CC BY figure)",
-     "credit": "Williamson, Bailey and Ward (2025), Perception, cropped from Fig. 3, CC BY",
+     "what": "Fig. 1 (pooled panel only) from Williamson, Bailey and Ward (2025): prevalence of each kind of synaesthesia (GCS letters as colors, SoundCol sounds as colors, SSS sequences in space, Any Syn any kind) in musicians and non-musicians, higher in musicians for every kind (cropped from the CC BY figure)",
+     "credit": "Williamson, Bailey and Ward (2025), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1177/03010066251390106",
      "card": false
     }
@@ -30511,21 +30497,21 @@
     },
     {
      "where": "Story 1",
-     "what": "A second tomogram slice from the study: one tomogram slice of an ultra-fresh synapse, vesicles on the sending side and blue and green arrows at the two membranes, red box where density was measured (eLife)",
+     "what": "A second tomogram slice from the study: one tomogram slice of an ultra-fresh synapse, vesicles on the sending side and blue and green arrows at the two membranes, red box where density was measured (eLife); the unlabelled white scale square at the bottom right cut off (round 5)",
      "credit": "Peukes et al. (2025), eLife, cropped from Fig. 1, figure supplement 3 (CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Peukes et al. (2025), eLife",
+     "what": "Peukes et al. (2025), Figure 4, cropped: panel D: 3D model of a receiving (postsynaptic) compartment, its cleft membrane green and the rest gray, with ionotropic glutamate receptor clusters coloured magenta, orange and yellow and the sending cleft membrane cyan (eLife)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Peukes et al. (2025), Figure 3, cropped: panel C, upper image: tomogram slice with many round vesicles on the sending side and the PreSM and PoSM labels at the gap, a polyhedral vesicle shaded orange (eLife)",
+     "what": "Peukes et al. (2025), Figure 3, cropped: panel C, upper image: tomogram slice with many round vesicles on the sending side and the PreSM and PoSM labels at the gap, a polyhedral vesicle shaded orange (eLife); cut below the cryoCLEM inset and its unlabelled scale bar (round 5)",
      "credit": "Peukes et al. (2025), eLife, cropped from Fig. 3 (CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
@@ -30709,10 +30695,10 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology",
-     "url": "https://doi.org/10.3389/fpsyg.2022.750245",
-     "card": true
+     "what": "Sheila Holifield, Veterans on a forest bathing walk, Bankhead National Forest, photograph, 2024 (USDA Forest Service feature Soothing the soul; seen from behind)",
+     "credit": "Photo: Sheila Holifield, USDA Forest Service (public domain)",
+     "url": "https://www.fs.usda.gov/about-agency/features/soothing-soul",
+     "card": false
     },
     {
      "where": "Story 3",
@@ -31956,15 +31942,15 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Waziry et al. (2023), Nature Aging",
+     "what": "Waziry et al. (2023) Fig. 2, bottom right panel only: mean change in DunedinPACE at 12 and 24 months with 95% CIs, eating less (CR, red triangles) below zero and usual diet (AL, blue circles) above",
+     "credit": "Waziry et al. (2023), Nature Aging, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.1038/s43587-022-00357-y",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Illustration made for this post, drawn in code by Claude, persona Field-journal watercolourist: a slider inviting the reader to the post's interactive page",
-     "credit": "Belsky et al. (2022), eLife",
+     "what": "Bar chart drawn to scale for this post from Belsky et al. (2022): the slowest Dunedin Study member aged 0.40 and the fastest 2.44 biological years per calendar year, both values labelled",
+     "credit": "Chart: Ask a Neuroscientist, from Belsky et al. (2022) data",
      "url": "https://doi.org/10.7554/eLife.73420",
      "card": false
     }
@@ -33641,16 +33627,16 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Rogers et al. (2024), Frontiers in Toxicology",
-     "url": "https://doi.org/10.3389/ftox.2024.1408808",
-     "card": true
+     "what": "MCT8 holding thyroxine (RCSB PDB 9FKN, Tassinari et al., 2025): the human transporter as a deep teal ribbon crossing the membrane, thyroxine as orange spheres in its center; the nanobody of the deposited complex is left out",
+     "credit": "RCSB PDB 9FKN (Tassinari et al., 2025) (CC0)",
+     "url": "https://doi.org/10.2210/pdb9fkn/pdb",
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Rogers et al. (2024), Figure 1, cropped: panel C: a grown human thyroid microtissue stained for cell edges (green) and nuclei (orange), an arrow on its empty center; 50 micrometer scale bar (Frontiers in Toxicology)",
-     "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1, CC BY 4.0",
-     "url": "https://doi.org/10.3389/ftox.2024.1408808",
+     "what": "Thyroid hormone receptor alpha holding T3 (RCSB PDB 2H79, Nascimento et al., 2006): the receptor's hormone-binding part as a green ribbon, with T3 as orange spheres inside",
+     "credit": "RCSB PDB 2H79 (Nascimento et al., 2006) (CC0)",
+     "url": "https://doi.org/10.2210/pdb2h79/pdb",
      "card": false
     }
    ],
@@ -111292,10 +111278,10 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Sturm et al. (2022), Emotion",
-     "url": "https://doi.org/10.1037/emo0000876",
-     "card": true
+     "what": "Yosemite Valley from Discovery View, photo Brian Grogan / HAER, Library of Congress",
+     "credit": "Photo: Brian Grogan, Historic American Engineering Record, Library of Congress (public domain)",
+     "url": "https://www.loc.gov/resource/hhh.ca1920.photos.190790p",
+     "card": false
     },
     {
      "where": "Story 3",
@@ -116271,34 +116257,27 @@
     },
     {
      "where": "Slide 3",
-     "what": "From the DDW press kit for Eco-Amnesia",
-     "credit": "Text: Dutch Design Week press kit, Eco-Amnesia (2025)",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/eco-amnesia-op-zoek-naar-verloren-perspectieven",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "A Malaise trap in a German reserve",
      "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0185809",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Flying insect biomass by year",
      "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0185809",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Bar chart drawn to scale for this post from Soga & Gaston (2024) Table 2, every value labelled, no icons: of 77 perception measures, how many found older people with the higher environmental baseline (55), how many unclear (13) and how many younger (9)",
      "credit": "Chart: Ask a Neuroscientist, from Soga & Gaston (2024) data",
      "url": "https://doi.org/10.1093/biosci/biae068",
      "card": false
     },
     {
-     "where": "Slide 7",
+     "where": "Slide 6",
      "what": "Question cards at the exhibition, photo Almicheal Fraay / Dutch Design Week",
      "credit": "Photo: Almicheal Fraay / Dutch Design Week",
      "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54901788594/",
@@ -116313,10 +116292,10 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Hallmann et al. (2017), PLOS ONE",
+     "what": "A Malaise trap in a German reserve",
+     "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0185809",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
