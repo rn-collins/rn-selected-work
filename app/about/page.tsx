@@ -9,7 +9,7 @@ import { GITHUB_PROFILE, projectCountLine, publicCodeCount } from "../../lib/bui
 export const metadata: Metadata = {
   title: "About RN Collins",
   description:
-    "RN Collins: science x design x law x tech. I'm a neuroscientist, technologist, educator, and producer. As a content creator, I meet people where they're at.",
+    "RN Collins: neuroscientist, builder and knowledge content creator. I meet people where they're at.",
   alternates: { canonical: "/about" },
 };
 
@@ -25,10 +25,9 @@ export default function Page() {
           <br />
           <em>wherever it leads.</em>
         </h1>
-        <p className="tagline">science x design x law x tech</p>
+        <p className="tagline">Neuroscientist, builder and knowledge content creator</p>
         <p>
-          I&apos;m a neuroscientist, technologist, educator, and producer. As a content creator, I meet people where
-          they&apos;re at.
+          I meet people where they&apos;re at.
         </p>
         <p>
           I&apos;m RN Collins. I live in Honolulu, Hawaiʻi, and have an M.S. in Anatomy &amp; Neurobiology. I’m also a law student
