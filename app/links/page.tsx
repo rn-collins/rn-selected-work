@@ -48,7 +48,6 @@ function handle(url: string) {
 
 // Every character as an HTML entity: the address works for people and mail apps, with or without JavaScript,
 // and is not plain text for simple scrapers.
-const entities = (t: string) => Array.from(t, (c) => `&#${c.codePointAt(0)};`).join("");
 
 function Row({ e, primary = false }: { e: Entry; primary?: boolean }) {
   if (e.confirm) return null;
@@ -154,6 +153,7 @@ export default function LinksPage() {
           </ul>
           <ul className={s.rows} style={{ borderTop: 0 }}>
             <Row e={hub.workWithMe as Entry} primary />
+            <Row e={hub.ddwCase} />
             <Row e={{ label: "Media kit and rate card", url: "/media-kit", note: "Every service and price" }} />
             <Row e={{ ...hub.rn.site, note: `${sites.length} sites, research, builds and writing` }} />
             <Row e={hub.linkedin} />
@@ -200,17 +200,12 @@ export default function LinksPage() {
           </ul>
         </section>
 
-        <section className={s.section} aria-labelledby="email">
-          <h2 id="email" className={s.label}>Email</h2>
+        <section className={s.section} aria-labelledby="reach">
+          <h2 id="reach" className={s.label}>Reach me</h2>
           <ul className={s.rows}>
-            {hub.email.map((m) => (
-              <li
-                key={m.label}
-                dangerouslySetInnerHTML={{
-                  __html: `<a class="${s.row}" href="${entities(`mailto:${m.address}`)}"><span class="${s.rowL}">${m.label.replace(/&/g, "&amp;")}</span><span class="${s.rowN}">${entities(m.address)}</span><span class="${s.arr}" aria-hidden="true">→</span></a>`,
-                }}
-              />
-            ))}
+            <Row e={{ label: "Message me on Instagram", url: "https://www.instagram.com/rn_collins/", note: "@rn_collins, the quickest reply" }} />
+            <Row e={{ label: "Message me on LinkedIn", url: hub.linkedin.url, note: "introductions and business" }} />
+            <Row e={{ label: "All the ways to reach me", url: "/contact" }} />
           </ul>
         </section>
 

@@ -118,12 +118,12 @@ export default function NSAGCaseStudy() {
       <section className="culturalystAnswer">
         <div className="shell answergrid">
           <section><p className="eyebrow">NSAG</p><p>The framework itself, and my research-based practice that helps organizations put it to work.</p></section>
-          <section><p className="eyebrow">Aloha AI</p><p>My AI strategy and building practice. It can build NSAG tools, but NSAG is separate from it.</p></section>
-          <section><p className="eyebrow">RN Builds + Institutions of One</p><p>RN Builds is the developing public workbench. Institutions of One is a separate framework about independent capability, ownership, relationships, evidence, and portable infrastructure.</p></section>
+          <section><p className="eyebrow">Aloha AI</p><p>The site for my AI strategy and build work. It can hold NSAG tools, but NSAG is separate from it.</p></section>
+          <section><p className="eyebrow">Builds exhibition + Institutions of One</p><p>The builds exhibition is the developing public workbench. Institutions of One is a separate framework about independent capability, ownership, relationships, evidence, and portable infrastructure.</p></section>
         </div>
       </section>
 
-      <footer className="footer"><div className="shell footergrid"><div><p className="eyebrow">Next step</p><h2>See NSAG<br /><em>in use.</em></h2></div><div className="contact"><a href="https://nsag-site.vercel.app/" target="_blank" rel="noreferrer">Explore NSAG ↗</a><Link href="/">Return to selected work →</Link></div></div></footer>
+      <footer className="footer"><div className="shell footergrid"><div><p className="eyebrow">Next step</p><h2>See NSAG<br /><em>in use.</em></h2></div><div className="contact"><a href="https://nsag-site.vercel.app/" target="_blank" rel="noreferrer">Explore NSAG ↗</a><Link href="/">Back to the home page →</Link></div></div></footer>
     </main>
   );
 }

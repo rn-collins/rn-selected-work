@@ -6,7 +6,7 @@ import { BuildRoster } from "../../../components/build-roster";
 export const metadata: Metadata = {
   title: "Aloha AI",
   description:
-    "Aloha AI is my practice for AI courses, decision tools and hands-on help for organizations adopting AI. This page lists every tool built under it and its real status.",
+    "Aloha AI is a site I built for AI courses, decision tools and hands-on help for organizations adopting AI. This page lists every tool built for it and its real status.",
   alternates: { canonical: "/initiatives/aloha-ai" },
 };
 
@@ -17,8 +17,8 @@ export default function Page() {
         <p className="eyebrow">My initiative · in development</p>
         <h1>Aloha AI</h1>
         <p>
-          Aloha AI offers AI courses, decision tools and hands-on help for organizations,
-          as part of my practice. Its claim is narrow: most organizations adopting AI
+          Aloha AI is a site I built for AI courses, decision tools and hands-on help for
+          organizations. Its claim is narrow: most organizations adopting AI
           don’t have a technology problem. They have a decision problem, and the work that
           makes the decision good happens before anyone picks a vendor.
         </p>
@@ -51,7 +51,7 @@ export default function Page() {
       </section>
 
       <BuildRoster
-        heading="What Aloha AI has built so far."
+        heading="What I’ve built for Aloha AI so far."
         intro="Every link below loaded the last time I updated the full list of my builds. Two are prototypes and one is a proposal, and each is labeled that way."
         repos={[
           "aloha-ai-consulting",
@@ -115,11 +115,11 @@ export default function Page() {
           <div>
             <h2>Two initiatives, one of which builds for the other.</h2>
             <p>
-              Aloha AI is my client-facing strategy and build practice. The Neurocognitive
-              Systems Advisory Group (NSAG) is my research-led practice for designing how
-              organizations work. They’re kept separate on purpose: Aloha AI may build tools
-              that put NSAG work into practice, but an Aloha AI tool is not an NSAG finding,
-              and neither one borrows the other’s evidence.
+              Aloha AI is the site for my client-facing AI strategy and build work. The
+              Neurocognitive Systems Advisory Group (NSAG) is my research-led work on designing
+              how organizations work. They’re kept separate on purpose: an Aloha AI tool may
+              put NSAG work into practice, but it is not an NSAG finding, and neither one
+              borrows the other’s evidence.
             </p>
             <Link href="/initiatives/nsag">See the NSAG initiative →</Link>
           </div>

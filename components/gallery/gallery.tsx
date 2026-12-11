@@ -100,6 +100,8 @@ export function Gallery() {
             <span className="tix">
               <Link href="/work">Work</Link><Link href="/writing">Writing</Link><Link href="/about">About</Link><Link href="/archive">Archive</Link>
               <button type="button" className="snd" aria-pressed="false">Sound off</button>
+              {/* Links: handles, media kit and contact card in one place (RN, Dec 10, 2026). */}
+              <Link href="/links">Links</Link>
               <Link className="h" href="/work-with-me">Work with me</Link>
             </span>
           </nav>
@@ -107,7 +109,7 @@ export function Gallery() {
             <div className="tv">
               <div className="screen">
                 <span className="rec"><i />REC</span><span className="tc">00:00:05:00</span>
-                <p className="who">RN Collins · science x design x law x tech</p>
+                <p className="who">RN Collins · Neuroscientist, builder and knowledge content creator</p>
                 <h1>TIL, but <span className="x">every fact<Under /></span> has a source.</h1>
                 <p className="intro">I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also help small businesses and creatives integrate AI as their COO.</p>
                 <p className="herocta"><Link className="btn" href="/work-with-me">Work with me →</Link><a className="seework" href="#work">See the work ↓</a></p>
@@ -319,7 +321,7 @@ export function Gallery() {
           <span className="plaque">Room {room()} · <b>TL;DR</b></span>
           <h2>I write <i>a lot.</i></h2>
           <p className="lede">{pieceCount} published pieces across {outlets.length} publications{zs.length ? ", and two zines a week" : ""}.</p>
-          {zs.length > 0 && <div className="rack">{zs.map((z, k) => <a key={z.id} href={later(z.date) ? undefined : `https://askaneuroscientist.vercel.app/zines/${z.id}/`} style={{ ["--r" as string]: `${[-3, 2, -1, 3, -2, 1][k % 6]}deg` }}><img src={`/gallery-zines/${z.id}.webp`} alt="Zine cover" loading="lazy" /><Pre on={later(z.date)} /></a>)}</div>}
+          {zs.length > 0 && <div className="rack">{zs.map((z, k) => <a key={z.id} href={later(z.date) ? undefined : `https://askaneuroscientist.vercel.app/zine/${z.id}/`} style={{ ["--r" as string]: `${[-3, 2, -1, 3, -2, 1][k % 6]}deg` }}><img src={`/gallery-zines/${z.id}.webp`} alt="Zine cover" loading="lazy" /><Pre on={later(z.date)} /></a>)}</div>}
           <div className="outs">{outlets.slice(0, 4).map(([o, n], k) => <div className="reveal" key={o} style={{ ["--r" as string]: `${[-1.5, 1, -0.5, 1.5][k % 4]}deg` }}><b>{n}</b>{o}</div>)}</div>
           {outlets.length > 4 && <p className="also">Also in {outlets.slice(4).map(([o]) => o).join(", ")}.</p>}
           <p className="more"><Link className="btn" href="/writing">Read the writing →</Link></p>

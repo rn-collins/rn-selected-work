@@ -858,11 +858,11 @@ export const buildNotes: BuildNote[] = [
     problem:
       "A child who can’t read a color cue is often told he isn’t paying attention. The cause is usually ordinary and inherited, but the first things families find are clinical pages for doctors or online tests that can’t test anything.",
     does:
-      "Starts with one family’s eye appointment and works outward: what the plates show and don’t, how common red-green differences are inherited, why estimates differ between populations, and what changes at school and home once a child’s color vision is known.",
+      "Explains what the plates show and don’t, how common red-green differences are inherited, why estimates differ between populations, and what changes at school and home once a child’s color vision is known.",
     builtOn:
       "Cited sources, with public-domain historic plates used as teaching images.",
     limits:
-      "Not a test or a diagnosis. Screens change what anyone sees, population estimates don’t describe one person, and the family’s own genes weren’t tested.",
+      "Not a test or a diagnosis. Screens change what anyone sees, and population estimates don’t describe one person.",
   },
   {
     repo: "tech-from-here-fashion-week",
@@ -956,7 +956,7 @@ export const buildNotes: BuildNote[] = [
     repo: "aloha-ai-consulting",
     title: "Aloha AI",
     category: "practice",
-    status: "Live · practice platform, active development",
+    status: "Live · AI strategy site, active development",
     statusKind: "live",
     problem:
       "Organizations get pushed from a vague wish to use AI straight to picking a vendor. The skipped step: what exactly is the problem, what are the non-AI options, who’s affected, who owns it, and what would make a pilot stop.",
@@ -1027,7 +1027,7 @@ export const buildNotes: BuildNote[] = [
   },
   {
     repo: "rn-portfolio",
-    title: "RN Builds",
+    title: "Builds exhibition",
     category: "practice",
     status: "Live · public exhibition of my builds",
     statusKind: "live",

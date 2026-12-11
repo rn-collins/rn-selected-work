@@ -45,7 +45,7 @@ export default async function ProjectPage({
     return (
       <main className="case shell">
         <p>Project not found.</p>
-        <Link href="/">Return to selected work</Link>
+        <Link href="/">Back to the home page</Link>
       </main>
     );
   return (
@@ -143,7 +143,7 @@ function PublicBuildCase({ build }: { build: (typeof publicBuilds)[number] }) {
           RN<span>↗</span>
         </Link>
         <div className="navlinks">
-          <Link href="/#build-atlas">All projects</Link>
+          <Link href="/work#build-atlas">All projects</Link>
           {build.promoteLive !== false ? (
             <a href={build.live} target="_blank" rel="noreferrer">Open the site ↗</a>
           ) : (
@@ -187,7 +187,7 @@ function PublicBuildCase({ build }: { build: (typeof publicBuilds)[number] }) {
               {artifact.label} ↗
             </a>
           ))}
-          <Link className="textlink" href="/#build-atlas">See all projects →</Link>
+          <Link className="textlink" href="/work#build-atlas">See all projects →</Link>
         </div>
       </article>
     </main>

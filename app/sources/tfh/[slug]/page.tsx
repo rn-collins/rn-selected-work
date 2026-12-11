@@ -5,7 +5,7 @@ import { SourcesDetail, entryCount } from "../../../../components/sources-detail
 import { PieceLinks } from "../../../../components/piece-links";
 import { tfhId } from "../../../../lib/releases";
 import { soundFor } from "../../../../lib/source-sound";
-import { isBeyond, releasedTfhPost, tfhPostedSoFar } from "../../../../lib/tfh-sources";
+import { releasedTfhPost, tfhEvent, tfhPostedSoFar } from "../../../../lib/tfh-sources";
 import { LabBook } from "../../../../components/lab-book";
 import { labForPage } from "../../../../lib/sources-lab-rnc";
 
@@ -21,11 +21,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = releasedTfhPost((await params).slug);
   if (!p) notFound();
+  const event = tfhEvent(p);
   return {
     title: `Sources: ${p.title}`,
-    description: isBeyond(p)
-      ? `The sources and image credits behind my Tech From Here post "${p.title}", linked to the originals.`
-      : `The listing and sources behind my Tech From Here post on "${p.title}" at Dutch Design Week 2026, linked to the originals.`,
+    description: event
+      ? `The listing and sources behind my Tech From Here post on "${p.title}" at ${event}, linked to the originals.`
+      : `The sources and image credits behind my Tech From Here post "${p.title}", linked to the originals.`,
     alternates: { canonical: `/sources/tfh/${p.slug}` },
     // Estate-wide page genre tag (see rn-estate-tools README): judged on completeness, not length.
     other: { "rn:kind": "reference", "rn:entries": String(entryCount(p)) },
@@ -49,7 +50,7 @@ export default async function TfhSourcePage({ params }: { params: Promise<{ slug
   );
   return (
     <CanonicalPage>
-      <SourcesDetail p={p} eyebrow="Tech From Here: NL · Sources" meta={isBeyond(p) ? p.series : `${p.series} · Dutch Design Week 2026`} backHref="/sources/tfh" backLabel="All Tech From Here posts and their sources" intro="The work this post covers and every source it draws on, each linked to the original." social="rn" clientLine={false} sound={soundFor(tfhId(p.slug))}
+      <SourcesDetail p={p} eyebrow="Tech From Here: NL · Sources" meta={tfhEvent(p) ? `${p.series} · ${tfhEvent(p)}` : p.series} backHref="/sources/tfh" backLabel="All Tech From Here posts and their sources" intro="The work this post covers and every source it draws on, each linked to the original." social="rn" clientLine={false} sound={soundFor(tfhId(p.slug))}
         links={<PieceLinks id={tfhId(p.slug)} index={{ href: "/sources/tfh", title: "All Tech From Here posts and their sources" }} prev={ref(order[at - 1])} next={ref(at >= 0 ? order[at + 1] : undefined)} />} />
     </CanonicalPage>
   );

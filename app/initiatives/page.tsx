@@ -72,8 +72,8 @@ export default function Page() {
           ))}
         </div>
         <p className="rosterNote">
-          The separation matters. Aloha AI may build infrastructure that implements NSAG
-          work, but an Aloha AI tool is not an NSAG finding, and Institutions of One&rsquo;s
+          The separation matters. An Aloha AI tool may implement NSAG work, but it is not
+          an NSAG finding, and Institutions of One&rsquo;s
           candidate instruments do not inherit evidence from either. Initiatives that share
           an author do not share a warrant.
         </p>

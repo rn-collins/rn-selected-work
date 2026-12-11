@@ -1,21 +1,17 @@
 import type { Metadata } from "next";
-import { GENERAL_LABEL, hasVcard } from "../../lib/vcard";
-import { showable } from "../../lib/private-name";
+import { hasVcard } from "../../lib/vcard";
 import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
-import aanSite from "../../data/aan-site.json";
 import hub from "../../data/links-hub.json";
-import { postedSoFar, longDate, sourcePosts } from "../../lib/aan-sources";
-import { hawaiiToday } from "../../lib/releases";
 import s from "../../components/specimen.module.css";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
-import { outlets, pieceCount, sites } from "../../lib/gallery";
+import { outlets, pieceCount, siteAddr, siteHref, sites } from "../../lib/gallery";
 import { journalArticles, journalName } from "../../lib/journal-articles";
 import w from "./wwm.module.css";
 import "../gallery-skin.css";
 
 // Work with me, in the specimen design system (RN approved the brief Nov 18, 2026). Every pitch links this page.
 // Service lines come from the proposal menu (names and descriptions only: prices stay in private proposals). The DDW
-// 2026 posts show only once live, as their own slide 1 covers. RN approved the page, its wording included, on Nov 20, 2026.
+// 2026 case study now has its own page, /work/ddw-2026 (RN, Dec 10, 2026); the #ddw section is a short teaser that links it. RN approved the page, its wording included, on Nov 20, 2026.
 // Audit (RN, Dec 1, 2026: "audit work with me page creative direction and copy each word"): the offer leads, proof
 // (real counts and site screenshots) comes before the services, the Hawaiʻi Tech Week field kit is the live case study
 // while the DDW posts are still scheduled, and every section ends with a way to get in touch.
@@ -27,11 +23,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/work-with-me" },
 };
 
-// A general address for museums, brands, science institutions and AI work (RN, Nov 27). It lives only in
-// the Vercel env var RN_GENERAL_EMAIL, never in git; with no value set, the row is left out.
-const RAW_GENERAL = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
-// An address that contains RN's legal name is left out (lib/private-name.ts).
-const GENERAL = showable(RAW_GENERAL) ? RAW_GENERAL : "";
+// Contact route (RN, Dec 10, 2026): Instagram DMs first, then LinkedIn, then /contact. No email on the page.
+const INSTAGRAM = "https://www.instagram.com/rn_collins/";
 
 const SERVICES = [
   { name: "Brand direction", what: "A workshop, voice and visual direction, and a one-page brand guide for science content." },
@@ -51,19 +44,10 @@ const PROCESS = [
   { step: "Report", what: "What went out, where, and how it did, with the date of every figure." },
 ];
 
-type Dated = { releasedAt: string; hold: boolean; path: string };
-const aan = aanSite as unknown as { base: string; posts: Record<string, Dated> };
-const entities = (t: string) => Array.from(t, (c) => `&#${c.codePointAt(0)};`).join("");
 
 export default function WorkWithMePage() {
-  const today = hawaiiToday();
-  const live = (p?: Dated) => !!p && !p.hold && p.releasedAt !== "" && p.releasedAt <= today;
-  const ddw = postedSoFar().filter((p) => p.series === "Dutch Design Week").reverse();
-  // The schedule comes from the sources data, so the dates here move when the posting calendar moves.
-  const ddwAll = sourcePosts.filter((p) => p.series === "Dutch Design Week");
   const htw = sites.find((x) => x.host === "htw-field-kit");
   const shown = sites.filter((x) => x.host !== "htw-field-kit" && !x.path).slice(0, 3);
-  const mjKit = sites.find((x) => x.host === "fk-mjbizcon-2026");
   const ddwKit = sites.find((x) => x.host === "fk-ddw-2026");
   return (
     <>
@@ -99,7 +83,7 @@ export default function WorkWithMePage() {
             <ul className={w.wins}>
               {shown.map((x) => (
                 <li key={x.host}>
-                  <a className={w.win} href={`https://${x.host}.vercel.app`} rel="noopener">
+                  <a className={w.win} href={siteHref(x)} rel="noopener">
                     <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>{x.host}.vercel.app</span></span>
                     <img src={`/previews/${x.host}.jpg`} alt={`${x.title}, home page`} loading="lazy" decoding="async" />
                     <span className={w.winT}>{x.title}</span>
@@ -160,51 +144,17 @@ export default function WorkWithMePage() {
                 </a>
               </>
             )}
-            {mjKit?.path && (
-              <>
-                <p className={s.headline} style={{ marginTop: "var(--s4)" }}>{mjKit.title}</p>
-                <p>{mjKit.note}</p>
-                <a className={`${w.win} ${w.case}`} href={mjKit.path}>
-                  <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>rn-selected-work.vercel.app{mjKit.path}</span></span>
-                  <img src={`/previews/${mjKit.host}.jpg`} alt={`${mjKit.title}, top of the page`} loading="lazy" decoding="async" />
-                  <span className={w.winT}>Open the field kit</span>
-                </a>
-              </>
-            )}
             <p className={s.headline} style={{ marginTop: "var(--s4)" }}>Dutch Design Week 2026, Eindhoven</p>
-            <p>Dutch Design Week ran from October 17 to 25, 2026. I covered it for Ask a Neuroscientist: the design, science and health work on show, explained through what it does to the brain and body, with each claim linked to its source.</p>
-            <p>What I captured: photo and video on my cameras and iPhone, recorded interviews with makers, and stills chosen for each exhibit, across the venues of the festival.</p>
-            <p>How: one shot list per venue, makers credited by name, visitors kept out of frame unless they agreed, and interviews transcribed so every quote is checked against the recording.</p>
+            <p>I filmed three days of Dutch Design Week. It became months of posts for two brands and maker interviews, with films next and every claim sourced.</p>
             {ddwKit?.path && (
+              // The DDW archive: my own photos as a scroll story (RN approved it to go live, Dec 11, 2026).
               <a className={`${w.win} ${w.case}`} href={ddwKit.path}>
-                <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>rn-selected-work.vercel.app{ddwKit.path}</span></span>
+                <span className={w.chrome} aria-hidden="true"><i /><i /><i /><span>{siteAddr(ddwKit)}</span></span>
                 <img src={`/previews/${ddwKit.host}.jpg`} alt={`${ddwKit.title}, top of the page`} loading="lazy" decoding="async" />
-                <span className={w.winT}>Open the Dutch Design Week field kit</span>
+                <span className={w.winT}>Open the Dutch Design Week archive</span>
               </a>
             )}
-            <p className={s.evidence}>
-              {ddwAll.length} posts, each with a public sources page, start on {longDate(ddwAll[0].date)}. They appear here as they go live.
-            </p>
-            {ddw.length ? (
-              <ul className={s.tiles}>
-                {ddw.map((p) => {
-                  const page = aan.posts[p.slug];
-                  const onAan = live(page);
-                  const href = onAan ? `${aan.base}${page.path}` : `/sources/${p.slug}`;
-                  return (
-                    <li key={p.slug} className={s.tile}>
-                      <a href={href} {...(onAan ? { rel: "noopener" } : {})}>
-                        {onAan ? (
-                          <img src={`${aan.base}${page.path}slide-01.webp`} alt={`Cover of the post: ${p.title}`} width={720} height={900} loading="lazy" decoding="async" />
-                        ) : null}
-                        <span className={s.tileTitle}>{p.title}</span>
-                        <span className={s.credit}>{longDate(p.date)}{onAan ? " · slide 1, Ask a Neuroscientist" : " · sources"}</span>
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            ) : null}
+            <a className={`${w.cta} ${w.alt}`} href="/work/ddw-2026">Read the case study</a>
           </div>
         </section>
 
@@ -214,17 +164,23 @@ export default function WorkWithMePage() {
             <p className={s.headline}>Tell me about your project.</p>
             <p className={s.evidence} style={{ marginBottom: "var(--s2)" }}>Send what it’s for, who it’s for and when you need it.</p>
             <ul className={s.rows}>
-              {[...(GENERAL ? [{ label: GENERAL_LABEL, address: GENERAL }] : []), ...hub.email].map((m) => (
-                <li
-                  key={m.label}
-                  dangerouslySetInnerHTML={{
-                    __html: `<a class="${s.row}" href="${entities(`mailto:${m.address}`)}"><span class="${s.rowLabel}">${m.label.replace(/&/g, "&amp;")}</span><span class="${s.rowNote}">${entities(m.address)}</span><span class="${s.arrow}" aria-hidden="true">→</span></a>`,
-                  }}
-                />
-              ))}
+              <li>
+                <a className={s.row} href={INSTAGRAM} rel="noopener">
+                  <span className={s.rowLabel}>Message me on Instagram</span>
+                  <span className={s.rowNote}>@rn_collins, the quickest reply</span>
+                  <span className={s.arrow} aria-hidden="true">→</span>
+                </a>
+              </li>
               <li>
                 <a className={s.row} href={hub.linkedin.url} rel="noopener">
-                  <span className={s.rowLabel}>Me on LinkedIn</span>
+                  <span className={s.rowLabel}>Message me on LinkedIn</span>
+                  <span className={s.rowNote}>introductions and business</span>
+                  <span className={s.arrow} aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a className={s.row} href="/contact">
+                  <span className={s.rowLabel}>All the ways to reach me</span>
                   <span className={s.arrow} aria-hidden="true">→</span>
                 </a>
               </li>

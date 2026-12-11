@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-11",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -49,9 +49,9 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "The title of Nook and colleagues' 2021 paper",
-     "credit": "Text: Nook et al. (2021), Affective Science 2:187-198, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s42761-021-00036-y",
+     "what": "Matthew Lieberman at TEDxStLouis, beside the TEDx sign, photo TEDxSt.Louis",
+     "credit": "Photo: TEDxSt.Louis (Flickr), CC BY 2.0",
+     "url": "https://www.flickr.com/photos/56224437@N07/9905411065/",
      "card": false
     },
     {
@@ -63,9 +63,9 @@
     },
     {
      "where": "Slide 3",
-     "what": "Matthew Lieberman at TEDxStLouis, beside the TEDx sign, photo TEDxSt.Louis",
-     "credit": "Photo: TEDxSt.Louis (Flickr), CC BY 2.0",
-     "url": "https://www.flickr.com/photos/56224437@N07/9905411065/",
+     "what": "Predicted against felt distress",
+     "credit": "Chart: Ask a Neuroscientist, from Lieberman et al. (2011) data",
+     "url": "https://doi.org/10.1037/a0023503",
      "card": false
     },
     {
@@ -231,37 +231,37 @@
    "images": [
     {
      "where": "Slide 1",
+     "what": "Women's share of participants by five-year cohort",
+     "credit": "Lew et al. (2022), cropped from Fig. 3A, CC BY 4.0",
+     "url": "https://doi.org/10.3389/fspor.2022.860356",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
      "what": "Share of participants who were men in two audits of sport and exercise research: 61% of 6,076,580 participants in 1,382 articles, 2011 to 2013 (Costello et al., 2014), and 64% in 514 studies over 20 years (Lew et al., 2022); note: 18% to 34% of Costello's articles studied men only, 4% to 13% women only",
      "credit": "Chart: Ask a Neuroscientist, from Costello et al. (2014) and Lew et al. (2022) data",
      "url": "https://doi.org/10.1080/17461391.2014.911354",
      "card": false
     },
     {
-     "where": "Slide 2",
+     "where": "Slide 3",
      "what": "Men's performance edge after puberty as Handelsman and colleagues report it: 10% to 12% in running and swimming, 20% in jumping (bars at the middle of each range)",
      "credit": "Chart: Ask a Neuroscientist, from Handelsman et al. (2018) data",
      "url": "https://doi.org/10.1210/er.2018-00020",
      "card": false
     },
     {
-     "where": "Slide 3",
+     "where": "Slide 4",
      "what": "From Knechtle and Nikolaidis' 2018 abstract",
      "credit": "Text: Knechtle & Nikolaidis (2018), Frontiers in Physiology 9:634, CC BY 4.0",
      "url": "https://doi.org/10.3389/fphys.2018.00634",
      "card": false
     },
     {
-     "where": "Slide 4",
+     "where": "Slide 5",
      "what": "From Elliott-Sale and colleagues' working guide",
      "credit": "Text: Elliott-Sale et al. (2021), Sports Medicine 51:843-861, CC BY 4.0",
      "url": "https://doi.org/10.1007/s40279-021-01435-8",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Women's share of participants by five-year cohort",
-     "credit": "Lew et al. (2022), cropped from Fig. 3A, CC BY 4.0",
-     "url": "https://doi.org/10.3389/fspor.2022.860356",
      "card": false
     },
     {
@@ -825,9 +825,9 @@
     },
     {
      "where": "Slide 5",
-     "what": "The SpectraWear wrist light sensor from above, photo Didikoglu and colleagues / PNAS paper",
-     "credit": "Photo: Didikoglu et al. (2023), PNAS, SI Fig. S3, CC BY 4.0",
-     "url": "https://doi.org/10.1073/pnas.2301608120",
+     "what": "Akgun et al. (2026), Fig. 2B: heatmap of week-long light measures against Fitbit sleep measures in 89 UK adults",
+     "credit": "Akgun et al. (2026), cropped from Fig. 2B, CC BY 4.0",
+     "url": "https://doi.org/10.1038/s44323-026-00087-z",
      "card": false
     },
     {
@@ -839,22 +839,22 @@
     },
     {
      "where": "Story 1",
-     "what": "Text: Bae et al. (2026), What the classroom trial tested",
-     "credit": "Text: Bae et al. (2026), Clocks & Sleep 8:6, CC BY 4.0",
+     "what": "Published figure from the 2026 classroom trial: the light spectra of the blue-enriched lighting and the control lighting (rule 18 rebuild, Dec 10, 2026: replaces the Story's text crop; RN, Dec 11: Stories need a real picture)",
+     "credit": "Bae et al. (2026), Fig. 2, CC BY 4.0",
      "url": "https://doi.org/10.3390/clockssleep8010006",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Text: Siraji et al. (2023), The title they gave their report",
-     "credit": "Text: Siraji et al. (2023), Scientific Reports 13:12425, CC BY 4.0",
+     "what": "The two morning lights compared. 1,000 lux bright light against 300 lux office light, as Siraji et al. report He et al",
+     "credit": "Chart: Ask a Neuroscientist, from Siraji et al. (2023) data",
      "url": "https://doi.org/10.1038/s41598-023-39636-y",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Text: Akgun et al. (2026), How much bright light adults got",
-     "credit": "Text: Akgun et al. (2026), npj Biological Timing and Sleep, CC BY 4.0",
+     "what": "A week of light at eye level in 89 UK adults",
+     "credit": "Akgun et al. (2026), cropped from Fig. 1A, CC BY 4.0",
      "url": "https://doi.org/10.1038/s44323-026-00087-z",
      "card": false
     }
@@ -1374,7 +1374,7 @@
   },
   {
    "slug": "111",
-   "date": "2027-02-02",
+   "date": "2026-12-17",
    "id": "111",
    "title": "Illuminated Overgrowth: Duckweed Biocomposites",
    "origin": {
@@ -1415,16 +1415,16 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chellappa et al. (2011), Figure 2: spectral composition of the 6500K, 2500K and 3000K evening lamps",
-     "credit": "Chellappa, Steiner, Blattner, Oelhafen, Götz and Cajochen (2011), PLoS ONE, doi:10.1371/journal.pone.0016429, CC BY",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3027693",
+     "what": "Illuminated Overgrowth lamps lit in a row on a dark cloth, photo Saniya Chand / DDW press kit",
+     "credit": "Photo: Saniya Chand, DDW press kit",
+     "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Illuminated Overgrowth lamps, photo Saniya Chand / DDW press kit",
-     "credit": "Photo: Saniya Chand, DDW press kit",
-     "url": "https://ddw.nl/programme/2709/press-kit.zip",
+     "what": "Common duckweed (Lemna minor) on water, photo Chris Ecroyd / iNaturalist",
+     "credit": "Photo: Chris Ecroyd, iNaturalist, CC BY 4.0",
+     "url": "https://www.inaturalist.org/observations/28176698",
      "card": false
     },
     {
@@ -1464,16 +1464,16 @@
     },
     {
      "where": "Slide 8",
-     "what": "The lamps lit in a row, photo Saniya Chand / DDW press kit",
+     "what": "One Illuminated Overgrowth lamp lit from inside, photo Saniya Chand / DDW press kit",
      "credit": "Photo: Saniya Chand, DDW press kit",
      "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 9",
-     "what": "Chellappa et al. (2011), Fig. 6, right panel: melatonin change under each lamp color, smallest rise under the 6500 K lamp, larger under 3000 K and 2500 K",
-     "credit": "Chellappa et al. (2011), cropped from Fig. 6, CC BY",
-     "url": "https://doi.org/10.1371/journal.pone.0016429",
+     "what": "Five Illuminated Overgrowth lamps, photo Saniya Chand / DDW press kit",
+     "credit": "Photo: Saniya Chand, DDW press kit",
+     "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
     },
     {
@@ -6745,6 +6745,10 @@
     {
      "label": "Bechtel, W. (2023). Minding the gap: discovering the phenomenon of chemical transmission in the nervous system. History and Philosophy of the Life Sciences, 45(4), 37 (electron microscopy and gap-junction passages read Nov 30, 2026, Europe PMC PMC10600054, CC BY)",
      "url": "https://doi.org/10.1007/s40656-023-00591-6"
+    },
+    {
+     "label": "Tao-Cheng, J.-H., Moreira, S. L., Winters, C. A., Reese, T. S., & Dosemeci, A. (2023). Modification of the synaptic cleft under excitatory conditions. Frontiers in Synaptic Neuroscience, 15, 1239098 (Fig. 4 and its legend and methods read Dec 8, 2026, PMC10568020, CC BY)",
+     "url": "https://doi.org/10.3389/fnsyn.2023.1239098"
     }
    ],
    "other": [
@@ -6784,9 +6788,9 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Golgi's own drawings, Tavola I (Fig. 1 to 4), drawn by Golgi from black-reaction tissue: whole nerve cells of the human cerebral cortex from black-reaction preparations, axon starts in red; the legend says the axon of cell 2 seems destined to get lost in the diffuse network",
-     "credit": "Camillo Golgi, Plate I, drawn from black-reaction tissue, Sulla fina anatomia degli organi centrali del sistema nervoso (Milan, 1886); Royal College of Physicians of Edinburgh, Wellcome Collection. Public domain (published 1886)",
-     "url": "https://wellcomecollection.org/works/xvrk2yjj",
+     "what": "Santiago Ramón y Cajal, Portrait photograph of the histologist who argued nerve cells are separate",
+     "credit": "Santiago Ramón y Cajal, photograph in left profile captioned as professor of histology in Madrid (NLM image B021624); Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+     "url": "http://resource.nlm.nih.gov/101426525",
      "card": false
     },
     {
@@ -6798,8 +6802,8 @@
     },
     {
      "where": "Slide 3",
-     "what": "Cajal's own drawings, Taf. XIX (Fig. 1 to 7), 'Cervelet des Mammifères', from his 1889 French article restating the 1888 findings; Fig. 7 shows axon branches ending in baskets around Purkinje cell bodies, free endings, not a net",
-     "credit": "S. Ramón y Cajal, Internationale Monatsschrift für Anatomie und Physiologie 6 (1889), Taf. XIX; Ernst Mayr Library, Harvard, via Biodiversity Heritage Library and Internet Archive. Public domain (published 1889)",
+     "what": "Cajal's own drawings, Plate XIX (printed 'Taf. XIX', German for plate; 'Cervelet des Mammifères'), from his 1889 French article restating the 1888 findings; in drawing 7, middle left, dark axon branches end in baskets around the large round Purkinje cell bodies, free endings, not a net",
+     "credit": "S. Ramón y Cajal (1889), Plate XIX (whole plate), Internationale Monatsschrift für Anatomie und Physiologie 6; Biodiversity Heritage Library scan (Ernst Mayr Library, Harvard) via Internet Archive. Public domain (published 1889)",
      "url": "https://archive.org/details/internationalemo1889leip",
      "card": false
     },
@@ -6819,44 +6823,44 @@
     },
     {
      "where": "Slide 6",
-     "what": "Page 929 of Foster's A Text Book of Physiology, Part III (London, 1897), with Fig. 97 'Diagram of a neuron' and the sentence that names the contact between nerve cells a synapsis, with its Greek footnote",
-     "credit": "M. Foster, assisted by C. S. Sherrington, A Text Book of Physiology, Part III (London, 1897), p. 929; UCL Library Services, Wellcome Collection. Public domain (published 1897)",
+     "what": "Page 929 of Foster's A Text Book of Physiology, Part III (London, 1897), cropped at native size to the paragraph whose second line names the contact between nerve cells a synapsis, with its Greek footnote (from σύν and ἅπτω, clasp)",
+     "credit": "Text: M. Foster (1897), p. 929, Wellcome Collection, public domain",
      "url": "https://wellcomecollection.org/works/nj7ssfy6",
      "card": false
     },
     {
      "where": "Slide 7",
      "what": "Cajal's own side-by-side schematic, Fig. 9 of Recuerdos de mi vida (Madrid, 1923): (I) Golgi's conception of the spinal cord with a diffuse interstitial network, (II) the result of Cajal's own investigations, collaterals ending freely in contact with motor cells",
-     "credit": "Santiago Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
+     "credit": "S. Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
      "url": "http://resource.nlm.nih.gov/101435838",
      "card": false
     },
     {
      "where": "Slide 8",
-     "what": "DeFelipe (2025), sentence on the synaptic cleft: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0): electron microscopy confirmed that presynaptic and postsynaptic elements are physically separated by about 10 to 20 nm, the synaptic cleft",
-     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "what": "Electron micrograph of a synapse in the molecular layer of the mouse cerebellum (fast perfusion-fixed brain): vesicles in the sending terminal, a uniform cleft between the two membranes, solid arrows at the edges of a normal cleft",
+     "credit": "Tao-Cheng et al. (2023), cropped from Fig. 4C, CC BY",
+     "url": "https://doi.org/10.3389/fnsyn.2023.1239098",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Document: first page of Golgi's 1873 paper 'Sulla sostanza grigia del cervello' (Gazzetta Medica Italiana, 1873), as reprinted in Golgi, Opera Omnia vol. 1 (Milan: Hoepli, 1903), p. 91",
-     "credit": "Camillo Golgi, Opera Omnia vol. 1 (Milan, 1903), p. 91; scan via HathiTrust and Internet Archive. Public domain (published 1903)",
-     "url": "https://archive.org/details/golgioperaomniav1",
+     "what": "Golgi's own drawing, Tavola II, cell 6, drawn from black-reaction tissue: one whole cortical nerve cell, its dark body and spreading branches, one fiber drawn in red, cropped at native size from the plate",
+     "credit": "Camillo Golgi, Plate II (1886), cell 6, cropped; Wellcome Collection, public domain",
+     "url": "https://wellcomecollection.org/works/xvrk2yjj",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "DeFelipe (2025), sentence on Cajal and Kölliker in Berlin: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0, quoting van Gehuchten (1913)): van Gehuchten's memory of Cajal taking Kölliker aside into a corner of the demonstration hall in Berlin, 1889",
-     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0, quoting van Gehuchten (1913)",
-     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "what": "Albert von Kölliker, Portrait photograph of the histologist Cajal convinced in Berlin in 1889, head and shoulders, as a young man (NLM photoprint B016676)",
+     "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+     "url": "http://resource.nlm.nih.gov/101420730",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "DeFelipe (2025), sentence on electron microscopy in the 1950s: text crop of the article's own sentence (DeFelipe (2025), Anatomical Science International, CC BY 4.0): the introduction of electron microscopy in the 1950s, with new methods to prepare nervous tissue for fine structural analysis",
-     "credit": "Text: DeFelipe (2025), Anatomical Science International, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s12565-025-00840-7",
+     "what": "Electron micrograph of a synapse in the molecular layer of the mouse cerebellum (fast perfusion-fixed brain): vesicles in the sending terminal, a uniform cleft between the two membranes, solid arrows at the edges of a normal cleft",
+     "credit": "Tao-Cheng et al. (2023), cropped from Fig. 4C, CC BY",
+     "url": "https://doi.org/10.3389/fnsyn.2023.1239098",
      "card": false
     }
    ],
@@ -9338,9 +9342,9 @@
     },
     {
      "where": "Story 3",
-     "what": "From DDW's press release",
-     "credit": "Text: DDW press release, Aug 25, 2026",
-     "url": "https://app-api.ddw.nl/en/press/press-releases/giant-bird-perched-on-an-egg-by-atelier-van-lieshout-arrives-in-eindhoven-for-dutch-design-week-2026",
+     "what": "The Colonic Cleansing Clinic on Ketelhuisplein, photo Max Kneefel / Dutch Design Week",
+     "credit": "Photo: Max Kneefel / Dutch Design Week",
+     "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/55632563797",
      "card": false
     }
    ],
@@ -11984,17 +11988,17 @@
     },
     {
      "where": "Slide 6",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: mood estimates for sociable behavior now and 2 to 3 hours earlier",
-     "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
-     "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
+     "what": "Willinger and Stieger (2025), Figure 2C: how a rise in Bluetooth-sensed social presence carries into negative mood over the next 24 hours, 80 adults; the effect peaks about 3 hours later and fades by about 18 hours (panel C only)",
+     "credit": "Willinger & Stieger (2025), iScience, cropped from Fig. 2C, CC BY",
+     "url": "https://doi.org/10.1016/j.isci.2025.112726",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Leikas (2020), Heliyon",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: estimates after acting sociable, positive mood +0.13 in the same hour and -0.01 2 to 3 hours later, tiredness -0.02 in the same hour and +0.19 2 to 3 hours later",
+     "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 2",
@@ -13728,14 +13732,14 @@
     {
      "where": "Slide 2",
      "what": "Liljencrantz and Olausson (2014), Figure 3A: mean firing frequency of 16 C-tactile afferents to soft brush stroking at speeds from 0.1 to 30 cm/s; firing is highest at the middle, slow speeds and falls off at 30 cm/s",
-     "credit": "Cropped from Liljencrantz and Olausson (2014), Frontiers in Behavioral Neuroscience, Fig. 3A, CC BY",
+     "credit": "Liljencrantz and Olausson (2014), Frontiers in Behavioral Neuroscience, cropped from Fig. 3A, CC BY",
      "url": "https://doi.org/10.3389/fnbeh.2014.00037",
      "card": false
     },
     {
      "where": "Slide 3",
      "what": "Liljencrantz and Olausson (2014), Figure 4, panel IW: brain scan of one of the two people without fast touch nerves; soft brushing lit up the posterior insular cortex (circled)",
-     "credit": "Cropped from Liljencrantz and Olausson (2014), Frontiers in Behavioral Neuroscience, Fig. 4 (IW), CC BY",
+     "credit": "Liljencrantz and Olausson (2014), Frontiers in Behavioral Neuroscience, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.3389/fnbeh.2014.00037",
      "card": false
     },
@@ -13749,26 +13753,19 @@
     {
      "where": "Slide 5",
      "what": "Bar chart drawn to scale from Cohen et al. (2015): across 14 evenings the median share of days with a hug was 67.86% and with conflict 7.14%, in 404 healthy adults",
-     "credit": "Cohen, Janicki-Deverts, Turner and Doyle (2015), Psychological Science 26(2):135-147",
+     "credit": "Chart: Ask a Neuroscientist, from Cohen et al. (2015) data",
      "url": "https://doi.org/10.1177/0956797614559284",
      "card": false
     },
     {
      "where": "Slide 6",
      "what": "Chart drawn to scale from Packheiser et al. (2024): in adults, touch from a familiar person (Hedges' g 0.51) and from a health care professional (0.50) helped about equally, against no touch",
-     "credit": "Packheiser, Hartmann, Fredriksen, Gazzola, Keysers and Michon (2024), Nature Human Behaviour 8(6):1088, panel a (cropped)",
+     "credit": "Chart: Ask a Neuroscientist, from Packheiser et al. (2024) data",
      "url": "https://doi.org/10.1038/s41562-024-01841-8",
      "card": false
     },
     {
      "where": "Slide 7",
-     "what": "Harlow (1958), The Nature of Love, his own description of the wire mother surrogate and the design: a cloth mother and a wire mother in separate cubicles, with milk from the cloth mother for four newborns and from the wire mother for the other four",
-     "credit": "Text: Harlow (1958), American Psychologist, via Classics in the History of Psychology",
-     "url": "https://psychclassics.yorku.ca/Harlow/love.htm",
-     "card": false
-    },
-    {
-     "where": "Slide 8",
      "what": "Master MZ, The Embrace, engraving on laid paper, 1503, accession 1943.3.182",
      "credit": "Master MZ, National Gallery of Art, Washington, Rosenwald Collection (public domain)",
      "url": "https://www.nga.gov/artworks/3394-embrace",
@@ -13776,23 +13773,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Liljencrantz and Olausson (2014), Figure 3B: pleasantness ratings of soft brush stroking by speed, highest around 1 to 10 cm/s and lowest at the slowest and fastest speeds (the quiz answer)",
-     "credit": "Cropped from Liljencrantz and Olausson (2014), Frontiers in Behavioral Neuroscience, Fig. 3B, CC BY",
-     "url": "https://doi.org/10.3389/fnbeh.2014.00037",
+     "what": "Photograph: Kate Whitley, Blood pressure measurement, close-up: a cuff and dial gauge on a forearm with a stethoscope, the measurement behind the slide's blood pressure finding (Wellcome Collection N0021777); Story 1 opens on it (coordinator ruling, Dec 8, 2026: the strongest real image, rule 13)",
+     "credit": "Kate Whitley, Wellcome Collection (CC BY 4.0)",
+     "url": "https://wellcomecollection.org/works/wcx2k3gg",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Packheiser et al. (2024), Figure 1: the review's search flow, from the records screened to the 137 studies in the systematic review",
-     "credit": "Packheiser et al. (2024), Nature Human Behaviour, Fig. 1, CC BY",
+     "what": "Chart drawn to scale from Packheiser et al. (2024): in adults, touch from a familiar person (Hedges' g 0.51) and from a health care professional (0.50) helped about equally, against no touch",
+     "credit": "Chart: Ask a Neuroscientist, from Packheiser et al. (2024) data",
      "url": "https://doi.org/10.1038/s41562-024-01841-8",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Master MZ, The Ball, 1500, engraving, detail: dancing couples on a tiled floor with the engraver's monogram MZ at the foot (The Met, 841035), another print by the artist known only by that monogram",
-     "credit": "Master MZ, The Ball, The Met (public domain)",
-     "url": "https://www.metmuseum.org/art/collection/search/841035",
+     "what": "Master MZ, The Embrace, engraving on laid paper, 1503, accession 1943.3.182",
+     "credit": "Master MZ, National Gallery of Art, Washington, Rosenwald Collection (public domain)",
+     "url": "https://www.nga.gov/artworks/3394-embrace",
      "card": false
     }
    ],
@@ -14868,7 +14865,7 @@
      "url": "https://doi.org/10.1371/journal.pone.0257500"
     },
     {
-     "label": "Andersson, D., Lindberg, M., Tinghög, G., & Persson, E. (2025). No evidence for decision fatigue using large-scale field data from healthcare. Communications Psychology, 3, 33 (full text read for the long form, PMC11865449, CC BY)",
+     "label": "Andersson, D., Lindberg, M., Tinghög, G., & Persson, E. (2025). No evidence for decision fatigue using large-scale field data from healthcare. Communications Psychology, 3, 33 (full text read for the long form; Fig. 6 and its legend read again Dec 8, 2026 for slide 6, PMC11865449, CC BY)",
      "url": "https://doi.org/10.1038/s44271-025-00207-8"
     }
    ],
@@ -14890,15 +14887,15 @@
     },
     {
      "where": "Slide 3",
-     "what": "Chart drawn for this post in code by Claude, persona Ledger-book archivist (draft): our interactive's simulation with Glöckner's settings (demonstration, not data)",
-     "credit": "Chart: Ask a Neuroscientist, my simulation with Glöckner (2016) settings",
+     "what": "Glöckner A (2016), Figure 3, right panel: effect of the remaining time on the proportion of favorable cases in the remaining selective sample; near the 36% base rate with 15 minutes left, close to zero as time runs out. (Judgment and Decision Making)",
+     "credit": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 3 (CC BY)",
      "url": "https://doi.org/10.1017/S1930297500004812",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Carter EC et al. (2014), Figure 1: Contour-enhanced funnel plots . Effect sizes in the gray area are statistically non-significant",
-     "credit": "Carter EC et al. (2014), Frontiers in psychology, Figure 1 (CC BY)",
+     "what": "Carter EC et al. (2014), Figure 1, 'Full Sample' panel: contour-enhanced funnel plot of ego-depletion effect sizes; effect sizes in the gray area are statistically non-significant. (Frontiers in psychology)",
+     "credit": "Carter EC et al. (2014), Frontiers in psychology, cropped from Fig. 1 (CC BY)",
      "url": "https://doi.org/10.3389/fpsyg.2014.00823",
      "card": false
     },
@@ -14911,17 +14908,17 @@
     },
     {
      "where": "Slide 6",
-     "what": "Bar chart drawn to scale in code by Claude, persona Ledger-book archivist: of 20 clinic physicians, 16 ordered more tests in the first hour of the day than the last, 4 did not (Trinh et al., 2021)",
-     "credit": "Chart: Ask a Neuroscientist, from Trinh et al. (2021) data",
-     "url": "https://doi.org/10.1371/journal.pone.0257500",
+     "what": "Andersson D et al. (2025), Fig. 6, right panel: overall proportion of personal-default urgency ratings at call orders -5 to +5 around an 8 to 40 minute break (breaks subsample, n = 2,779 calls); the bars stay level across the break. (Communications Psychology)",
+     "credit": "Andersson D et al. (2025), Communications Psychology, cropped from Fig. 6 (CC BY)",
+     "url": "https://doi.org/10.1038/s44271-025-00207-8",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Vohs et al. (2021), Psychological Science",
-     "url": "https://doi.org/10.1177/0956797621989733",
-     "card": true
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ledger-book archivist: drop in rulings granted, about 65 points in the parole data, 15 to 45 points that scheduling could account for by Glöckner's estimate, about 15 without foresight (Glöckner, 2016, pp. 602, 607, 608)",
+     "credit": "Chart: Ask a Neuroscientist, from Glöckner (2016) data",
+     "url": "https://doi.org/10.1017/S1930297500004812",
+     "card": false
     },
     {
      "where": "Story 2",
@@ -16626,35 +16623,35 @@
     {
      "where": "Slide 1",
      "what": "DDW press kit photo of the moths on two tubes in a stairwell: paper moths gathered on two vertical fluorescent tubes in a dark stairwell",
-     "credit": "Sarah Vreeken (DDW press kit, Dutch Design Week)",
+     "credit": "Photo: Dutch Design Week press kit",
      "url": "https://app-api.ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "DDW press kit photo of one pink paper moth: close view of a pink paper moth on a lit violet tube",
-     "credit": "Sarah Vreeken (DDW press kit, Dutch Design Week)",
+     "credit": "Photo: Dutch Design Week press kit",
      "url": "https://app-api.ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Fabian et al. (2024), Figure 1a, field panel: overlaid video frames of one insect orbiting a hanging bulb",
+     "what": "Fabian et al. (2024), Figure 1a to c, bottom row, the three field panels set in two rows at native size: overlaid video frames of insects orbiting a hanging UV bulb (top left), stalling beside an upright bulb (top right) and inverting over a bulb (bottom)",
      "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1038/s41467-024-44785-3",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Fabian et al. (2024), Table 1, treatment, video and motif columns: with no light, 41 videos and 3 stalls; under a downward UV bulb, 125 videos with 96 orbits, 82 stalls and 83 inversions",
-     "credit": "Fabian et al. (2024), Nature Communications, cropped from Table 1, CC BY",
+     "what": "Bar chart drawn to scale for this post: share of field videos with at least one odd flight motif (orbit, stall or flip) by lighting set-up, from Fabian et al. (2024) Table 1 (100 minus the share with no behaviour): no light 3 of 41 (7%), lit sheet above 15%, UV bulb up 83%, lit sheet below 91%, UV tube 94%, UV bulb down 98%",
+     "credit": "Chart: Ask a Neuroscientist, from Fabian et al. (2024) data",
      "url": "https://doi.org/10.1038/s41467-024-44785-3",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "The title of Fabian and colleagues' Figure 2 caption",
-     "credit": "Text: Fabian et al. (2024), Nature Communications, CC BY 4.0",
+     "what": "Fabian et al. (2024), Figure 2a, bottom row: top-down lab flight tracks of yellow underwing moths (Noctua sp., 123 tracks) and Lorquin's atlas moths (A. lorquinii, 63 tracks) around a central light source",
+     "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 2a, CC BY",
      "url": "https://doi.org/10.1038/s41467-024-44785-3",
      "card": false
     },
@@ -16667,10 +16664,10 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Dutch Design Week (2026), press kit",
+     "what": "DDW press kit photo of paper moths on a violet tube: handmade crepe-paper moths clinging to a glowing violet fluorescent tube on a gray wall (press kit file img-6397), shown whole",
+     "credit": "Photo: Dutch Design Week press kit",
      "url": "https://app-api.ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 2",
@@ -16720,7 +16717,7 @@
       "study": "field videography, 477 videos, Monteverde, Costa Rica"
      },
      {
-      "claim": "With a lamp on, in most set-ups, most field videos showed orbiting, stalling or flipping over; with no light, 3 of 41 did.",
+      "claim": "Under most lamps, most field videos showed insects circling, stalling or flipping. No light: 3 of 41. Lit sheet overhead: 15%. Lit sheet on the ground: 91%.",
       "source": "Fabian, S. T., Sondhi, Y., Allen, P. E., Theobald, J. C., & Lin, H. T. (2024). Why flying insects gather at artificial light. Nature Communications, 15, 689 (full text read Nov 7, 2026, Europe PMC PMC10827719, CC BY 4.0)",
       "where": "Table 1 (no light: 41 videos, 3 stalls; downward UV bulb: 123 of 125 with a motif)",
       "study": "field videography, six lighting set-ups"
@@ -18766,55 +18763,52 @@
    ],
    "other": [
     {
-     "label": "iNaturalist observations 103850384, 9258159, 392679339 and 199914805, photos CC0 (records read Nov 7, 2026)",
+     "label": "iNaturalist observations 103850384, 392679339 and 199914805, photos CC0 (records read Nov 7, 2026)",
      "url": "https://www.inaturalist.org/observations/103850384"
+    },
+    {
+     "label": "iNaturalist observations 69016594 (Zac Peterson) and 100087850 (Valentina Caviglia), photos CC BY (records read Dec 8, 2026)",
+     "url": "https://www.inaturalist.org/observations/69016594"
     }
    ],
    "images": [
     {
      "where": "Slide 1",
-     "what": "A starling flock over Rome, iNaturalist observation 103850384 by andrawaag, Colonna, Rome, Dec 28, 2021",
-     "credit": "Photo: andrawaag, iNaturalist (CC0)",
-     "url": "https://www.inaturalist.org/observations/103850384",
+     "what": "A starling murmuration over Rome at dusk, iNaturalist observation 69016594 by Zac Peterson, Rione Campitelli, Rome, Dec 13, 2015",
+     "credit": "Photo: Zac Peterson, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/69016594",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "A European starling on a branch, iNaturalist observation 9258159 by francescocecere, near the Catacombs of San Callisto, Rome, Dec 25, 2017",
-     "credit": "Photo: francescocecere, iNaturalist (CC0)",
-     "url": "https://www.inaturalist.org/observations/9258159",
+     "what": "A starling flock in flight over pines in Rome, photo 166999600 of iNaturalist observation 100087850 by Valentina Caviglia, Rome, Nov 2, 2021",
+     "credit": "Photo: Valentina Caviglia, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/100087850",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Chart: the camera rig and the flocks in numbers, drawn in code by Claude, persona Stereo-match marker (95, draft)",
-     "credit": "Ballerini et al. (2008), PNAS 105(4):1232",
-     "url": "https://doi.org/10.1073/pnas.0711437105",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "European starlings in flight, iNaturalist observation 392679339 by ivychordata, Pinery Provincial Park, Ontario, Aug 18, 2026",
      "credit": "Photo: ivychordata, iNaturalist (CC0)",
      "url": "https://www.inaturalist.org/observations/392679339",
      "card": false
     },
     {
+     "where": "Slide 4",
+     "what": "A starling flock over Rome, iNaturalist observation 103850384 by andrawaag, Colonna, Rome, Dec 28, 2021",
+     "credit": "Photo: andrawaag, iNaturalist (CC0)",
+     "url": "https://www.inaturalist.org/observations/103850384",
+     "card": false
+    },
+    {
      "where": "Slide 5",
-     "what": "Bar chart: birds within the same fixed distance, 10 in the densest flock and 1 in the sparsest, drawn in code by Claude, persona Stereo-match marker (95, draft)",
-     "credit": "Ballerini et al. (2008), PNAS 105(4):1232",
+     "what": "Bar chart drawn to scale for this post from Ballerini et al. (2008) Fig. 4, every value labelled: stragglers as a share of all the groups the flock ended up in after a simulated attack, 43% under a distance rule and 5% under a fixed-number rule",
+     "credit": "Chart: Ask a Neuroscientist, from Ballerini et al. (2008) data",
      "url": "https://doi.org/10.1073/pnas.0711437105",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Bar chart drawn to scale made for this post: stragglers as a share of the pieces after a simulated attack, Fig. 4, drawn in code by Claude, persona Stereo-match marker (95, draft)",
-     "credit": "Ballerini et al. (2008), PNAS 105(4):1232",
-     "url": "https://doi.org/10.1073/pnas.0711437105",
-     "card": false
-    },
-    {
-     "where": "Slide 7",
      "what": "A starling flock at dusk, iNaturalist observation 199914805 by bitsandbugs, Bedford, England, Feb 20, 2024",
      "credit": "Photo: bitsandbugs, iNaturalist (CC0)",
      "url": "https://www.inaturalist.org/observations/199914805",
@@ -18822,23 +18816,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Ballerini et al. (2008), PNAS 105(4):1232",
-     "url": "https://doi.org/10.1073/pnas.0711437105",
-     "card": true
+     "what": "Starling flocks over a street in Colonna, Rome, buildings in silhouette, Dec 28, 2021: photo 173915163 of iNaturalist observation 103850384 by andrawaag",
+     "credit": "Photo: andrawaag, iNaturalist (CC0)",
+     "url": "https://www.inaturalist.org/observations/103850384",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Ballerini et al. (2008), PNAS 105(4):1232",
+     "what": "Bar chart drawn to scale for this post from Ballerini et al. (2008) Fig. 4, every value labelled: stragglers as a share of all the groups the flock ended up in after a simulated attack, 43% under a distance rule and 5% under a fixed-number rule",
+     "credit": "Chart: Ask a Neuroscientist, from Ballerini et al. (2008) data",
      "url": "https://doi.org/10.1073/pnas.0711437105",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "European starlings in flight, iNaturalist observation 392679339 by ivychordata, Pinery Provincial Park, Ontario, Aug 18, 2026 (this package's slide 4 image, reused here)",
-     "credit": "Photo: ivychordata, iNaturalist (CC0)",
-     "url": "https://www.inaturalist.org/observations/392679339",
+     "what": "A starling flock against the evening sky between pines in Rome, a portrait-format photo of iNaturalist observation 100087850 by Valentina Caviglia, Rome, Nov 2, 2021",
+     "credit": "Photo: Valentina Caviglia, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/100087850",
      "card": false
     }
    ],
@@ -19799,28 +19793,28 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "The title of Kral and colleagues' 2022 report on two combined trials",
-     "credit": "Text: Kral et al. (2022), Science Advances, CC BY-NC 4.0",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: people scanned, 16 in the 2011 study's course group, 218 in the 2022 Wisconsin trials, 585 in the 2022 MEDEX trial",
+     "credit": "Chart: Ask a Neuroscientist, from Hölzel 2011, Kral 2022 and Lenze 2022 data",
      "url": "https://doi.org/10.1126/sciadv.abk3316",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "From the abstract of Kral and colleagues' 2022 trials",
-     "credit": "Text: Kral et al. (2022), Science Advances, CC BY-NC 4.0",
-     "url": "https://doi.org/10.1126/sciadv.abk3316",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: left hippocampus gray matter, before against after, t = 6.89 in the course group and t = 0.34 in the waitlist group (Hölzel et al., 2011)",
+     "credit": "Chart: Ask a Neuroscientist, from Hölzel et al. (2011) data",
+     "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Kral and colleagues on the regions from earlier studies",
-     "credit": "Text: Kral et al. (2022), Science Advances, CC BY-NC 4.0",
-     "url": "https://doi.org/10.1126/sciadv.abk3316",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: cluster size in voxels where gray matter rose after the course, temporo-parietal 291, left cerebellum 329, posterior cingulate 418, vermis to brainstem 499 (Hölzel et al., 2011)",
+     "credit": "Chart: Ask a Neuroscientist, from Hölzel et al. (2011) data",
+     "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Kral and colleagues on cortical thickness and the insula, two passages of their introduction",
+     "what": "Kral and colleagues on cortical thickness and the insula, one sentence of their introduction",
      "credit": "Text: Kral et al. (2022), Science Advances, CC BY-NC 4.0",
      "url": "https://doi.org/10.1126/sciadv.abk3316",
      "card": false
@@ -19834,7 +19828,7 @@
     },
     {
      "where": "Slide 6",
-     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in an online survey of 342 meditators: any 25%, anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in an online survey of 342 meditators: any 25% of all 342; of the 87 with any, anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
      "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
@@ -20698,7 +20692,7 @@
    "slug": "hdz01",
    "date": "2027-01-02",
    "id": "HDZ01",
-   "title": "Hadza foragers walk all day. Do they burn more energy than office workers?",
+   "title": "Hadza foragers walk all day. Do they burn more energy than Western adults?",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "research": [
@@ -20711,59 +20705,45 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Pontzer H et al. (2012), Figure 1: Individual comparisons of TEE and FFM. Energy expenditure for Hadza hunter-gatherers (red circles) was similar to that of Westerners (gray [19] to [26] )",
-     "credit": "Pontzer H et al. (2012), PloS one, Figure 1 (CC BY)",
-     "url": "https://doi.org/10.1371/journal.pone.0040503",
+     "what": "A baobab tree in full leaf, iNaturalist observation 41200486 by Diogo Luiz, Lake Eyasi, Tanzania, Jan 24, 2020: the savannah-woodland of the Hadza's home area in northern Tanzania",
+     "credit": "Photo: Diogo Luiz, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/41200486",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Isotope-ratio plotter: mean daily distance on foot by GPS, Hadza women and men",
-     "credit": "Chart: Ask a Neuroscientist, from Pontzer et al. (2012) data",
-     "url": "https://doi.org/10.1371/journal.pone.0040503",
+     "what": "A baobab fruit pod, split open along its length, iNaturalist observation 151299963 by Summer J. Smentek, Karatu, northern Tanzania, Mar 15, 2023: baobab fruit is one of the wild foods named in the study's Hadza diet",
+     "credit": "Photo: Summer J. Smentek, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/151299963",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "From the results of Pontzer and colleagues' 2012 study",
-     "credit": "Text: Pontzer et al. (2012), PLOS ONE, CC BY 4.0",
+     "what": "Bar chart drawn to scale for this post, every value labelled: activity level (PAL) of Hadza men 2.26 and Western men 1.81, Hadza women 1.78 and Western women 1.68, from the study's results text",
+     "credit": "Chart: Ask a Neuroscientist, from Pontzer et al. (2012) data",
      "url": "https://doi.org/10.1371/journal.pone.0040503",
      "card": false
     },
     {
      "where": "Slide 4",
      "what": "Pontzer H et al. (2012), Figure 2: Population comparisons of TEE. Energy expenditure among Hadza hunter-gatherers (red circles) was similar to populations in market economies; subsistence farming populations (Nigeria, Gambia, Bolivia; blue circles) had... (PloS one). single-sex population means against body mass",
-     "credit": "Pontzer H et al. (2012), PloS one, Figure 2 (CC BY)",
-     "url": "https://doi.org/10.1371/journal.pone.0040503",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Pontzer H et al. (2012), Figure 3: Percent body fat plotted against physical activity level, PAL. Hadza BMRs are estimated (Methods)",
-     "credit": "Pontzer H et al. (2012), PloS one, Figure 3 (CC BY)",
-     "url": "https://doi.org/10.1371/journal.pone.0040503",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "The same results on walking",
-     "credit": "Text: Pontzer et al. (2012), PLOS ONE, CC BY 4.0",
+     "credit": "Pontzer et al. (2012), PLOS ONE, Fig. 2, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0040503",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Pontzer et al. (2012), PLOS ONE",
-     "url": "https://doi.org/10.1371/journal.pone.0040503",
-     "card": true
+     "what": "An African baobab in leaf, iNaturalist observation 151289067 by Summer J. Smentek, Karatu, northern Tanzania, Mar 15, 2023: the savannah-woodland of the Hadza's home region",
+     "credit": "Photo: Summer J. Smentek, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/151289067",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Pontzer et al. (2012), PLOS ONE",
+     "what": "Bar chart drawn to scale for this post, every value labelled: activity level (PAL) of Hadza men 2.26 and Western men 1.81, Hadza women 1.78 and Western women 1.68, from the study's results text",
+     "credit": "Chart: Ask a Neuroscientist, from Pontzer et al. (2012) data",
      "url": "https://doi.org/10.1371/journal.pone.0040503",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -22779,7 +22759,7 @@
     },
     {
      "where": "Slide 7",
-     "what": "Bar chart: medicine overuse headache in 81% of cannabis users and 41% of non-users, chronic migraine clinic records (Zhang and Woldeamanuel 2021, as reported by Okusanya et al. 2022)",
+     "what": "Bar chart: medication overuse headache in 81% of cannabis users and 41% of non-users, chronic migraine clinic records (Zhang and Woldeamanuel 2021, as reported by Okusanya et al. 2022)",
      "credit": "Chart: Ask a Neuroscientist, from Zhang and Woldeamanuel (2021) data, via Okusanya et al. (2022)",
      "url": "https://doi.org/10.3389/fneur.2022.871187",
      "card": false
@@ -24083,8 +24063,8 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Cebolla et al. (2017), PLOS ONE, abstract: 'Among the participants, 25.4% reported UEs, showing that severity varies considerably.' (UEs: unwanted effects)",
-     "credit": "Text: Cebolla et al. (2017), PLOS ONE, CC BY",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: 342 meditators in one survey, 87 (25%) reported unwanted effects and 255 (75%) reported none (Cebolla et al., 2017: 25.4% of 342; Table 3 n = 87)",
+     "credit": "Chart: Ask a Neuroscientist, from Cebolla et al. (2017) data",
      "url": "https://doi.org/10.1371/journal.pone.0183137",
      "card": false
     },
@@ -24097,7 +24077,7 @@
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in the survey: anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
+     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: unwanted effects among the 87 of 342 meditators who reported any: anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
      "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
      "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
@@ -24843,58 +24823,58 @@
     {
      "where": "Slide 1",
      "what": "DDW press kit photo of Alveo: the fired clay reef module, four open cells on top, hit by a wave on a sandy shore (caption: 'Artificial reef module Alveo gets hit by a wave')",
-     "credit": "Sven van Leeuwen (DDW press kit, Dutch Design Week)",
+     "credit": "Photo: Sven van Leeuwen, DDW press kit",
      "url": "https://app-api.ddw.nl/en/programme/archive/2026/alveo-a-clay-3d-printed-artificial-reef-system",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Jamie O'Neill, Sabellaria alveolata (Honeycomb Worm), observed 2022-04-13, Lahinch, Clare, Ireland, photograph, 2022-04-13, observation 121075933, photo 204849508 (iNaturalist). honeycomb worm (Sabellaria alveolata) reef on the shore",
+     "what": "Jamie O'Neill, Sabellaria alveolata (Honeycomb Worm), observed 2022-04-13, Lahinch, Clare, Ireland, 2022-04-13, observation 121075933, photo 204849508 (iNaturalist). honeycomb worm (Sabellaria alveolata) reef on the shore",
      "credit": "Jamie O'Neill, iNaturalist observation 121075933 (CC BY 4.0)",
      "url": "https://www.inaturalist.org/observations/121075933",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Duthoo et al. (2025), Figure 1, panels A to C: a honeycomb worm reef fragment from Champeaux, its tube openings, and tubes of sand grains and shell bits",
+     "what": "Duthoo et al. (2025), Figure 1, panel C only: a photograph of honeycomb worm tubes built from sand grains and shell bits, open ends showing (cropped from the 2790 px Fig. 1 embedded in the Beilstein article PDF, Dec 8, 2026)",
      "credit": "Duthoo et al. (2025), Beilstein Journal of Nanotechnology, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3762/bjnano.16.138",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Duthoo et al. (2025), Figure 1, panel E: a honeycomb worm that extended its tube with glass beads in the lab",
+     "what": "Duthoo et al. (2025), Figure 1, panel E only: a photograph of a honeycomb worm that extended its tube with glass beads in the lab (cropped from the 2790 px Fig. 1 embedded in the Beilstein article PDF, Dec 8, 2026)",
      "credit": "Duthoo et al. (2025), Beilstein Journal of Nanotechnology, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3762/bjnano.16.138",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Schlund et al. (2016), Figure 7, panel a: species richness and Hill numbers inside reef-type structures and outside them, Cotentin coast",
+     "what": "Schlund et al. (2016), Figure 7, panel a: species richness and Hill numbers inside reef-type structures and outside them, Cotentin coast (cropped from the 1772 px Fig. 7 embedded in the PMC4974213 article PDF, Dec 8, 2026)",
      "credit": "Schlund et al. (2016), SpringerPlus, cropped from Fig. 7, CC BY",
      "url": "https://doi.org/10.1186/s40064-016-2885-y",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Ben Holt, Sabellaria alveolata (Honeycomb Worm), observed 2024-04-21, Swanpool Beach, Swanpool, Falmouth TR11 5BG, UK, photograph, 2024-04-21, observation 208453131, photo 368824504 (iNaturalist). honeycomb worm (Sabellaria alveolata) reef surface, tube openings",
+     "what": "Ben Holt, Sabellaria alveolata (Honeycomb Worm), observed 2024-04-21, Swanpool Beach, Swanpool, Falmouth TR11 5BG, UK, 2024-04-21, observation 208453131, photo 368824504 (iNaturalist). honeycomb worm (Sabellaria alveolata) reef surface, tube openings",
      "credit": "Ben Holt, iNaturalist observation 208453131 (CC0)",
      "url": "https://www.inaturalist.org/observations/208453131",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Dutch Design Week (2026), Alveo listing",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2026/alveo-a-clay-3d-printed-artificial-reef-system",
-     "card": true
+     "what": "Jamie O'Neill, Sabellaria alveolata (Honeycomb Worm), observed 2025-03-20, Fanore, Clare, Ireland, photograph, 2025-03-20, observation 266426774, photo 478680573 (iNaturalist). honeycomb worm reef mound on sand",
+     "credit": "Jamie O'Neill, iNaturalist observation 266426774 (CC BY 4.0)",
+     "url": "https://www.inaturalist.org/observations/266426774",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Duthoo et al. (2025), Beilstein Journal of Nanotechnology",
+     "what": "Duthoo et al. (2025), Figure 1, panel E only: a photograph of a honeycomb worm that extended its tube with glass beads in the lab (cropped from the 2790 px Fig. 1 embedded in the Beilstein article PDF, Dec 8, 2026)",
+     "credit": "Duthoo et al. (2025), Beilstein Journal of Nanotechnology, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3762/bjnano.16.138",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -26639,88 +26619,53 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Bacterial dyed textile over a Frisian meadow, photo Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit (programme 1003)",
+     "what": "Bacteria-dyed cloth over a Frisian meadow, Textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
      "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "The dyed textile in a cow barn, photo Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit (programme 1003)",
+     "what": "The bacteria-dyed cloth in a cow barn, Textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
      "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "From the DDW 2025 listing, on who worked together",
-     "credit": "Text: DDW 2025 listing, Fit-to-farm Models for Biomanufacturing",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/fit-to-farm-models-for-biomanufacturing",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "From the Faber Futures project page",
-     "credit": "Text: Faber Futures project page, Prototyping Fit-to-Farm Models for Biomanufacturing: Friesland",
-     "url": "https://faberfutures.com/projects/prototyping-fit-to-farm-models-for-biomanufacturing-friesland/",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "From the DDW 2025 listing, on the peat meadows",
-     "credit": "Text: DDW 2025 listing, Fit-to-farm Models for Biomanufacturing",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/fit-to-farm-models-for-biomanufacturing",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "The limit named in the 2025 review",
-     "credit": "Text: Gomes et al. (2025), Antibiotics 14(5):520, CC BY 4.0",
+     "what": "Gomes et al. (2025), Fig. 8B only: photographs of polyamide fabric dyed with the bacterial pigment violacein, in shades from pale to deep purple after 24 to 168 hours of incubation",
+     "credit": "Gomes et al. (2025), cropped from Fig. 8B (adapted from Kanelli et al., 2018), CC BY",
      "url": "https://doi.org/10.3390/antibiotics14050520",
      "card": false
     },
     {
-     "where": "Slide 7",
-     "what": "The pigment pattern up close, photo Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit (programme 1003)",
-     "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
-     "card": false
-    },
-    {
-     "where": "Slide 8",
-     "what": "The textile's hem over the hay, photo Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit (programme 1003)",
-     "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
-     "card": false
-    },
-    {
      "where": "Story 1",
-     "what": "The hanging dyed cloth, photo Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit (programme 1003)",
+     "what": "The bacteria-dyed cloth in a cow barn, textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
      "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "From the DDW 2025 listing, on where the bacteria live",
-     "credit": "Text: DDW 2025 listing, Fit-to-farm Models for Biomanufacturing",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/fit-to-farm-models-for-biomanufacturing",
+     "what": "Bacteria-dyed cloth over a Frisian meadow, Textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
+     "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "From the DDW 2025 listing, on what fed them",
-     "credit": "Text: DDW 2025 listing, Fit-to-farm Models for Biomanufacturing",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/fit-to-farm-models-for-biomanufacturing",
+     "what": "Gomes et al. (2025), Fig. 8B only: swatches of polyamide fabric dyed with the bacterial pigment violacein, in shades from pale to deep purple after 24 to 168 hours of incubation",
+     "credit": "Gomes et al. (2025), cropped from Fig. 8B (adapted from Kanelli et al., 2018), CC BY",
+     "url": "https://doi.org/10.3390/antibiotics14050520",
      "card": false
     }
    ],
    "region": "design-materials",
    "extra": {
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-08",
     "start_here": {
      "summary": [
-      "At Dutch Design Week 2025, Faber Futures and the Veenweide Atelier showed cloth dyed by pigment-making bacteria that live mainly in healthy soil and manure, from Friesland's peat meadows.",
+      "At Dutch Design Week 2025, Faber Futures and the Veenweide Atelier showed cloth dyed by pigment-making soil bacteria, a kind that lives mainly in healthy soil and manure. Faber Futures says the bacteria for its two large textiles came from the University of Leiden and were grown at Hanze University of Applied Sciences.",
       "The team tested farm waste as food for the bacteria and leftover farm heat to help them grow, with the idea of small, seasonal labs on farms.",
       "A 2025 review says bacterial pigments can color fabric, but some may degrade with heat, light or pH changes and may offer fewer shades than synthetic dyes."
      ],
@@ -26736,9 +26681,9 @@
       "study": "exhibition listing, not a study"
      },
      {
-      "claim": "With Frisian farmers, microbiologists and textile makers, they worked with local strains from the peat meadows and tested farm waste as food, helped by leftover farm heat.",
-      "source": "DDW 2025 archive listing: Fit-to-farm Models for Biomanufacturing (main)",
-      "where": "Project text",
+      "claim": "With Frisian farmers, microbiologists and textile makers, they tested farm waste as food for the bacteria, helped by leftover farm heat. The listing says they experimented with locally cultivated strains from the peat meadow area; Faber Futures' page says the bacteria for its two large textiles were sourced from the University of Leiden and cultivated at Hanze University of Applied Sciences.",
+      "source": "DDW 2025 archive listing: Fit-to-farm Models for Biomanufacturing (main); Faber Futures project page",
+      "where": "Listing project text (\"locally cultivated bacterial strains from the peat meadow area\"); Faber Futures page (\"sourced from the University of Leiden and cultivated at Hanze University of Applied Sciences\"), both re-read Dec 8, 2026",
       "study": "exhibition listing, not a study"
      },
      {
@@ -27884,64 +27829,50 @@
     },
     {
      "where": "Slide 3",
-     "what": "From the DDW 2026 press kit for Play the name",
-     "credit": "Text: DDW 2026 press kit, Play the name (Iji Shin)",
-     "url": "https://app-api.ddw.nl/programme/2193/press-kit.zip",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Duan et al. (2026) Fig. 4, P300 amplitude panel only: P300 amplitude for tone, own-name and reversed-speech deviants in 38 adults, with the own name highest (cropped from the CC BY figure)",
+     "what": "Duan et al. (2026) Fig. 4, P300 amplitude panel, the box plots only: P300 amplitude for tone, own-name and reversed-speech deviants in 38 adults, with the own name highest; the panel title, the statistics line and the significance bracket are cropped off (Dec 8, 2026)",
      "credit": "Duan et al. (2026), Brain Sciences, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.3390/brainsci16060608",
      "card": false
     },
     {
-     "where": "Slide 5",
-     "what": "From the discussion of Ćwiek and colleagues' 2022 study",
-     "credit": "Text: Ćwiek et al. (2022), Phil Trans R Soc B, CC BY",
+     "where": "Slide 4",
+     "what": "Ćwiek et al. (2022) Fig. 4, the plot only (title line and caption left out), with a key added below it by Ask a Neuroscientist: squares are the study's estimates (posterior medians), diamonds the raw shares (descriptive averages), blue Roman script, red other scripts, dashed line 50% (Dec 8, 2026, round 4)",
+     "credit": "Ćwiek et al. (2022), cropped from Fig. 4, CC BY; key added",
      "url": "https://doi.org/10.1098/rstb.2020.0390",
      "card": false
     },
     {
-     "where": "Slide 6",
-     "what": "Williamson, Bailey and Ward (2025) Fig. 1, pooled panel only: prevalence of each kind of synaesthesia in musicians and non-musicians, higher in musicians for every kind (cropped from the CC BY figure)",
-     "credit": "Williamson, Bailey and Ward (2025), Perception, cropped from Fig. 1, CC BY",
+     "where": "Slide 5",
+     "what": "Fig. 1 (pooled panel only) from Williamson, Bailey and Ward (2025): prevalence of each kind of synaesthesia (GCS letters as colors, SoundCol sounds as colors, SSS sequences in space, Any Syn any kind) in musicians and non-musicians, higher in musicians for every kind (cropped from the CC BY figure)",
+     "credit": "Williamson, Bailey and Ward (2025), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1177/03010066251390106",
      "card": false
     },
     {
-     "where": "Slide 7",
+     "where": "Slide 6",
      "what": "Play the name, a letter block pressed onto paper, photo Julie Hyunkyung Cheon / DDW press kit",
      "credit": "Photo: Julie Hyunkyung Cheon, DDW press kit (Play the name)",
      "url": "https://app-api.ddw.nl/programme/2193/press-kit.zip",
      "card": false
     },
     {
-     "where": "Slide 8",
-     "what": "Play the name, the room of hanging strips, photo Julie Hyunkyung Cheon / DDW press kit",
+     "where": "Story 1",
+     "what": "Play the name, a letter block pressed onto paper, photo Julie Hyunkyung Cheon / DDW press kit, shown whole",
      "credit": "Photo: Julie Hyunkyung Cheon, DDW press kit (Play the name)",
      "url": "https://app-api.ddw.nl/programme/2193/press-kit.zip",
      "card": false
     },
     {
-     "where": "Story 1",
-     "what": "Duan et al. (2026) Fig. 3b only: the grand-average brain response to the own name, with the P300 peak marked at 370 ms (cropped from the CC BY figure)",
-     "credit": "Duan et al. (2026), Brain Sciences, cropped from Fig. 3b, CC BY",
-     "url": "https://doi.org/10.3390/brainsci16060608",
-     "card": false
-    },
-    {
      "where": "Story 2",
-     "what": "From the highlights of Duan and colleagues' 2026 study",
-     "credit": "Text: Duan et al. (2026), Brain Sciences, CC BY",
+     "what": "Duan et al. (2026) Fig. 4, P300 amplitude panel, the box plots only: P300 amplitude for tone, own-name and reversed-speech deviants in 38 adults, with the own name highest; the panel title, the statistics line and the significance bracket are cropped off (Dec 8, 2026)",
+     "credit": "Duan et al. (2026), Brain Sciences, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.3390/brainsci16060608",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Williamson, Bailey and Ward (2025) Fig. 3: sound-color synaesthesia prevalence in musicians and non-musicians at one to four cut-offs, from about 7.3% to 1.3% and 2.6% to 0.3% (the CC BY figure)",
-     "credit": "Williamson, Bailey and Ward (2025), Perception, cropped from Fig. 3, CC BY",
+     "what": "Fig. 1 (pooled panel only) from Williamson, Bailey and Ward (2025): prevalence of each kind of synaesthesia (GCS letters as colors, SoundCol sounds as colors, SSS sequences in space, Any Syn any kind) in musicians and non-musicians, higher in musicians for every kind (cropped from the CC BY figure)",
+     "credit": "Williamson, Bailey and Ward (2025), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1177/03010066251390106",
      "card": false
     }
@@ -28611,65 +28542,55 @@
     {
      "label": "Feng, G., & Zhou, W. (2019). Nostril-specific and structure-based olfactory learning of chiral discrimination in human adults. eLife, 8, e41296 (full text read Nov 7, 2026, Europe PMC PMC6336403, CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.41296"
+    },
+    {
+     "label": "Low, V. F., Lin, C., Su, S., Osanlouy, M., Khan, M., Safaei, S., Maso Talou, G., Curtis, M. A., & Mombaerts, P. (2024). Human olfactory mucosa and olfactory bulb: a 3D reconstruction of an en-bloc specimen. Communications Biology, 7, 1467 (full text read Dec 8, 2026, PMC11549439, CC BY 4.0)",
+     "url": "https://doi.org/10.1038/s42003-024-07017-4"
     }
    ],
    "other": [],
    "images": [
     {
      "where": "Slide 1",
+     "what": "Low et al. (2024) Fig. 3: scanned fluorescence micrograph of a 10 µm coronal section through a body donor's nose (case A1147): left and right nasal cavities divided by the septum, olfactory epithelium on each side and the two olfactory bulbs above the cribriform plate",
+     "credit": "Low et al. (2024), cropped from Fig. 3, CC BY",
+     "url": "https://doi.org/10.1038/s42003-024-07017-4",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
      "what": "Feng and Zhou (2019) Fig. 1, panel D only: accuracy before and after training through the trained and the untrained nostril (panel cropped from eLife's full-size file of the CC BY figure; no other change)",
      "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.7554/eLife.41296",
      "card": false
     },
     {
-     "where": "Slide 2",
-     "what": "Feng and Zhou (2019) Fig. 1, panel B only: structures of the alpha-pinene and 2-butanol mirror pairs (panel cropped from eLife's full-size file of the CC BY figure; no other change)",
-     "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 1, CC BY",
-     "url": "https://doi.org/10.7554/eLife.41296",
-     "card": false
-    },
-    {
      "where": "Slide 3",
-     "what": "Feng and Zhou (2019) Fig. 1, panel C only: the averaged learning curve of the first experiment (panel cropped from eLife's full-size file of the CC BY figure; no other change)",
-     "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 1, CC BY",
-     "url": "https://doi.org/10.7554/eLife.41296",
+     "what": "Low et al. (2024) Fig. 1: photograph of a SOMSO anatomical teaching model, lateral wall of the right nasal cavity, showing the olfactory epithelium, fila olfactoria through the cribriform plate (crib) and the olfactory bulb",
+     "credit": "Low et al. (2024), cropped from Fig. 1, CC BY",
+     "url": "https://doi.org/10.1038/s42003-024-07017-4",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Feng and Zhou (2019) Fig. 2, panel A only: structures of the carvone and limonene mirror pairs (panel cropped from eLife's full-size file of the CC BY figure; no other change)",
+     "what": "Feng and Zhou (2019) Fig. 2, panel C, re-cropped Dec 11 from eLife's full-size file (1929 x 2337, iiif v1) with the whole 'C' label",
      "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.7554/eLife.41296",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Feng and Zhou (2019) Fig. 2, panel C only: accuracy for the trained, look-alike and pinene pairs (panel cropped from eLife's full-size file of the CC BY figure; no other change)",
-     "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 2, CC BY",
-     "url": "https://doi.org/10.7554/eLife.41296",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Feng and Zhou (2019) Fig. 2, panel D only: perceived intensity before and after training (panel cropped from eLife's full-size file of the CC BY figure; no other change)",
-     "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 2, CC BY",
-     "url": "https://doi.org/10.7554/eLife.41296",
-     "card": false
-    },
-    {
-     "where": "Slide 7",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Wedge-and-dash bond drafter: practised-side accuracy before and after training in both experiments",
-     "credit": "Chart: Ask a Neuroscientist, from Feng & Zhou (2019), eLife data",
+     "what": "Feng and Zhou (2019) Fig. 2, figure supplement 1: each Experiment 2 participant's accuracy before and after training, trained and untrained nostril (replaces the soft Low et al. Fig. 2 bulbs photo, Dec 11)",
+     "credit": "Feng & Zhou (2019), eLife, Fig. 2, figure supplement 1, CC BY",
      "url": "https://doi.org/10.7554/eLife.41296",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Feng & Zhou (2019), eLife",
-     "url": "https://doi.org/10.7554/eLife.41296",
-     "card": true
+     "what": "Low et al. (2024) Fig. 2, color photograph only: superior view of the anterior cranial fossa of a body donor (case A1147, University of Auckland Human Body Bequest Programme), the left and right olfactory bulbs on the cribriform plate either side of the crista galli",
+     "credit": "Low et al. (2024), cropped from Fig. 2, CC BY",
+     "url": "https://doi.org/10.1038/s42003-024-07017-4",
+     "card": false
     },
     {
      "where": "Story 2",
@@ -30534,63 +30455,63 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Peukes et al. (2025), Figure 1, cropped: panel C: a tomographic slice of a Psd95-tagged mouse glutamate synapse, the sending side (PreSM) full of synaptic vesicles and the receiving side (PoSM) across a narrow gap, with arrows naming a mitochondrion, microtubule, vesicle and actin (eLife)",
-     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 1 (CC BY 4.0)",
+     "what": "Peukes et al. (2025), Figure 1, cropped: panel C: a tomographic slice of a Psd95-tagged mouse glutamate synapse, the sending side (PreSM) full of synaptic vesicles and the receiving side (PoSM) across a narrow gap, with arrows naming a mitochondrion, microtubule, vesicle and actin (eLife) (type: an electron micrograph)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "Peukes et al. (2025), Figure 1, cropped: panel D: 3D segmentation of the same kind of synapse, synaptic vesicles pale blue in the sending side, mitochondrion purple, receiving membrane green with gold actin filaments (eLife)",
-     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 1 (CC BY 4.0)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     },
     {
      "where": "Slide 3",
      "what": "Peukes et al. (2025), Figure 4, cropped: panel A: the distribution of cleft heights, the distance across the gap, for all synapses, peaking near 33 nm; inset schematic of the measurement (eLife)",
-     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 4 (CC BY 4.0)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Peukes et al. (2025), Figure 4, cropped: panel B, lower images: tomogram close-ups of ionotropic glutamate receptors shaded magenta, from the side on the receiving membrane and from above in a cluster; 20 nm scale bars (eLife)",
-     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 4 (CC BY 4.0)",
+     "what": "Peukes et al. (2025), Figure 4, cropped: panel D: 3D model of a receiving (postsynaptic) compartment, its cleft membrane green and the rest gray, with ionotropic glutamate receptor clusters coloured magenta, orange and yellow and the sending cleft membrane cyan (eLife)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Peukes et al. (2025), Figure 2, cropped: panel C: a tomographic slice through a thin frozen section of mouse brain tissue, the sending membrane (PreSM, blue label) and receiving membrane (PoSM, green label) side by side across the gap (eLife)",
-     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 2 (CC BY 4.0)",
+     "what": "Peukes et al. (2025), Figure 2, cropped: panel C: a tomographic slice through a thin frozen section of mouse brain tissue, the sending membrane (PreSM, blue label) and receiving membrane (PoSM, green label) side by side across the gap (eLife) (type: an electron micrograph)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Peukes et al. (2025), Figure 1, cropped: panel B: a frozen grid square seen by fluorescence (green Psd95-GFP spots) and by electron microscopy, merged, with one synapse enlarged (eLife)",
-     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 1 (CC BY 4.0)",
+     "what": "Peukes et al. (2025), Figure 1, cropped: panel B, top row: a frozen grid square seen by fluorescence (cryoFM, green Psd95-GFP spots) and the same square by electron microscopy (cryoEM) (eLife)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Peukes et al. (2025), eLife",
+     "what": "A second tomogram slice from the study: one tomogram slice of an ultra-fresh synapse, vesicles on the sending side and blue and green arrows at the two membranes, red box where density was measured (eLife); the unlabelled white scale square at the bottom right cut off (round 5)",
+     "credit": "Peukes et al. (2025), eLife, cropped from Fig. 1, figure supplement 3 (CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.100335",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Peukes et al. (2025), eLife",
+     "what": "Peukes et al. (2025), Figure 4, cropped: panel D: 3D model of a receiving (postsynaptic) compartment, its cleft membrane green and the rest gray, with ionotropic glutamate receptor clusters coloured magenta, orange and yellow and the sending cleft membrane cyan (eLife)",
+     "credit": "Peukes et al. (2025), cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.7554/eLife.100335",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Peukes et al. (2025), Figure 3, cropped: panel C, upper image: tomogram slice with many round vesicles on the sending side and the PreSM and PoSM labels at the gap, a polyhedral vesicle shaded orange (eLife)",
+     "what": "Peukes et al. (2025), Figure 3, cropped: panel C, upper image: tomogram slice with many round vesicles on the sending side and the PreSM and PoSM labels at the gap, a polyhedral vesicle shaded orange (eLife); cut below the cryoCLEM inset and its unlabelled scale bar (round 5)",
      "credit": "Peukes et al. (2025), eLife, cropped from Fig. 3 (CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.100335",
      "card": false
@@ -30732,59 +30653,52 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: what counted as nature in the 49 experiments: managed parks only 25, both kinds 2, wild places only 22 (Gaekwad et al., 2022)",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology",
-     "url": "https://doi.org/10.3389/fpsyg.2022.750245",
+     "what": "Carol M. Highsmith, Central Park from the air, New York, photograph, between 1980 and 2006 (Library of Congress LC-HS503-1743, Central Park vista, New York, New York)",
+     "credit": "Photo: Carol M. Highsmith, Library of Congress",
+     "url": "https://www.loc.gov/item/2011631198/",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: effect sizes, natural against urban exposure: negative affect -0.67, positive affect +0.86 (Gaekwad et al., 2022)",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology",
-     "url": "https://doi.org/10.3389/fpsyg.2022.750245",
+     "what": "Sheila Holifield, Veterans on a forest bathing walk, Bankhead National Forest, photograph, 2024 (USDA Forest Service feature Soothing the soul; seen from behind)",
+     "credit": "Photo: Sheila Holifield, USDA Forest Service (public domain)",
+     "url": "https://www.fs.usda.gov/about-agency/features/soothing-soul",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: positive affect by exposure: laboratory simulation 0.82, immersion 0.85 (Gaekwad et al., 2022)",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology",
+     "what": "Bar chart drawn to scale for this post with packages/tools/chart.mjs (round 3, Dec 8, 2026: redrawn plainly, no query-slip header or empty grid): of the 49 studies in Gaekwad et al. (2022), 45 ran in the northern hemisphere and 42 tested university students",
+     "credit": "Chart: Ask a Neuroscientist, from Gaekwad et al. (2022) data",
      "url": "https://doi.org/10.3389/fpsyg.2022.750245",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Column chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: studies out of 49: northern hemisphere 45, university students 42 (Gaekwad et al., 2022)",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology",
-     "url": "https://doi.org/10.3389/fpsyg.2022.750245",
+     "what": "Carol M. Highsmith, Ford Foundation atrium garden, New York, photograph, between 1980 and 2006 (Library of Congress LC-HS503-1736, Ford Foundation Headquarters atrium)",
+     "credit": "Photo: Carol M. Highsmith, Library of Congress",
+     "url": "https://www.loc.gov/item/2011631191/",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Gaekwad et al. (2022), Figure 1: flow diagram of the systematic review, from 2,017 records identified to 100 full texts and 43 articles coded",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology, Fig. 1 (CC BY)",
-     "url": "https://doi.org/10.3389/fpsyg.2022.750245",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Moon et al. (2011), Figure 3: forest plot of widowhood and mortality six months or more after bereavement, combined relative risk 1.15; next week's subject (what grief does to the body)",
-     "credit": "Moon et al. (2011), PLoS ONE, Fig. 3 (CC BY)",
+     "what": "Bar chart drawn to scale for this post with packages/tools/chart.mjs from Moon et al. (2011), Fig. 3 and results: six months or more after bereavement, the pooled relative risk of death for widowed against married people was 1.15 (married = 1)",
+     "credit": "Chart: Ask a Neuroscientist, from Moon et al. (2011) data",
      "url": "https://doi.org/10.1371/journal.pone.0023465",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology",
-     "url": "https://doi.org/10.3389/fpsyg.2022.750245",
-     "card": true
+     "what": "Carol M. Highsmith, Central Park courtyard and fountain, New York, photograph, between 1980 and 2006 (Library of Congress LC-HS503-1372): Bethesda Fountain with the lake, willows and trees behind it",
+     "credit": "Photo: Carol M. Highsmith, Library of Congress",
+     "url": "https://www.loc.gov/item/2011630827/",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Gaekwad et al. (2022), Frontiers in Psychology",
-     "url": "https://doi.org/10.3389/fpsyg.2022.750245",
-     "card": true
+     "what": "Sheila Holifield, Veterans on a forest bathing walk, Bankhead National Forest, photograph, 2024 (USDA Forest Service feature Soothing the soul; seen from behind)",
+     "credit": "Photo: Sheila Holifield, USDA Forest Service (public domain)",
+     "url": "https://www.fs.usda.gov/about-agency/features/soothing-soul",
+     "card": false
     },
     {
      "where": "Story 3",
@@ -31986,64 +31900,57 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Axis drawn to scale made for this post, drawn in code by Claude, persona Field-journal watercolourist: the range of Pace of Aging over two decades",
-     "credit": "Belsky et al. (2022), eLife",
-     "url": "https://doi.org/10.7554/eLife.73420",
+     "what": "Dunedin City Council Archives, View of Cumberland Street area, 1972: the New Zealand city where the Dunedin Study members were born in 1972 and 1973, a black and white panorama of the railway yards and hill suburbs (City Engineer's Album 3)",
+     "credit": "Photo: Dunedin City Council Archives (1972), CC BY 2.0",
+     "url": "https://www.flickr.com/photos/95014006@N04/30014712160",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Field-journal watercolourist: correlation sizes at age 38",
-     "credit": "Belsky et al. (2015), PNAS",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: at 38, biological age correlated with balance r = -0.22, grip strength r = -0.19 and looking older to raters r = 0.21 (Belsky et al., 2015) Subtitle explains r in plain words (Dec 8, 2026)",
+     "credit": "Chart: Ask a Neuroscientist, from Belsky et al. (2015) data",
      "url": "https://doi.org/10.1073/pnas.1506264112",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Belsky DW et al. (2022), Figure 4.: Association of DunedinPACE with mortality",
-     "credit": "Belsky DW et al. (2022), eLife, cropped from Figure 4, CC0",
-     "url": "https://doi.org/10.7554/elife.73420",
+     "what": "Office of NIH History and Stetten Museum, A Framingham Heart Study exam: staff nurse Simaneau measures body fat on a participant's upper arm (black and white, date not given; the participant is seen from behind)",
+     "credit": "Photo: Office of NIH History and Stetten Museum, public domain",
+     "url": "https://www.flickr.com/photos/124413887@N04/40344521621",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Field-journal watercolourist: DunedinPACE effect sizes at 18 for low childhood SES and polyvictimization in the E-Risk Study",
-     "credit": "Belsky et al. (2022), eLife",
+     "what": "Bar chart made for this post with chart.mjs (brand chart colours; subtitle explains d, Dec 8, 2026): DunedinPACE effect sizes at 18 in the E-Risk Study, a UK twin study, poorer homes versus better-off d = 0.38, several kinds of victimization versus none d = 0.47, values labeled, bars from zero",
+     "credit": "Chart: Ask a Neuroscientist, from Belsky et al. (2022) data",
      "url": "https://doi.org/10.7554/eLife.73420",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Field-journal watercolourist: calorie restriction asked for versus achieved",
-     "credit": "Waziry et al. (2023), Nature Aging",
-     "url": "https://doi.org/10.1038/s43587-022-00357-y",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Field-journal watercolourist: 24-month effect sizes for DunedinPACE, PhenoAge and GrimAge in the CALERIE trial",
-     "credit": "Waziry et al. (2023), Nature Aging",
+     "what": "Waziry et al. (2023) Fig. 2, bottom right panel only: mean change in DunedinPACE at 12 and 24 months with 95% CIs, eating less (CR, red triangles) below zero and usual diet (AL, blue circles) above",
+     "credit": "Waziry et al. (2023), Nature Aging, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.1038/s43587-022-00357-y",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Belsky et al. (2015), PNAS",
-     "url": "https://doi.org/10.1073/pnas.1506264112",
-     "card": true
+     "what": "Office of NIH History and Stetten Museum, A Framingham Heart Study exam: staff nurse Simaneau measures body fat on a participant's upper arm (black and white, date not given; the participant is seen from behind)",
+     "credit": "Photo: Office of NIH History and Stetten Museum, public domain",
+     "url": "https://www.flickr.com/photos/124413887@N04/40344521621",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Waziry et al. (2023), Nature Aging",
+     "what": "Waziry et al. (2023) Fig. 2, bottom right panel only: mean change in DunedinPACE at 12 and 24 months with 95% CIs, eating less (CR, red triangles) below zero and usual diet (AL, blue circles) above",
+     "credit": "Waziry et al. (2023), Nature Aging, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.1038/s43587-022-00357-y",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Illustration made for this post, drawn in code by Claude, persona Field-journal watercolourist: a slider inviting the reader to the post's interactive page",
-     "credit": "Belsky et al. (2022), eLife",
+     "what": "Bar chart drawn to scale for this post from Belsky et al. (2022): the slowest Dunedin Study member aged 0.40 and the fastest 2.44 biological years per calendar year, both values labelled",
+     "credit": "Chart: Ask a Neuroscientist, from Belsky et al. (2022) data",
      "url": "https://doi.org/10.7554/eLife.73420",
      "card": false
     }
@@ -33678,8 +33585,8 @@
     },
     {
      "where": "Slide 2",
-     "what": "Rogers et al. (2024), Figure 1, cropped: panel B: haematoxylin and eosin stained sections, top and middle, through a 3D microtissue of human thyroid cells, each a ring of cells around an empty center, a follicle-like structure; 50 micrometer scale bars (Frontiers in Toxicology)",
-     "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1 (CC BY 4.0)",
+     "what": "Rogers et al. (2024), Figure 1, cropped: panel B: haematoxylin and eosin stained sections, top and middle, through a 3D microtissue of human thyroid cells, each a ring of cells around an empty center, a follicle-like structure; 50 micrometer scale bars (Frontiers in Toxicology) Round 6, Dec 11, 2026: the two sections only (publisher's largest copy, 552 x 254 native), no panel letter or Top/Middle labels, never enlarged",
+     "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1, CC BY 4.0",
      "url": "https://doi.org/10.3389/ftox.2024.1408808",
      "card": false
     },
@@ -33706,30 +33613,30 @@
     },
     {
      "where": "Slide 6",
-     "what": "Rogers et al. (2024), Figure 1, cropped: panel E: thyroxine levels measured in the medium of human thyroid cells in 2D and 3D culture without and with TSH; only the 3D microtissues with TSH show a tall bar (Frontiers in Toxicology)",
-     "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1 (CC BY 4.0)",
+     "what": "Rogers et al. (2024), Figure 1, cropped: panel E: thyroxine levels measured in the medium of human thyroid cells in 2D and 3D culture without and with TSH; only the 3D microtissues with TSH show a tall bar (Frontiers in Toxicology) Round 6, Dec 11, 2026: panel letter E cropped off",
+     "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1, CC BY 4.0",
      "url": "https://doi.org/10.3389/ftox.2024.1408808",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "UniProt P05543",
-     "url": "https://www.uniprot.org/uniprotkb/P05543/entry",
-     "card": true
+     "what": "Transthyretin as solid surfaces (RCSB PDB 2ROX, Wojtczak et al., 1996): the two deposited chains in teal and sage green, thyroxine orange",
+     "credit": "RCSB PDB 2ROX (Wojtczak et al., 1996) (CC0)",
+     "url": "https://doi.org/10.2210/pdb2rox/pdb",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Rogers et al. (2024), Frontiers in Toxicology",
-     "url": "https://doi.org/10.3389/ftox.2024.1408808",
-     "card": true
+     "what": "MCT8 holding thyroxine (RCSB PDB 9FKN, Tassinari et al., 2025): the human transporter as a deep teal ribbon crossing the membrane, thyroxine as orange spheres in its center; the nanobody of the deposited complex is left out",
+     "credit": "RCSB PDB 9FKN (Tassinari et al., 2025) (CC0)",
+     "url": "https://doi.org/10.2210/pdb9fkn/pdb",
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Rogers et al. (2024), Figure 1, cropped: panel C: a grown human thyroid microtissue stained for cell edges (green) and nuclei (orange), an arrow on its empty center; 50 micrometer scale bar (Frontiers in Toxicology)",
-     "credit": "Rogers et al. (2024), Frontiers in Toxicology, cropped from Fig. 1 (CC BY 4.0)",
-     "url": "https://doi.org/10.3389/ftox.2024.1408808",
+     "what": "Thyroid hormone receptor alpha holding T3 (RCSB PDB 2H79, Nascimento et al., 2006): the receptor's hormone-binding part as a green ribbon, with T3 as orange spheres inside",
+     "credit": "RCSB PDB 2H79 (Nascimento et al., 2006) (CC0)",
+     "url": "https://doi.org/10.2210/pdb2h79/pdb",
      "card": false
     }
    ],
@@ -34397,45 +34304,45 @@
     },
     {
      "where": "Slide 2",
-     "what": "Chart made for this post: the Privernum samples in numbers, drawn in code by Claude, persona Lime-clast mender (96, draft)",
-     "credit": "Seymour et al. (2023), Science Advances 9(1):eadd1602",
-     "url": "https://doi.org/10.1126/sciadv.add1602",
+     "what": "Seymour et al. (2022) Fig. 8, whole: (A) thin-section photomicrograph of mortar from the tomb of Caecilia Metella, a microcrack crossing the binder with its infilled part circled, 500 um scale bar; (B) the circled area enlarged, arrows on the infill; (C) the averaged Raman spectrum of the infill with the calcite peak at 1085 cm-1",
+     "credit": "Seymour et al. (2022), J. Am. Ceram. Soc., Fig. 8, CC BY",
+     "url": "https://doi.org/10.1111/jace.18133",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Lime-kiln burning thorns, Homs, American Colony Photo Department, about 1900, Library of Congress 2019697783, left view of the stereograph",
+     "what": "American Colony Photo Department, Lime kiln burning thorns at Homs, about 1900: left view of the stereograph (Library of Congress 2019697783, Matson Collection)",
      "credit": "Photo: American Colony Photo Dept., Library of Congress",
      "url": "https://www.loc.gov/item/2019697783/",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Chart: the heat of hot mixing, the drop in density from quicklime to slaked lime, and how much more solid volume slaked lime takes up (Seymour et al., 2023), drawn in code by Claude, persona Lime-clast mender (96, draft)",
-     "credit": "Seymour et al. (2023), Science Advances 9(1):eadd1602",
+     "what": "Bar chart made for this post with chart.mjs (brand chart colours, Dec 7, 2026): density of quicklime 3.34 and slaked lime 2.2 g/cm3, the two values Seymour et al. (2023) give for the swelling that cracks the lime lumps; values labeled, bars from zero",
+     "credit": "Chart: Ask a Neuroscientist, from Seymour et al. (2023) data",
      "url": "https://doi.org/10.1126/sciadv.add1602",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Vitruvius, De architectura, Book II chapter 5 section 1, ed. Rose & Müller-Strübing (Leipzig: Teubner, 1867), p. 41, Internet Archive bub_gb_BPjGqZBlzIgC page n57",
+     "what": "Vitruvius, De architectura II.5.1, 1867: four printed lines of the Teubner edition (ed. Rose and Mueller-Struebing, p. 41) cut to the one sentence 'cum ea erit extincta, tunc materia ita misceatur ut si erit fossicia, tres harenae et una calcis infundantur, si autem fluviatica aut marina duo harenae et una calcis coiciantur' (the line ends carry the neighbouring sentences' first and last words)",
      "credit": "Vitruvius, De architectura (1867 ed.), Internet Archive (public domain)",
      "url": "https://archive.org/details/bub_gb_BPjGqZBlzIgC",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Chart made for this post: the crack test in numbers, drawn in code by Claude, persona Lime-clast mender (96, draft)",
-     "credit": "Seymour et al. (2023), Science Advances 9(1):eadd1602",
+     "what": "Bar chart made for this post with chart.mjs (brand chart colours, Dec 7, 2026): flow through a 0.5 mm crack in a quicklime test mix, 10 and 30 L/h at the start (the stated range) and almost 0 once sealed within 30 days; values labeled, bars from zero",
+     "credit": "Chart: Ask a Neuroscientist, from Seymour et al. (2023) data",
      "url": "https://doi.org/10.1126/sciadv.add1602",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Seymour et al. (2023), Science Advances 9(1):eadd1602",
+     "what": "Bar chart made for this post with chart.mjs (brand chart colours): crack widths, up to 0.2 mm for cracks thought to seal on their own at low pressure (what the authors say is generally assumed) and 0.5 mm for the cracks in the quicklime test; values labeled, bars from zero",
+     "credit": "Chart: Ask a Neuroscientist, from Seymour et al. (2023) data",
      "url": "https://doi.org/10.1126/sciadv.add1602",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 2",
@@ -36351,10 +36258,10 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Pelot et al. (2020), Frontiers in Neuroscience",
+     "what": "Pelot et al. (2020), Figure 10, cropped: human cervical vagus nerve C53-2 with its fiber bundles outlined; 1 mm scale bar (Frontiers in Neuroscience)",
+     "credit": "Pelot et al. (2020), Frontiers in Neuroscience, cropped from Fig. 10 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fnins.2020.601479",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 2",
@@ -36507,6 +36414,93 @@
      }
     ]
    }
+  },
+  {
+   "slug": "feb-02",
+   "date": "2027-02-02",
+   "id": "GHT01",
+   "title": "Getting high with friends vs. alone: what the brain science says",
+   "origin": {
+    "kind": "article",
+    "label": "Read my full article in Fat Nugs Magazine",
+    "url": "https://www.fatnugsmag.com/ask-a-neuroscientist-getting-high-together/"
+   },
+   "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Wei, D., Lee, D., Cox, C. D., Karsten, C. A., Peñagarikano, O., Geschwind, D. H., Gall, C. M., & Piomelli, D. (2015). Endocannabinoid signaling mediates oxytocin-driven social reward. PNAS, 112(45), 14084-14089",
+     "url": "https://doi.org/10.1073/pnas.1509795112"
+    },
+    {
+     "label": "Ayyagari, M. M., Heim, D., Sumnall, H. R., & Monk, R. L. (2024). Contextual factors associated with subjective effects of cannabis: A systematic review and meta-analysis. Neuroscience & Biobehavioral Reviews, 164, 105822",
+     "url": "https://doi.org/10.1016/j.neubiorev.2024.105822"
+    },
+    {
+     "label": "Creswell, K. G., Chung, T., Clark, D. B., & Martin, C. S. (2015). Solitary cannabis use in adolescence as a correlate and predictor of cannabis problems. Drug and Alcohol Dependence, 156, 120-125",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2015.08.027"
+    },
+    {
+     "label": "Buckner, J. D., Ecker, A. H., & Dean, K. E. (2016). Solitary cannabis use frequency mediates the relationship between social anxiety and cannabis use and related problems. American Journal on Addictions, 25(2), 99-104",
+     "url": "https://doi.org/10.1111/ajad.12339"
+    },
+    {
+     "label": "Gex, K. S., Gückel, T., Wilson, J., Ladd, B. O., & Lee, C. M. (2024). Why people use cannabis and why it matters: A narrative review. Current Addiction Reports",
+     "url": "https://doi.org/10.1007/s40429-024-00599-3"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "A wild house mouse (Mus musculus), the species lab mice come from; not one of the study's mice (iNaturalist observation 329133630, San Luis Obispo, California, Nov 27, 2025)",
+     "credit": "Photo: Emily Langdon-Lassagne, iNaturalist (CC0)",
+     "url": "https://www.inaturalist.org/observations/329133630",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: the 29 studies in the 2024 review by design: 19 lab experiments, 10 phone check-in studies (Ayyagari et al., 2024)",
+     "credit": "Chart: Ask a Neuroscientist, from Ayyagari et al. (2024) data",
+     "url": "https://doi.org/10.1016/j.neubiorev.2024.105822",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: 447 teens who used cannabis, followed to age 25: 289 (64.7%) had used alone at least once, 158 (35.3%) only with others (Creswell et al., 2015)",
+     "credit": "Chart: Ask a Neuroscientist, from Creswell et al. (2015) data",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2015.08.027",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Feral Cannabis sativa growing wild in a field, tall stems and leaves, no flowers in view (iNaturalist observation 227171115, Jet, Oklahoma, Jul 4, 2024)",
+     "credit": "Photo: Mark G, iNaturalist (CC0)",
+     "url": "https://www.inaturalist.org/observations/227171115",
+     "card": false
+    },
+    {
+     "where": "Story 1",
+     "what": "Feral Cannabis sativa growing on a riverbank above the water (iNaturalist observation 229196732, Nebraska, Jun 30, 2024)",
+     "credit": "Photo: Ryan Sorrells, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/229196732",
+     "card": false
+    },
+    {
+     "where": "Story 2",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: 447 teens who used cannabis, followed to age 25: 289 (64.7%) had used alone at least once, 158 (35.3%) only with others (Creswell et al., 2015) (this package's slide 3 image, reused here)",
+     "credit": "Chart: Ask a Neuroscientist, from Creswell et al. (2015) data",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2015.08.027",
+     "card": false
+    },
+    {
+     "where": "Story 3",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: the 29 studies in the 2024 review by design: 19 lab experiments, 10 phone check-in studies (Ayyagari et al., 2024) (this package's slide 2 image, reused here)",
+     "credit": "Chart: Ask a Neuroscientist, from Ayyagari et al. (2024) data",
+     "url": "https://doi.org/10.1016/j.neubiorev.2024.105822",
+     "card": false
+    }
+   ]
   },
   {
    "slug": "kd05",
@@ -111371,10 +111365,10 @@
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Sturm et al. (2022), Emotion",
-     "url": "https://doi.org/10.1037/emo0000876",
-     "card": true
+     "what": "Yosemite Valley from Discovery View, photo Brian Grogan / HAER, Library of Congress",
+     "credit": "Photo: Brian Grogan, Historic American Engineering Record, Library of Congress (public domain)",
+     "url": "https://www.loc.gov/resource/hhh.ca1920.photos.190790p",
+     "card": false
     },
     {
      "where": "Story 3",
@@ -112036,17 +112030,17 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Orben & Przybylski (2019), Nature Human Behaviour",
+     "what": "Chart drawn to scale for this post: technology use explained at most 0.4% of wellbeing differences, everything else 99.6% (Orben & Przybylski 2019, 355,358 teens; the study's figures carry no open licence)",
+     "credit": "Chart: Ask a Neuroscientist, from Orben & Przybylski (2019) data",
      "url": "https://doi.org/10.1038/s41562-018-0506-1",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Lindström et al. (2021), Nature Communications",
+     "what": "Posting sped up at higher reward rates",
+     "credit": "Lindström B et al. (2021), Nature Communications, cropped from Fig. 3d-e, CC BY",
      "url": "https://doi.org/10.1038/s41467-020-19607-x",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -112476,7 +112470,7 @@
     },
     {
      "where": "Slide 4",
-     "what": "Spehar et al. (2016), Figure 8, panel A: preference curves of three subgroups for grayscale images, one peaking in the middle (intermediate), one rising toward rough (sharp) and one toward smooth",
+     "what": "Spehar et al. (2016), Figure 8, panel A only (grayscale), cropped at full resolution (622 x 495 px of the 2008 x 495 px figure in the PMC open-access PDF, PMC4937063), shown at its own pixels (native, never enlarged), with a key added beside it naming the three curves as the paper labels them: Intermediate, Sharp, Smooth",
      "credit": "Spehar et al. (2016), Frontiers in Human Neuroscience, cropped from Fig. 8, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2016.00350",
      "card": false
@@ -112490,15 +112484,15 @@
     },
     {
      "where": "Story 2",
-     "what": "Smooth sand dunes and a busy forest canopy, photos Brokentaco and runneralan2004 / Flickr",
-     "credit": "Photos: Brokentaco and runneralan2004, Flickr (CC BY 2.0)",
-     "url": "https://www.flickr.com/photos/92024986@N00/2605178507",
+     "what": "Spehar et al. (2016), Figure 8, panel A only (grayscale), cropped at full resolution (622 x 495 px of the 2008 x 495 px figure in the PMC open-access PDF, PMC4937063), shown at its own pixels (native, never enlarged), with a key added beside it naming the three curves as the paper labels them: Intermediate, Sharp, Smooth",
+     "credit": "Spehar et al. (2016), cropped from Fig. 8, CC BY; key added",
+     "url": "https://doi.org/10.3389/fnhum.2016.00350",
      "card": false
     },
     {
      "where": "Story 3",
      "what": "Expedition 74, photograph, 2026-05-20, iss074e0603570 (NASA): snow-capped Himalayan ridges between Nepal and China, from the ISS; cropped (0, 0, 0.62, 0.80)",
-     "credit": "NASA, ISS Expedition 74 (NASA image, public domain)",
+     "credit": "NASA/Jessica Meir (NASA image, public domain)",
      "url": "https://images.nasa.gov/details/iss074e0603570",
      "card": false
     }
@@ -113511,7 +113505,7 @@
   },
   {
    "slug": "pdaw06",
-   "date": "2026-12-17",
+   "date": "2027-02-02",
    "time": "09:00 HST",
    "id": "PDAW06",
    "title": "Layers of the earth: what striped patterns do to the eye",
@@ -113537,28 +113531,28 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Text crop of the organizer's winner page: 'Winner Visual Design & Branding' and the title 'Tractor Beam' (words only; the page's image of the magazine cover left out)",
-     "credit": "Text: Psychedelics Design, Tractor Beam winner page",
-     "url": "https://www.psychedelics.design/award-winners/winner26-tractor-beam",
+     "what": "A. Scott (USGS), Sedimentary rocks and stratigraphy in Capitol Reef National Park, Utah: red, gray and purple rock layers stacked in a cliff, the layers of the earth the founders named",
+     "credit": "Photo: A. Scott, USGS (public domain)",
+     "url": "https://www.usgs.gov/media/images/sedimentary-rocks-and-stratigraphy-capitol-reef-national-park",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Text crop of the organizer's winner page, Description: Tractor Beam is a speculative and science fiction publication dedicated to soilpunk; its founding editors, Lana Z Porter and Claire Gustavson (words only)",
-     "credit": "Text: Psychedelics Design, Tractor Beam winner page",
+     "what": "The organizer's winner page on Tractor Beam's founding editors",
+     "credit": "Text: Psychedelics Design, Tractor Beam winner page, all rights reserved (one sentence quoted)",
      "url": "https://www.psychedelics.design/award-winners/winner26-tractor-beam",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Pupil size over time while 70 adults viewed black stripes on brown at five widths, 0.36 to 4.97 cycles per degree: the finest stripes give the deepest dip (trace panel only; the stimulus drawings left out)",
+     "what": "Meidan & Bonneh (2026), Figure 1b, trace panel: pupil size over time while 70 adults viewed black stripes on brown at five widths, 0.36 to 4.97 cycles per degree (cpd); the finest stripes give the deepest dip",
      "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Discomfort rating (0 to 5) and pupil size change against stripe width (spatial frequency, log units), 70 adults: discomfort rises, pupil change falls",
+     "what": "Discomfort rating (VD, 0 to 5) and pupil size change against stripe width (spatial frequency, log units) and against striped-area width: both rise in discomfort and pupil tightening",
      "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
@@ -113572,8 +113566,8 @@
     },
     {
      "where": "Slide 6",
-     "what": "Meidan and Bonneh on repeated viewings in their abstract",
-     "credit": "Text: Meidan & Bonneh (2026), Frontiers in Human Neuroscience, CC BY 4.0",
+     "what": "Meidan & Bonneh (2026), Figure 4, rows a and b: visual discomfort and resting (pre-stimulus) pupil size across repeated trials in the pilot and the main stripe-width test; discomfort rises and the pupil shrinks",
+     "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
     },
@@ -113586,10 +113580,10 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience",
-     "url": "https://doi.org/10.3389/fnhum.2025.1723675",
-     "card": true
+     "what": "Carol M. Highsmith, Cliffs of Capitol Reef National Park, Utah, photograph, between 1980 and 2006 (Library of Congress LC-HS503-675): red, white and purple rock layers stacked in a cliff, the layers of the earth",
+     "credit": "Photo: Carol M. Highsmith, Library of Congress",
+     "url": "https://www.loc.gov/item/2011630132/",
+     "card": false
     },
     {
      "where": "Story 2",
@@ -116336,66 +116330,59 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "The Eco-Amnesia wall at Vitalis Berckelhof, photo Almicheal Fraay / Dutch Design Week, the whole display",
+     "what": "The Eco-Amnesia wall at Vitalis Berckelhof, photo Almicheal Fraay / Dutch Design Week",
      "credit": "Photo: Almicheal Fraay / Dutch Design Week",
      "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54901767418/",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "One card on the visitors' board (author unrecorded), photo Almicheal Fraay / Dutch Design Week, detail of a card",
+     "what": "One handwritten card on a corkboard at the exhibition (writer not recorded; the DDW album and listing don't say who wrote it), photo Almicheal Fraay / Dutch Design Week",
      "credit": "Photo: Almicheal Fraay / Dutch Design Week",
      "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54900664727/",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "From the DDW press kit for Eco-Amnesia",
-     "credit": "Dutch Design Week (2025), DDW press kit text, Eco-Amnesia, nojoke studio",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2025/eco-amnesia-op-zoek-naar-verloren-perspectieven",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "A Malaise trap in a German reserve",
      "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0185809",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Flying insect biomass by year",
      "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0185809",
      "card": false
     },
     {
-     "where": "Slide 6",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Malaise-trap sample keeper: of 77 perception measures, how many found older people with the higher environmental baseline, how many younger, and how many unclear",
+     "where": "Slide 5",
+     "what": "Bar chart drawn to scale for this post from Soga & Gaston (2024) Table 2, every value labelled, no icons: of 77 perception measures, how many found older people with the higher environmental baseline (55), how many unclear (13) and how many younger (9)",
      "credit": "Chart: Ask a Neuroscientist, from Soga & Gaston (2024) data",
      "url": "https://doi.org/10.1093/biosci/biae068",
      "card": false
     },
     {
-     "where": "Slide 7",
-     "what": "Question cards at the exhibition, photo Almicheal Fraay / Dutch Design Week, detail of the cards",
+     "where": "Slide 6",
+     "what": "Question cards at the exhibition, photo Almicheal Fraay / Dutch Design Week",
      "credit": "Photo: Almicheal Fraay / Dutch Design Week",
      "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54901788594/",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Hallmann et al. (2017), PLOS ONE",
-     "url": "https://doi.org/10.1371/journal.pone.0185809",
-     "card": true
+     "what": "The Eco-Amnesia wall at Vitalis Berckelhof, photo Almicheal Fraay / Dutch Design Week: seniors' drawings of nature above open story boxes; no person in the frame, no face or name readable",
+     "credit": "Photo: Almicheal Fraay / Dutch Design Week",
+     "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54900664867/",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Hallmann et al. (2017), PLOS ONE",
+     "what": "A Malaise trap in a German reserve",
+     "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0185809",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -120574,7 +120561,7 @@
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart drawn to scale for this post, values labelled: 1.01 raised to the number of days at days 73, 146, 219, 292 and 365: 2.07, 4.28, 8.86, 18.32 and 37.78 times the starting value (arithmetic, not a measurement)",
+     "what": "Bar chart drawn to scale for this post, values labelled: 1.01 raised to the number of days at days 73, 146, 219, 292 and 365: 2.07, 4.27, 8.84, 18.27 and 37.78 times the starting value (arithmetic, not a measurement)",
      "credit": "Chart: Ask a Neuroscientist, arithmetic from the slide's own claim",
      "url": "https://doi.org/10.1007/s00591-021-00306-7",
      "card": false
@@ -120637,7 +120624,7 @@
     },
     {
      "where": "Story 3",
-     "what": "Bar chart drawn to scale for this post, values labelled: 1.01 raised to the number of days at days 73, 146, 219, 292 and 365: 2.07, 4.28, 8.86, 18.32 and 37.78 times the starting value (arithmetic, not a measurement) (this package's slide 2 image, reused here)",
+     "what": "Bar chart drawn to scale for this post, values labelled: 1.01 raised to the number of days at days 73, 146, 219, 292 and 365: 2.07, 4.27, 8.84, 18.27 and 37.78 times the starting value (arithmetic, not a measurement) (this package's slide 2 image, reused here)",
      "credit": "Chart: Ask a Neuroscientist, arithmetic from the slide's own claim",
      "url": "https://doi.org/10.1007/s00591-021-00306-7",
      "card": false
@@ -121952,6 +121939,14 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
+     "label": "Knoth, R., Singec, I., Ditter, M., Pantazis, G., Capetian, P., Meyer, R. P., Horvat, V., Volk, B., & Kempermann, G. (2010). Murine features of neurogenesis in the human hippocampus across the lifespan from 0 to 100 years. PLoS ONE, 5(1), e8809 (full text read, PMC2813284, CC BY)",
+     "url": "https://doi.org/10.1371/journal.pone.0008809"
+    },
+    {
+     "label": "Gallardo-Caballero, M., Rodríguez-Moreno, C. B., Álvarez-Méndez, L., Terreros-Roncal, J., Flor-García, M., Moreno-Jiménez, E. P., Rábano, A., & Llorens-Martín, M. (2023). Prolonged fixation and post-mortem delay impede the study of adult neurogenesis in mice. Communications Biology, 6(1), 978 (full text read, PMC10517969, CC BY)",
+     "url": "https://doi.org/10.1038/s42003-023-05367-z"
+    },
+    {
      "label": "Sorrells, S. F., Paredes, M. F., Cebrian-Silla, A., Sandoval, K., Qi, D., Kelley, K. W., et al., & Alvarez-Buylla, A. (2018). Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults. Nature, 555(7696), 377-381 (full text read Nov 6, 2026, Europe PMC PMC6179355, author manuscript; facts only)",
      "url": "https://doi.org/10.1038/nature25975"
     },
@@ -121984,65 +121979,58 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: young-neuron density by age",
-     "credit": "Sorrells et al. (2018), Nature",
-     "url": "https://doi.org/10.1038/nature25975",
+     "what": "Knoth et al. (2010) Fig. 4, panels C and D: DCX-positive cells in human dentate gyrus at 45 and 65 years, cut from the PLOS original (1162 px wide)",
+     "credit": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 4, CC BY",
+     "url": "https://doi.org/10.1371/journal.pone.0008809",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: Spearman rho of four genes with age in 26 adults",
-     "credit": "Mathews et al. (2017), Aging Cell",
-     "url": "https://doi.org/10.1111/acel.12641",
+     "what": "Knoth et al. (2010) Fig. 9: density of DCX-positive cells per square mm in the human dentate gyrus against age (1 day to 94 years, log scales), whole",
+     "credit": "Knoth et al. (2010), PLoS ONE, Fig. 9, CC BY",
+     "url": "https://doi.org/10.1371/journal.pone.0008809",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: Spalding et al. (2013) carbon-14 values, about 700 new neurons a day in the adult hippocampus, about one third of its neurons in the renewing fraction, 1.75% of that fraction a year",
-     "credit": "Chart: Ask a Neuroscientist, from Spalding et al. 2013 data",
-     "url": "https://doi.org/10.1016/j.cell.2013.05.002",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: young-neuron density by age",
+     "credit": "Chart: Ask a Neuroscientist, from Sorrells et al. (2018) data",
+     "url": "https://doi.org/10.1038/nature25975",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Tian X et al. (2026), Figure 1: Proliferation, division, and integration of adult hippocampal neurogenesis (AHN) in mammals",
-     "credit": "Tian X et al. (2026), Biomolecules, Figure 1 (CC BY)",
-     "url": "https://doi.org/10.3390/biom16020331",
+     "what": "Gallardo-Caballero et al. (2023), Figure 1, panels b and e: the same mouse dentate gyrus stained for DCX (magenta), after 24 hours in paraformaldehyde (b, many stained young neurons) and after 2 months in formalin (e, almost none)",
+     "credit": "Gallardo-Caballero et al. (2023), Commun. Biol., cropped from Fig. 1 (b, e), CC BY 4.0",
+     "url": "https://doi.org/10.1038/s42003-023-05367-z",
      "card": false
     },
     {
      "where": "Slide 5",
      "what": "Log-scale chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: neuroblasts as a share of granule cells by species",
-     "credit": "Franjic et al. (2022), Neuron",
-     "url": "https://doi.org/10.1016/j.neuron.2021.10.036",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Log-scale chart drawn to scale made for this post, drawn in code by Claude, persona Stipple anatomist: earlier human estimates against the 2022 gene-reading count",
-     "credit": "Franjic et al. (2022), Neuron",
+     "credit": "Chart: Ask a Neuroscientist, from Franjic et al. (2022) data",
      "url": "https://doi.org/10.1016/j.neuron.2021.10.036",
      "card": false
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Sorrells et al. (2018), Nature",
-     "url": "https://doi.org/10.1038/nature25975",
-     "card": true
+     "what": "Knoth et al. (2010) Fig. 3, panels A and B: DCX mRNA staining in the human hippocampus at 1 day and 28 years",
+     "credit": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 3, CC BY",
+     "url": "https://doi.org/10.1371/journal.pone.0008809",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Franjic et al. (2022), Neuron",
-     "url": "https://doi.org/10.1016/j.neuron.2021.10.036",
-     "card": true
+     "what": "Tian & Zhao (2026) Fig. 1: the adult neurogenic lineage, stem cell to neuron, with the marker ranges (DCX, PSA-NCAM and others)",
+     "credit": "Tian & Zhao (2026), Biomolecules, Fig. 1, CC BY",
+     "url": "https://doi.org/10.3390/biom16020331",
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Illustration made for this post, drawn in code by Claude, persona Stipple anatomist: a stippled hippocampus with the reader prompt",
-     "credit": "Sorrells et al. (2018), Nature",
-     "url": "https://doi.org/10.1038/nature25975",
+     "what": "Knoth et al. (2010), Figure 4, panels B and I stacked: a DCX-stained young neuron in a 20-year-old human dentate gyrus, then the densely stained dentate gyrus of a mouse",
+     "credit": "Knoth et al. 2010, cropped from Fig. 4 (B human, I mouse), CC BY 4.0",
+     "url": "https://doi.org/10.1371/journal.pone.0008809",
      "card": false
     }
    ],
@@ -124301,59 +124289,45 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Text crop of the organizer's winner page heading: 'Winner Mushroom Of The Year' and 'Kyle Rosner' (words only; the portrait left out)",
-     "credit": "Text: Psychedelics Design, Kyle Rosner winner page",
-     "url": "https://www.psychedelics.design/award-winners/winner-kyle-rosner",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
-     "what": "Text crop of the organizer's Winners Gallery 2026, the Mushroom of the Year finalists: Jeffrey Miller, Chief Executive Officer of HoneyProjects; Dustin Hoxworth, Founder & Editor-at-Large Fat Nugs Magazine",
-     "credit": "Text: Psychedelics Design, Winners Gallery 2026",
-     "url": "https://psychedelics.design/winners-gallery-2026",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Scatter plot of the marginal majority effect M against the difference in inherent appeal d for every question in the three reanalyzed experiments, blue where the weaker option ended ahead in at least one run, red where it never did, with the M = d line",
-     "credit": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 9, CC BY",
-     "url": "https://doi.org/10.1126/sciadv.adr4237",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "Influence curves and end-of-run popularity for the taste experiment: no curve enters the lock-in region and every run ends with the weaker option below one half",
      "credit": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 6, CC BY",
      "url": "https://doi.org/10.1126/sciadv.adr4237",
      "card": false
     },
     {
-     "where": "Slide 5",
-     "what": "Influence curves and end-of-run popularity for the ten geometry questions (FV2021): a sharp rise in choice probability as the option passes one half",
-     "credit": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 8, CC BY",
-     "url": "https://doi.org/10.1126/sciadv.adr4237",
+     "where": "Slide 2",
+     "what": "Text crop of the organizer's winner page heading: 'Winner Mushroom Of The Year' and 'Kyle Rosner' (words only; the portrait left out)",
+     "credit": "Text: Psychedelics Design, Kyle Rosner winner page",
+     "url": "https://www.psychedelics.design/award-winners/winner-kyle-rosner",
      "card": false
     },
     {
-     "where": "Slide 6",
-     "what": "Influence curves for the 20 party statements (MDRT2019), where people saw only which party supported a statement more: flat on each side with a jump at zero",
-     "credit": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 7, CC BY",
-     "url": "https://doi.org/10.1126/sciadv.adr4237",
+     "where": "Slide 3",
+     "what": "Text crop of the organizer's Winners Gallery 2026, the Mushroom of the Year finalists: Jeffrey Miller, Chief Executive Officer of HoneyProjects; Dustin Hoxworth, Founder & Editor-at-Large Fat Nugs Magazine",
+     "credit": "Text: Psychedelics Design, Winners Gallery 2026",
+     "url": "https://psychedelics.design/winners-gallery-2026",
      "card": false
     },
     {
-     "where": "Slide 7",
+     "where": "Slide 4",
      "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Urn-draw tallier: questions where the weaker option ended ahead in at least one run, 28 of 29 when the pull of being just ahead beat the appeal gap, 5 of 26 when it did not",
      "credit": "Chart: Ask a Neuroscientist, from Gelastopoulos et al. (2026) data",
      "url": "https://doi.org/10.1126/sciadv.adr4237",
      "card": false
     },
     {
+     "where": "Slide 5",
+     "what": "Scatter plot of the marginal majority effect M against the difference in inherent appeal d for every question in the three reanalyzed experiments, blue where the weaker option ended ahead in at least one run, red where it never did, with the M = d line",
+     "credit": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 9, CC BY",
+     "url": "https://doi.org/10.1126/sciadv.adr4237",
+     "card": false
+    },
+    {
      "where": "Story 1",
-     "what": "Type card made for this post",
-     "credit": "Psychedelics Design, Kyle Rosner winner page",
-     "url": "https://www.psychedelics.design/award-winners/winner-kyle-rosner",
-     "card": true
+     "what": "Influence curves and end-of-run popularity for the ten geometry questions (FV2021): the chance of picking an option jumps as it passes one half, and several runs end with the option that started behind ahead",
+     "credit": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 8, CC BY",
+     "url": "https://doi.org/10.1126/sciadv.adr4237",
+     "card": false
     },
     {
      "where": "Story 2",
@@ -145887,7 +145861,6 @@
   "jan-30-dw05": "dw05",
   "jan-31": "110",
   "feb-01": "36",
-  "feb-02": "aanpm06",
   "feb-03": "67",
   "feb-04-p060": "p060",
   "feb-05": "97",

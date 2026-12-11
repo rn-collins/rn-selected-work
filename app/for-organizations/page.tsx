@@ -1,4 +1,207 @@
-import type { Metadata } from "next"; import Link from "next/link"; import { CanonicalPage } from "../../components/canonical-page";
-export const metadata:Metadata={
-  alternates: { canonical: "/for-organizations" },title:"For Organizations",description:"How a project with RN Collins starts: research, a clear diagnosis, then an agreed scope."}; const stages=[{title:"First conversation",text:"You bring the problem, decision or ongoing friction. We figure out whether I’m the right fit."},{title:"Research",text:"I study your organization, people, evidence, limits and work already underway."},{title:"Diagnosis",text:"I name the gap, hidden constraint or missed opportunity clearly enough to discuss and test."},{title:"Scope and fee",text:"I recommend the format, scope, deliverables, timing and fee before more work starts."},{title:"Build and use",text:"I research, write, design, facilitate or build what we agreed, and help put it to use."}];
-export default function Page(){return <CanonicalPage><header className="canonicalSubhero shell"><p className="eyebrow">For Organizations</p><h1>Start with what is<br/><em>actually happening.</em></h1><p>Come to me when a problem crosses teams, the current explanation doesn’t hold up, or you know what you want to change but not how.</p><div className="canonicalActions"><Link className="button" href="/contact">Bring me the problem →</Link><Link className="button secondary" href="/work">Review the evidence →</Link></div></header><section className="canonicalSection shell"><div className="canonicalSectionHead"><p className="eyebrow">How a project starts</p><p>Scope is agreed before any paid work.</p></div><ol className="stageList">{stages.map((stage,index)=><li key={stage.title}><span>0{index+1}</span><div><h2>{stage.title}</h2><p>{stage.text}</p></div></li>)}</ol></section><section className="canonicalSection shell"><div className="canonicalSplit"><p className="eyebrow">What makes a good fit</p><div><h2>Come when your current explanation has stopped working.</h2><p className="bigcopy">The best projects start from a problem nobody can explain: a failure that keeps coming back, a decision that keeps getting put off, a number that moves and nobody knows why.</p><p>By then the obvious explanation has been tried and didn’t hold. That’s when research across fields pays off, because the cause usually sits in a field nobody in the room covers: a legal duty shaping a product decision, a physical space shaping behavior, an information problem treated as a motivation problem.</p><p>If you already know exactly what you need built and who should build it, you probably don’t need me. Tell me, and I’ll say so in the first reply.</p></div></div></section><section className="canonicalSection shell"><div className="canonicalSplit"><p className="eyebrow">What you can expect</p><div><h2>Clear scope, and clear limits on what the work shows</h2><p className="bigcopy">Scope and deliverables are agreed before paid work starts, and the work says what it doesn’t prove as well as what it does.</p><p>That’s not boilerplate. A finding handed over without its limits gets used past them, usually by someone who wasn’t in the room. Several of my tools exist mainly to keep those limits attached when work changes hands.</p><p>If the work needs a licensed professional (legal advice, clinical judgment, a compliance opinion), I’ll say so instead of taking it on.</p></div></div></section><section className="canonicalBand"><div className="shell canonicalSplit"><p className="eyebrow">An example</p><div><h2>For Culturalyst</h2><p className="bigcopy">I researched Culturalyst, selected relevant work, identified possible opportunity areas, and built a four-part environment for a more useful first conversation.</p><p>I started this on my own. Culturalyst didn’t commission it, and it wasn’t made on their behalf.</p><Link href="/for/culturalyst">Explore the public example →</Link></div></div></section></CanonicalPage>}
+import type { Metadata } from "next";
+import Link from "next/link";
+import { CanonicalPage } from "../../components/canonical-page";
+import { Plaque, RecFrame, Tape } from "../../components/brand/brand-parts";
+import { pieceCount, sites } from "../../lib/gallery";
+import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
+
+// For organizations, rewritten in RN's voice and rebuilt on the brand layer (RN, Dec 10, 2026: "i hate the for
+// organizations page ... needs complete review of copy as well creative design"). Offers and prices are lines of the
+// Dec 1, 2026 media kit (/media-kit), the current rate card. The Culturalyst example and the limits (no legal advice,
+// clinical judgment or compliance opinions) carry over from the page this replaces. Audit and desk sign-off:
+// docs/SITE-BRAND-AUDIT-2026-12-10.md.
+const description =
+  "Strategy, content and operations for institutions, brands and founders, from a neuroscientist, builder and knowledge content creator who sources every fact. Most projects start at $3,000.";
+
+const OG = { url: "/opengraph-image.png", width: 1200, height: 630, alt: "RN Collins: TIL, but every fact has a source. Storytelling strategy, content production, operations and AI integration." };
+
+export const metadata: Metadata = {
+  title: "For organizations",
+  description,
+  alternates: { canonical: "/for-organizations" },
+  // A page-level openGraph replaces the root one, so the site card is named here or the link preview goes blank.
+  openGraph: { title: "For organizations · RN Collins", description, url: "/for-organizations", images: [OG] },
+  twitter: { card: "summary_large_image", title: "For organizations · RN Collins", description, images: [OG] },
+};
+
+const OFFERS = [
+  {
+    name: "Strategy",
+    what: "A 90-minute working session with written next steps. Want me in your corner every month? Two sessions a month plus written feedback.",
+    price: "$450 a session · $2,000 a month",
+  },
+  {
+    name: "Content",
+    what: "Reels, carousels, articles, newsletters and short documentaries, researched and sourced. The launch bundle is one video for every platform, a carousel, a Story set and a LinkedIn post.",
+    price: "Launch bundle $3,500",
+  },
+  {
+    name: "Operations",
+    what: "AI integration as your COO. I pick the tools, set up the steps and the team around them, and check what the AI writes against the sources before anything goes out.",
+    price: "$3,500 setup · $2,000 a month",
+  },
+  {
+    name: "Sites and tools",
+    what: "A resource page, an event field kit people use on site, or a full resource hub. Each one ships with its sources, accessibility checks and a handover.",
+    price: "From $2,500",
+  },
+];
+
+const STEPS: [string, string][] = [
+  ["You send the goal, the timing and a budget range.", "No brief needed. Tell me what you want people to know, do or feel."],
+  ["We talk for 20 minutes.", "We find the story worth telling, and whether I'm the one to tell it."],
+  ["You get a written proposal.", "Deliverables, dates and the price, before any paid work starts."],
+  ["We sign, you pay the deposit, I get to work.", "Research first, then production."],
+  ["You check every fact about yourself.", "Nothing about you goes out until you've read it."],
+  ["It goes out, and you see how it did.", "Every platform carries a disclosure, and a results report lands within 14 days."],
+];
+
+export default function Page() {
+  return (
+    <CanonicalPage>
+      <div className="rb-page">
+        <header className="rb-hero">
+          <div className="rb-w">
+            <RecFrame code="00:00:03:00">
+              <p className="rb-who">RN Collins · Neuroscientist, builder and knowledge content creator</p>
+              <h1>
+                Your team knows <span className="rb-hl">more than your feed shows.</span>
+              </h1>
+              <p className="rb-lede">
+                I turn knowledge into content across social media platforms and sites I’ve built for institutions,
+                brands and founders. I also help small businesses and creatives integrate AI as their COO.
+              </p>
+              <div className="rb-actions">
+                <Link className="rb-btn" href="/contact">Tell me about your project →</Link>
+                <a className="rb-link" style={{ color: "var(--rb-lime)" }} href="/media-kit">See every price →</a>
+              </div>
+            </RecFrame>
+          </div>
+        </header>
+
+        <Tape words={["Strategy", "Content", "Operations", "Every fact has a source", "Most projects start at $3,000"]} />
+
+        <section className="rb-sec lime" aria-labelledby="offer">
+          <div className="rb-w">
+            <Plaque n="01">What I do</Plaque>
+            <h2 id="offer">
+              Strategy, content, <i>operations.</i>
+            </h2>
+            <p className="rb-lede">Hire me for one part, or for the whole run from idea to report.</p>
+            <ul className="rb-grid">
+              {OFFERS.map((o) => (
+                <li key={o.name} className="rb-card">
+                  <h3>{o.name}</h3>
+                  <p>{o.what}</p>
+                  <span className="price">{o.price}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="rb-actions">
+              <a className="rb-btn alt" href="/media-kit">See the full rate card →</a>
+            </div>
+          </div>
+        </section>
+
+        <section className="rb-sec" aria-labelledby="how">
+          <div className="rb-w">
+            <Plaque n="02">How it runs</Plaque>
+            <h2 id="how">
+              You see every fact <i>before it goes out.</i>
+            </h2>
+            <ol className="rb-steps">
+              {STEPS.map(([step, detail]) => (
+                <li key={step}>
+                  <span>
+                    <b>{step}</b> {detail}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section className="rb-sec blue" aria-labelledby="receipts">
+          <div className="rb-w">
+            <Plaque n="03">Receipts</Plaque>
+            <h2 id="receipts">
+              Open the work <i>before you hire me.</i>
+            </h2>
+            <ul className="rb-proof">
+              <li>
+                <b>{sites.length}</b>
+                live sites I built, from a law library to a field kit. <Link className="inline" href="/work">See them</Link>
+              </li>
+              <li>
+                <b>{pieceCount}</b>
+                published pieces in magazines and journals. <Link className="inline" href="/writing">Read them</Link>
+              </li>
+              <li>
+                <b>{publicCodeCount}</b>
+                public code projects. I build in the open. <a className="inline" href={GITHUB_PROFILE} rel="noopener">Open GitHub</a>
+              </li>
+            </ul>
+            <div className="rb-grid two" style={{ marginTop: 44 }}>
+              <div className="rb-label">
+                <b>Made for one reader: Culturalyst</b>
+                <span className="mono">RN Collins · 2026 · example</span>
+                <p>
+                  I researched Culturalyst, picked the work of mine that fit, mapped where I could help, and built a
+                  four-part site for a better first conversation. I started it on my own. Culturalyst didn’t
+                  commission it, and it wasn’t made on their behalf.
+                </p>
+                <p style={{ marginTop: 10 }}>
+                  <Link className="inline" href="/for/culturalyst">Open the Culturalyst example →</Link>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="rb-sec" aria-labelledby="fit">
+          <div className="rb-w">
+            <Plaque n="04">Fit</Plaque>
+            <h2 id="fit">
+              Where I fit, <i>and where I don’t.</i>
+            </h2>
+            <div className="rb-grid two">
+              <div className="rb-card">
+                <h3>A good fit</h3>
+                <p>
+                  You have research, expertise or a product that people don’t get yet. You need it on social, on a
+                  site or in a room, and it has to be right. Or you want AI in your work without it making things up.
+                </p>
+              </div>
+              <div className="rb-card">
+                <h3>Not a fit</h3>
+                <p>
+                  You already know exactly what to build and you have someone to build it. Tell me, and I’ll say so in
+                  my first reply. If the work needs a licensed professional (legal advice, clinical judgment, a compliance
+                  opinion), I’ll say that too instead of taking it on.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="rb-sec ink" aria-labelledby="start">
+          <div className="rb-w">
+            <Plaque n="05" lime>Start</Plaque>
+            <h2 id="start">
+              Bring me the thing <i>nobody’s explained well yet.</i>
+            </h2>
+            <p className="rb-sub">
+              Most projects start at $3,000, and a 90-minute strategy session is $450. Each project gets a written
+              proposal with its price.
+            </p>
+            <p className="rb-note">Everything here is made by me. I do the same for clients: strategy, content, operations. DMs are open.</p>
+            <div className="rb-actions">
+              <Link className="rb-btn" href="/contact">Tell me about your project →</Link>
+              <Link className="rb-link" style={{ color: "var(--rb-lime)" }} href="/work-with-me">See services and case studies →</Link>
+            </div>
+          </div>
+        </section>
+      </div>
+    </CanonicalPage>
+  );
+}
