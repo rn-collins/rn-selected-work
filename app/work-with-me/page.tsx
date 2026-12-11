@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { GENERAL_LABEL, hasVcard } from "../../lib/vcard";
-import { showable } from "../../lib/private-name";
+import { hasVcard } from "../../lib/vcard";
 import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 import hub from "../../data/links-hub.json";
 import s from "../../components/specimen.module.css";
@@ -24,11 +23,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/work-with-me" },
 };
 
-// A general address for museums, brands, science institutions and AI work (RN, Nov 27). It lives only in
-// the Vercel env var RN_GENERAL_EMAIL, never in git; with no value set, the row is left out.
-const RAW_GENERAL = process.env.RN_GENERAL_EMAIL?.trim() ?? "";
-// An address that contains RN's legal name is left out (lib/private-name.ts).
-const GENERAL = showable(RAW_GENERAL) ? RAW_GENERAL : "";
+// Contact route (RN, Dec 10, 2026): Instagram DMs first, then LinkedIn, then /contact. No email on the page.
+const INSTAGRAM = "https://www.instagram.com/rn_collins/";
 
 const SERVICES = [
   { name: "Brand direction", what: "A workshop, voice and visual direction, and a one-page brand guide for science content." },
@@ -48,7 +44,6 @@ const PROCESS = [
   { step: "Report", what: "What went out, where, and how it did, with the date of every figure." },
 ];
 
-const entities = (t: string) => Array.from(t, (c) => `&#${c.codePointAt(0)};`).join("");
 
 export default function WorkWithMePage() {
   const htw = sites.find((x) => x.host === "htw-field-kit");
@@ -160,17 +155,23 @@ export default function WorkWithMePage() {
             <p className={s.headline}>Tell me about your project.</p>
             <p className={s.evidence} style={{ marginBottom: "var(--s2)" }}>Send what it’s for, who it’s for and when you need it.</p>
             <ul className={s.rows}>
-              {[...(GENERAL ? [{ label: GENERAL_LABEL, address: GENERAL }] : []), ...hub.email].map((m) => (
-                <li
-                  key={m.label}
-                  dangerouslySetInnerHTML={{
-                    __html: `<a class="${s.row}" href="${entities(`mailto:${m.address}`)}"><span class="${s.rowLabel}">${m.label.replace(/&/g, "&amp;")}</span><span class="${s.rowNote}">${entities(m.address)}</span><span class="${s.arrow}" aria-hidden="true">→</span></a>`,
-                  }}
-                />
-              ))}
+              <li>
+                <a className={s.row} href={INSTAGRAM} rel="noopener">
+                  <span className={s.rowLabel}>Message me on Instagram</span>
+                  <span className={s.rowNote}>@rn_collins, the quickest reply</span>
+                  <span className={s.arrow} aria-hidden="true">→</span>
+                </a>
+              </li>
               <li>
                 <a className={s.row} href={hub.linkedin.url} rel="noopener">
-                  <span className={s.rowLabel}>Me on LinkedIn</span>
+                  <span className={s.rowLabel}>Message me on LinkedIn</span>
+                  <span className={s.rowNote}>introductions and business</span>
+                  <span className={s.arrow} aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a className={s.row} href="/contact">
+                  <span className={s.rowLabel}>All the ways to reach me</span>
                   <span className={s.arrow} aria-hidden="true">→</span>
                 </a>
               </li>

@@ -52,7 +52,7 @@ export default function Culturalyst() {
           <section>
             <p className="eyebrow">Aloha AI</p>
             <p>
-              My developing client-facing strategy and build practice. It
+              The site for my client-facing AI strategy and build work. It
               combines research, law, science, design, and AI to turn difficult
               systems questions into decision tools, workflows, knowledge
               systems, public resources, prototypes, and implementation plans.
@@ -60,12 +60,12 @@ export default function Culturalyst() {
             <Link className="inlineCaseLink" href="/work/aloha-ai">Examine the Aloha AI build →</Link>
           </section>
           <section>
-            <p className="eyebrow">RN Builds</p>
+            <p className="eyebrow">Builds exhibition</p>
             <p>
-              The developing public workbench around that practice: a place to
+              The developing public workbench around that work: a place to
               follow what I’m researching, testing, and making. This Selected
-              Work site is the verified portfolio layer; RN Builds remains in
-              development.
+              Work site is the verified portfolio layer, and the builds
+              exhibition is still in development.
             </p>
             <Link className="inlineCaseLink" href="/work#build-atlas">Explore the current build atlas →</Link>
           </section>
@@ -73,9 +73,8 @@ export default function Culturalyst() {
             <p className="eyebrow">NSAG</p>
             <p>
               A separate research-led institutional-design practice and the
-              home of Nervous-System-Aware Governance. Aloha AI may build
-              technical infrastructure that implements NSAG's work, but the
-              practices remain distinct.
+              home of Nervous-System-Aware Governance. An Aloha AI tool may
+              implement NSAG's work, but the two stay distinct.
             </p>
             <Link className="inlineCaseLink" href="/work/neurocognitive-systems-advisory-group">Examine the NSAG system →</Link>
           </section>

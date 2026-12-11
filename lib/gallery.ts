@@ -57,7 +57,7 @@ export const sites = [ // RN's order (Nov 30); no content sites
   { host: "fadiman-atlas", title: "The Fadiman Knowledge Atlas", medium: "2026 · atlas", note: "Fifty-eight years of James Fadiman’s public work, 132 entries from 1968 to 2026.", frame: "blue", size: "c5" },
   { host: "keiki-robotics-oahu-ai", title: "Keiki Robotics, Oʻahu", medium: "2026 · parent guide", note: "How to get your kid into competitive robotics on Oʻahu.", frame: "blue", size: "c6" },
   { host: "patent-first-steps", title: "So You Have an Invention", medium: "2026 · guide", note: "What a patent is, the four tests an idea has to pass, and the first steps.", frame: "blue", size: "c5" },
-  { host: "aloha-ai-consulting", title: "Aloha AI", medium: "2026 · AI practice", note: "Where I help businesses and creators bring in AI, with 15 tools that run in your browser.", frame: "coral", size: "c5" },
+  { host: "aloha-ai-consulting", title: "Aloha AI", medium: "2026 · AI strategy site", note: "Where I help businesses and creators bring in AI, with 15 tools that run in your browser.", frame: "coral", size: "c5" },
   { host: "zero-to-frontier", title: "Zero → Frontier", medium: "2026 · free guide", note: "AI literacy in 11 sections, with 237 linked resources and no account needed.", frame: "lime", size: "c5" },
   { host: "aloha-dea-tracker", title: "DEA Scheduling Monitor", medium: "2026 · monitor", note: "DEA scheduling changes, pulled straight from the Federal Register.", frame: "coral", size: "c5" },
   { host: "legal-risk-monitor", title: "Founder Legal Radar", medium: "2026 · tracker", note: "Early startup legal risks, each linked to its official source.", frame: "blue", size: "c5" },
