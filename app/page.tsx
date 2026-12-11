@@ -4,12 +4,12 @@ import { Gallery } from "../components/gallery/gallery";
 
 // The home page is "The Gallery" (RN, Nov 27, 2026). The previous home lives on at /archive.
 const description =
-  "RN Collins: science x design x law x tech. I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also help small businesses and creatives integrate AI as their COO.";
+  "RN Collins: neuroscientist, builder and knowledge content creator. I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also help small businesses and creatives integrate AI as their COO.";
 
 export const revalidate = 3600; // dated rooms open on their release day (Hawaii time)
 
 export const metadata: Metadata = {
-  title: { absolute: "RN Collins · science x design x law x tech" },
+  title: { absolute: "RN Collins · Neuroscientist, builder and knowledge content creator" },
   description,
   alternates: { canonical: "/" },
   openGraph: { title: "RN Collins", description, url: "/" },

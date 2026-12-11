@@ -11,7 +11,7 @@ import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 // clinical judgment or compliance opinions) carry over from the page this replaces. Audit and desk sign-off:
 // docs/SITE-BRAND-AUDIT-2026-12-10.md.
 const description =
-  "Strategy, content and operations for institutions, brands and founders, from a storytelling strategist who sources every fact. Most projects start at $3,000.";
+  "Strategy, content and operations for institutions, brands and founders, from a neuroscientist, builder and knowledge content creator who sources every fact. Most projects start at $3,000.";
 
 const OG = { url: "/opengraph-image.png", width: 1200, height: 630, alt: "RN Collins: TIL, but every fact has a source. Storytelling strategy, content production, operations and AI integration." };
 
@@ -63,7 +63,7 @@ export default function Page() {
         <header className="rb-hero">
           <div className="rb-w">
             <RecFrame code="00:00:03:00">
-              <p className="rb-who">RN Collins · Storytelling strategist</p>
+              <p className="rb-who">RN Collins · Neuroscientist, builder and knowledge content creator</p>
               <h1>
                 Your team knows <span className="rb-hl">more than your feed shows.</span>
               </h1>
