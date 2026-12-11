@@ -13520,57 +13520,57 @@
     },
     {
      "where": "Slide 2",
-     "what": "RN Collins, TU/e's welcome sign at TU/e at DDW, Ketelhuisplein: 'curiosity connects, Designing better ways to live', with clear dome pavilions behind, video frame (C01-0007 at 0:22:36), 18 October 2026",
-     "credit": "Photo: RN Collins",
-     "url": "",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
      "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, TU/e atmospheric boundary layer wind tunnel, test section with roughness blocks and probe, photograph, ERIES database (2025)",
      "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
      "url": "https://doi.org/10.4121/e7f87f46-1d17-43ed-be81-60bee65081bf",
      "card": false
     },
     {
-     "where": "Slide 4",
+     "where": "Slide 3",
      "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, 1:350 scale model of central Sofia, photograph, ERIES database (2025)",
      "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
      "url": "https://doi.org/10.4121/e7f87f46-1d17-43ed-be81-60bee65081bf",
      "card": false
     },
     {
+     "where": "Slide 4",
+     "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, scale model of central Sofia in the TU/e wind tunnel with a gas sampling probe, photograph, ERIES database (2025)",
+     "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
+     "url": "https://doi.org/10.4121/e7f87f46-1d17-43ed-be81-60bee65081bf",
+     "card": false
+    },
+    {
      "where": "Slide 5",
+     "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, the fast flame ionization detector that read the tracer gas in the Sofia model tests, photograph, ERIES database (2025)",
+     "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
+     "url": "https://data.4tu.nl/datasets/e7f87f46-1d17-43ed-be81-60bee65081bf",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
      "what": "Bar chart drawn to scale, values labeled: significant cognitive outcomes among those meta-analyzed: PM2.5 10 of 11, NO2 and NOx 5 of 10 (Glover et al., 2026)",
      "credit": "Chart: Ask a Neuroscientist, from Glover et al. (2026) data",
      "url": "https://doi.org/10.1093/ageing/afag215",
      "card": false
     },
     {
-     "where": "Slide 6",
-     "what": "TU/e's project title in the DDW 2026 press kit",
-     "credit": "Text: TU/e, Dutch Design Week press kit",
-     "url": "https://app-api.ddw.nl/programme/2529/press-kit.zip",
+     "where": "Story 1",
+     "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, scale model of central Sofia in the TU/e wind tunnel with a gas sampling probe, photograph, ERIES database (2025)",
+     "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
+     "url": "https://doi.org/10.4121/e7f87f46-1d17-43ed-be81-60bee65081bf",
      "card": false
     },
     {
-     "where": "Story 1",
-     "what": "Text card made for this post: Can you see it? the air on your street (DDW 2026, Making the Invisible Visible)",
-     "credit": "DDW 2026, Making the Invisible Visible",
-     "url": "https://ddw.nl/en/programme/making-the-invisible-visible-designing-healthier-air-in-cities",
-     "card": true
-    },
-    {
      "where": "Story 2",
-     "what": "Bar chart drawn to scale, values labeled: conditions tested to check the pattern held, up to 8 wind speeds and 5 gas release rates (Gillmeier et al., 2025, ERIES database)",
-     "credit": "Chart: Ask a Neuroscientist, from Gillmeier et al. (2025), ERIES database data",
+     "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, TU/e atmospheric boundary layer wind tunnel, test section with roughness blocks and probe, photograph, ERIES database (2025)",
+     "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
      "url": "https://doi.org/10.4121/e7f87f46-1d17-43ed-be81-60bee65081bf",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "From the abstract of Glover and colleagues' 2026 umbrella review",
-     "credit": "Text: Glover et al. (2026), Age and Ageing, CC BY 4.0",
+     "what": "Bar chart drawn to scale, values labeled: significant cognitive outcomes among those meta-analyzed: PM2.5 10 of 11, NO2 and NOx 5 of 10 (Glover et al., 2026)",
+     "credit": "Chart: Ask a Neuroscientist, from Glover et al. (2026) data",
      "url": "https://doi.org/10.1093/ageing/afag215",
      "card": false
     }
@@ -20045,7 +20045,7 @@
   },
   {
    "slug": "rqa03",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "id": "RQA03",
    "title": "Reader question: what does regular meditation actually change in the brain?",
    "origin": null,
@@ -21042,7 +21042,7 @@
   },
   {
    "slug": "hdz01",
-   "date": "2027-01-02",
+   "date": "2027-01-01",
    "id": "HDZ01",
    "title": "Hadza foragers walk all day. Do they burn more energy than Western adults?",
    "origin": null,
