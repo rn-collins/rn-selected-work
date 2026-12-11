@@ -14,12 +14,15 @@ import hub from "../../data/links-hub.json";
 const description =
   "Send me what's stuck: what keeps happening, why it matters now and what you've tried. DMs are open on Instagram and LinkedIn, and I reply within 5 business days.";
 
+const OG = { url: "/opengraph-image.png", width: 1200, height: 630, alt: "RN Collins: TIL, but every fact has a source. Storytelling strategy, content production, operations and AI integration." };
+
 export const metadata: Metadata = {
   title: "Start a conversation",
   description,
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Start a conversation · RN Collins", description, url: "/contact" },
-  twitter: { card: "summary_large_image", title: "Start a conversation · RN Collins", description },
+  // A page-level openGraph replaces the root one, so the site card is named here or the link preview goes blank.
+  openGraph: { title: "Start a conversation · RN Collins", description, url: "/contact", images: [OG] },
+  twitter: { card: "summary_large_image", title: "Start a conversation · RN Collins", description, images: [OG] },
 };
 
 const ASK = [

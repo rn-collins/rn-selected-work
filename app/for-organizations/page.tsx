@@ -13,12 +13,15 @@ import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 const description =
   "Strategy, content and operations for institutions, brands and founders, from a storytelling strategist who sources every fact. Most projects start at $3,000.";
 
+const OG = { url: "/opengraph-image.png", width: 1200, height: 630, alt: "RN Collins: TIL, but every fact has a source. Storytelling strategy, content production, operations and AI integration." };
+
 export const metadata: Metadata = {
   title: "For organizations",
   description,
   alternates: { canonical: "/for-organizations" },
-  openGraph: { title: "For organizations · RN Collins", description, url: "/for-organizations" },
-  twitter: { card: "summary_large_image", title: "For organizations · RN Collins", description },
+  // A page-level openGraph replaces the root one, so the site card is named here or the link preview goes blank.
+  openGraph: { title: "For organizations · RN Collins", description, url: "/for-organizations", images: [OG] },
+  twitter: { card: "summary_large_image", title: "For organizations · RN Collins", description, images: [OG] },
 };
 
 const OFFERS = [

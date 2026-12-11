@@ -95,8 +95,7 @@ where they exist (the bio line, the Dec 10 client line, "I build in the open", "
 all new copy: no em dashes, no hard-ban words, no "not X, it's Y", no question-as-subheader in the H2s, button labels in
 sentence case that say what happens. Signed: copy desk, Dec 10.
 
-**9 Web and SEO.** New titles and descriptions on both pages, canonical kept, the site-wide `opengraph-image.png`
-(lime REC frame, on brand) carries through. `next build` passes, including the favicon check on 1,335 pages and the
+**9 Web and SEO.** New titles and descriptions on both pages, canonical kept. `next build` passes, including the favicon check on 1,335 pages and the
 legal-name check. Signed: web desk, Dec 10.
 
 **12 Legal and accessibility.** Contrast: ink on lime 13.9:1, ink on paper 13.9:1, ink on blue 9.5:1, lime on ink
@@ -121,8 +120,9 @@ on `/work-with-me` (RN's Nov 28 and Dec 1 choices) are untouched. Signed: strate
 
 **3 Photo.** No new images. Existing site previews, portraits and slide images are unchanged. Signed: photo desk, Dec 10.
 
-**7 Social.** Link cards: both pages inherit the on-brand site card. To check on the preview: `og:image` resolves on
-both pages. Signed: social desk, Dec 10.
+**7 Social.** Link cards: on the first preview both rewritten pages had no `og:image`, because a page-level
+`openGraph` replaces the root one. Both now name the site card (`/opengraph-image.png`, the lime REC frame) for Open
+Graph and X/Bluesky cards; checked on the second preview. Signed: social desk, Dec 10.
 
 ## 6. For RN to check (not on the live page)
 
