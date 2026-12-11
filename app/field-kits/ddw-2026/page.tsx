@@ -51,17 +51,16 @@ export default function DdwArchivePage() {
   }
   return (
     <main className={s.page}>
-      <link rel="stylesheet" precedence="default" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" />
+      <link rel="stylesheet" precedence="default" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Instrument+Sans:wght@400;600&display=swap" />
       <DdwArchive data={data as unknown as Archive} roomPosts={roomPosts} />
       <section id="hire" className={s.credits} aria-labelledby="credits-h">
         <div className={s.creditsIn}>
-          <p className={s.kick}>End credits</p>
           <h2 id="credits-h">Shot, logged and built <em>by RN Collins.</em></h2>
           <p>Every photo here is mine. Here&apos;s how I made this archive, and what I can make for you.</p>
           <ol className={s.how}>
             {HOW.map((x) => <li key={x.t}><b>{x.t}</b><span>{x.d}</span></li>)}
           </ol>
-          <p className={s.kick}>What I can build for you · brands, institutions and AI business integration</p>
+          <h3 className={s.sub}>What I can build for you</h3>
           <ul className={s.offer}>
             {OFFER.map((x) => <li key={x.t}><b>{x.t}</b><p>{x.d}</p></li>)}
           </ul>
@@ -70,7 +69,7 @@ export default function DdwArchivePage() {
             <Link className={`${s.cta} ${s.alt}`} href="/media-kit">Media kit and rates</Link>
           </p>
           <p className={s.foot}>
-            All photos: RN Collins, Dutch Design Week 2026, Eindhoven. Makers and projects are named only where their own signs or words name them. Map positions from OpenStreetMap data (© OpenStreetMap contributors, ODbL), drawn as a diagram. This is not an official Dutch Design Week site. Also: <a href="https://htw-field-kit.vercel.app">my Hawaiʻi Tech Week field kit</a>.
+            All photos: RN Collins, Dutch Design Week 2026, Eindhoven. Makers and projects are named only where their own signs or words name them. This is not an official Dutch Design Week site. Also: <a href="https://htw-field-kit.vercel.app">my Hawaiʻi Tech Week field kit</a>.
           </p>
         </div>
       </section>

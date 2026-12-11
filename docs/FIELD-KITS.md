@@ -59,3 +59,17 @@ Links: htw-field-kit.vercel.app · wallpaper.com DDW26 highlights · designwante
 - The hero holds RN's three confirmed intro lines and the counts. Then there's one full screen per room in route order: the room's own colors, RN's confirmed lines recorded there, a sideways strip of big photos with captions (tap for full screen), and her released posts from that room.
 - A sticky route bar shows the current stop. Each stop's dot fills in, and its sticker is collected, as you scroll past it. The sticker book and the two games ("Which room?", "What's it made of?") come at the end, then the end credits.
 - The pan-and-zoom city and the Stories overlay are gone. The m/ thumbnails were removed.
+
+## DDW archive cleanup, Dec 11, 2026 (RN's 11-point website checklist; RN: "Proceed")
+
+Roles: art director, web designer, photo editor. Reference brief (principles only, no assets):
+- Magnum Photos and Dazed: one photo, full-bleed, one bold line set on it; the photo does the talking.
+- ddw.nl: one display face plus festival gradients; few sizes.
+- details.so: a plain header and a lot of air. NTS: dense grids, the thing to avoid here.
+- Our version: two typefaces (Unbounded display, Instrument Sans text), exactly four sizes (--xl, --l, --m, --s), no eyebrow
+  labels, every room opens on its lead photo, a hero photo you tap to switch (the "background switch"), the site's own header
+  only, more space, and the text still reveals on scroll. No preloader (most visitors come from a link on a phone).
+- Photo resolution: the current files are 1024 px on the long side (iCloud previews). Phones get them full-bleed; on screens
+  900 px and wider the photo takes the right half at about its own size so nothing is stretched soft. Go full-bleed
+  everywhere once RN's full-resolution originals are in.
+- Links: https://www.details.so · https://ddw.nl/en · https://www.magnumphotos.com · https://sonar.es/en · https://www.nts.live · https://www.dazeddigital.com

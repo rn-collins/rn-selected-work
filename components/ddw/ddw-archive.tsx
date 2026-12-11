@@ -2,6 +2,9 @@
 // DDW 26: The Archive, take three (RN, Dec 8, 2026: "i dont think the ddw gallery makes sense... im confused"; she chose
 // "Scroll story"). Just scroll: one full screen per room in the order I walked them, my own words first, then a strip of
 // big photos with captions. A route bar shows where you are. Stickers fill in as you pass each room; two games at the end.
+// Dec 11, 2026 cleanup (RN shared an 11-point website checklist and said "Proceed"): no eyebrow labels, less clutter,
+// two typefaces (Unbounded, Instrument Sans) in four sizes, my photos full-bleed behind the hero and every room (the site's
+// own plain header stays on top), a hero photo you can tap to switch, and mobile first. No preloader: most people arrive from a link on a phone.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import s from "../../app/field-kits/ddw-2026/ddw.module.css";
 
@@ -113,39 +116,48 @@ function RoomSection({ room, n, assets, posts, onOpen, onDone }: {
     kids.forEach((k, i) => { const d = Math.abs(k.offsetLeft + k.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = i; } });
     setAt(best);
   };
-  const nudge = (d: number) => { const el = strip.current; if (!el) return; const k = el.children[Math.max(0, Math.min(list.length - 1, at + d))] as HTMLElement; el.scrollTo({ left: k.offsetLeft - (el.clientWidth - k.offsetWidth) / 2, behavior: "smooth" }); };
+  const rest = list.slice(1);
+  const nudge = (d: number) => { const el = strip.current; if (!el) return; const k = el.children[Math.max(0, Math.min(rest.length - 1, at + d))] as HTMLElement; el.scrollTo({ left: k.offsetLeft - (el.clientWidth - k.offsetWidth) / 2, behavior: "smooth" }); };
   return (
     <section id={`room-${room.key}`} ref={ref} className={`${s.room} ${seen ? s.on : ""}`} data-room={room.key}
       style={{ "--bg": room.look.bg, "--ink": room.look.ink, "--acc": room.look.accent } as React.CSSProperties} aria-labelledby={`h-${room.key}`}>
       <div className={s.roomHead}>
-        <p className={s.when}><b>{String(n).padStart(2, "0")}</b> {DAY[room.day].split(",")[0]} {room.start} to {room.end} · {room.place}</p>
-        <h2 id={`h-${room.key}`} className={s.roomH}>{room.title}</h2>
-        {room.words?.length ? (
-          // My own words, recorded in this room and confirmed by me. No quote marks (rule 6).
-          <div className={s.words}>{room.words.map((w) => <p key={w}>{w}</p>)}</div>
+        {list[0] ? (
+          <button type="button" className={s.roomBg} onClick={() => onOpen(list, 0)} aria-label={`Open full screen: ${list[0].cap}`} style={{ background: list[0].avg }}>
+            <img src={pic(list[0].id, "f")} alt={list[0].cap} width={list[0].w} height={list[0].h} loading="lazy" decoding="async" />
+          </button>
         ) : null}
+        <div className={s.roomText}>
+          <h2 id={`h-${room.key}`} className={s.roomH}><b>{String(n).padStart(2, "0")}</b> {room.title}</h2>
+          <p className={s.when}>{DAY[room.day].split(",")[0]} {room.start} to {room.end} · {room.place}</p>
+          {room.words?.length ? (
+            // My own words, recorded in this room and confirmed by me. No quote marks (rule 6).
+            <div className={s.words}>{room.words.map((w) => <p key={w}>{w}</p>)}</div>
+          ) : null}
+        </div>
       </div>
       <div className={s.stripWrap}>
-        <ul className={s.strip} ref={strip} onScroll={onScroll} aria-label={`${room.title}: ${list.length} photos, swipe sideways`}>
-          {list.map((a, i) => (
+        <ul className={s.strip} ref={strip} onScroll={onScroll} aria-label={`${room.title}: ${rest.length} more photos, swipe sideways`}>
+          {rest.map((a, j) => (
             <li key={a.id}>
-              <button type="button" onClick={() => onOpen(list, i)} aria-label={`Open full screen: ${a.cap}`} style={{ background: a.avg }}>
-                <img src={i < 3 ? pic(a.id, "f") : pic(a.id, "f")} alt={a.cap} width={a.w} height={a.h} loading={i < 2 ? "eager" : "lazy"} decoding="async" />
+              <button type="button" onClick={() => onOpen(list, j + 1)} aria-label={`Open full screen: ${a.cap}`} style={{ background: a.avg }}>
+                <img src={pic(a.id, "f")} alt={a.cap} width={a.w} height={a.h} loading="lazy" decoding="async" />
               </button>
               <p>{a.cap}</p>
             </li>
           ))}
         </ul>
-        <div className={s.stripBar}>
-          <span>{at + 1} / {list.length}</span>
-          <i><b style={{ width: `${((at + 1) / list.length) * 100}%` }} /></i>
-          <button type="button" onClick={() => nudge(-1)} aria-label="Previous photo" disabled={at === 0}>←</button>
-          <button type="button" onClick={() => nudge(1)} aria-label="Next photo" disabled={at === list.length - 1}>→</button>
-        </div>
+        {rest.length > 1 ? (
+          <div className={s.stripBar}>
+            <span>{at + 1} / {rest.length}</span>
+            <button type="button" onClick={() => nudge(-1)} aria-label="Previous photo" disabled={at === 0}>←</button>
+            <button type="button" onClick={() => nudge(1)} aria-label="Next photo" disabled={at === rest.length - 1}>→</button>
+          </div>
+        ) : null}
       </div>
       {posts?.length ? (
         <div className={s.posts}>
-          <p className={s.kick}>My posts from this room</p>
+          <h3 className={s.sub}>My posts from this room</h3>
           <ul>
             {posts.map((p) => (
               <li key={p.href}><a href={p.href}>{p.cover ? <img src={p.cover} alt="" loading="lazy" /> : null}<span><small>{p.brand}</small>{p.title}</span></a></li>
@@ -191,7 +203,7 @@ function Games({ rooms, assets }: { rooms: Room[]; assets: Asset[] }) {
       )}
       {game && q && (
         <div className={s.quiz} key={round}>
-          <p className={s.kick}>{game === "room" ? "Which room?" : "What's it made of?"} · {round + 1} / {qs.length} · score {score}</p>
+          <p className={s.meta}>{round + 1} of {qs.length} · score {score}</p>
           <img src={pic(q.a.id, "t")} alt={pickd ? q.a.cap : "Guess from this photo"} width={q.a.w} height={q.a.h} />
           <div className={s.opts}>
             {q.opts.map((o) => (
@@ -227,6 +239,10 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
   const [cur, setCur] = useState<string | null>(null);
   const [view, setView] = useState<{ list: Asset[]; i: number | null }>({ list: [], i: null });
   const [heroRef, heroSeen] = useSeen<HTMLElement>("0px");
+  // The hero photo: one lead photo per stop, in route order; tapping it switches to the next.
+  const heroPics = useMemo(() => rooms.map((r) => assets.find((a) => a.id === r.lead)).filter((a): a is Asset => !!a), [rooms, assets]);
+  const [hi, setHi] = useState(0);
+  const hero = heroPics[hi];
   const onDone = useCallback((k: string) => addSticker(k), [addSticker]);
   useEffect(() => {
     const els = [...document.querySelectorAll<HTMLElement>("section[data-room]")];
@@ -238,7 +254,12 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
   return (
     <>
       <header ref={heroRef} className={`${s.hero} ${heroSeen ? s.on : ""}`}>
-        <p className={s.kick}>RN Collins · Dutch Design Week 2026 · Eindhoven</p>
+        {hero ? (
+          <button type="button" className={s.heroBg} onClick={() => setHi((i) => (i + 1) % heroPics.length)}
+            aria-label={`Show another photo (${hi + 1} of ${heroPics.length}). Now: ${hero.cap}`}>
+            <img key={hero.id} src={pic(hero.id, "f")} alt="" width={hero.w} height={hero.h} fetchPriority="high" />
+          </button>
+        ) : null}
         <h1 className={s.h1}><span>DDW</span><b>26</b><em>The Archive</em></h1>
         {/* My own words, confirmed by me on Dec 7, 2026 (X00 master intro). No quote marks. */}
         <div className={s.heroWords}>
@@ -246,13 +267,8 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
           <p>It really was an entire weekend of awe and wonder, with the coolest, chillest, most creative people.</p>
           <p>This is everything I saw, day by day.</p>
         </div>
-        <ul className={s.counts}>
-          <li><b>{data.stats.shown}</b><span>photos</span></li>
-          <li><b>{rooms.length}</b><span>stops</span></li>
-          <li><b>2</b><span>days</span></li>
-          <li><b>{data.stats.items.toLocaleString("en-US")}</b><span>files I logged</span></li>
-        </ul>
-        <a className={s.down} href={`#room-${rooms[0].key}`}>Scroll to walk my route ↓</a>
+        <p className={s.meta}>{data.stats.shown} photos · {rooms.length} stops · 2 days in Eindhoven · tap the photo to switch it</p>
+        <a className={s.down} href={`#room-${rooms[0].key}`}>Walk my route ↓</a>
       </header>
 
       <nav className={`${s.route} ${cur ? s.routeOn : ""}`} aria-label="My route">
@@ -270,15 +286,15 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
       {rooms.map((r, i) => (
         <div key={r.key}>
           {(i === 0 || rooms[i - 1].day !== r.day) && (
-            <div className={s.dayCard}><span>Day {r.day === "D1" ? "one" : "two"}</span><b>{DAY[r.day]}</b></div>
+            <div className={s.dayCard}><b>Day {r.day === "D1" ? "one" : "two"}: {DAY[r.day]}</b></div>
           )}
           <RoomSection room={r} n={i + 1} assets={byRoom[r.key] ?? []} posts={roomPosts[r.key]} onOpen={(list, j) => setView({ list, i: j })} onDone={onDone} />
         </div>
       ))}
 
       <section className={s.finale} aria-labelledby="fin-h">
-        <p className={s.kick}>You walked {got.length} of {rooms.length} stops</p>
         <h2 id="fin-h" className={s.finH}>Your sticker book</h2>
+        <p className={s.meta}>You walked {got.length} of {rooms.length} stops. Tap a sticker to go back to it.</p>
         <div className={s.book}>
           {rooms.map((r, i) => (
             <button key={r.key} type="button" onClick={() => go(r.key)} aria-label={`${r.title}${got.includes(r.key) ? ", collected" : ", not yet"}`}>
