@@ -11,8 +11,11 @@ import hub from "../../data/links-hub.json";
 // already decided: DMs on Instagram (@rn_collins) first, LinkedIn for introductions and business (RN, Nov 10: "i can
 // absolutely be reached there"). No address or phone number is printed here. Reply time is the Dec 1 media kit's
 // "Within 5 business days". Audit and desk sign-off: docs/SITE-BRAND-AUDIT-2026-12-10.md.
+// Hero is RN's own pick, word for word (Dec 10, on the old "Send me what's stuck" hero: "that limits hat i can do"). The
+// page welcomes every kind of ask: new projects and ideas, collaborations, paid content partnerships and pitches,
+// speaking and teaching, and problems.
 const description =
-  "Send me what's stuck: what keeps happening, why it matters now and what you've tried. DMs are open on Instagram and LinkedIn, and I reply within 5 business days.";
+  "Bring me the idea, the project or the problem. A new project, a collaboration, a paid content partnership, a talk or a class. DMs are open on Instagram and LinkedIn, and I reply within 5 business days.";
 
 const OG = { url: "/opengraph-image.png", width: 1200, height: 630, alt: "RN Collins: TIL, but every fact has a source. Storytelling strategy, content production, operations and AI integration." };
 
@@ -26,15 +29,15 @@ export const metadata: Metadata = {
 };
 
 const ASK = [
-  { q: "Who’s involved?", a: "Your organization, your team or the people you want to reach." },
-  { q: "What keeps happening?", a: "Or what keeps not happening, in your own words." },
-  { q: "Why now?", a: "What changed, what’s due, or what it’s costing you." },
-  { q: "What have you tried?", a: "This one matters most. A problem that survived two serious tries needs a different first week than one nobody has touched." },
+  { q: "What is it?", a: "An idea, a project, a partnership, a talk, a class or a problem, in your own words." },
+  { q: "Who’s it for?", a: "Your organization, your audience, a room of students or the people you want to reach." },
+  { q: "Why now?", a: "A launch, an event, a date on the calendar, or something that changed." },
+  { q: "What do you have so far?", a: "Notes, research, a budget range, a first try, or nothing yet. It tells me where to start." },
 ];
 
 const NEXT: [string, string][] = [
   ["I read it and tell you if I’m the right fit.", "If I’m not, I say so, and I reply within 5 business days either way."],
-  ["If I am, we talk for 20 minutes.", "We find the story worth telling and what kind of work would help."],
+  ["If I am, we talk for 20 minutes.", "We find the story worth telling and how I’d make it."],
   ["You get a written proposal.", "Deliverables, dates and the price. Scope is agreed before any paid work starts."],
   ["Some work needs a licensed professional.", "Legal advice, clinical judgment or a compliance opinion: I’ll tell you, instead of working around it."],
 ];
@@ -50,11 +53,11 @@ export default function Page() {
             <RecFrame code="00:00:00:01">
               <p className="rb-who">Start a conversation · RN Collins</p>
               <h1>
-                Send me what’s stuck. <span className="rb-hl">You’ll get a straight answer.</span>
+                Bring me the idea, the project or the problem. <span className="rb-hl">I’ll tell you how I’d make it.</span>
               </h1>
               <p className="rb-lede">
-                You don’t need a brief, a budget or a solution. Tell me what’s happening, why it matters now and what
-                you’ve tried.
+                A new project, a collaboration, a paid content partnership, a talk or a class, or something that won’t
+                move. You don’t need a brief or a budget yet. Tell me what it is, who it’s for and why now.
               </p>
               <div className="rb-actions">
                 <a className="rb-btn" href={INSTAGRAM} rel="noopener">Message me on Instagram →</a>
@@ -72,7 +75,7 @@ export default function Page() {
             <h2 id="send">
               Four answers <i>and you’re done.</i>
             </h2>
-            <p className="rb-lede">Have a brief already? Send it too, along with the situation.</p>
+            <p className="rb-lede">Have a brief, a deck or a pitch already? Send it too.</p>
             <ul className="rb-grid">
               {ASK.map((x) => (
                 <li key={x.q} className="rb-card">

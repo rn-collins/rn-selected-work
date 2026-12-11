@@ -129,7 +129,15 @@ Graph and X/Bluesky cards; checked on the second preview. Signed: social desk, D
 - [RN to check] `/work` lede: "Every case study starts with a question I couldn’t leave alone." It paraphrases the
   About headline ("I follow a question wherever it leads") but is new wording about you.
 - [RN to check] `/for-organizations` hero: "Your team knows more than your feed shows." New hook.
-- [RN to check] `/contact` hero: "Send me what’s stuck. You’ll get a straight answer." New hook.
+- Done (RN, Dec 10): `/contact` hero is now RN's own pick, word for word: "Bring me the idea, the project or the
+  problem. I’ll tell you how I’d make it." See 6c.
+- [RN to check] `/contact` lede and meta description (6c): new wording that lists what you take on (projects,
+  collaborations, paid content partnerships, talks, classes, problems).
+- [RN to check] `/contact` "Four answers" (6c): "What is it?", "Who’s it for?", "Why now?", "What do you have so far?"
+  and their one-line answers. New wording.
+- [RN to check] `/contact` step 2 now ends "and how I’d make it", echoing your hero.
+- [RN to check] `/for-organizations` "Not a fit" card: "who should build it" became "you have someone to build it",
+  so a reader who arrives with a clear project still reads as a fit.
 - [RN to check] `/for-organizations` strategy card: "Want me in your corner every month?" New line framing the
   advisory retainer.
 - [RN to check] Client line on `/for-organizations` (Dec 10 wording). Placement rules keep it off sources and essay
@@ -143,6 +151,58 @@ Work, Writing, About, Archive, (Sound off on the home), Links, Work with me. At 
 rows and the inner-page band to two, the same height as before. Desk 2: /links was already in the brand look (lime
 header, italic Playfair logo, mono plaques, dashed tickets, ink-bordered cards, home colours only), so it was not
 re-skinned; its content and email rows are unchanged. Signed: web, art direction and growth desks, Dec 10.
+
+## 6c. /contact for every kind of ask (RN, Dec 10, 2026)
+
+RN, on the old hero "Send me what’s stuck. You’ll get a straight answer.": "that limits hat i can do". She picked
+the replacement, word for word: "Bring me the idea, the project or the problem. I'll tell you how I'd make it." The
+page now welcomes new projects and ideas, collaborations, paid content partnerships and pitches, speaking and
+teaching, and problems. The contact route is unchanged: Instagram DMs first, then LinkedIn.
+
+New `/contact` copy:
+
+- Hero (two voices kept: plain first sentence, italic second on the lime highlighter): "Bring me the idea, the project
+  or the problem. *I’ll tell you how I’d make it.*"
+- Lede: "A new project, a collaboration, a paid content partnership, a talk or a class, or something that won’t move.
+  You don’t need a brief or a budget yet. Tell me what it is, who it’s for and why now."
+- Meta description: "Bring me the idea, the project or the problem. A new project, a collaboration, a paid content
+  partnership, a talk or a class. DMs are open on Instagram and LinkedIn, and I reply within 5 business days."
+- Section 01 lede: "Have a brief, a deck or a pitch already? Send it too."
+- Four answers:
+  - What is it? An idea, a project, a partnership, a talk, a class or a problem, in your own words.
+  - Who’s it for? Your organization, your audience, a room of students or the people you want to reach.
+  - Why now? A launch, an event, a date on the calendar, or something that changed.
+  - What do you have so far? Notes, research, a budget range, a first try, or nothing yet. It tells me where to start.
+- Step 2: "If I am, we talk for 20 minutes. We find the story worth telling and how I’d make it."
+- Unchanged: the ticker (including "Fit or not, you’ll know"), "Four answers and you’re done.", steps 1, 3 and 4, the
+  reach rows and the "Look first" section.
+
+`/for-organizations`: checked line by line for problem-only framing. One change, in the "Not a fit" card: "You
+already know exactly what to build and who should build it" became "You already know exactly what to build and you
+have someone to build it", because the old line could turn away someone who arrives with a defined project. Prices,
+offers and every other line unchanged ("in a room" already covers talks).
+
+Seen but not changed (outside this request): `/connect` still asks "what keeps happening, who it affects, why it
+matters now and what you’ve tried" and says "A brief is a guess about the problem". The `/contact` after-screenshots
+in `docs/brand-audit-2026-12-10/` predate this change; the new ones were shot on the preview.
+
+**5 Copy.** RN's hero used word for word, apostrophes set curly to match the page. Every new line is in RN's "I",
+plain spoken English, and names her range in the reader's terms. Anti-AI-tell check: no em or en dashes, no
+exclamation points, no "not X, it's Y", no "record", no hard-ban words. No email, phone or legal name. Signed: copy
+desk, Dec 10.
+
+**13 Strategy.** The page now matches the "Storytelling strategist" title and the client line ("strategy, content,
+operations"): problems are one door of five. Paid content partnerships sit in the lede and the first answer, so pitches
+land on the same route as client work. Route unchanged: Instagram first, LinkedIn second; no new channel. Signed:
+strategy desk, Dec 10.
+
+**2 Art direction.** The two-voice hero is kept: the plain Playfair 800 sentence, then the italic second voice on the
+lime highlighter. The longer first sentence was checked at 390 px and 1280 px on the preview for wrapping and for the
+highlighter breaking cleanly across lines. Cards stay four, so the grid is unchanged. Signed: art direction desk, Dec 10.
+
+**9 Web.** Title and canonical unchanged; the description (also the Open Graph and X/Bluesky card text) is rewritten
+to the new hero. The Vercel preview build passes, including the favicon and legal-name checks. Signed: web desk,
+Dec 10.
 
 ## 7. Left for later
 

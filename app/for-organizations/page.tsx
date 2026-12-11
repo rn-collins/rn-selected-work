@@ -175,8 +175,8 @@ export default function Page() {
               <div className="rb-card">
                 <h3>Not a fit</h3>
                 <p>
-                  You already know exactly what to build and who should build it. Tell me, and I’ll say so in my first
-                  reply. If the work needs a licensed professional (legal advice, clinical judgment, a compliance
+                  You already know exactly what to build and you have someone to build it. Tell me, and I’ll say so in
+                  my first reply. If the work needs a licensed professional (legal advice, clinical judgment, a compliance
                   opinion), I’ll say that too instead of taking it on.
                 </p>
               </div>
