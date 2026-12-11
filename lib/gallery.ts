@@ -54,7 +54,7 @@ export type Site = { host: string; title: string; medium: string; note: string; 
 export const siteHref = (x: Site) => x.path ?? `https://${x.host}.vercel.app/`;
 export const siteAddr = (x: Site) => (x.path ? `rn-selected-work.vercel.app${x.path}` : `${x.host}.vercel.app`);
 export const sites: Site[] = [ // RN's order (Nov 30); no content sites
-  { host: "fk-ddw-2026", path: "/field-kits/ddw-2026", title: "Dutch Design Week 2026: The Archive", medium: "2026 · interactive archive", note: "Two days in Eindhoven as a site you play: my route, 14 rooms, a camera roll and every frame on one board.", frame: "blue", size: "c6" },
+  { host: "fk-ddw-2026", path: "/field-kits/ddw-2026", title: "Dutch Design Week 2026: The Archive", medium: "2026 · interactive archive", note: "Two days in Eindhoven as a scroll story: my route stop by stop, 262 of my photos, stickers and two games.", frame: "blue", size: "c6" },
   { host: "htw-field-kit", title: "Tech From Here: Field Kit", medium: "2026 · website", note: "Five days, five venues, five looks. I photographed it, then built the site that holds it all.", frame: "coral", size: "c7" },
   { host: "law-communication-library", title: "The Psychedelic Law Library", medium: "2026 · library", note: "143 plain-English articles on Oregon and Colorado psychedelic law.", frame: "blue", size: "c5" },
   { host: "destig-toolkit", title: "Destigmatization Toolkit", medium: "2026 · toolkit", note: "Pharmacology, law and policy for plant medicine, in six paths with 222 sources.", frame: "lime", size: "c5" },
