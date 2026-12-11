@@ -9342,9 +9342,9 @@
     },
     {
      "where": "Story 3",
-     "what": "From DDW's press release",
-     "credit": "Text: DDW press release, Aug 25, 2026",
-     "url": "https://app-api.ddw.nl/en/press/press-releases/giant-bird-perched-on-an-egg-by-atelier-van-lieshout-arrives-in-eindhoven-for-dutch-design-week-2026",
+     "what": "The Colonic Cleansing Clinic on Ketelhuisplein, photo Max Kneefel / Dutch Design Week",
+     "credit": "Photo: Max Kneefel / Dutch Design Week",
+     "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/55632563797",
      "card": false
     }
    ],
@@ -36414,6 +36414,93 @@
      }
     ]
    }
+  },
+  {
+   "slug": "feb-02",
+   "date": "2027-02-02",
+   "id": "GHT01",
+   "title": "Getting high with friends vs. alone: what the brain science says",
+   "origin": {
+    "kind": "article",
+    "label": "Read my full article in Fat Nugs Magazine",
+    "url": "https://www.fatnugsmag.com/ask-a-neuroscientist-getting-high-together/"
+   },
+   "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Wei, D., Lee, D., Cox, C. D., Karsten, C. A., Peñagarikano, O., Geschwind, D. H., Gall, C. M., & Piomelli, D. (2015). Endocannabinoid signaling mediates oxytocin-driven social reward. PNAS, 112(45), 14084-14089",
+     "url": "https://doi.org/10.1073/pnas.1509795112"
+    },
+    {
+     "label": "Ayyagari, M. M., Heim, D., Sumnall, H. R., & Monk, R. L. (2024). Contextual factors associated with subjective effects of cannabis: A systematic review and meta-analysis. Neuroscience & Biobehavioral Reviews, 164, 105822",
+     "url": "https://doi.org/10.1016/j.neubiorev.2024.105822"
+    },
+    {
+     "label": "Creswell, K. G., Chung, T., Clark, D. B., & Martin, C. S. (2015). Solitary cannabis use in adolescence as a correlate and predictor of cannabis problems. Drug and Alcohol Dependence, 156, 120-125",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2015.08.027"
+    },
+    {
+     "label": "Buckner, J. D., Ecker, A. H., & Dean, K. E. (2016). Solitary cannabis use frequency mediates the relationship between social anxiety and cannabis use and related problems. American Journal on Addictions, 25(2), 99-104",
+     "url": "https://doi.org/10.1111/ajad.12339"
+    },
+    {
+     "label": "Gex, K. S., Gückel, T., Wilson, J., Ladd, B. O., & Lee, C. M. (2024). Why people use cannabis and why it matters: A narrative review. Current Addiction Reports",
+     "url": "https://doi.org/10.1007/s40429-024-00599-3"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "A wild house mouse (Mus musculus), the species lab mice come from; not one of the study's mice (iNaturalist observation 329133630, San Luis Obispo, California, Nov 27, 2025)",
+     "credit": "Photo: Emily Langdon-Lassagne, iNaturalist (CC0)",
+     "url": "https://www.inaturalist.org/observations/329133630",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: the 29 studies in the 2024 review by design: 19 lab experiments, 10 phone check-in studies (Ayyagari et al., 2024)",
+     "credit": "Chart: Ask a Neuroscientist, from Ayyagari et al. (2024) data",
+     "url": "https://doi.org/10.1016/j.neubiorev.2024.105822",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: 447 teens who used cannabis, followed to age 25: 289 (64.7%) had used alone at least once, 158 (35.3%) only with others (Creswell et al., 2015)",
+     "credit": "Chart: Ask a Neuroscientist, from Creswell et al. (2015) data",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2015.08.027",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Feral Cannabis sativa growing wild in a field, tall stems and leaves, no flowers in view (iNaturalist observation 227171115, Jet, Oklahoma, Jul 4, 2024)",
+     "credit": "Photo: Mark G, iNaturalist (CC0)",
+     "url": "https://www.inaturalist.org/observations/227171115",
+     "card": false
+    },
+    {
+     "where": "Story 1",
+     "what": "Feral Cannabis sativa growing on a riverbank above the water (iNaturalist observation 229196732, Nebraska, Jun 30, 2024)",
+     "credit": "Photo: Ryan Sorrells, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/229196732",
+     "card": false
+    },
+    {
+     "where": "Story 2",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: 447 teens who used cannabis, followed to age 25: 289 (64.7%) had used alone at least once, 158 (35.3%) only with others (Creswell et al., 2015) (this package's slide 3 image, reused here)",
+     "credit": "Chart: Ask a Neuroscientist, from Creswell et al. (2015) data",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2015.08.027",
+     "card": false
+    },
+    {
+     "where": "Story 3",
+     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: the 29 studies in the 2024 review by design: 19 lab experiments, 10 phone check-in studies (Ayyagari et al., 2024) (this package's slide 2 image, reused here)",
+     "credit": "Chart: Ask a Neuroscientist, from Ayyagari et al. (2024) data",
+     "url": "https://doi.org/10.1016/j.neubiorev.2024.105822",
+     "card": false
+    }
+   ]
   },
   {
    "slug": "kd05",
@@ -111943,17 +112030,17 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Orben & Przybylski (2019), Nature Human Behaviour",
+     "what": "Chart drawn to scale for this post: technology use explained at most 0.4% of wellbeing differences, everything else 99.6% (Orben & Przybylski 2019, 355,358 teens; the study's figures carry no open licence)",
+     "credit": "Chart: Ask a Neuroscientist, from Orben & Przybylski (2019) data",
      "url": "https://doi.org/10.1038/s41562-018-0506-1",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Lindström et al. (2021), Nature Communications",
+     "what": "Posting sped up at higher reward rates",
+     "credit": "Lindström B et al. (2021), Nature Communications, cropped from Fig. 3d-e, CC BY",
      "url": "https://doi.org/10.1038/s41467-020-19607-x",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
@@ -112383,7 +112470,7 @@
     },
     {
      "where": "Slide 4",
-     "what": "Spehar et al. (2016), Figure 8, panel A: preference curves of three subgroups for grayscale images, one peaking in the middle (intermediate), one rising toward rough (sharp) and one toward smooth",
+     "what": "Spehar et al. (2016), Figure 8, panel A only (grayscale), cropped at full resolution (622 x 495 px of the 2008 x 495 px figure in the PMC open-access PDF, PMC4937063), shown at its own pixels (native, never enlarged), with a key added beside it naming the three curves as the paper labels them: Intermediate, Sharp, Smooth",
      "credit": "Spehar et al. (2016), Frontiers in Human Neuroscience, cropped from Fig. 8, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2016.00350",
      "card": false
@@ -145780,7 +145867,6 @@
   "jan-30-dw05": "dw05",
   "jan-31": "110",
   "feb-01": "36",
-  "feb-02": "aanpm06",
   "feb-03": "67",
   "feb-04-p060": "p060",
   "feb-05": "97",
