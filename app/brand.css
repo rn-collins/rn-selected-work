@@ -135,3 +135,27 @@ html:not(:has(.gl)) main:has(.rb-page)+.siteFooter{margin-top:0}
    in light-on-dark tokens while .glskin kept its cream background, which left grey text on cream in dark mode. */
 @media (prefers-color-scheme:dark){.glskin.glskin{--paper:#f4efe4;--ink:#17201b;--muted:#4a544d;--line:#d6ccb6;--card:#fbf8f1;--aan:#1f5c4a}}
 html:not(:has(.gl)){color-scheme:light}
+
+/* 7. Case-study template (components/case-study.tsx; first page /work/ddw-2026, Dec 10, 2026). Same tokens as sections 3 and 6. */
+.rb-case-disclosure{font:500 13px/1.5 var(--rb-mono);letter-spacing:.03em;color:var(--rb-paper);margin:10px 0 0;max-width:60ch}
+.rb-page .rb-case-stats{grid-template-columns:repeat(4,1fr)}
+.rb-case-stats span{display:block;margin-top:8px;font-size:16px;line-height:1.4}
+.rb-case-figs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:36px 0 0}
+.rb-case-figs figure{margin:0;background:var(--rb-white);border:3px solid var(--rb-ink);box-shadow:8px 8px 0 var(--rb-ink);min-width:0}
+.rb-case-figs figure.wide{grid-column:span 2}
+.rb-case-figs img{display:block;width:100%;height:auto;border-bottom:3px solid var(--rb-ink)}
+.rb-case-figs figcaption{padding:12px 14px;font-size:15px;line-height:1.45}
+.rb-case-figs figcaption span{display:block;margin-top:6px;font:500 12px var(--rb-mono);color:var(--rb-muted)}
+.rb-case-prose{max-width:62ch;font-size:18px;line-height:1.55}
+.rb-case-prose p{margin:0 0 14px}
+.rb-case-tiles{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px}
+.rb-case-tiles a{display:block;color:inherit;text-decoration:none;background:var(--rb-paper);border:3px solid var(--rb-ink);box-shadow:6px 6px 0 var(--rb-ink);height:100%}
+.rb-case-tiles img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-bottom:3px solid var(--rb-ink)}
+.rb-case-tiles b{display:block;padding:10px 12px 0;font:800 15px/1.3 var(--rb-text)}
+.rb-case-tiles span{display:block;padding:4px 12px 12px;font:500 12px var(--rb-mono);color:var(--rb-muted)}
+.rb-case-tiles a:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--rb-ink)}
+.rb-sec.ink .rb-rows a{border-color:rgba(243,239,228,.4)}
+.rb-sec.ink .rb-rows span{color:#d8d3c6}
+@media(max-width:900px){.rb-case-figs,.rb-page .rb-case-stats{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.rb-case-figs{grid-template-columns:1fr}.rb-case-figs figure.wide{grid-column:auto}.rb-case-stats li{padding:14px}.rb-case-stats b{font-size:40px}.rb-case-stats span{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.rb-case-tiles a:hover{transform:none}}

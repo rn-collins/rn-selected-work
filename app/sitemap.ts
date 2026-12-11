@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
+    { url: `${base}/work/ddw-2026`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/work/neurocognitive-systems-advisory-group`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/advisory/aloha-intelligence-institute`, changeFrequency: "monthly", priority: 0.8 },
     ...journalArticles.map((a) => ({ url: `${base}/writing/journal-of-biophilic-design/${a.slug}`, changeFrequency: "yearly" as const, priority: 0.6 })),
