@@ -33,7 +33,7 @@
   letter-spacing: -.035em;
 }
 .title { margin: .7rem 0 0; font-size: 1.12rem; color: var(--muted); }
-.lede { margin: var(--s2) 0 0; max-width: 38rem; font: italic 400 clamp(1.25rem, 3.4vw, 1.7rem)/1.3 var(--display); }
+.lede { margin: var(--s2) 0 0; max-width: 38rem; font: 600 clamp(1.15rem, 3vw, 1.45rem)/1.4 Inter, system-ui, sans-serif; }
 
 /* Label with leader: the one unusual move, a hairline ending in a dot that points at its subject */
 .label {
@@ -58,7 +58,7 @@
 
 .section { margin-top: var(--s6); }
 .aan { --accent: var(--aan); }
-.headline { margin: 0 0 var(--s2); font: 500 clamp(1.8rem, 5vw, 2.75rem)/1.08 var(--display); letter-spacing: -.02em; }
+.headline { margin: 0 0 var(--s2); font: 800 clamp(1.8rem, 5vw, 2.75rem)/1.08 var(--display); letter-spacing: -.02em; }
 .prose { max-width: 38rem; }
 .prose p { margin: 0 0 var(--s2); }
 
@@ -123,7 +123,7 @@
   font: 500 1.1rem/1.6 var(--display);
   color: var(--accent);
 }
-.entryTitle { margin: 0 0 .3rem; font: 500 1.45rem/1.2 var(--display); }
+.entryTitle { margin: 0 0 .3rem; font: 800 1.45rem/1.2 var(--display); }
 .entryText { margin: 0; color: var(--muted); }
 
 /* Tiles: real post covers, release-gated, each with its credit */

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./brand.css";
 import { PortfolioWayfinding } from "../components/portfolio-wayfinding";
 import { Metricool } from "../components/metricool";
 

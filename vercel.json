@@ -11,6 +11,11 @@
       "permanent": false
     },
     {
+      "source": "/connect",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
       "source": "/work/thorncrest-patent-first-steps",
       "destination": "/work/patent-first-steps",
       "permanent": true

@@ -45,7 +45,7 @@ export default async function ProjectPage({
     return (
       <main className="case shell">
         <p>Project not found.</p>
-        <Link href="/">Return to selected work</Link>
+        <Link href="/">Back to the home page</Link>
       </main>
     );
   return (

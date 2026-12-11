@@ -23,7 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/about`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/archive`, changeFrequency: "weekly", priority: 0.6 },
     { url: `${base}/builds`, changeFrequency: "weekly", priority: 0.95 },
-    { url: `${base}/connect`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/contact`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/practice`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/work`, changeFrequency: "weekly", priority: 0.9 },

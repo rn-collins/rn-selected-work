@@ -47,10 +47,10 @@ export default function WritingArchivePage() {
       </nav>
       <header className="archiveHero shell">
         <p className="eyebrow">Published work · last checked October 17, 2026</p>
-        <h1>Published work,<br /><em>across disciplines.</em></h1>
+        <h1>I write a lot.<br /><em>Here’s all of it.</em></h1>
         <div className="archiveIntro">
-          <p>{totalRecords} located publication records across law, governance, neuroscience, cannabis, psychedelics, culture, institutional accountability, and Hawaiʻi.</p>
-          <p>The archive includes five full-text Journal of Biophilic Design articles, journalism, coauthored academic papers, a policy action plan, a preprint, and a thesis. Dates, where shown, retain the precision supported by the source. Separate editions and republications are labeled; the total counts records, not distinct original works. Publisher archives and public research indexes were checked on October 17, 2026; unindexed and print-only work may still be missing.</p>
+          <p>{totalRecords} published pieces across law, neuroscience, cannabis, psychedelics, culture and Hawaiʻi, from magazine columns to peer-reviewed papers.</p>
+          <p>You can read five Journal of Biophilic Design articles in full here, along with my journalism, coauthored papers, a policy action plan, a preprint and my thesis. A piece that ran in two places counts twice and is labeled. I last checked publisher archives and research indexes on October 17, 2026, so print-only work may still be missing.</p>
         </div>
       </header>
 <DiscoveryBrowser items={discoveryItems().filter(item => ["Writing", "Essay"].includes(item.kind))} title="Find something to read" />
@@ -156,7 +156,7 @@ export default function WritingArchivePage() {
           );
         })}
       </div>
-      <footer className="footer archiveFooter"><div className="shell"><Link className="button archiveBack" href="/">← Return to selected work</Link>{publicSourceLink("https://github.com/rn-collins/rn-selected-work") && <p><a href={publicSourceLink("https://github.com/rn-collins/rn-selected-work")} target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a></p>}</div></footer>
+      <footer className="footer archiveFooter"><div className="shell"><Link className="button archiveBack" href="/">← Back to the home page</Link>{publicSourceLink("https://github.com/rn-collins/rn-selected-work") && <p><a href={publicSourceLink("https://github.com/rn-collins/rn-selected-work")} target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a></p>}</div></footer>
     </main>
   );
 }
