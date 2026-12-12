@@ -1551,21 +1551,21 @@
     },
     {
      "where": "Story 1",
-     "what": "The most translucent lamp, photo Saniya Chand / DDW press kit",
+     "what": "A pale lamp shade flecked with dried duckweed, lit from inside on a dark cloth, glowing through its thin walls",
      "credit": "Photo: Saniya Chand, DDW press kit",
      "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Chellappa and colleagues' main result",
-     "credit": "Text: Chellappa et al. (2011), PLoS ONE 6(1):e16429, CC BY",
-     "url": "https://doi.org/10.1371/journal.pone.0016429",
+     "what": "Study bar chart: evening melatonin rose about 30% under a cool 6500K lamp, against about 49% and 43% under warmer lamps",
+     "credit": "Chellappa et al. (2011), PLoS ONE, Fig. 6, right panel, CC BY",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3027693",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Three of the lamps, photo Saniya Chand / DDW press kit",
+     "what": "Three duckweed lamps lit side by side: a speckled shade, a pale tiled one and a dark, dense one",
      "credit": "Photo: Saniya Chand, DDW press kit",
      "url": "https://ddw.nl/programme/2709/press-kit.zip",
      "card": false
@@ -10740,9 +10740,9 @@
     },
     {
      "where": "Story 3",
-     "what": "Kang et al. (2021) Fig. 2 (one panel): predicted grief (ICG) scores from baseline to 26 weeks in four groups by loneliness and 2-AG; the high-loneliness, high-2-AG line falls fastest (slope -6.00)",
-     "credit": "Kang et al. (2021), Frontiers in Psychiatry 12:783187, Fig. 2, CC BY",
-     "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2021.783187/full",
+     "what": "Crop of the PubMed results page for the search cannabis AND bereavement (my search of Dec 12, 2026, re-run of the Nov 7 search, same 3 records): a forensic case on pregnancy denial, a 2021 study of loneliness and grief, and a 1953 note on hemp; none a study of cannabis in grief",
+     "credit": "PubMed (NLM), my search of Dec 12, 2026, public domain",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cannabis+AND+bereavement",
      "card": false
     }
    ],
@@ -11205,44 +11205,23 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Bar chart: proportional forgetting from the 5-minute to the 1-week test in Experiment 2: read four times 52%, read three times and recall once 28%, read once and recall three times 14% (Roediger and Karpicke, 2006, Fig. 3)",
+     "what": "Bar chart drawn for this post in a Brain OS window ('forgotten_in_a_week.log', toolkit direction B), zero axis, values printed: Experiment 2 proportional forgetting from the 5-minute to the 1-week test, read four times 52%, read once and recalled three times 14% (Roediger and Karpicke, 2006, Fig. 3; the 28% middle group is not on the slide)",
      "credit": "Chart: Ask a Neuroscientist, from Roediger and Karpicke (2006) data",
      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart: Experiment 1, share of the passage recalled 2 days after studying (reread 54%, recalled once 68%) and 1 week after (reread 42%, recalled once 56%) (Roediger and Karpicke, 2006, p. 251)",
+     "what": "Bar chart drawn for this post in a Brain OS window ('recall_test_results.csv', direction B), zero axis, values printed: Experiment 1 share of the passage recalled, 2 days later reread 54%, recalled 68%; 1 week later reread 42%, recalled 56% (Roediger and Karpicke, 2006, p. 251)",
      "credit": "Chart: Ask a Neuroscientist, from Roediger and Karpicke (2006) data",
      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart: Experiment 2, how well students predicted they would remember the passage in a week, 1 to 7: read four times 4.8, read three times and recalled once 4.2, read once and recalled three times 4.0 (Roediger and Karpicke, 2006, Table 2)",
+     "what": "Bar chart drawn for this post in a Brain OS window ('how_sure_were_you.exe', direction B), scale 1 (not well) to 7 (very well), values printed: Experiment 2 forecasts of remembering in a week, read four times 4.8, read three times and recalled once 4.2, read once and recalled three times 4.0 (Roediger and Karpicke, 2006, Table 2)",
      "credit": "Chart: Ask a Neuroscientist, from Roediger and Karpicke (2006) data",
      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Bar chart: Experiment 2, share of the passage recalled a week later: read four times 40%, read three times and recall once 56%, read once and recall three times 61% (Roediger and Karpicke, 2006)",
-     "credit": "Chart: Ask a Neuroscientist, from Roediger and Karpicke (2006) data",
-     "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Bar chart: Experiment 1, proportion correct on short-answer questions a week later, verbatim and inference combined: concept mapping 0.45, retrieval practice 0.67 (Karpicke and Blunt, 2011)",
-     "credit": "Chart: Ask a Neuroscientist, from Karpicke and Blunt (2011) data",
-     "url": "https://doi.org/10.1126/science.1199327",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Bar chart drawn to scale, value labeled: the generation effect across all 86 studies, 0.40 standard deviations (Bertsch et al., 2007)",
-     "credit": "Chart: Ask a Neuroscientist, from Bertsch et al. (2007) data",
-     "url": "https://doi.org/10.3758/bf03193441",
      "card": false
     },
     {
@@ -13057,27 +13036,6 @@
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart drawn to scale, values labeled: food-allergic respondents who had a severe reaction while dining out or ordering food, patient group 43% and general sample 27% (Shirani et al., 2025)",
-     "credit": "Chart: Ask a Neuroscientist, from Shirani et al. (2025) data",
-     "url": "https://doi.org/10.3390/nu17182916",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Bar chart drawn to scale, values labeled: food allergies influenced restaurant choice a great deal or some for 88% of the patient group, 74% of the general allergic sample and 44% of people without allergies (Shirani et al., 2025)",
-     "credit": "Chart: Ask a Neuroscientist, from Shirani et al. (2025) data",
-     "url": "https://doi.org/10.3390/nu17182916",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Bar chart drawn to scale, values labeled: food-allergic respondents who felt safe dining out, patient group 60% and general sample 85% (Shirani et al., 2025)",
-     "credit": "Chart: Ask a Neuroscientist, from Shirani et al. (2025) data",
-     "url": "https://doi.org/10.3390/nu17182916",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
      "what": "Bar chart drawn to scale, value labeled: fairly or very loyal to restaurants, patient group 91% (Fig. 1) (Shirani et al., 2025)",
      "credit": "Chart: Ask a Neuroscientist, from Shirani et al. (2025) data",
      "url": "https://doi.org/10.3390/nu17182916",
@@ -13539,22 +13497,22 @@
     },
     {
      "where": "Story 1",
-     "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, scale model of central Sofia in the TU/e wind tunnel with a gas sampling probe, photograph, ERIES database (2025)",
-     "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
+     "what": "Map of a round city model with 76 numbered dots where air was sampled, two gas release points and a wind arrow",
+     "credit": "Map: Gillmeier et al. (2025), ERIES database (CC BY 4.0)",
      "url": "https://doi.org/10.4121/e7f87f46-1d17-43ed-be81-60bee65081bf",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Stefanie Gillmeier with Anjali Radhakrishnan Jayakumari and team, TU/e atmospheric boundary layer wind tunnel, test section with roughness blocks and probe, photograph, ERIES database (2025)",
-     "credit": "Gillmeier S, Radhakrishnan Jayakumari A, Hristov P, Pentusheva M, Mitkov R (2025), ERIES database, 4TU.ResearchData (CC BY 4.0)",
+     "what": "Bar chart: the real Sofia district is 910 m wide; the tunnel model is 2.6 m wide, 350 times smaller",
+     "credit": "Chart: Ask a Neuroscientist, from Gillmeier et al. (2025), ERIES data",
      "url": "https://doi.org/10.4121/e7f87f46-1d17-43ed-be81-60bee65081bf",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Bar chart drawn to scale, values labeled: significant cognitive outcomes among those meta-analyzed: PM2.5 10 of 11, NO2 and NOx 5 of 10 (Glover et al., 2026)",
-     "credit": "Chart: Ask a Neuroscientist, from Glover et al. (2026) data",
+     "what": "Bar chart from a review of 54 reviews: green and blue spaces were linked with better thinking in 3 of 6 outcomes",
+     "credit": "Chart: Ask a Neuroscientist, from Glover et al. (2026), Age and Ageing",
      "url": "https://doi.org/10.1093/ageing/afag215",
      "card": false
     }
@@ -14652,34 +14610,27 @@
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart drawn to scale, every value labeled: before service, 11% had tried a narcotic and 1% had used one more than a few times (Robins, 1974, p. viii)",
-     "credit": "Chart: Ask a Neuroscientist, from Robins (1974) data",
-     "url": "https://files.eric.ed.gov/fulltext/ED134912.pdf",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
      "what": "Title page of Lee Robins's final report on the follow-up, The Vietnam Drug User Returns (September 1973): title, contract number and Principal Investigator Lee N. Robins, Washington University School of Medicine",
      "credit": "Robins (1974), The Vietnam Drug User Returns, title page (U.S. GPO)",
      "url": "https://files.eric.ed.gov/fulltext/ED134912.pdf",
      "card": false
     },
     {
-     "where": "Slide 4",
+     "where": "Slide 3",
      "what": "Bar chart drawn to scale, every value labeled: 6% of men classed as \"addicted\" in Vietnam were \"re-addicted\" overall; 12% \"relapsed briefly\" within 3 years",
      "credit": "Chart: Ask a Neuroscientist, from Heather (2017) and Satel and Lilienfeld (2014) data",
      "url": "https://doi.org/10.1016/j.abrep.2017.05.002",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Table 9.6, page from Robins's final report: of 134 men reporting active addiction at the departure test (DEROS), 50% used narcotics after Vietnam, 22% used heavily and 14% were addicted, against 31%, 13% and 4% of 372 other regular users",
      "credit": "Robins (1974), The Vietnam Drug User Returns, Table 9.6 (U.S. GPO)",
      "url": "https://files.eric.ed.gov/fulltext/ED134912.pdf",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Bar chart drawn to scale, every value labeled: 77% (National Comorbidity Survey) and 86% (NESARC) of people who recalled a past addiction to drugs or alcohol reported no substance problem in the year before the survey",
      "credit": "Chart: Ask a Neuroscientist, from Satel and Lilienfeld (2014) data",
      "url": "https://doi.org/10.3389/fpsyt.2013.00141",
@@ -15070,7 +15021,7 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Bar chart drawn to scale in code by Claude, persona Ledger-book archivist: share of parole rulings granted, about 65% at the first ruling of a session, almost 0% at the last ruling before a break, 65% at the first ruling after a food break (Danziger et al., 2011, 1,112 rulings, as Glöckner (2016) reports them, pp. 601-602)",
+     "what": "Bar chart drawn to scale in code by Claude, persona Ledger-book archivist: share of parole rulings granted, about 65% at the first ruling of a session, almost 0% at the last ruling before a break, 65% at the first ruling after a food break (Danziger et al., 2011, 1,112 rulings, as Glöckner (2016) reports them, pp. 601-602) Dec 12, 2026: the chart's top kicker line (a citation) removed; the credit line \"Chart: Ask a Neuroscientist, from Danziger et al. (2011) data\" stays",
      "credit": "Chart: AaN, from Danziger et al. (2011) data",
      "url": "https://doi.org/10.1017/S1930297500004812",
      "card": false
@@ -15084,27 +15035,13 @@
     },
     {
      "where": "Slide 3",
-     "what": "Glöckner A (2016), Figure 3, right panel: effect of the remaining time on the proportion of favorable cases in the remaining selective sample; near the 36% base rate with 15 minutes left, close to zero as time runs out. (Judgment and Decision Making)",
-     "credit": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 3 (CC BY)",
-     "url": "https://doi.org/10.1017/S1930297500004812",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Carter EC et al. (2014), Figure 1, 'Full Sample' panel: contour-enhanced funnel plot of ego-depletion effect sizes; effect sizes in the gray area are statistically non-significant. (Frontiers in psychology)",
-     "credit": "Carter EC et al. (2014), Frontiers in psychology, cropped from Fig. 1 (CC BY)",
-     "url": "https://doi.org/10.3389/fpsyg.2014.00823",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
      "what": "Chart drawn to scale for this post in code by Claude, persona Ledger-book archivist (draft): pooled effect and 95 percent range",
      "credit": "Chart: Ask a Neuroscientist, from Vohs et al. (2021) data",
      "url": "https://doi.org/10.1177/0956797621989733",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 4",
      "what": "Andersson D et al. (2025), Fig. 6, right panel: overall proportion of personal-default urgency ratings at call orders -5 to +5 around an 8 to 40 minute break (breaks subsample, n = 2,779 calls); the bars stay level across the break. (Communications Psychology)",
      "credit": "Andersson D et al. (2025), Communications Psychology, cropped from Fig. 6 (CC BY)",
      "url": "https://doi.org/10.1038/s44271-025-00207-8",
@@ -15964,9 +15901,9 @@
     },
     {
      "where": "Story 1",
-     "what": "Bar chart drawn for this post, value labeled: in the 2012 psilocybin study's blood flow scans, anterior cingulate blood flow change correlated with rated intensity at r = -0.55 in 15 people (Carhart-Harris et al., 2012, Results)",
-     "credit": "Chart: Ask a Neuroscientist, from Carhart-Harris et al. (2012) data",
-     "url": "https://doi.org/10.1073/pnas.1119598109",
+     "what": "Study brain maps: see-through brains from the side and top, with colored network nodes joined by green connection lines",
+     "credit": "Siegel et al. (2024), Nature, cropped from Fig. 2b, CC BY",
+     "url": "https://doi.org/10.1038/s41586-024-07624-5",
      "card": false
     },
     {
@@ -15978,10 +15915,10 @@
     },
     {
      "where": "Story 3",
-     "what": "Text card made for this post: REBUS (relaxed beliefs under psychedelics) is a proposed model; its authors say it needs testing",
-     "credit": "Carhart-Harris and Friston (2019), Pharmacological Reviews",
-     "url": "https://doi.org/10.1124/pr.118.017160",
-     "card": true
+     "what": "Four Psilocybe cubensis mushrooms in grass beside dried dung: pale stems and creamy golden-brown caps",
+     "credit": "Photo: Erick Vélez Sánchez, iNaturalist, CC BY 4.0",
+     "url": "https://www.inaturalist.org/observations/183991417",
+     "card": false
     }
    ],
    "region": "law-policy",
@@ -17155,16 +17092,16 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Bossong et al. (2013), Figure 4, task-deactivated network panel: brain activity in the default mode regions dips below zero during the focus task, less after THC (black) than after placebo (white); the figure's own legend set under the panel",
-     "credit": "Bossong et al. (2013), cropped from Fig. 4, CC BY",
-     "url": "https://doi.org/10.1371/journal.pone.0070074",
+     "what": "Judson Brewer, photo LeWeb14 / Flickr",
+     "credit": "Photo: LeWeb14 (Official LeWeb Photos), Flickr, CC BY 2.0",
+     "url": "https://www.flickr.com/photos/86704644@N00/15803591448",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Judson Brewer, photo LeWeb14 / Flickr",
-     "credit": "Photo: LeWeb14 (Official LeWeb Photos), Flickr, CC BY 2.0",
-     "url": "https://www.flickr.com/photos/86704644@N00/15368726434",
+     "what": "Bar chart drawn to scale, values labeled: self-rated mind wandering (0 to 10) during three kinds of meditation, newcomers against long-time meditators: concentration 4.9 and 3.2, loving-kindness 5.0 and 3.2, choiceless awareness 6.0 and 3.4 (Brewer et al., 2011)",
+     "credit": "Chart: Ask a Neuroscientist, from Brewer et al. (2011) data",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3250176/",
      "card": false
     },
     {
@@ -17176,8 +17113,8 @@
     },
     {
      "where": "Slide 4",
-     "what": "Bar chart drawn to scale, values labeled: the test of THC against placebo on brain activity, F(1,19) = 13.20 (p = 0.002) in the task-deactivated (default mode) network and F(1,19) = 0.02 (p = 0.90) in the task-activated network (20 healthy men; Bossong et al., 2013, Results)",
-     "credit": "Chart: Ask a Neuroscientist, from Bossong et al. (2013) data",
+     "what": "Bossong et al. (2013), Figure 4, task-deactivated network panel: brain activity in the default mode regions dips below zero during the focus task, less after THC (black) than after placebo (white); the figure's own legend set under the panel",
+     "credit": "Bossong et al. (2013), cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0070074",
      "card": false
     },
@@ -23963,15 +23900,15 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "The range of hand forces in the 2017 study",
-     "credit": "Sawers et al. (2017), cropped from Fig. 3a, CC BY 4.0",
+     "what": "Two partners in the stepping task",
+     "credit": "Sawers et al. (2017), cropped from Fig. 2a, CC BY 4.0",
      "url": "https://doi.org/10.1186/s12984-017-0217-2",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Two partners in the stepping task",
-     "credit": "Sawers et al. (2017), cropped from Fig. 2a, CC BY 4.0",
+     "what": "The range of hand forces in the 2017 study",
+     "credit": "Sawers et al. (2017), cropped from Fig. 3a, CC BY 4.0",
      "url": "https://doi.org/10.1186/s12984-017-0217-2",
      "card": false
     },
@@ -25324,13 +25261,6 @@
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart of the labs in each multilab test: 23 labs with 2,141 people in the 2016 test, 36 labs in the 2021 test",
-     "credit": "Chart: Ask a Neuroscientist, from Hagger et al. (2016) and Vohs et al. (2021) data",
-     "url": "https://doi.org/10.1177/0956797621989733",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
      "what": "Chart of Hagger et al. (2016): pooled depletion effect d = 0.04, 95% interval -0.07 to 0.15, which spans zero",
      "credit": "Chart: Ask a Neuroscientist, from Hagger et al. (2016) data",
      "url": "https://doi.org/10.1177/1745691616652873",
@@ -25338,23 +25268,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Dang's 2018 definition of the idea",
-     "credit": "Text: Dang (2018), Psychological Research 82:645-651, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s00426-017-0862-x",
+     "what": "Bar chart, 200 students: memory scores of 36% after an easy task and 39% after a tiring one, no drop",
+     "credit": "Chart: Ask a Neuroscientist, from Lurquin et al. (2016) data",
+     "url": "https://doi.org/10.1371/journal.pone.0147770",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "The 2021 methods on the earlier test",
-     "credit": "Text: Vohs et al. (2021), Psychological Science 32(10):1566-1581, submitted version (Brunel BURA)",
+     "what": "Bar chart: the willpower depletion effect averaged 0.62 in published studies by 2010, and 0.04 across 23 labs in 2016",
+     "credit": "Chart: Ask a Neuroscientist, from Hagger et al. (2010) and Hagger et al. (2016) data",
      "url": "https://doi.org/10.1177/0956797621989733",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "The 2021 discussion of the moderator",
-     "credit": "Text: Vohs et al. (2021), Psychological Science 32(10):1566-1581, submitted version (Brunel BURA)",
-     "url": "https://doi.org/10.1177/0956797621989733",
+     "what": "Study chart: accuracy over a 60-minute session in about 8,800 students, rising to a peak near 25 minutes, then falling",
+     "credit": "Randles, Harlow & Inzlicht (2017), PLOS ONE, cropped from Fig. 3, CC BY",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0182980",
      "card": false
     }
    ],
@@ -27065,14 +26995,14 @@
     },
     {
      "where": "Story 1",
-     "what": "From the discussion of Kaelen et al. 2018",
-     "credit": "Text: Kaelen et al. (2018), Psychopharmacology 235:505 (CC BY)",
+     "what": "Bar chart, 19 patients: liking the music (0.60) went with less depression a week later; drug strength (0.004) did not",
+     "credit": "Chart: Ask a Neuroscientist, from Kaelen et al. (2018) data",
      "url": "https://doi.org/10.1007/s00213-017-4820-5",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Chart of Ulrich (1984): negative nurses' notes per patient in the first week, 1.13 with a tree view and 3.96 with a wall view",
+     "what": "Bar chart: negative nurses' notes per surgery patient, 1.13 with a view of trees against 3.96 facing a brick wall",
      "credit": "Chart: Ask a Neuroscientist, from Ulrich (1984) data",
      "url": "https://doi.org/10.1126/science.6143402",
      "card": false
@@ -33818,14 +33748,14 @@
     },
     {
      "where": "Story 2",
-     "what": "MCT8 holding thyroxine (RCSB PDB 9FKN, Tassinari et al., 2025): the human transporter as a deep teal ribbon crossing the membrane, thyroxine as orange spheres in its center; the nanobody of the deposited complex is left out",
+     "what": "3D model of the MCT8 transporter as a pale surface, with a thyroxine molecule in orange held in its middle",
      "credit": "RCSB PDB 9FKN (Tassinari et al., 2025) (CC0)",
      "url": "https://doi.org/10.2210/pdb9fkn/pdb",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Thyroid hormone receptor alpha holding T3 (RCSB PDB 2H79, Nascimento et al., 2006): the receptor's hormone-binding part as a green ribbon, with T3 as orange spheres inside",
+     "what": "Ball-and-stick model of T3, a thyroid hormone, with its three iodine atoms in purple",
      "credit": "RCSB PDB 2H79 (Nascimento et al., 2006) (CC0)",
      "url": "https://doi.org/10.2210/pdb2h79/pdb",
      "card": false
@@ -34578,22 +34508,22 @@
     },
     {
      "where": "Story 1",
-     "what": "Bar chart made for this post with chart.mjs (brand chart colours): crack widths, up to 0.2 mm for cracks thought to seal on their own at low pressure (what the authors say is generally assumed) and 0.5 mm for the cracks in the quicklime test; values labeled, bars from zero",
-     "credit": "Chart: Ask a Neuroscientist, from Seymour et al. (2023) data",
-     "url": "https://doi.org/10.1126/sciadv.add1602",
+     "what": "Old photo of the Theater of Marcellus in Rome: ancient stone arches and columns, with windows and a shop built into them",
+     "credit": "Photo: Robert Macpherson, Theater of Marcellus, by 1858. The Met (CC0)",
+     "url": "https://www.metmuseum.org/art/collection/search/283142",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Seymour et al. (2023), Science Advances 9(1):eadd1602",
-     "url": "https://doi.org/10.1126/sciadv.add1602",
-     "card": true
+     "what": "A narrow corridor inside a Roman tomb, its walls and vault made of thin red bricks set in concrete, ending in a small niche",
+     "credit": "Photo: M. Jackson, cropped from Fig. 1C, Seymour et al. (2022), CC BY",
+     "url": "https://doi.org/10.1111/jace.18133",
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Chart made for this post: how long Privernum was lived in, drawn in code by Claude, persona Lime-clast mender (96, draft)",
-     "credit": "Seymour et al. (2023), Science Advances 9(1):eadd1602",
+     "what": "Bar chart: in hot mixing the whole mortar warms 55 to 60 °C above the air, and hot spots inside pass 200 °C",
+     "credit": "Chart: Ask a Neuroscientist, from Seymour et al. (2023) data",
      "url": "https://doi.org/10.1126/sciadv.add1602",
      "card": false
     }
@@ -35504,7 +35434,7 @@
     },
     {
      "where": "Story 2",
-     "what": "Chart of the classroom's share of progress, drawn from the paper's numbers",
+     "what": "Dot chart of the classroom's share of progress, drawn from the paper's numbers: 16 of 100 dots filled",
      "credit": "Chart: Ask a Neuroscientist, from Barrett et al. (2015) data",
      "url": "https://doi.org/10.1016/j.buildenv.2015.02.013",
      "card": false
@@ -36513,17 +36443,17 @@
     },
     {
      "where": "Story 1",
-     "what": "Pelot et al. (2020), Figure 10, cropped: human cervical vagus nerve C53-2 with its fiber bundles outlined; 1 mm scale bar (Frontiers in Neuroscience)",
-     "credit": "Pelot et al. (2020), Frontiers in Neuroscience, cropped from Fig. 10 (CC BY 4.0)",
-     "url": "https://doi.org/10.3389/fnins.2020.601479",
+     "what": "Gray's Anatomy drawing of the sympathetic nerve chain beside the spine, wired to the heart, gut and bladder",
+     "credit": "Gray's Anatomy (1918), Fig. 838 (public domain)",
+     "url": "https://archive.org/details/101532328.nlm.nih.gov",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Pelot et al. (2020), Frontiers in Neuroscience",
-     "url": "https://doi.org/10.3389/fnins.2020.601479",
-     "card": true
+     "what": "Gray's Anatomy drawing of the vagus nerve in yellow, running from the skull down the neck and chest to the stomach",
+     "credit": "Gray's Anatomy (1918), Fig. 793 (public domain)",
+     "url": "https://archive.org/details/101532328.nlm.nih.gov",
+     "card": false
     },
     {
      "where": "Story 3",
@@ -36671,7 +36601,7 @@
    }
   },
   {
-   "slug": "feb-02",
+   "slug": "ght01",
    "date": "2027-02-02",
    "id": "GHT01",
    "title": "Getting high with friends vs. alone: what the brain science says",
@@ -36743,14 +36673,14 @@
     },
     {
      "where": "Story 2",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: 447 teens who used cannabis, followed to age 25: 289 (64.7%) had used alone at least once, 158 (35.3%) only with others (Creswell et al., 2015) (this package's slide 3 image, reused here)",
+     "what": "House bar chart drawn to scale from Creswell et al. (2015) Table 1: of teens who used cannabis at each age, the share who had used it alone, 30.3% at 12 rising to 51.7% at 17 and 53.5% at 18 (n = 33 to 325 per age)",
      "credit": "Chart: Ask a Neuroscientist, from Creswell et al. (2015) data",
      "url": "https://doi.org/10.1016/j.drugalcdep.2015.08.027",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude: the 29 studies in the 2024 review by design: 19 lab experiments, 10 phone check-in studies (Ayyagari et al., 2024) (this package's slide 2 image, reused here)",
+     "what": "House range chart from Ayyagari et al. (2024) Table 4: pooled effect of using with others vs alone on intoxication, 34 effect sizes from 15 of the review's 29 studies (the subtitle states both counts, so it agrees with slide 2), estimate +0.03 (Fisher z), 95% CI -0.11 to +0.18, p = 0.644",
      "credit": "Chart: Ask a Neuroscientist, from Ayyagari et al. (2024) data",
      "url": "https://doi.org/10.1016/j.neubiorev.2024.105822",
      "card": false
@@ -37983,23 +37913,23 @@
     },
     {
      "where": "Story 1",
-     "what": "PubChem, Menthol (CID 1254)",
-     "credit": "NCBI PubChem, compound 1254 (public domain)",
-     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1254",
+     "what": "A dense patch of bright green peppermint leaves with jagged edges, seen from above",
+     "credit": "Photo: Miranda Kohout / iNaturalist, CC0",
+     "url": "https://www.inaturalist.org/observations/46123633",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "From the 2023 review's abstract",
-     "credit": "Text: Pertusa, Solorza and Madrid (2023), Frontiers in Pharmacology 14:1213337, CC BY 4.0",
-     "url": "https://doi.org/10.3389/fphar.2023.1213337",
+     "what": "The menthol molecule as a line drawing: a six-carbon ring with an OH group, a methyl group and an isopropyl group",
+     "credit": "Drawing: Ask a Neuroscientist, from PubChem CID 1254 coordinates (public domain)",
+     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1254",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Where the membrane lipid binds",
-     "credit": "Pertusa, Solorza and Madrid (2023), Front Pharmacol, Fig. 3, CC BY 4.0",
-     "url": "https://doi.org/10.3389/fphar.2023.1213337",
+     "what": "Figure from the review: the membrane lipid PIP2 (pink) among TRPM8's helices, with the amino acids that hold it labelled",
+     "credit": "Pertusa, Solorza and Madrid (2023), Front Pharmacol, Fig. 3, CC BY",
+     "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1213337/pdf",
      "card": false
     }
    ],
@@ -113814,21 +113744,21 @@
     },
     {
      "where": "Story 1",
-     "what": "Shift Hook, the hook and keys, tall, photo Mal Yu / DDW press kit",
+     "what": "Shift Hook: a brushed aluminum tube on a white wall with a brass keyhole, a bunch of keys hanging from it",
      "credit": "Photo: Mal Yu, DDW press kit (Shift Hook)",
      "url": "https://app-api.ddw.nl/programme/1954/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "The title of the 2020 paper by Niedźwieńska and colleagues",
-     "credit": "Text: Niedźwieńska, Sołga, Zagaja and Żołnierz (2020), PLOS ONE, CC BY",
+     "what": "Bar chart: of 1,319 memory slips in a week, 838 were forgetting to do something, 267 a fact, 214 absent-minded",
+     "credit": "Chart: Ask a Neuroscientist, from Niedźwieńska et al. (2020) data",
      "url": "https://doi.org/10.1371/journal.pone.0239581",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "Axis Pencil, the ball and tip, left, tall, photo Mal Yu / DDW press kit",
+     "what": "Axis Pencil: a black pencil tip on a polished aluminum ball, set on a threaded rod, on a pale background",
      "credit": "Photo: Mal Yu, DDW press kit (Axis Pencil)",
      "url": "https://app-api.ddw.nl/programme/1954/press-kit.zip",
      "card": false
@@ -114042,8 +113972,8 @@
     },
     {
      "where": "Story 2",
-     "what": "Meidan & Bonneh (2026), Figure 1b, trace panel: pupil size over time while 70 adults viewed black stripes on brown at five widths, 0.36 to 4.97 cycles per degree (cpd); the finest stripes give the deepest dip",
-     "credit": "Meidan & Bonneh (2026), Frontiers in Human Neuroscience, cropped from Fig. 1, CC BY",
+     "what": "Meidan & Bonneh (2026), Figure 1c trace panel with the figure's own time axis label from row d: pupil size over time while 46 adults viewed striped patches 0.08 to 12.4 degrees wide; the bigger the patch, the deeper the dip",
+     "credit": "Meidan & Bonneh (2026), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2025.1723675",
      "card": false
     },
@@ -114668,16 +114598,9 @@
     },
     {
      "where": "Slide 5",
-     "what": "Risk of bias table, the column headings and the first 7 of the 14 trials: each marked high risk (red cross) for blinding of participants and personnel; question marks for unreported randomisation",
+     "what": "Risk of bias table, the column headings and the first 7 of the 14 trials, cut on the row line after row 7: each marked high risk (red cross) for blinding of participants and personnel; question marks for unreported randomisation",
      "credit": "Pizzoli et al. (2021), Scientific Reports, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.1038/s41598-021-86149-7",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Breath-wave pacer: Hedges' g against control for anxiety (0.83, Goessl et al. 2017 as reported in Pizzoli et al. 2021) and depression (0.38)",
-     "credit": "Chart: Ask a Neuroscientist, from Goessl et al. (2017), as reported in Pizzoli et al. (2021) data",
-     "url": "https://doi.org/10.1017/S0033291717001003",
      "card": false
     },
     {
@@ -115820,21 +115743,21 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "My search of PubMed, Europe PMC and the research pack, Nov 6, 2026",
-     "url": "https://doi.org/10.1371/journal.pone.0009271",
-     "card": true
+     "what": "A Las Vegas casino floor under an arched leaded-glass ceiling: rows of lit slot machines, empty stools, no clock in view",
+     "credit": "Photo: Carol M. Highsmith, Library of Congress (no known restrictions)",
+     "url": "https://www.loc.gov/item/2011634482/",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Dixon et al. (2019), Journal of Behavioral Addictions",
-     "url": "https://doi.org/10.1556/2006.8.2019.38",
-     "card": true
+     "what": "A bank of four lit quarter slot machines under an On the Money sign and a jackpot display, with empty seats",
+     "credit": "Photo: Carol M. Highsmith, Library of Congress (no known restrictions)",
+     "url": "https://www.loc.gov/item/2011636120/",
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Neon tube bender (draft): estimate over real time when warned or asked as a surprise",
+     "what": "Neon-style chart: 116 gamers' time guesses over real time, 1.38 when warned they'd be asked and 1.11 when asked by surprise",
      "credit": "Chart: Ask a Neuroscientist, from Tobin et al. (2010) data",
      "url": "https://doi.org/10.1371/journal.pone.0009271",
      "card": false
@@ -116544,9 +116467,9 @@
     },
     {
      "where": "Slide 5",
-     "what": "Unknown maker, The blossom and fruit of a coffee tree (Coffea arabica) Photograph, accession V0044767",
-     "credit": "Wellcome Collection (public domain)",
-     "url": "https://wellcomecollection.org/works/pqzfqhb7",
+     "what": "Coffea arabica branch with green, ripening and red coffee cherries, held by the photographer; Abangares, Guanacaste, Costa Rica, Jan 11, 2023 (iNaturalist observation 150056571, research grade)",
+     "credit": "Mark Richman / iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/150056571",
      "card": false
     },
     {
@@ -118908,23 +118831,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Spence (2015), Flavour (DuBose et al., as reported)",
-     "url": "https://doi.org/10.1186/s13411-015-0031-3",
-     "card": true
+     "what": "Study photo of four empty plates seen from above: round black, square white, round white and square black",
+     "credit": "Stewart & Goss (2013), Flavour, Fig. 2, CC BY",
+     "url": "https://doi.org/10.1186/2044-7248-2-27",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Ueda, Spence & Okajima (2020), Scientific Reports",
+     "what": "Study images: a slice of cake on a pale blue plate, above the cake's outline in white on black",
+     "credit": "Ueda, Spence & Okajima (2020), Scientific Reports, cropped from Fig. 2, CC BY",
      "url": "https://doi.org/10.1038/s41598-020-73189-8",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "A plated slice of Baumkuchen as the camera saw it (left) and the cake region the system extracted, in white on black (right)",
-     "credit": "Ueda, Spence & Okajima (2020), Scientific Reports, cropped from Fig. 2, CC BY",
-     "url": "https://doi.org/10.1038/s41598-020-73189-8",
+     "what": "Study photo of two place settings on a table: blue plate and bowl, and white plate and bowl, each with cutlery",
+     "credit": "Donnelly et al. (2020), BMC Research Notes, Fig. 1, CC BY",
+     "url": "https://doi.org/10.1186/s13104-020-05195-y",
      "card": false
     }
    ],
@@ -120159,23 +120082,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Willoughby et al. (2025), SLEEP",
-     "url": "https://doi.org/10.1093/sleep/zsaf077",
-     "card": true
+     "what": "The western United States at night from the space station: city lights below, first light on the horizon",
+     "credit": "Photo: Scott Kelly / NASA",
+     "url": "https://images.nasa.gov/details/iss044e045542",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Xiao et al. (2021), The Journal of Physiological Sciences",
+     "what": "Study chart: how strong a steady smell seemed, sniffed or tasted, falling from about 7.5 to near 0 over 10 minutes",
+     "credit": "Xiao et al. (2021), The Journal of Physiological Sciences, cropped from Fig. 1a, CC BY",
      "url": "https://doi.org/10.1186/s12576-021-00822-0",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Badge-ribbon printer (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: average tiredness at 11 am, 2, 5 and 8 pm, 74 students: 2.34, 2.31, 2.52 and 2.74",
-     "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
-     "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
+     "what": "Astronaut Joseph Kerwin in Skylab's sleep quarters in 1973, smiling, wearing a cap that recorded his brain waves in sleep",
+     "credit": "Photo: NASA / Marshall Space Flight Center",
+     "url": "https://images.nasa.gov/details/9402861",
      "card": false
     }
    ],
@@ -121360,21 +121283,21 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Kang et al. (2026), Frontiers in Plant Science",
-     "url": "https://doi.org/10.3389/fpls.2026.1763702",
-     "card": true
+     "what": "A technician in a lab coat sets seed pillows under a plant-growth LED panel glowing magenta, NASA Kennedy Space Center, 2014",
+     "credit": "Photo: NASA/Dimitri Gerondidakis",
+     "url": "https://images.nasa.gov/details/KSC-2014-2470",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Fischer et al. (2026), Physiologia Plantarum",
+     "what": "Bar chart: adding far-red light made tomato plants taller in 31 of 36 tests across 15 studies; 5 tests did not",
+     "credit": "Chart: Ask a Neuroscientist, from Fischer et al. (2026) data",
      "url": "https://doi.org/10.1111/ppl.71141",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Red romaine lettuce growing under LEDs, photo Gioia Massa / NASA. Outredgeous lettuce inside the clear bellows of a prototype Veggie plant growth unit, lit by its red, blue and green LEDs, Kennedy Space Center, June 2013 (NASA KSC-2013-3565; cropped below the light cap)",
+     "what": "Red romaine lettuce growing under pink LED light inside a clear plant chamber",
      "credit": "Photo: Gioia Massa, NASA (public domain)",
      "url": "https://images.nasa.gov/details/KSC-2013-3565",
      "card": false
@@ -122196,21 +122119,21 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "UniProt P21397",
-     "url": "https://www.uniprot.org/uniprotkb/P21397/entry",
-     "card": true
+     "what": "MAO-A drawn see-through from its solved structure, with FAD in gold and the inhibitor harmine in violet inside",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
+     "url": "https://doi.org/10.2210/pdb2z5x/pdb",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "RCSB PDB 2Z5X (Son et al., 2008)",
+     "what": "MAO-A's solved structure in pale gray with its single tail helix in pink, the part that anchors it in a membrane",
+     "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "MAO-A as a see-through tan surface (RCSB PDB 2Z5X, Son et al., 2008): the enzyme seen from another side, harmine violet inside, drawn from the deposited coordinates",
+     "what": "MAO-A as a pale surface from its solved structure, with the inhibitor harmine as violet spheres inside it",
      "credit": "RCSB PDB 2Z5X (Son et al., 2008) (CC0)",
      "url": "https://doi.org/10.2210/pdb2z5x/pdb",
      "card": false
@@ -126128,17 +126051,17 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Wedel et al. (2023), Psychometrika",
-     "url": "https://doi.org/10.1007/s11336-022-09876-4",
-     "card": true
+     "what": "A long supermarket cereal aisle in 2009: shelves of brightly colored cereal boxes, no shoppers in view",
+     "credit": "Photo: Rex Roof, Flickr, CC BY 2.0",
+     "url": "https://www.flickr.com/photos/18199354@N00/3243790269",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Hummel et al. (2021), PLOS ONE",
+     "what": "Bar chart: in 81 of 88 unplanned buys, shoppers had looked directly at the product at least once; in 7 they had not",
+     "credit": "Chart: Ask a Neuroscientist, from Hummel et al. (2021) data",
      "url": "https://doi.org/10.1371/journal.pone.0247755",
-     "card": true
+     "card": false
     }
    ],
    "region": "visual",
@@ -127332,23 +127255,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Reid on what a slime mold is: its vegetative stage, the plasmodium, is a single cell containing millions of nuclei flowing freely inside a motile network of protoplasm (her sentence, set whole)",
-     "credit": "Text: Reid (2023), Animal Cognition, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s10071-023-01782-1",
+     "what": "A yellow slime mold in a dish has sent fine veins to one of three equal food discs, leaving the other two untouched",
+     "credit": "Marshall et al. (2022), PLOS Computational Biology, cropped from Fig. 7 (panel B), CC BY 4.0",
+     "url": "https://doi.org/10.1371/journal.pcbi.1010523",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Yoneoka & Takamatsu (2023), Frontiers in Cell and Developmental Biology",
+     "what": "Bar chart: one slime mold sample took 285, 280, 210 and 150 minutes to cross a bitter quinine bridge on days 1 to 4",
+     "credit": "Chart: Ask a Neuroscientist, from Yoneoka & Takamatsu (2023) data",
      "url": "https://doi.org/10.3389/fcell.2023.1249165",
-     "card": true
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "Reid on the slime mold getting used to the bridge",
-     "credit": "Text: Reid (2023), Animal Cognition, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s10071-023-01782-1",
+     "what": "Five lab photos of a slime mold crossing a square bridge between two food blocks and forming a network of tubes",
+     "credit": "Yoneoka & Takamatsu (2023), Frontiers in Cell and Developmental Biology, cropped from Fig. 3 (panel A), CC BY",
+     "url": "https://doi.org/10.3389/fcell.2023.1249165",
      "card": false
     }
    ],
@@ -128262,22 +128185,22 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "DiMattina et al. (2024), Scientific Reports",
-     "url": "https://doi.org/10.1038/s41598-024-55149-8",
-     "card": true
+     "what": "A dried lotus seed head up close: a flat, round top dotted with clustered holes, some still holding seeds",
+     "credit": "Photo: Laura Clark / iNaturalist, CC BY 4.0",
+     "url": "https://www.inaturalist.org/observations/8390862",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "DiMattina et al. (2024), Scientific Reports",
-     "url": "https://doi.org/10.1038/s41598-024-55149-8",
-     "card": true
+     "what": "Wild honeycomb up close: rows of six-sided wax cells, some capped and some open",
+     "credit": "Photo: Klaus Wehrlin / iNaturalist, CC0 1.0",
+     "url": "https://www.inaturalist.org/observations/140751546",
+     "card": false
     },
     {
      "where": "Story 3",
-     "what": "t-scores comparing higher and lower scorers for each plain texture, pilot survey, with the significance lines in red: only a few textures fall below",
-     "credit": "DiMattina et al. (2024), Scientific Reports, cropped from Fig. 7, CC BY",
+     "what": "Ten black-and-white study texture photos: scales, stones, pebbles, cells and pits, the ones that split high and low scorers",
+     "credit": "DiMattina et al. (2024), Scientific Reports, cropped from Fig. 7b, CC BY 4.0",
      "url": "https://doi.org/10.1038/s41598-024-55149-8",
      "card": false
     }
@@ -129320,17 +129243,17 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Isopescu et al. (2024), Buildings",
-     "url": "https://doi.org/10.3390/buildings14103150",
-     "card": true
+     "what": "A green field of tall hemp plants in June beside a grassy path lined with young staked trees, under a cloudy blue sky",
+     "credit": "Photo: blumenbiene / Flickr, CC BY 2.0",
+     "url": "https://www.flickr.com/photos/47439717@N05/45074242854",
+     "card": false
     },
     {
      "where": "Story 2",
-     "what": "Number card by Ask a Neuroscientist",
-     "credit": "Hrčka et al. (2025), Materials",
-     "url": "https://doi.org/10.3390/ma18071651",
-     "card": true
+     "what": "A hempcrete wall up close: small pale hemp chips bound in lime, a rough, porous surface",
+     "credit": "Photo: Jnzl's Photos / Flickr, CC BY 2.0",
+     "url": "https://www.flickr.com/photos/102748040@N03/11221285985/",
+     "card": false
     }
    ],
    "region": "design-materials",
@@ -129825,9 +129748,9 @@
     },
     {
      "where": "Story 3",
-     "what": "The Jeweld hand, photo Viola Schmidt / DDW press kit",
-     "credit": "Image: Viola Schmidt, DDW press kit (EXIT26, The Jeweld hand)",
-     "url": "https://app-api.ddw.nl/programme/2234/press-kit.zip",
+     "what": "Bar chart drawn from Liu et al. (2025) Fig. 3c values: the spring stiffness people matched to a 500 standard was 461 when the screen showed less movement than the fingers made, 514 when it matched and 527 when it showed more",
+     "credit": "Chart: Ask a Neuroscientist, from Liu et al. (2025) data",
+     "url": "https://doi.org/10.1162/imag_a_00493",
      "card": false
     }
    ],
@@ -130844,23 +130767,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Wat is een vaas?, the spiked mouth, tall, Special Arts / DDW press kit",
+     "what": "Wat is een vaas?, Special Arts / DDW press kit: the banner's third photo, uncropped, at its native size (722 x 690): the yellow spiked vessel and the pink vessel with blue spots on a workshop table",
      "credit": "Image: Special Arts, DDW press kit (Wat is een vaas?)",
      "url": "https://app-api.ddw.nl/programme/2056/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "The methods line in Beck and colleagues' abstract (2022): images of typical or atypical food and animals were presented for 23.5 or 82.3 ms (the paper's words, set as published)",
-     "credit": "Text: Beck, Czernochowski, Lachmann, Barahona-Correa and Carmo (2022), Journal of Neurodevelopmental Disorders, CC BY",
+     "what": "Beck et al. (2022) Fig. 1: mean typicality ratings (1 = atypical, 7 = typical) from 17 students for the typical and atypical animal and food photos used in the study; atypical photos rated much lower in both categories",
+     "credit": "Beck et al. (2022), cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1186/s11689-022-09457-7",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "From the Wat is een vaas? press kit: a team of guest curators will select works from the submissions for Dutch Design Week (the kit's words, set as published)",
-     "credit": "Text: Special Arts, DDW press kit 2056",
-     "url": "https://app-api.ddw.nl/programme/2056/press-kit.zip",
+     "what": "House range chart from Darda and Chatterjee (2023) Experiment 1 posthoc tests: change in interest (1 to 5) with artist and technique notes vs none, people newer to art +0.18 (95% CI 0.05 to 0.31, p = 0.003), people with art experience -0.02 (95% CI -0.15 to 0.10, p = 0.952)",
+     "credit": "Chart: Ask a Neuroscientist, from Darda and Chatterjee (2023) data",
+     "url": "https://doi.org/10.1038/s41598-023-30768-9",
      "card": false
     }
    ],
@@ -146655,6 +146578,7 @@
   "jan-30-dw05": "dw05",
   "jan-31": "110",
   "feb-01": "36",
+  "feb-02": "aanpm06",
   "feb-03": "67",
   "feb-04-p060": "p060",
   "feb-05": "97",
