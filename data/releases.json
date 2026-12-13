@@ -19588,7 +19588,8 @@
   {
    "id": "tfh/tfh-mj-d2-cant-make-medical-claims",
    "releasedAt": "2026-12-14",
-   "hold": false,
+   "hold": true,
+   "holdReason": "awaiting RN's approval of the corrected version",
    "postUrls": {},
    "longFormUrl": "https://polymath-rn-collins.beehiiv.com/p/the-box-says-calm-the-pitch-said-sleep",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/tfh/tfh-mj-d2-cant-make-medical-claims",
