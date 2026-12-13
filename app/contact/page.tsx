@@ -157,7 +157,8 @@ export default function Page() {
               See the work <i>before you write.</i>
             </h2>
             <p className="rb-sub">
-              Services and prices are on <Link className="inline" href="/work-with-me">Work with me</Link>. Everything
+              Services are on <Link className="inline" href="/work-with-me">Work with me</Link>, and every price is in{" "}
+              <a className="inline" href="/media-kit">my media kit</a>. Everything
               I’ve built, with its status, is on <Link className="inline" href="/builds">the builds page</Link>, and{" "}
               <Link className="inline" href="/practice">How I work</Link> shows the method.
             </p>

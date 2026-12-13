@@ -5,6 +5,7 @@ import hub from "../../data/links-hub.json";
 import s from "../../components/specimen.module.css";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
 import { outlets, pieceCount, siteAddr, siteHref, sites } from "../../lib/gallery";
+import { liveSiteCount } from "../../lib/live-sites";
 import { journalArticles, journalName } from "../../lib/journal-articles";
 import w from "./wwm.module.css";
 import "../gallery-skin.css";
@@ -28,10 +29,14 @@ const INSTAGRAM = "https://www.instagram.com/rn_collins/";
 
 const SERVICES = [
   { name: "Brand direction", what: "A workshop, voice and visual direction, and a one-page brand guide for science content." },
-  { name: "Content strategy", what: "Content pillars, a 3- or 12-month calendar, a platform plan, a map of what you already have, and the measures that show it's working." },
+  { name: "Content strategy", what: "Content pillars, a 3-, 6- or 12-month calendar, a platform plan, a map of what you already have, and the measures that show it's working." },
   { name: "Content production", what: "Carousels, single-image posts, Reels, articles and newsletters. Every one is fact-checked, and every image's license is recorded. Includes on-site capture days: photo and video at your event." },
   { name: "Content operations", what: "Ready-to-post kits for each platform, scheduling set-up, license audits, workflow design, a brand kit and templates, and training for your team." },
   { name: "Content management", what: "I run your accounts each week: replies to your community on business days, scheduling and a basic monthly report." },
+  { name: "Research and verification", what: "Evidence briefs, literature scans, claims and source audits, research reports and white papers, and fact-checking of work you already have." },
+  { name: "Sites and tools", what: "Resource pages and hubs, event microsites and field kits, interactive explainers, searchable directories, source monitors, and courses built from your product." },
+  { name: "Talks, workshops and courses", what: "Keynotes and talks, workshops, panel moderation, curriculum modules and online courses." },
+  { name: "Event coverage and film", what: "On-site coverage for one day or a whole event, launch videos, and short documentaries with cuts for every platform." },
   { name: "AI integration, as your COO", what: "I help businesses and creators integrate AI as COO: choosing the tools, setting up the steps and the team around them, and checking what it writes against the sources before anything goes out." },
 ];
 
@@ -39,7 +44,7 @@ const PROCESS = [
   { step: "Brief", what: "We agree what the work is for, who it's for and what counts as done." },
   { step: "Capture with consent", what: "Photo, video and interviews on site. Makers are credited by name, and no visitor is shown as a subject without their consent." },
   { step: "Science check", what: "Every claim is checked against its primary source, and each post carries a public sources page." },
-  { step: "Approval", what: "You see every piece before it goes out. Nothing is posted without sign-off." },
+  { step: "Approval", what: "Work made for your channels: you approve every piece, with two revision rounds. Coverage or sponsorship on my channels: you check the facts and any legal claims about your own product, and every sponsored post is labelled Ad." },
   { step: "Publish", what: "Ready-to-post kits for each platform, scheduled to the plan." },
   { step: "Report", what: "What went out, where, and how it did, with the date of every figure." },
 ];
@@ -70,7 +75,7 @@ export default function WorkWithMePage() {
           <div>
             <p className={s.headline}>What I’ve made so far.</p>
             <ul className={w.proof}>
-              <li><b>{sites.length}</b><span>live sites I built, from law libraries to field kits</span></li>
+              <li><b>{liveSiteCount}</b><span>live sites I built, from law libraries to field kits</span></li>
               <li><b>{pieceCount}</b><span><a href="/writing">published pieces</a> across magazines and journals</span></li>
               <li><b>{publicCodeCount}</b><span><a href={GITHUB_PROFILE} rel="noopener">public code projects</a> on GitHub</span></li>
             </ul>
@@ -98,7 +103,7 @@ export default function WorkWithMePage() {
         <section className={`${s.section} ${s.split}`} aria-labelledby="services">
           <h2 id="services" className={s.label}>Services</h2>
           <div>
-            <p className={s.headline}>Six services. Hire me for one, or all six.</p>
+            <p className={s.headline}>Ten services. Hire me for one, or several.</p>
             <ol className={s.entries}>
               {SERVICES.map((x) => (
                 <li key={x.name} className={s.reveal}>
@@ -109,7 +114,7 @@ export default function WorkWithMePage() {
                 </li>
               ))}
             </ol>
-            <p className={s.evidence}>Most projects start at $3,000, and a 90-minute strategy session is $450. Each project gets a written proposal with its price. <a href="/media-kit">See every price in my media kit</a>, or <a href="#contact">tell me about yours</a>.</p>
+            <p className={s.evidence}>Single pieces start at $250 and projects at $3,000, and a 90-minute strategy session is $450. Each project gets a written proposal with its price. <a href="/media-kit">See every price in my media kit</a>, or <a href="#contact">tell me about yours</a>.</p>
           </div>
         </section>
 

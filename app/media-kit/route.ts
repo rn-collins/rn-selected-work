@@ -26,6 +26,8 @@ function audienceRow(a: Audience) {
 export async function GET() {
   const audience = JSON.parse(await readFile(path.join(process.cwd(), "data", "audience.json"), "utf8")) as Audience;
   const raw = await readFile(path.join(process.cwd(), "data", "media-kit.html"), "utf8");
-  const body = raw.replace('<div class="row"><dt>Reply</dt>', `${audienceRow(audience)}<div class="row"><dt>Reply</dt>`);
+  // The builds count follows data/builds.json (RN, Dec 13, 2026: counts update themselves, never a stale number).
+  const builds = JSON.parse(await readFile(path.join(process.cwd(), "data", "builds.json"), "utf8")) as { counts: { published: number } };
+  const body = raw.replace(/<h3>\d+ builds<\/h3>/, `<h3>${builds.counts.published} builds</h3>`).replace('<div class="row"><dt>Reply</dt>', `${audienceRow(audience)}<div class="row"><dt>Reply</dt>`);
   return new Response(body, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
 }

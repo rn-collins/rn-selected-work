@@ -215,8 +215,8 @@ export default function Page() {
 
         <CaseSection id="hire" n="07" plaque="Work with me" title="Bring me to" second="your event." tone="ink">
           <p className="rb-lede">
-            I do the same for clients: photo and video on site, posts for every platform, sources pages and films. Most
-            projects start at $3,000.
+            I do the same for clients: photo and video on site, posts for every platform, sources pages and films. Event
+            coverage starts at $3,000 a day.
           </p>
           <div className="rb-actions">
             <Link className="rb-btn" href="/contact">Tell me about your event →</Link>

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CanonicalPage } from "../../components/canonical-page";
 import { Plaque, RecFrame, Tape } from "../../components/brand/brand-parts";
-import { pieceCount, sites } from "../../lib/gallery";
+import { pieceCount } from "../../lib/gallery";
+import { liveSiteCount } from "../../lib/live-sites";
 import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 
 // For organizations, rewritten in RN's voice and rebuilt on the brand layer (RN, Dec 10, 2026: "i hate the for
@@ -11,7 +12,7 @@ import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 // clinical judgment or compliance opinions) carry over from the page this replaces. Audit and desk sign-off:
 // docs/SITE-BRAND-AUDIT-2026-12-10.md.
 const description =
-  "Strategy, content and operations for institutions, brands and founders, from a neuroscientist, builder and knowledge content creator who sources every fact. Most projects start at $3,000.";
+  "Strategy, content and operations for institutions, brands and founders, from a neuroscientist, builder, producer and knowledge content creator who sources every fact. Single pieces from $250, projects from $3,000.";
 
 const OG = { url: "/opengraph-image.png", width: 1200, height: 630, alt: "RN Collins: TIL, but every fact has a source. Storytelling strategy, content production, operations and AI integration." };
 
@@ -63,7 +64,7 @@ export default function Page() {
         <header className="rb-hero">
           <div className="rb-w">
             <RecFrame code="00:00:03:00">
-              <p className="rb-who">RN Collins · Neuroscientist, builder and knowledge content creator</p>
+              <p className="rb-who">RN Collins · Neuroscientist, builder, producer and knowledge content creator</p>
               <h1>
                 Your team knows <span className="rb-hl">more than your feed shows.</span>
               </h1>
@@ -79,7 +80,7 @@ export default function Page() {
           </div>
         </header>
 
-        <Tape words={["Strategy", "Content", "Operations", "Every fact has a source", "Most projects start at $3,000"]} />
+        <Tape words={["Strategy", "Content", "Operations", "Every fact has a source", "Projects from $3,000"]} />
 
         <section className="rb-sec lime" aria-labelledby="offer">
           <div className="rb-w">
@@ -129,7 +130,7 @@ export default function Page() {
             </h2>
             <ul className="rb-proof">
               <li>
-                <b>{sites.length}</b>
+                <b>{liveSiteCount}</b>
                 live sites I built, from a law library to a field kit. <Link className="inline" href="/work">See them</Link>
               </li>
               <li>
@@ -191,7 +192,7 @@ export default function Page() {
               Bring me the thing <i>nobody’s explained well yet.</i>
             </h2>
             <p className="rb-sub">
-              Most projects start at $3,000, and a 90-minute strategy session is $450. Each project gets a written
+              Single pieces start at $250 and projects at $3,000, and a 90-minute strategy session is $450. Each project gets a written
               proposal with its price.
             </p>
             <p className="rb-note">Everything here is made by me. I do the same for clients: strategy, content, operations. DMs are open.</p>

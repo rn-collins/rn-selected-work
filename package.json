@@ -11,7 +11,8 @@
     "releases:sync": "python3 scripts/sync_releases.py",
     "releases:check": "python3 scripts/sync_releases.py --check",
     "sources:refresh": "node scripts/refresh-source-links.mjs",
-    "postbuild": "node scripts/check-favicons.mjs && node scripts/check-names.mjs"
+    "postbuild": "node scripts/check-favicons.mjs && node scripts/check-names.mjs && node scripts/check-offers.mjs",
+    "offers:check": "node scripts/check-offers.mjs"
   },
   "dependencies": {
     "next": "16.2.6",

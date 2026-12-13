@@ -59,6 +59,7 @@
 html:not(:has(.gl)) #portfolio-content :is(h1,h2) em{color:var(--rb-ink);font-style:italic;font-weight:400;background:linear-gradient(transparent 58%,var(--rb-lime) 58%,var(--rb-lime) 92%,transparent 92%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 html:not(:has(.gl)) #portfolio-content .eyebrow{display:inline-block;background:var(--rb-ink);color:var(--rb-paper);padding:6px 10px;font:500 12px var(--rb-mono);letter-spacing:.12em;text-transform:uppercase}
 html:not(:has(.gl)) #portfolio-content :is(.canonicalBand,.advisory,.publication,.siteFooter,.footer,.method) .eyebrow{background:var(--rb-lime);color:var(--rb-ink)}
+html:not(:has(.gl)) #portfolio-content .eyebrow{align-self:start;height:auto;width:fit-content;max-width:100%}
 html:not(:has(.gl)) #portfolio-content :is(.button,.canonicalActions a){background:var(--rb-lime);color:var(--rb-ink);border:3px solid var(--rb-ink);box-shadow:var(--rb-shadow);font:800 15px var(--rb-text);padding:13px 18px;text-decoration:none;border-radius:0;transition:transform .15s,box-shadow .15s}
 html:not(:has(.gl)) #portfolio-content :is(.button,.canonicalActions a):hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--rb-ink)}
 html:not(:has(.gl)) #portfolio-content .button.secondary{background:var(--rb-paper)}
