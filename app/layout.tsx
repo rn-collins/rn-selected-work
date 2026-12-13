@@ -3,6 +3,8 @@ import "./globals.css";
 import "./brand.css";
 import { PortfolioWayfinding } from "../components/portfolio-wayfinding";
 import { Metricool } from "../components/metricool";
+import { Analytics } from "@vercel/analytics/next";
+import { AttentionEvents } from "../components/attention-events";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://rn-selected-work.vercel.app"),
@@ -60,6 +62,8 @@ export default function RootLayout({
         <div id="portfolio-content">{children}</div>
         <PortfolioWayfinding bottom />
         <Metricool />
+        <Analytics />
+        <AttentionEvents />
       </body>
     </html>
   );
