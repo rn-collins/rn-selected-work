@@ -329,3 +329,8 @@
   .rnc .chips li, .rnc .oa a { transition: transform .18s cubic-bezier(.3, 1.6, .5, 1); }
   .rnc .chips li:hover, .rnc .oa a:hover { transform: rotate(0deg) scale(1.04); }
 }
+
+/* Multimedia from the sources (Dec 13, 2026) */
+.mediaGrid{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.mediaItem{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mediaItem img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid currentColor}

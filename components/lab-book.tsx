@@ -8,6 +8,7 @@ import type { SoundCredit } from "../lib/source-sound";
 import { SocialRow } from "./social-row";
 import s from "./lab-book.module.css";
 import { firstPerson } from "../lib/first-person";
+import { YouTubeFacade } from "./yt-facade";
 
 // The lab-book sources page (RN's source-page standard, aan-studio/design/SOURCE-PAGE-STANDARD.md, Nov 20, 2026).
 // Organised (RN, Nov 20: "how to better organize those pages and where's each thing"):
@@ -150,7 +151,7 @@ export async function LabBook({ p, links, brand = "aan", shortPath, page, client
     "go-deeper": deeper.length > 0,
     "listen-watch": !!x.listen_watch?.length,
     bibliography: p.research.length + p.other.length > 0,
-    images: p.images.length + charts.length + sound.length > 0,
+    images: p.images.length + charts.length + sound.length + (x.media?.length ?? 0) > 0,
     glossary: !!x.glossary?.length,
     law: !!x.law_policy?.length,
     clinical: !!x.clinical?.length,
@@ -357,7 +358,28 @@ export async function LabBook({ p, links, brand = "aan", shortPath, page, client
           )}
 
           {has.images && (
-            <Section id="images" title={sound.length ? (charts.length ? "Images, charts and sound" : "Images and sound") : charts.length ? "Images and charts" : "Images"}>
+            <Section id="images" title={x.media?.length ? "Media, images and charts" : sound.length ? (charts.length ? "Images, charts and sound" : "Images and sound") : charts.length ? "Images and charts" : "Images"}>
+              {!!x.media?.length && (
+                <>
+                  {/* Multimedia from the sources (RN, Dec 13, 2026): each item licence-checked, credited as its owner asks. */}
+                  <h3 className={s.subhead}>From the sources</h3>
+                  <ul className={s.mediaGrid}>
+                    {x.media.map((m) => (
+                      <li key={m.title} className={s.mediaItem}>
+                        {m.kind === "video" && m.youtube ? <YouTubeFacade id={m.youtube} title={m.title} />
+                          : (m.kind === "figure" || m.kind === "image") && m.file
+                            ? <a href={`/source-media/${p.slug}/${m.file}`}><img src={`/source-media/${p.slug}/${m.file}`} alt={`${m.title}: ${m.what}`} loading="lazy" decoding="async" /></a>
+                            : null}
+                        <b>{m.title}{m.length ? ` · ${m.length}` : ""}</b>
+                        <span>{m.what}</span>
+                        <span className={s.small}>{m.credit} · {m.licence_url ? <Out href={m.licence_url}>{m.licence}</Out> : m.licence}</span>
+                        {m.url && <Out href={m.url}>{m.kind === "audio" ? "Listen" : m.kind === "data" ? "The data" : "Open it"}</Out>}
+                        <Out href={m.source_url}>Where it comes from</Out>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
               {charts.length > 0 && (
                 <div className={s.chartTab}>
                   <h3>Chart data</h3>

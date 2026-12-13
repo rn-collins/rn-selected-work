@@ -24,6 +24,9 @@ export type SourcesExtra = {
   safety?: { relevant?: boolean; lines?: string[]; note?: string };
   history_culture?: Titled[];
   corrections?: { date: string; change: string }[];
+  // Multimedia from the sources (RN, Dec 13, 2026): files are served from /source-media/<slug>/<file>.
+  media?: { kind: "figure" | "image" | "video" | "audio" | "data"; title: string; what: string; youtube?: string; file?: string; url?: string;
+    length?: string; credit: string; licence: string; licence_url?: string; source_url: string; checked_on?: string }[];
 };
 export type SourcePost = {
   extra?: SourcesExtra;
