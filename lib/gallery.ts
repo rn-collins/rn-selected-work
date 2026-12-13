@@ -83,10 +83,14 @@ export const channels: Channel[] = [
 ];
 
 // Room 5, TL;DR: zines (open on their release day) and publication counts from the archive.
+// Titles match the AaN site's data/zines.json (each cover's alt text and link label).
 export const zines = [
-  { id: "2026-11-30", date: "2026-12-06" }, { id: "made-world-2026-11-30", date: "2026-12-06" },
-  { id: "2026-12-07", date: "2026-12-13" }, { id: "made-world-2026-12-07", date: "2026-12-13" },
-  { id: "2026-12-14", date: "2026-12-20" }, { id: "made-world-2026-12-14", date: "2026-12-20" },
+  { id: "2026-11-30", date: "2026-12-06", title: "This week in your brain: Nov 30 to Dec 6, 2026" },
+  { id: "made-world-2026-11-30", date: "2026-12-06", title: "The Made World: Nov 30 to Dec 6, 2026" },
+  { id: "2026-12-07", date: "2026-12-13", title: "This week in your brain: Dec 7 to 13, 2026" },
+  { id: "made-world-2026-12-07", date: "2026-12-13", title: "The Made World: Dec 7 to 13, 2026" },
+  { id: "2026-12-14", date: "2026-12-20", title: "This week in your brain: Dec 14 to 20, 2026" },
+  { id: "made-world-2026-12-14", date: "2026-12-20", title: "The Made World: Dec 14 to 20, 2026" },
 ];
 export const outlets = Object.entries(publicationCounts).sort((a, b) => b[1] - a[1]);
 // The same total /writing shows: the publication archive plus the full-text journal articles.
