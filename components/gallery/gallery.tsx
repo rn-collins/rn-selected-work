@@ -111,7 +111,7 @@ export function Gallery() {
                 <span className="rec"><i />REC</span><span className="tc">00:00:05:00</span>
                 <p className="who">RN Collins · Neuroscientist, builder, producer and knowledge content creator</p>
                 <h1>TIL, but <span className="x">every fact<Under /></span> has a source.</h1>
-                <p className="intro">I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also help small businesses and creatives integrate AI as their COO.</p>
+                <p className="intro">I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also work as a COO for small businesses and creatives, and help them use AI.</p>
                 <p className="herocta"><Link className="btn" href="/work-with-me">Work with me →</Link><a className="seework" href="#work">See the work ↓</a></p>
               </div>
               <span className="grill" /><span className="knobs"><i /><i /></span>
@@ -378,7 +378,7 @@ export function Gallery() {
                   <p className="mono q">Rewrite</p><p className="fixed">{samples.aiCheck.fixed}</p>
                   <p className="mono c">{samples.aiCheck.credit}</p>
                 </div>
-                <figcaption><b>For businesses and creators.</b> As COO, I help you integrate AI, then check what it writes against the papers before anything goes out.</figcaption>
+                <figcaption><b>For businesses and creators.</b> As your COO, I help you use AI, then check what it writes against the papers before anything goes out.</figcaption>
               </figure>
             </div>
             <p className="more"><a className="btn" href={samples.sources}>See every source for this post →</a></p>

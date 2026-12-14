@@ -38,13 +38,13 @@ const OFFERS = [
   },
   {
     name: "Operations",
-    what: "AI integration as your COO. I pick the tools, set up the steps and the team around them, and check what the AI writes against the sources before anything goes out.",
+    what: "I work as your COO and help you use AI. I pick the tools, set up the steps and the team around them, and check what the AI writes against the sources before anything goes out.",
     price: "$3,500 setup · $2,000 a month",
   },
   {
     name: "Sites and tools",
     what: "A resource page, an event field kit people use on site, or a full resource hub. Each one ships with its sources, accessibility checks and a handover.",
-    price: "From $2,500",
+    price: "From $3,000",
   },
 ];
 
@@ -70,7 +70,7 @@ export default function Page() {
               </h1>
               <p className="rb-lede">
                 I turn knowledge into content across social media platforms and sites I’ve built for institutions,
-                brands and founders. I also help small businesses and creatives integrate AI as their COO.
+                brands and founders. I also work as a COO for small businesses and creatives, and help them use AI.
               </p>
               <div className="rb-actions">
                 <Link className="rb-btn" href="/contact">Tell me about your project →</Link>

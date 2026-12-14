@@ -20,7 +20,7 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Work with me",
-  description: `RN Collins, ${hub.title}. Science content and AI integration for brands, institutions and founders: brand direction, content strategy, production, operations, management and AI as your COO.`,
+  description: `RN Collins, ${hub.title}. Science content, COO work and help using AI for brands, institutions and founders: brand direction, content strategy, production, operations and management.`,
   alternates: { canonical: "/work-with-me" },
 };
 
@@ -37,7 +37,7 @@ const SERVICES = [
   { name: "Sites and tools", what: "Resource pages and hubs, event microsites and field kits, interactive explainers, searchable directories, source monitors, and courses built from your product." },
   { name: "Talks, workshops and courses", what: "Keynotes and talks, workshops, panel moderation, curriculum modules and online courses." },
   { name: "Event coverage and film", what: "On-site coverage for one day or a whole event, launch videos, and short documentaries with cuts for every platform." },
-  { name: "AI integration, as your COO", what: "I help businesses and creators integrate AI as COO: choosing the tools, setting up the steps and the team around them, and checking what it writes against the sources before anything goes out." },
+  { name: "COO for your business", what: "I work as a COO for small businesses and creatives, and help them use AI: choosing the tools, setting up the steps and the team around them, and checking what it writes against the sources before anything goes out." },
 ];
 
 const PROCESS = [
@@ -63,7 +63,7 @@ export default function WorkWithMePage() {
           <p className={s.label}>Work with me · RN Collins</p>
           <h1 className={s.hero}>Science content and AI help, <em>checked to the source</em>.</h1>
           <p className={s.title}>{hub.title}</p>
-          <p className={s.lede}>I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also help small businesses and creatives integrate AI as their COO.</p>
+          <p className={s.lede}>I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also work as a COO for small businesses and creatives, and help them use AI.</p>
           <div className={w.ctas}>
             <a className={w.cta} href="#contact">Tell me about your project</a>
             {hasVcard() && <a className={`${w.cta} ${w.alt}`} href="/rn-collins-card.vcf" download="RN-Collins.vcf">Save my contact</a>}

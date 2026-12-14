@@ -31,7 +31,7 @@ const OFFER = [
   { t: "Event coverage", d: "Photo and video at your event, logged so any frame takes a minute to find." },
   { t: "An archive like this", d: "Your event as a story people scroll, swipe and play: every stop, every photo, captioned." },
   { t: "Posts from the floor", d: "Fact-checked carousels, Reels and newsletters for each platform, with every image licensed." },
-  { t: "AI as your COO", d: "The logging, editing and publishing workflows behind this archive, set up for your team." },
+  { t: "COO for your business", d: "The logging, editing and publishing workflows behind this archive, set up for your team." },
 ];
 
 export default function DdwArchivePage() {
