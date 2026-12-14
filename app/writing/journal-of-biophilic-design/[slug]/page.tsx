@@ -11,6 +11,16 @@ import { isReleased, pieceId } from "../../../../lib/releases";
 export const revalidate = 3600;
 import styles from "../journal.module.css";
 
+// RN, Dec 14, 2026: keep the full articles, and link each one to its own issue.
+const shop = "https://journalofbiophilicdesign.com/shop/";
+const issueUrls: Record<string, string> = {
+  "17": `${shop}journal-of-biophilic-design-issue-17-architecture-ebook`,
+  "18": `${shop}journal-of-biophilic-design-issue-18-interior-design-digital-download`,
+  "20": `${shop}journal-of-biophilic-design-issue-20-landscape-architecture-ebook`,
+  "21": `${shop}journal-of-biophilic-design-issue-21-climate-change-`,
+  "22": `${shop}designing-with-wood-digital-edition-issue-22`,
+};
+
 export function generateStaticParams() {
   return journalArticles.map((a) => ({ slug: a.slug }));
 }
@@ -49,7 +59,7 @@ export default async function JournalArticlePage({ params }: { params: Promise<{
           By {a.author} · {readingMinutes(a)} minute read
         </p>
         <p className={styles.origin}>
-          First published in <a href={journalUrl} target="_blank" rel="noreferrer">{journalName}, Issue {a.issue}<span aria-hidden="true"> ↗</span></a>.
+          First published in <a href={issueUrls[String(a.issue)] ?? journalUrl} target="_blank" rel="noreferrer">{journalName}, Issue {a.issue}<span aria-hidden="true"> ↗</span></a>.
           The journal is sold as an ebook or in print, so the full text is reproduced here.
           {changes.length ? " This web edition includes evidence corrections dated 18 October 2026. Amended passages link to their supporting sources and retain the original wording for comparison." : " The wording is as printed."}
         </p>

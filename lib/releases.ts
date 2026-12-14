@@ -18,9 +18,11 @@ export function release(id: string): Release | undefined {
   return byId.get(id);
 }
 
-// Today's date in Hawaii, as YYYY-MM-DD.
+// Today's date in Hawaii, as YYYY-MM-DD. One formatter for the whole build: this runs for every piece on every page,
+// and a new formatter each time used up the build machine's memory (Dec 14, 2026).
+const HAWAII_DAY = new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE });
 export function hawaiiToday(now = new Date()) {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE }).format(now);
+  return HAWAII_DAY.format(now);
 }
 
 export function isReleased(id: string, now = new Date()) {
