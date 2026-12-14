@@ -4,7 +4,7 @@ import { Gallery } from "../components/gallery/gallery";
 
 // The home page is "The Gallery" (RN, Nov 27, 2026). The previous home lives on at /archive.
 const description =
-  "RN Collins: neuroscientist, builder, producer and knowledge content creator. I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also help small businesses and creatives integrate AI as their COO.";
+  "RN Collins: neuroscientist, builder, producer and knowledge content creator. I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also work as a COO for small businesses and creatives, and help them use AI.";
 
 export const revalidate = 3600; // dated rooms open on their release day (Hawaii time)
 
