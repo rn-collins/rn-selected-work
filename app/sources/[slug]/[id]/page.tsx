@@ -179,6 +179,8 @@ export default async function SourcePage({ params }: Params) {
                     {!im.card && im.credit && <span className={styles.credit}>{firstPerson(im.credit)}</span>}
                     {source.href && <a href={source.href} target="_blank" rel="noreferrer">{im.card ? "The study" : "Photo source"} <span aria-hidden="true">↗</span></a>}
                     {source.note && <span className={styles.credit}>{source.note}</span>}
+                    {im.changes && <span className={styles.credit}>{im.changes}</span>}
+                    {im.licence_url && <a href={im.licence_url} target="_blank" rel="noreferrer license">Licence: {im.licence_label ?? "terms"} <span aria-hidden="true">↗</span></a>}
                   </dd>
                 </div>
                 );

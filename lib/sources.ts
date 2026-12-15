@@ -48,7 +48,7 @@ import { fixCopy } from "./copy-fixes";
 // A takeover reference may have no url (a source with no public copy, such as a recorded conversation); it is
 // then listed without a link. `note` is the partnership line the package itself carries.
 export type SourceLink = { label: string; url: string };
-export type ImageCredit = { where: string; what: string; credit: string; url: string; card: boolean };
+export type ImageCredit = { where: string; what: string; credit: string; url: string; card: boolean; licence_url?: string; licence_label?: string; changes?: string };
 export type Origin = { kind: "article" | "listing" | "main"; label: string; url: string } | null;
 export type SourcePost = {
   slug: string; date: string; id: string; title: string; series: string; origin: Origin;
