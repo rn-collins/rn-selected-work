@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-18",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -2375,7 +2375,31 @@
      ],
      "note": "Education, not medical advice. Saving lots of files is common and is not a diagnosis. If clutter, digital or physical, is causing distress, a doctor or licensed therapist can help, and anyone in crisis in the US can call or text 988."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Lurie, Fabrizio and Westerman (2025), Fig. 1",
+      "what": "Lurie, Fabrizio and Westerman (2025), Fig. 1: percent of artworks recognised in each condition across three experiments.",
+      "file": "47-lurie-fig1.jpg",
+      "credit": "Lurie, Fabrizio and Westerman (2025), Fig. 1, CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13332969/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Berry, Guhle and Davis (2024), Molecular Psychiatry, Fig. 6",
+      "what": "Figure 6 (Berry, Guhle and Davis, 2024): active forgetting at the network level, a connection between existing memory cells pruned by a modulatory neuron and microglia while neurogenesis adds a new cell's link.",
+      "file": "47-berry-fig6.jpg",
+      "credit": "Berry, Guhle and Davis (2024), Molecular Psychiatry, Fig. 6, CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11420092/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "Look or snap: does saving it mean forgetting it?",
@@ -7059,7 +7083,7 @@
      "url": "https://wellcomecollection.org/works/nj7ssfy6"
     },
     {
-     "label": "Sound, Animated Reel (12:00): Sound: Kimiko Ishizaka, J. S. Bach, Goldberg Variations, BWV 988, Variation 27 (canon at the ninth) (The Open Goldberg Variations, 2012), Free Music Archive / Internet Archive, CC0. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); A Clock in the Kingdom (CC0).",
+     "label": "Sound, Animated Reel (12:00): Sound: Kimiko Ishizaka, J. S. Bach, Goldberg Variations, BWV 988, Variation 27 (canon at the ninth) (The Open Goldberg Variations, 2012), Free Music Archive / Internet Archive, CC0. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); A Clock in the Kingdom (CC0).",
      "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
     },
     {
@@ -7126,9 +7150,9 @@
     },
     {
      "where": "Story 1",
-     "what": "Golgi's own drawing, Tavola II, cell 6, drawn from black-reaction tissue: one whole cortical nerve cell, its dark body and spreading branches, one fiber drawn in red, cropped at native size from the plate",
-     "credit": "Camillo Golgi, Plate II (1886), cell 6, cropped; Wellcome Collection, public domain",
-     "url": "https://wellcomecollection.org/works/xvrk2yjj",
+     "what": "Golgi's own drawings, Tavola X, Figs. 1, 6 and 10: whole nerve cells of the human cerebral cortex drawn from black-reaction tissue, dark cell bodies with long branching fibers",
+     "credit": "Camillo Golgi, Opera omnia, Vol. I (1903), Tav. X; University of Michigan via Internet Archive, public domain",
+     "url": "https://archive.org/details/golgioperaomniav1",
      "card": false
     },
     {
@@ -7381,7 +7405,53 @@
       "why": "How the Nobel committee introduced two winners who disagreed."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "image",
+      "title": "S. Ramón y Cajal (1889), Plate XVIII; Biodiversity Heritage Library via Internet Archive",
+      "what": "Cajal's own drawings, Plate XVIII (printed 'Taf. XVIII'; Fig. 1 to 4), 'Cervelet des Mammifères', from his 1889 French article: cells and fibers of the mammalian cerebellum (plate printed sideways, shown turned upright).",
+      "file": "TL01-cajal1889-plate-XVIII.jpg",
+      "credit": "S. Ramón y Cajal (1889), Plate XVIII; Biodiversity Heritage Library via Internet Archive, public domain",
+      "licence": "public domain",
+      "licence_url": "https://archive.org/details/internationalemo1889leip",
+      "source_url": "https://archive.org/details/internationalemo1889leip",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "S. Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
+      "what": "Cajal's own side-by-side schematic, Fig. 9 of Recuerdos de mi vida (Madrid, 1923): (I) Golgi's conception of the spinal cord with a diffuse interstitial network, (II) the result of Cajal's own investigations, collaterals ending freely in contact with motor cells.",
+      "file": "e8-cajal-golgi-vs-cajal.jpg",
+      "credit": "S. Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
+      "licence": "public domain",
+      "licence_url": "http://resource.nlm.nih.gov/101435838",
+      "source_url": "http://resource.nlm.nih.gov/101435838",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "image",
+      "title": "Santiago Ramón y Cajal, photograph in left profile captioned as professor of histology in Madrid (NLM image B021624); Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+      "what": "Santiago Ramón y Cajal, Portrait photograph of the histologist who argued nerve cells are separate.",
+      "file": "e3-cajal-portrait.jpg",
+      "credit": "Santiago Ramón y Cajal, photograph in left profile captioned as professor of histology in Madrid (NLM image B021624); Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+      "licence": "public domain",
+      "licence_url": "http://resource.nlm.nih.gov/101426525",
+      "source_url": "http://resource.nlm.nih.gov/101426525",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "image",
+      "title": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+      "what": "Albert von Kölliker, Portrait photograph of the histologist Cajal convinced in Berlin in 1889, head and shoulders, as a young man (NLM photoprint B016676).",
+      "file": "e5-kolliker-portrait-nlm-101420730.jpg",
+      "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
+      "licence": "public domain",
+      "licence_url": "http://resource.nlm.nih.gov/101420730",
+      "source_url": "http://resource.nlm.nih.gov/101420730",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "How we learned the brain is made of cells",
@@ -13109,6 +13179,30 @@
       "date": "2026-11-20",
       "change": "Re-checked after the post sources list changed: three image records were added (two DDW Flickr photos by Almicheal Fraay and one SENSOVERSE photo from the DDW 2025 press kit). They are photo credits, not research sources, so no annotation, claim or chart value changed."
      }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Khorisantono, Veldhuizen and Seubert (2025), Nature Communications 16, cropped from Fig. 4A",
+      "what": "Khorisantono et al. (2025), Figure 4A: searchlight map of crossmodal decoding (odor to taste) in the ventral anterior insula.",
+      "file": "04-khorisantono-fig4.png",
+      "credit": "Khorisantono, Veldhuizen and Seubert (2025), Nature Communications 16, cropped from Fig. 4A, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432251/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Khorisantono, Veldhuizen and Seubert (2025), Nature Communications 16, cropped from Fig. 1A",
+      "what": "Khorisantono et al. (2025), Figure 1A: the two routes during eating: taste on the tongue and odor traveling from the mouth up to the nose (retronasal).",
+      "file": "04-khorisantono-fig1.png",
+      "credit": "Khorisantono, Veldhuizen and Seubert (2025), Nature Communications 16, cropped from Fig. 1A, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432251/",
+      "checked_on": "2026-12-18"
+     }
     ]
    }
   },
@@ -13493,7 +13587,31 @@
      ],
      "note": "Education, not medical advice. Anyone with a food allergy should follow their own clinician's plan; no doses are given here."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Shirani et al. (2025), Nutrients, Fig. 3",
+      "what": "Shirani et al. (2025), Figure 3: how restaurant-linked reactions were treated: epinephrine autoinjector, hospital, neither.",
+      "file": "92-shirani-fig3.jpg",
+      "credit": "Shirani et al. (2025), Nutrients, Fig. 3, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12477836/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Shirani et al. (2025), Nutrients, Fig. 1",
+      "what": "Shirani et al. (2025), Figure 1: loyalty to restaurants by group, from not at all to very loyal.",
+      "file": "92-shirani-fig1.jpg",
+      "credit": "Shirani et al. (2025), Nutrients, Fig. 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12477836/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -14708,7 +14826,31 @@
       "why": "Tells how Garner and Allard's Maryland Mammoth tobacco, a century ago, led to the idea that plants measure day length."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Gendron and Staiger (2023), cropped from Fig. 1",
+      "what": "Gendron and Staiger (2023), Fig. 1, 'Model for photoperiod measurement', short-day half: across a 24-h day the plant is first light-expectant (photophilic), then dark-expectant (skotophilic); a 24-h timer sets the two states.",
+      "file": "kb08-gfig1.jpg",
+      "credit": "Gendron and Staiger (2023), cropped from Fig. 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11114106/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "SharathKumar et al. (2020), Front Plant Sci 11:610041, cropped from Fig. 5",
+      "what": "SharathKumar et al. (2020) Figure 5, panel E: percentage of chrysanthemum plants flowering, 100% under short days and no flowering under any of the three long-day treatments with extra light (greenhouse).",
+      "file": "kb08-f5e.jpg",
+      "credit": "SharathKumar et al. (2020), Front Plant Sci 11:610041, cropped from Fig. 5, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7868430/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "The night break: how a poinsettia counts the dark",
@@ -15509,7 +15651,42 @@
      "lines": [],
      "note": "Education, not medical or legal advice."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 3",
+      "what": "Glöckner A (2016), Figure 3: Distribution of decision times (left panel): favorable cases take longer than non-favorable ones, as in the original data.",
+      "file": "mjbyb01-glockner-fig3-times.jpg",
+      "credit": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 3 (CC BY)",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://doi.org/10.1017/S1930297500004812",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 2",
+      "what": "Glöckner A (2016), Figure 2: Simulated favorability ratings of a perfectly rational judge who starts a new session for each case that would go over the time limit (right panel, normal decision times).",
+      "file": "mjbyb01-glockner-fig2-normal.jpg",
+      "credit": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 2 (CC BY)",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://doi.org/10.1017/S1930297500004812",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Andersson D et al. (2025), Communications Psychology, cropped from Fig. 6",
+      "what": "Andersson D et al. (2025), Fig. 6, right panel: overall proportion of personal-default urgency ratings at call orders -5 to +5 around an 8 to 40 minute break (breaks subsample, n = 2,779 calls); the bars stay level across the break.",
+      "file": "mjbyb01-andersson2025-fig6-right.png",
+      "credit": "Andersson D et al. (2025), Communications Psychology, cropped from Fig. 6 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11865449/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "The tireless judge: can scheduling alone make rulings fall before a break?",
@@ -15948,7 +16125,20 @@
      "lines": [],
      "note": "Education, not medical advice. Soil and gardening are not a treatment for depression; if low mood lasts, talk with a clinician, and in the US you can call or text 988."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Lowry et al. (2007), Neuroscience 146(2):756-772, cropped from Fig. 2",
+      "what": "Lowry et al. (2007), Figure 2: panel c: dorsal raphe serotonergic neurons after killed M. vaccae or an ovalbumin challenge, each beside its vehicle control; black arrows mark activated neurons (cropped).",
+      "file": "kb01-lowry-f2-slide1.png",
+      "credit": "Lowry et al. (2007), Neuroscience 146(2):756-772, cropped from Fig. 2, CC BY 3.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1868963/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -16475,6 +16665,41 @@
      {
       "date": "2026-10-30",
       "change": "Wording corrected on every surface: a 2012 model had been described as holding that random fluctuations largely set the moment of moving; after the 2023 reanalysis, posts say random noise plus a steady push crossing a threshold, with the push the dominant input."
+     }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 5",
+      "what": "Bogler, Grujičić and Haynes (2023), Figure 5: a linear ballistic accumulator simulation, another model of when a spontaneous move starts.",
+      "file": "CLRA1-threads-first-reply.jpg",
+      "credit": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 5, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602783/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 8",
+      "what": "Bogler, Grujičić and Haynes (2023), Figure 8: a single simulated trial: the imperative keeps pushing toward the threshold while the noise pulls the other way.",
+      "file": "CLRA1-x.jpg",
+      "credit": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 8, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602783/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 6",
+      "what": "Bogler, Grujičić and Haynes (2023), Figure 6: the cumulative input into the accumulator: the imperative is one deterministic line, the noise 1,000 random traces.",
+      "file": "CLRA1-instagram-single.jpg",
+      "credit": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 6, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602783/",
+      "checked_on": "2026-12-18"
      }
     ]
    },
@@ -17201,7 +17426,42 @@
       "plain": "Light from streetlamps, buildings and vehicles that brightens the night above natural levels."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1",
+      "what": "Fabian et al. (2024), Figure 1a to c, bottom row, the three field panels set in two rows at native size: overlaid video frames of insects orbiting a hanging UV bulb (top left), stalling beside an upright bulb (top right) and inverting over a bulb (bottom).",
+      "file": "DDWBS02-fabian-fig1-field-2row.png",
+      "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1c",
+      "what": "Fabian et al. (2024), Figure 1c, top: the paper's drawing of inverting behavior (total inversion of the dorsal axis over a light below).",
+      "file": "DDWBS02-fabian-fig1c-diagram.png",
+      "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1c, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "video",
+      "title": "'Like a moth to a flame': this strange insect behaviour is finally explained",
+      "what": "Nature's own video on the Fabian et al. (2024) study of why flying insects circle a lamp.",
+      "youtube": "i7awa_WGI_o",
+      "credit": "Nature Video (Springer Nature)",
+      "licence": "embed only (owner's channel)",
+      "licence_url": "https://www.youtube.com/t/terms",
+      "source_url": "https://www.youtube.com/watch?v=i7awa_WGI_o",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "Back to the light: why moths circle a lamp",
@@ -18603,7 +18863,42 @@
       "plain": "The clear lamp by Harim Lee, with metal parts by Ali Coban, whose colors appear, disappear and transform as it turns, without digital parts."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Tani et al. (2013), PLoS ONE, cropped from Fig. 1",
+      "what": "Tani et al. (2013) Fig. 1: the set-up, with the stimulus, three camera positions for the viewer's head motion and three light sources.",
+      "file": "P253-threads.png",
+      "credit": "Tani et al. (2013), PLoS ONE, cropped from Fig. 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545876/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Li et al. (2022), Nature Communications, cropped from Fig. 3",
+      "what": "Li et al. (2022) Fig. 3b to d: maps of visual cortex responding to L-, M- and S-cone-isolating light, one per cone type (cropped from the CC BY figure).",
+      "file": "P253-tiktok.png",
+      "credit": "Li et al. (2022), Nature Communications, cropped from Fig. 3, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9596481/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Li et al. (2022), Nature Communications, cropped from Fig. 6c",
+      "what": "Li et al. (2022) Fig. 6c, two zoomed rows: the hue map in macaque visual cortex, with pinwheel and linear arrangements marked (cropped from the CC BY figure).",
+      "file": "P253-slide5.png",
+      "credit": "Li et al. (2022), Nature Communications, cropped from Fig. 6c, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9596481/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "Cones in pairs: how your eye compares color signals",
@@ -19531,6 +19826,19 @@
      {
       "date": "2026-11-20",
       "change": "Images only: the slide 2 and slide 7 charts now carry the credit Chart: Ask a Neuroscientist, from the study's data; no claim changed."
+     }
+    ],
+    "media": [
+     {
+      "kind": "audio",
+      "title": "I, Robovie (Undiscovered, WNYC Studios and Science Friday, 2018)",
+      "what": "A radio episode on the Robovie closet study, with the researchers Peter Kahn, Rachel Severson and Nathan Freier and the study's own recordings.",
+      "url": "https://wnycstudios.org/podcasts/undiscovered/episodes/i-robovie",
+      "credit": "Undiscovered, WNYC Studios and Science Friday Initiative",
+      "licence": "link only (owner's page; © 2018 Science Friday Initiative)",
+      "licence_url": "https://www.wnyc.org/terms/",
+      "source_url": "https://wnycstudios.org/podcasts/undiscovered/episodes/i-robovie",
+      "checked_on": "2026-12-18"
      }
     ]
    },
@@ -21483,6 +21791,19 @@
       "source_table": "Speakman et al. 2023, Table 1 (adjusted TEE, BEE and AEE, change over 30 years)",
       "note": "Women's basal energy is drawn as -0.12 MJ/day, the Table 1 value (not significant); the paper's Results text gives 0.11. The chart follows Table 1, like its other bars (checked Nov 20, 2026).",
       "file": "10-chart-energy-trends-30-years.csv"
+     }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Pontzer et al. (2012), PLOS ONE, Fig. 1",
+      "what": "Pontzer H et al. (2012), Figure 1: daily energy expenditure (TEE) against fat-free mass for each adult; Hadza foragers (red) fall along the same line as Western adults (gray), farmers in blue.",
+      "file": "HDZ01-bsky-fig1.jpg",
+      "credit": "Pontzer et al. (2012), PLOS ONE, Fig. 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3405064/",
+      "checked_on": "2026-12-18"
      }
     ]
    },
@@ -23696,7 +24017,42 @@
       "why": "Hubert Airy's 1870 paper and his drawings of his own migraine aura."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "image",
+      "title": "Drawing: Hubert Airy, lithograph by G. West, Philosophical Transactions of the Royal Society of London, vol. 160, Plate XXVI (1870), scan from the Internet Archive",
+      "what": "Plate XXVI from Airy (1870): two circles of spreading arcs (figs 1 and 2) tracking the zigzag arch as it spread outward from the point of sight, and a fading zigzag band (fig 3); a Franklin Institute Library stamp is on fig 2 (whole plate).",
+      "file": "fn06-airy-1870-plate26.jpg",
+      "credit": "Drawing: Hubert Airy, lithograph by G. West, Philosophical Transactions of the Royal Society of London, vol. 160, Plate XXVI (1870), scan from the Internet Archive, public domain",
+      "licence": "public domain",
+      "licence_url": "https://archive.org/details/per_abstracts-of-the-papers-printed-in-the-philoso_1870_160",
+      "source_url": "https://archive.org/details/per_abstracts-of-the-papers-printed-in-the-philoso_1870_160",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Image from the RCSB PDB (RCSB.org) of PDB ID 6E3Y, deposited by Liang, Y.L., Khoshouei, M., Deganutti, G., et al. (2018)",
+      "what": "Cryo-EM model of the human CGRP receptor with CGRP bound (PDB 6E3Y, 2018), RCSB assembly image at its native 454 px on a white canvas (RCSB white background; no pixel of the image edited).",
+      "file": "fn06-cgrp-receptor-6e3y.jpg",
+      "credit": "Image from the RCSB PDB (RCSB.org) of PDB ID 6E3Y, deposited by Liang, Y.L., Khoshouei, M., Deganutti, G., et al. (2018), CC BY 4.0",
+      "licence": "public domain",
+      "licence_url": "https://www.rcsb.org/structure/6E3Y",
+      "source_url": "https://www.rcsb.org/structure/6E3Y",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Image from the RCSB PDB (RCSB.org) of PDB ID 6BTI, deposited by Silvaroli, J.A., Blaner, W.S., Lodowski, D.T., Golczak, M. (2018)",
+      "what": "Assembly image of PDB 6BTI: human cellular retinol binding protein 2 (CRBP2) with anandamide (N-arachidonoylethanolamine, ligand E7Y) bound, crystal structure released Dec 12, 2018.",
+      "file": "fn06-anandamide-6bti-native.jpg",
+      "credit": "Image from the RCSB PDB (RCSB.org) of PDB ID 6BTI, deposited by Silvaroli, J.A., Blaner, W.S., Lodowski, D.T., Golczak, M. (2018), CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.rcsb.org/structure/6BTI",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -24158,7 +24514,31 @@
      "lines": [],
      "note": "Education, not medical advice. Questions about a child's sensory needs are best taken to a pediatrician or occupational therapist."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Frederiksen et al. (2026), Front. Robot. AI, Fig. 7",
+      "what": "Frederiksen, Støy and Matarić (2026), Fig. 7: how far people moved in total, with and without the rhythm interaction, for the first minute, the second minute and the whole session.",
+      "file": "16-frederiksen-f7.jpg",
+      "credit": "Frederiksen et al. (2026), Front. Robot. AI, Fig. 7, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13642002/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "McFadyen et al. (2021), BMC Psychology 9, 41, Fig. 2",
+      "what": "McFadyen et al. (2021), Fig. 2: the real hallway used in the experiments, with a curtain doorway (shift) and without one (no shift).",
+      "file": "16-mcfadyen-f2.jpg",
+      "credit": "McFadyen et al. (2021), BMC Psychology 9, 41, Fig. 2, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7938580/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -24472,7 +24852,42 @@
       "plain": "The brain's combining of information from different senses, such as sight, sound and touch, into one perception. It shapes how quickly and accurately people detect and locate things."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Sawers et al. (2017), cropped from Fig. 3a",
+      "what": "Sawers et al. (2017), Fig. 3a: how hard expert, mixed and novice pairs pushed and pulled on each other's hands; nearly all of it stays within about 20 newtons.",
+      "file": "dw05-fig3a.png",
+      "credit": "Sawers et al. (2017), cropped from Fig. 3a, CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5282658/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Takagi et al. (2019), cropped from Fig. 4C",
+      "what": "Takagi et al. (2019), Fig. 4C: the model in which each partner builds a sense of the others to estimate the shared target.",
+      "file": "dw05-t-fig4c.png",
+      "credit": "Takagi et al. (2019), cropped from Fig. 4C, CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6372281/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Sawers et al. (2017), cropped from Fig. 1b",
+      "what": "Sawers et al. (2017), Fig. 1b: the follower's position (red) tracking the leader's (grey) through each phase of both stepping tasks.",
+      "file": "dw05-fig1b.png",
+      "credit": "Sawers et al. (2017), cropped from Fig. 1b, CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5282658/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    }
   },
   {
@@ -29300,7 +29715,42 @@
      }
     ],
     "history_culture": [],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Feng & Zhou (2019), eLife, cropped from Fig. 2",
+      "what": "Feng and Zhou (2019), Fig. 2C: after training, people told mirror-image smells apart better, but only through the nostril they trained.",
+      "file": "CHIR01-fig2c-full.png",
+      "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 2, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6336403/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Feng & Zhou (2019), eLife, Fig. 2, figure supplement 1",
+      "what": "Feng and Zhou (2019), Fig. 2, figure supplement 1: each person's accuracy before and after training in Experiment 2, for the trained and the untrained nostril.",
+      "file": "CHIR01-fz2019-fig2s1.jpg",
+      "credit": "Feng & Zhou (2019), eLife, Fig. 2, figure supplement 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6336403/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Feng & Zhou (2019), eLife, cropped from Fig. 1, figure supplement 1",
+      "what": "Feng and Zhou (2019), Fig. 1, figure supplement 1: each person's accuracy before and after training in Experiment 1, for the trained and the untrained nostril (the two panels set one above the other).",
+      "file": "CHIR01-fz2019-fig1s1-stacked.png",
+      "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 1, figure supplement 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6336403/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -115592,7 +116042,42 @@
      ],
      "note": "Education, not medical advice. Biofeedback and breathing apps are not a substitute for treatment of depression or anxiety; if you are struggling, talk to a doctor or call 988."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Pizzoli et al. (2021), Scientific Reports, Fig. 1",
+      "what": "Study selection flowchart: 721 records screened down to 14 randomized trials.",
+      "file": "PDAW02-instagram-single.jpg",
+      "credit": "Pizzoli et al. (2021), Scientific Reports, Fig. 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7988005/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Pizzoli et al. (2021), Scientific Reports, Fig. 4",
+      "what": "Funnel plot of the 14 trials' effect sizes around the pooled effect.",
+      "file": "PDAW02-threads.jpg",
+      "credit": "Pizzoli et al. (2021), Scientific Reports, Fig. 4, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7988005/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Lehrer & Gevirtz (2014), Frontiers in Psychology, Fig. 4",
+      "what": "Heartbeat-evoked potential at session 1 and session 4 for the biofeedback and relaxation groups.",
+      "file": "PDAW02-threads-first-reply.jpg",
+      "credit": "Lehrer & Gevirtz (2014), Frontiers in Psychology, Fig. 4, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4104929/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -115684,23 +116169,23 @@
     },
     {
      "where": "Story 1",
-     "what": "Number card made for this post",
-     "credit": "Fitzgerald et al. (2021), Aging",
+     "what": "Title slide of the talk 'The Cycle of Healing' by Joyce Braverman, M.D., at Psychedelics Design 2026, beside a mushroom",
+     "credit": "Slide: Dr. Joyce Braverman, Psychedelics Design 2026",
      "url": "https://doi.org/10.18632/aging.202913",
      "card": true
     },
     {
      "where": "Story 2",
-     "what": "Number card made for this post",
-     "credit": "Fitzgerald et al. (2024), correction, Aging",
-     "url": "https://doi.org/10.18632/aging.205700",
+     "what": "Bar chart of seven clock trials by people analysed: 6 to 777; the 3.23-year trial, in orange, analysed 38 men",
+     "credit": "Chart: Ask a Neuroscientist, from Fitzgerald et al. (2021) and six other trials",
+     "url": "https://doi.org/10.18632/aging.202913",
      "card": true
     },
     {
      "where": "Story 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Margin-caret proof checker: mean triglycerides in the intervention arm at the start and at week 8",
-     "credit": "Chart: Ask a Neuroscientist, from Fitzgerald et al. (2021) data",
-     "url": "https://doi.org/10.18632/aging.202913",
+     "what": "A reanalysis of this trial's samples with 12 clocks: every clock's range crosses zero, so no clear change",
+     "credit": "Borrus et al. (2026), Aging Cell, cropped from Fig. 1 (CC BY 4.0)",
+     "url": "https://doi.org/10.1111/acel.70756",
      "card": false
     }
    ],
@@ -116011,6 +116496,10 @@
     },
     "corrections": []
    },
+   "interactive": {
+    "title": "Open up 3.23 years: one stage number, four views",
+    "file": "interactives/pdsc04/interactive.html"
+   },
    "chart_csvs": [
     {
      "where": "Slide 2",
@@ -116028,11 +116517,7 @@
      "where": "Story 3",
      "file": "PDSC04-trig.csv"
     }
-   ],
-   "interactive": {
-    "title": "Open up 3.23 years: one stage number, four views",
-    "file": "interactives/pdsc04/interactive.html"
-   }
+   ]
   },
   {
    "slug": "n107",
@@ -116271,7 +116756,31 @@
       "why": "Turing's own papers, held at King's College, Cambridge, including a diagram from his morphogenesis notes."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Lacalli (2022), cropped from Fig. 1A",
+      "what": "Lacalli (2022), Fig. 1A, photo T. C. Lacalli: the desmid Micrasterias rotata, a single cell whose edge branches in a Turing-type pattern.",
+      "file": "N107-lac-fig1a.jpg",
+      "credit": "Lacalli (2022), cropped from Fig. 1A, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9111979/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Lacalli (2022), cropped from Fig. 1B",
+      "what": "Lacalli (2022), Fig. 1B, photo T. C. Lacalli: the shoot tip of the fern Psilotum nudum, branching again and again in a Turing-type pattern.",
+      "file": "N107-lac-fig1b.jpg",
+      "credit": "Lacalli (2022), cropped from Fig. 1B, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9111979/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "Grow a pattern from noise",
@@ -116722,7 +117231,20 @@
      ],
      "note": "Education, not medical advice. If gambling is causing harm, free and confidential help is available."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Tobin S et al. (2010), PloS one, Figure 1",
+      "what": "Tobin S et al. (2010), Figure 1: Mean estimated to target duration ratio for each target duration condition (12, 35 and 58 minutes) with each paradigm (prospective and retrospective).",
+      "file": "mjbyb08-tobin-fig1.jpg",
+      "credit": "Tobin S et al. (2010), PloS one, Figure 1 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2822850/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "How long was that? A time-guessing demonstration",
@@ -117649,6 +118171,30 @@
       "source_table": "Hallmann et al. 2017, PLOS ONE",
       "file": "EAMN01-d2.csv"
      }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 2",
+      "what": "Insect biomass through the season.",
+      "file": "EAMN01-x.jpg",
+      "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 2, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5646769/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Soga & Gaston (2024), BioScience, cropped from Fig. 2",
+      "what": "Where the baseline studies were done.",
+      "file": "EAMN01-threads.jpg",
+      "credit": "Soga & Gaston (2024), BioScience, cropped from Fig. 2, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11494512/",
+      "checked_on": "2026-12-18"
+     }
     ]
    },
    "chart_csvs": [
@@ -118090,7 +118636,20 @@
      "lines": [],
      "note": "Education, not medical advice. If you notice ringing in the ears or muffled hearing after a loud event, see a clinician or an audiologist for a hearing test."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Wöstmann & Obleser (2016), Frontiers in Human Neuroscience, cropped from Fig. 1",
+      "what": "Panel D of the hero study's Figure 1, the ignored sentences at three levels of detail.",
+      "file": "mjbyb02-fig1d.png",
+      "credit": "Wöstmann & Obleser (2016), Frontiers in Human Neuroscience, cropped from Fig. 1 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5078496/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    }
   },
   {
@@ -118455,7 +119014,20 @@
      "lines": [],
      "note": "Education, not medical advice. Watch where you walk: stop to read or reply rather than walking and texting in crowds."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Garrett J et al. (2024), Communications Psychology, cropped from Fig. 3b",
+      "what": "Garrett J et al. (2024), Communications Psychology, Fig. 3b, cropped to its 'Type' panel: the estimated effect of one bout of exercise on cognition by exercise type (113 studies, 651 effect sizes); walking sits on zero, with its likely range crossing zero, beside running, cycling, HIIT and others.",
+      "file": "mjbyb05-garrett2024-fig3b-type.jpg",
+      "credit": "Garrett J et al. (2024), Communications Psychology, cropped from Fig. 3b, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11358546/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -118828,7 +119400,42 @@
      "lines": [],
      "note": "Education, not medical advice. Ongoing daytime sleepiness can signal a sleep disorder; talk to a clinician if afternoon drowsiness affects driving or work."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Zhou Y et al. (2021), Frontiers in public health, Figure 2",
+      "what": "Zhou Y et al. (2021), Figure 2: Spectral power distributions measured at eye level for normal light (100 lx, 4,000 K) and blue-enriched bright light (1,000 lx, 6,500 K) conditions.",
+      "file": "mjbyb10-fig2.png",
+      "credit": "Zhou Y et al. (2021), Frontiers in public health, Figure 2 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8215386/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Zhou Y et al. (2021), Frontiers in public health, Figure 6",
+      "what": "Zhou Y et al. (2021), Figure 6: Go/no-go task performance.",
+      "file": "mjbyb10-fig6.png",
+      "credit": "Zhou Y et al. (2021), Frontiers in public health, Figure 6 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8215386/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Zhou Y et al. (2021), Frontiers in public health, Figure 3",
+      "what": "Zhou Y et al. (2021), Figure 3: Subjective sleepiness assessed by KSS.",
+      "file": "mjbyb10-fig3.png",
+      "credit": "Zhou Y et al. (2021), Frontiers in public health, Figure 3 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8215386/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    }
   },
   {
@@ -119240,7 +119847,20 @@
      ],
      "note": "Education, not medical advice. Do not go without fluids to test this. MedlinePlus advises getting medical help right away if dehydration comes with confusion, fainting, no urination, a rapid heartbeat or rapid breathing."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Zhang et al. (2019), cropped from Table 4",
+      "what": "Digit span and digit-symbol scores at the three sessions.",
+      "file": "mjbyb11-tab4.png",
+      "credit": "Zhang et al. (2019), cropped from Table 4, CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6603652/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -119855,7 +120475,20 @@
       "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Ueda, Spence & Okajima (2020), Scientific Reports, Fig. 3",
+      "what": "Luminance histograms of the cake image at K = 0.5, 1.0, 2.0 and 3.0 with the table of mean, SD, skewness and kurtosis: the spread widens, the mean stays at about 76.",
+      "file": "PDAW03-threads-first-reply.jpg",
+      "credit": "Ueda, Spence & Okajima (2020), Scientific Reports, Fig. 3, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7528116/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -120293,7 +120926,31 @@
      "lines": [],
      "note": "Education, not medical advice. If anxiety about performing or speaking disrupts daily life, a doctor or psychologist can help; in the US, call or text 988 in a crisis."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Sun and Zhou (2026), Frontiers in Psychology, Table 1",
+      "what": "Sun and Zhou (2026), Table 1: means and correlations for 298 participants; stage anxiety goes with lower self-efficacy, attention control and performance.",
+      "file": "mjbsest05-table1-correlations.jpg",
+      "credit": "Sun and Zhou (2026), Frontiers in Psychology, Table 1 (CC BY 4.0)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693642/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2",
+      "what": "Sun and Zhou (2026), Fig. 2: verification model diagram, the path model linking stage anxiety, self-efficacy, attentional control and piano performance with standardized estimates (the paper's own result figure).",
+      "file": "MJBSEST05-sun2026-fig2.jpg",
+      "credit": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2 (CC BY 4.0)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693642/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    }
   },
   {
@@ -121249,7 +121906,31 @@
      "lines": [],
      "note": "Education, not medical advice. Ongoing sleep problems after travel, or exhaustion that does not lift, are worth raising with a doctor; in the US, call or text 988 in a crisis."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Mayeli et al. (2022), Brain Sciences, cropped from Table 1",
+      "what": "Mayeli et al. (2022), Table 1: sleep measures for the same people on their first and second night.",
+      "file": "mjbyb14-mayeli-table1.png",
+      "credit": "Mayeli et al. (2022), Brain Sciences, cropped from Table 1 (CC BY 4.0)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8870064/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Leota et al. (2022), Frontiers in Physiology, cropped from Fig. 3A",
+      "what": "Leota et al. (2022) Fig. 3A: NBA home teams' points differential with no, 1 h and 2 h of eastward jet lag (about +2.5, +1.7 and -2.8 points; 11,481 games), the result pin 1 states (cropped from Fig. 3A, CC BY).",
+      "file": "mjbyb14-leota-fig3a.jpg",
+      "credit": "Leota et al. (2022), Frontiers in Physiology, cropped from Fig. 3A, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245584/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    }
   },
   {
@@ -122388,6 +123069,41 @@
       "source_table": "Zhen & Bugbee 2020, Abstract and Results (biomass change; canopy quantum yield, Figure 7)",
       "file": "07-chart-zhen-bugbee-2020-far-red-substitution.csv"
      }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Kang, Ding and Meng (2026), Frontiers in Plant Science, Fig. 1",
+      "what": "Kang et al. (2026), Fig. 1: the measured spectral distribution of the study's LEDs (50% warm white + 50% red), with waveband fractions and the peak wavelength.",
+      "file": "MJBCAT02N-kang2026-fig1.jpg",
+      "credit": "Kang, Ding and Meng (2026), Frontiers in Plant Science, Fig. 1 (CC BY 4.0)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913123/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Kang, Ding and Meng (2026), Frontiers in Plant Science, Fig. 2",
+      "what": "Kang et al. (2026), Fig. 2: representative red-leaf lettuce 'Rouxai' plants after 28 days indoors under two fixed and four stepped light schedules, photographed from above (the study's own photographs).",
+      "file": "MJBCAT02N-kang2026-fig2-all.jpg",
+      "credit": "Kang, Ding and Meng (2026), Frontiers in Plant Science, Fig. 2 (CC BY 4.0)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913123/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "image",
+      "title": "Photo: Bryan Onate, NASA",
+      "what": "Lettuce in a prototype Veggie unit, photo Bryan Onate / NASA.",
+      "file": "MJBCAT02N-nasa-veggie-lettuce-3567.jpg",
+      "credit": "Photo: Bryan Onate, NASA (public domain)",
+      "licence": "public domain",
+      "licence_url": "https://images.nasa.gov/details/KSC-2013-3567",
+      "source_url": "https://images.nasa.gov/details/KSC-2013-3567",
+      "checked_on": "2026-12-18"
+     }
     ]
    },
    "interactive": {
@@ -123485,7 +124201,42 @@
      ],
      "note": "Education, not medical advice. The long form mentions depression and suicide. In an emergency in the US, call 911."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 3",
+      "what": "Knoth et al. (2010), Fig. 3A and B: DCX staining in the human hippocampus at 1 day and at 28 years old.",
+      "file": "ngen01-knoth-fig3AB.png",
+      "credit": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 3, CC BY",
+      "licence": "CC BY",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2813284/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Knoth et al. (2010), PLoS ONE, Fig. 9",
+      "what": "Knoth et al. (2010), Fig. 9: the density of DCX-positive cells in the human dentate gyrus falls with age, from 1 day to 94 years (log scales).",
+      "file": "ngen01-knoth-fig9.png",
+      "credit": "Knoth et al. (2010), PLoS ONE, Fig. 9, CC BY",
+      "licence": "CC BY",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2813284/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 4",
+      "what": "Knoth et al. (2010), Fig. 4C and D: single DCX-positive cells in the human dentate gyrus at 45 and 65 years old.",
+      "file": "ngen01-knoth4cd.png",
+      "credit": "Knoth et al. (2010), PLoS ONE, cropped from Fig. 4, CC BY",
+      "licence": "CC BY",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2813284/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    }
   },
   {
@@ -123854,6 +124605,19 @@
       "csv": "longform-images/06-chart-koolaid-decoy.csv",
       "source_table": "Frederick, Lee & Baskin 2014, Table 2 (Studies 1a to 1s), Kool-Aid (Grape Target)",
       "file": "06-chart-koolaid-decoy.csv"
+     }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Maier et al. (2022), PNAS, cropped from Fig. 1",
+      "what": "Maier et al. (2022), Fig. 1: once publication bias is allowed for, the estimated effect of each kind of nudge is close to zero.",
+      "file": "MJBCAT05N-maier2022-fig1-categories.jpg",
+      "credit": "Maier et al. (2022), PNAS, cropped from Fig. 1, CC BY 4.0",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9351501/",
+      "checked_on": "2026-12-18"
      }
     ]
    },
@@ -125020,6 +125784,19 @@
       "source_table": "Liu et al. 2023, Table 2, black lacquers",
       "file": "DDWBS07-d2.csv"
      }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Liu et al. (2023), Materials, cropped from Fig. 3",
+      "what": "Liu et al. (2023), Fig. 3c and d: electron micrographs of black lacquer with 3% carbon black before and after UV ageing; the aged surface is cracked.",
+      "file": "DDWBS07-linkedin.jpg",
+      "credit": "Liu et al. (2023), Materials, cropped from Fig. 3, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10456897/",
+      "checked_on": "2026-12-18"
+     }
     ]
    },
    "chart_csvs": [
@@ -125300,7 +126077,31 @@
       "plain": "An enzyme in the outer membrane of mitochondria that breaks down messengers such as serotonin, norepinephrine and dopamine."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Watanabe et al. (2013), eLife, cropped from Fig. 2",
+      "what": "Watanabe et al. (2013), Fig. 2E: a 900 nm reconstruction of a nerve ending's membrane from serial sections, with fusing and docked vesicles marked.",
+      "file": "WOTW06-watanabe2013-fig2E.jpg",
+      "credit": "Watanabe et al. (2013), eLife, cropped from Fig. 2 (CC BY 3.0)",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3762212/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Watanabe et al. (2013), eLife, cropped from Fig. 1",
+      "what": "Watanabe et al. (2013), Fig. 1A: the current recorded from a worm's muscle after an electrical pulse and after a flash of blue light, with the two freeze times marked.",
+      "file": "WOTW06-watanabe2013-fig1A.jpg",
+      "credit": "Watanabe et al. (2013), eLife, cropped from Fig. 1 (CC BY 3.0)",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3762212/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    }
   },
   {
@@ -125478,7 +126279,20 @@
       "plain": "How finely a body part can sense touch; the torso has low tactile sensitivity and the foot high, and people overestimate the torso most and the foot least."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Linkenauger et al. (2013), PLOS ONE, cropped from Fig. 2",
+      "what": "Linkenauger et al. (2013), Fig. 2: people judged the same balls as bigger when their virtual hand was small and smaller when it was large.",
+      "file": "P298-slide4.png",
+      "credit": "Linkenauger et al. (2013), PLOS ONE, cropped from Fig. 2, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3708948/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "interactive": {
     "title": "Your hand, a ruler: how hand size changes the size of the world",
@@ -125734,7 +126548,20 @@
       "plain": "Testing a rule on data that were not used to build it."
      }
     ],
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 8",
+      "what": "Gelastopoulos et al. (2026), Fig. 8A: for ten visual puzzles, how likely people were to pick an option against how popular it already looked.",
+      "file": "PDAW07-threads.jpg",
+      "credit": "Gelastopoulos et al. (2026), Science Advances, cropped from Fig. 8, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915603/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -126264,6 +127091,41 @@
       "csv": "longform-images/11-chart-myasthenia-placebo-trial.csv",
       "source_table": "Vu et al. 2026, Abstract and Results (primary outcome, overall and AChR-antibody-positive)",
       "file": "11-chart-myasthenia-placebo-trial.csv"
+     }
+    ],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Müller F et al. (2026), Nature Medicine, cropped from Extended Data Fig. 6",
+      "what": "Müller et al. (2026), Extended Data Fig. 6: each of the 10 lupus patients' disease-activity score (SLEDAI) from week 0 to week 24 (the panels set in a new grid).",
+      "file": "bswc01-story2-edfig6-sledai.png",
+      "credit": "Müller F et al. (2026), Nature Medicine, cropped from Extended Data Fig. 6, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004673/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Müller F et al. (2026), Nature medicine, Extended Data Fig. 7",
+      "what": "Müller et al. (2026), Extended Data Fig. 7: each lupus patient's BILAG disease-activity score by organ system, from week 0 to week 24.",
+      "file": "bswc01-pin-source.jpg",
+      "credit": "Müller F et al. (2026), Nature medicine, Extended Data Fig. 7 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004673/",
+      "checked_on": "2026-12-18"
+     },
+     {
+      "kind": "figure",
+      "title": "Müller F et al. (2026), Nature Medicine, cropped from Extended Data Fig. 1",
+      "what": "Müller et al. (2026), Extended Data Fig. 1, lupus panel: the treatments each of the 10 patients had tried in the years before CAR-T.",
+      "file": "bswc01-story1-edfig1-sle.png",
+      "credit": "Müller F et al. (2026), Nature Medicine, cropped from Extended Data Fig. 1, CC BY",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004673/",
+      "checked_on": "2026-12-18"
      }
     ]
    },
