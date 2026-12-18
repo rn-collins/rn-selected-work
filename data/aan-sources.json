@@ -17991,7 +17991,7 @@
     {
      "where": "Slide 1",
      "what": "Wool figurine top by Lilian Marie Furrer x Anni Chen, photo Werkstätte digitale Fotografie",
-     "credit": "Photo: Werkstätte digitale Fotografie, Lilian Marie Furrer, DDW 2026 press kit",
+     "credit": "Photos: Werkstätte digitale Fotografie, Lilian Marie Furrer; Mario Ilić. DDW 2026 press kit",
      "url": "https://ddw.nl/en/programme/what-we-felt",
      "card": false
     },
@@ -18012,7 +18012,7 @@
     {
      "where": "Slide 4",
      "what": "Wool upholstery on Markus Töll's case study chair, photo Paul V. Schütz / DDW press kit",
-     "credit": "Photo: Paul V. Schütz, Werkstätte digitale Fotografie, DDW 2026 press kit",
+     "credit": "Photos: Paul V. Schütz, Werkstätte digitale Fotografie, DDW 2026 press kit",
      "url": "https://ddw.nl/en/programme/what-we-felt",
      "card": false
     },
@@ -20488,20 +20488,6 @@
      "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: left hippocampus gray matter, before against after, clear increase (t = 6.89) in the course group and t = 0.34 in the waitlist group (Hölzel et al., 2011)",
      "credit": "Chart: Ask a Neuroscientist, from Hölzel et al. (2011) data",
      "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Bar chart drawn to scale made for this post, drawn in code by Claude, persona Reference-desk query slip: cluster size in voxels where gray matter rose after the course, temporo-parietal 291, left cerebellum 329, posterior cingulate 418, vermis to brainstem 499 (Hölzel et al., 2011)",
-     "credit": "Chart: Ask a Neuroscientist, from Hölzel et al. (2011) data",
-     "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Bar chart drawn to scale, drawn in code by Claude, persona Reference-desk query slip: unwanted effects in an online survey of 342 meditators: any 25% of all 342; of the 87 with any, anxiety or panic 14%, dissociation 9%, pain or headaches 6% (as reported by Britton, 2019)",
-     "credit": "Chart: Ask a Neuroscientist, from Britton (2019) data",
-     "url": "https://doi.org/10.1016/j.copsyc.2018.12.011",
      "card": false
     },
     {
@@ -23508,41 +23494,27 @@
     },
     {
      "where": "Slide 2",
-     "what": "Bar chart of Hadjikhani et al. (2001) data: the aura signal crossed the visual cortex at about 3.5 mm per minute, 3 men",
-     "credit": "Chart: Ask a Neuroscientist, from Hadjikhani et al. (2001) data",
-     "url": "https://doi.org/10.1073/pnas.071582498",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Cryo-EM model of the human CGRP receptor with CGRP bound (PDB 6E3Y, 2018), RCSB assembly image at its native 454 px on a white canvas (RCSB white background; no pixel of the image edited)",
-     "credit": "Image from the RCSB PDB (RCSB.org) of PDB ID 6E3Y, deposited by Liang, Y.L., Khoshouei, M., Deganutti, G., et al. (2018), CC BY 4.0",
+     "what": "The human CGRP receptor (CLR, teal) with RAMP1 (gold) and CGRP (pink spheres) bound, PDB 6E3Y (Liang et al., 2018, cryo-EM), rendered for this post with 3Dmol.js from the deposited coordinates; the G protein and nanobody of the deposited complex are left out of this view (Dec 18, 2026; view list ddw/exhibits/fn06-migraines/fn06-pdb-render-job.json)",
+     "credit": "RCSB PDB 6E3Y (Liang et al., 2018), rendered for this post (CC0)",
      "url": "https://www.rcsb.org/structure/6E3Y",
      "card": false
     },
     {
-     "where": "Slide 4",
-     "what": "Assembly image of PDB 6BTI: human cellular retinol binding protein 2 (CRBP2) with anandamide (N-arachidonoylethanolamine, ligand E7Y) bound, crystal structure released Dec 12, 2018",
-     "credit": "Image from the RCSB PDB (RCSB.org) of PDB ID 6BTI, deposited by Silvaroli, J.A., Blaner, W.S., Lodowski, D.T., Golczak, M. (2018), CC BY 4.0",
+     "where": "Slide 3",
+     "what": "Human cellular retinol binding protein 2 (chain A, green ribbons) holding anandamide (ligand E7Y, gold spheres), PDB 6BTI (Silvaroli et al., 2018, crystal structure), rendered for this post with 3Dmol.js from the deposited coordinates (Dec 18, 2026)",
+     "credit": "RCSB PDB 6BTI (Silvaroli et al., 2018), rendered for this post (CC0)",
      "url": "https://www.rcsb.org/structure/6BTI",
      "card": false
     },
     {
-     "where": "Slide 5",
-     "what": "Bar chart of Akerman et al. (2013) data: switching on CB1 receptors in the rat brainstem cut dural-evoked pain-signal firing by up to 19%",
-     "credit": "Chart: Ask a Neuroscientist, from Akerman et al. (2013) data",
-     "url": "https://doi.org/10.1523/JNEUROSCI.0943-13.2013",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
+     "where": "Slide 4",
      "what": "Bar chart of Okusanya et al. (2022) data: in the 2020 app study of 653 users, migraine severity fell in 87.3% of men's and 88.6% of women's sessions; no placebo group",
      "credit": "Chart: Ask a Neuroscientist, from Okusanya et al. (2022) data",
      "url": "https://doi.org/10.3389/fneur.2022.871187",
      "card": false
     },
     {
-     "where": "Slide 7",
+     "where": "Slide 5",
      "what": "Bar chart: medication overuse headache in 81% of cannabis users and 41% of non-users, chronic migraine clinic records (Zhang and Woldeamanuel 2021, as reported by Okusanya et al. 2022)",
      "credit": "Chart: Ask a Neuroscientist, from Zhang and Woldeamanuel (2021) data, via Okusanya et al. (2022)",
      "url": "https://doi.org/10.3389/fneur.2022.871187",
@@ -28183,7 +28155,20 @@
      ],
      "note": "This page describes research rooms and studies only. It gives no doses and does not show or encourage drug use. Education, not medical advice."
     },
-    "corrections": []
+    "corrections": [],
+    "media": [
+     {
+      "kind": "figure",
+      "title": "Kaelen et al. (2018), Psychopharmacology, Fig. 1",
+      "what": "Kaelen et al. (2018), Fig. 1: what patients said the music did for them in psilocybin therapy, welcome effects in green (guidance, calm, openness, intensifying feeling) and unwelcome ones in orange (resistance, misguidance), with how many people named each.",
+      "file": "fn10-fig1.jpg",
+      "credit": "Kaelen et al. (2018), Psychopharmacology 235:505, Fig. 1 (CC BY)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893695/",
+      "checked_on": "2026-12-18"
+     }
+    ]
    },
    "chart_csvs": [
     {
@@ -118252,15 +118237,15 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Wöstmann M et al. (2016), Frontiers in human neuroscience, FIGURE 1: Design of the irrelevant-speech task. (A) Participants attended to spoken digits from 1 to 9 presented in random order. (B) The task was to retain the serial order of digits in memory during the presentation of... ()",
-     "credit": "Wöstmann M et al. (2016), Frontiers in human neuroscience, FIGURE 1 (CC BY)",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Sound-spectrograph burn sheet (draft): share of digits recalled in order with 2, 8 and 32 channels of ignored speech, by age group",
+     "credit": "Chart: Ask a Neuroscientist, from Wöstmann & Obleser (2016) data",
      "url": "https://doi.org/10.3389/fnhum.2016.00538",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Sound-spectrograph burn sheet (draft): share of digits recalled in order with 2, 8 and 32 channels of ignored speech, by age group",
-     "credit": "Chart: Ask a Neuroscientist, from Wöstmann & Obleser (2016) data",
+     "what": "Wöstmann M et al. (2016), Frontiers in human neuroscience, FIGURE 1: Design of the irrelevant-speech task. (A) Participants attended to spoken digits from 1 to 9 presented in random order. (B) The task was to retain the serial order of digits in memory during the presentation of... ()",
+     "credit": "Wöstmann & Obleser (2016), Fig. 1 (CC BY)",
      "url": "https://doi.org/10.3389/fnhum.2016.00538",
      "card": false
     },
@@ -118274,22 +118259,8 @@
     {
      "where": "Slide 4",
      "what": "Di Blasio S et al. (2019), Figure 2: Percentages related to the willingness of the occupants to be influenced by a noise monitoring system with lighting feedback that encourages behavioral changes, such as the decrease of the voice volumes in order to... (International journal of environmental research and public health)",
-     "credit": "Di Blasio S et al. (2019), International journal of environmental research and public health, Figure 2 (CC BY)",
+     "credit": "Di Blasio et al. (2019), cropped from Fig. 2 (CC BY)",
      "url": "https://doi.org/10.3390/ijerph16020280",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Sound-spectrograph burn sheet (draft): odds ratios and 95% ranges for annoyance in open-plan offices, log scale",
-     "credit": "Chart: Ask a Neuroscientist, from Di Blasio et al. (2019) data",
-     "url": "https://doi.org/10.3390/ijerph16020280",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Text crop of the US noise rule, 29 CFR 1910.95, paragraph (c)(1)",
-     "credit": "OSHA, 29 CFR 1910.95(c)(1), govinfo.gov (US government work)",
-     "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-95.pdf",
      "card": false
     },
     {
@@ -118696,41 +118667,27 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Garrett J et al. (2024), Communications Psychology, Fig. 3b, cropped to its 'Type' panel: the estimated effect of one bout of exercise on cognition by exercise type (113 studies, 651 effect sizes); walking sits on zero, with its likely range crossing zero, beside running, cycling, HIIT and others",
-     "credit": "Garrett J et al. (2024), Communications Psychology, cropped from Fig. 3b, CC BY",
-     "url": "https://doi.org/10.1038/s44271-024-00124-2",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
-     "what": "Bar drawn to scale for this post: the pooled effect, drawn in code by Claude, persona Ink-footprint gait sheet",
-     "credit": "Chart: Ask a Neuroscientist, from Oberste et al. (2019) data",
-     "url": "https://doi.org/10.3389/fpsyg.2019.02616",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Chart drawn to scale for this post: effects by exercise intensity (dot: estimate; line: 95% range; light 0.29, moderate 0.19, vigorous 0.34), drawn in code by Claude, persona Ink-footprint gait sheet",
-     "credit": "Chart: Ask a Neuroscientist, from Oberste et al. (2019) data",
-     "url": "https://doi.org/10.3389/fpsyg.2019.02616",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "Bars drawn to scale for this post: walking speed change by side task, drawn in code by Claude, persona Ink-footprint gait sheet",
      "credit": "Chart: Ask a Neuroscientist, from Beurskens et al. (2016) data",
      "url": "https://doi.org/10.1155/2016/8032180",
      "card": false
     },
     {
-     "where": "Slide 5",
-     "what": "Beurskens R et al. (2016), Figure 2: Subjects' mean average voltage across the cranial midline, separated by condition (ST walk: single-task walking, DT-CI: walking + cognitive interference, DT-MI: walking + motor interference)",
-     "credit": "Beurskens R et al. (2016), Neural plasticity, Figure 2 (CC BY)",
+     "where": "Slide 2",
+     "what": "Garrett J et al. (2024), Communications Psychology, Fig. 3b, cropped to its 'Type' panel: the estimated effect of one bout of exercise on cognition by exercise type (113 studies, 651 effect sizes); walking sits on zero, with its likely range crossing zero, beside running, cycling, HIIT and others",
+     "credit": "Garrett J et al. (2024), Communications Psychology, cropped from Fig. 3b, CC BY",
+     "url": "https://doi.org/10.1038/s44271-024-00124-2",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Bars drawn to scale for this post, drawn in code by Claude, persona Ink-footprint gait sheet: average alpha activity (µV) at the central (Cz) and front-central (FCz) scalp sites, walking alone 1.41 and 1.48, with the listening task 1.31 and 1.41, with the ring task 1.32 and 1.38; lower than walking alone (p < 0.05) at Cz with the listening task and at FCz with the ring task (Beurskens et al., 2016, Table 2 and Results 3.3; 12 young adults)",
+     "credit": "Chart: Ask a Neuroscientist, from Beurskens et al. (2016) data",
      "url": "https://doi.org/10.1155/2016/8032180",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 4",
      "what": "Xu X et al. (2026), Figure 6: Motion dual-task cost. * p < 0.05. (Frontiers in human neuroscience)",
      "credit": "Xu X et al. (2026), Frontiers in human neuroscience, Figure 6 (CC BY)",
      "url": "https://doi.org/10.3389/fnhum.2026.1906359",
@@ -119072,44 +119029,30 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Zhou Y et al. (2021), Figure 1, cropped to the afternoon conditions of the study day: a nap in the dark or nap deprivation at 30 lx, rest, then the light session and tests at 100 lx, 4000 K or 1000 lx, 6500 K (Frontiers in public health)",
-     "credit": "Zhou Y et al. (2021), Frontiers in public health, cropped from Figure 1, CC BY",
-     "url": "https://doi.org/10.3389/fpubh.2021.652849",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
      "what": "Chart drawn to scale for this post in code by Claude, persona Sundial shadow caster (draft), Chart: AaN, from Zhou et al. (2021) data: rated sleepiness in three conditions",
      "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
      "url": "https://doi.org/10.3389/fpubh.2021.652849",
      "card": false
     },
     {
+     "where": "Slide 2",
+     "what": "Zhou Y et al. (2021), Figure 1, cropped to the afternoon conditions of the study day: a nap in the dark or nap deprivation at 30 lx, rest, then the light session and tests at 100 lx, 4000 K or 1000 lx, 6500 K (Frontiers in public health)",
+     "credit": "Zhou Y et al. (2021), Frontiers in public health, cropped from Figure 1, CC BY",
+     "url": "https://doi.org/10.3389/fpubh.2021.652849",
+     "card": false
+    },
+    {
      "where": "Slide 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Sundial shadow caster (draft), Chart: AaN, from Zhou et al. (2021) data: working memory accuracy in three conditions",
-     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
+     "what": "Zhou Y et al. (2021), Figure 5, panel A: attention lapse probability on the vigilance test, about 1.7 percent after the nap, 5.3 without it under ordinary light and 2.8 without it under bright light; only the nap difference is marked significant",
+     "credit": "Zhou Y et al. (2021), Frontiers in public health, cropped from Figure 5, CC BY",
      "url": "https://doi.org/10.3389/fpubh.2021.652849",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Sundial shadow caster (draft), Chart: AaN, from Zhou et al. (2021) data: attention lapse probability in three conditions",
-     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
-     "url": "https://doi.org/10.3389/fpubh.2021.652849",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
      "what": "Chart drawn to scale for this post in code by Claude, persona Sundial shadow caster (draft), Chart: AaN, from Askaripoor et al. (2019) data: transformed lower alpha power under four lights",
      "credit": "Chart: Ask a Neuroscientist, from Askaripoor et al. (2019) data",
      "url": "https://doi.org/10.2486/indhealth.2018-0030",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Sundial shadow caster (draft), Chart: AaN, from Zhou et al. (2021) data: negative mood in three conditions at the end of testing",
-     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
-     "url": "https://doi.org/10.3389/fpubh.2021.652849",
      "card": false
     },
     {
@@ -119470,44 +119413,30 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chart drawn to scale for this post, persona Wet-strip indicator chemist (draft): body mass lost with no fluids and low-water foods, 1.0 percent after 13 hours and 2.7 percent after 37 hours (Shirreffs et al., 2004, as reported by Benton, 2011)",
-     "credit": "Chart: Ask a Neuroscientist, from Shirreffs et al. (2004) data, as reported by Benton (2011)",
-     "url": "https://doi.org/10.3390/nu3050555",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Wet-strip indicator chemist (draft), Chart: Ask a Neuroscientist, from Zhang et al. (2019) data: mean urine osmolality at the three sessions",
-     "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2019) data",
-     "url": "https://doi.org/10.3390/ijerph16111891",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
      "what": "Chart drawn to scale for this post in code by Claude, persona Wet-strip indicator chemist (draft), Chart: Ask a Neuroscientist, from Zhang et al. (2019) data: total digit span at the three sessions",
      "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2019) data",
      "url": "https://doi.org/10.3390/ijerph16111891",
      "card": false
     },
     {
-     "where": "Slide 4",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Wet-strip indicator chemist (draft), Chart: Ask a Neuroscientist, from Zhang et al. (2019) data: self-rated vigor and fatigue at the three sessions",
-     "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2019) data",
+     "where": "Slide 2",
+     "what": "Zhang N et al. (2019), Figure 1: the study's flowchart: a self-control trial in 12 male adults; overnight fast; baseline tests; 36 hours of water deprivation with three specified meals; dehydration tests; 1,500 mL of purified water in 15 minutes; rehydration tests",
+     "credit": "Zhang et al. (2019), Fig. 1, CC BY",
      "url": "https://doi.org/10.3390/ijerph16111891",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 3",
+     "what": "Zhang N et al. (2019), Figure 3: changing trend of urine osmolality for each of the 12 subjects on day 3 of water deprivation",
+     "credit": "Zhang et al. (2019), Fig. 3, CC BY",
+     "url": "https://doi.org/10.3390/ijerph16111891",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
      "what": "Chart drawn to scale for this post in code by Claude, persona Wet-strip indicator chemist (draft), Chart: Ask a Neuroscientist, from Zhang et al. (2019) data: correct digit-symbol matches at the three sessions",
      "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2019) data",
      "url": "https://doi.org/10.3390/ijerph16111891",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Wet-strip indicator chemist (draft), Chart: Ask a Neuroscientist, from Benton (2011) data: children's time on task with and without a drink of water, as reported",
-     "credit": "Chart: Ask a Neuroscientist, from Benton (2011) data, as reported",
-     "url": "https://doi.org/10.3390/nu3050555",
      "card": false
     },
     {
@@ -120159,14 +120088,14 @@
     },
     {
      "where": "Slide 4",
-     "what": "Line chart of how moist, how delicious and how sweet Baumkuchen A tasted at K = 0.5, 2.0 and 3.0: moistness and deliciousness fall, sweetness stays level",
+     "what": "Ueda, Spence & Okajima (2020), Figure 6, left panel: line chart of how moist, how delicious and how sweet Baumkuchen A tasted at K = 0.5, 2.0 and 3.0: moistness and deliciousness fall, sweetness stays level",
      "credit": "Ueda, Spence & Okajima (2020), Scientific Reports, cropped from Fig. 6, CC BY",
      "url": "https://doi.org/10.1038/s41598-020-73189-8",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Line chart of how watery, how tomato-flavored and how sour ketchup A tasted at K = 0.5, 2.0 and 3.0: wateriness rises, the others stay close",
+     "what": "Ueda, Spence & Okajima (2020), Figure 9, left panel: line chart of how watery, how tomato-flavored and how sour ketchup A tasted at K = 0.5, 2.0 and 3.0: wateriness rises, the others stay close",
      "credit": "Ueda, Spence & Okajima (2020), Scientific Reports, cropped from Fig. 9, CC BY",
      "url": "https://doi.org/10.1038/s41598-020-73189-8",
      "card": false
@@ -120545,34 +120474,27 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Sun and Zhou (2026), Fig. 2: verification model diagram, the path model linking stage anxiety, self-efficacy, attentional control and piano performance with standardized estimates (the paper's own result figure)",
-     "credit": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2 (CC BY 4.0)",
-     "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Stage spike-tape marker (draft), Chart: Ask a Neuroscientist, from von Dawans et al. (2026) data: minutes per step of the Trier Social Stress Test as described for its versions",
-     "credit": "Chart: Ask a Neuroscientist, from von Dawans et al. (2026) data",
-     "url": "https://doi.org/10.1016/j.cpnec.2026.100383",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
      "what": "Chart drawn to scale for this post in code by Claude, persona Stage spike-tape marker (draft), Chart: Ask a Neuroscientist, from von Dawans et al. (2026) data: cortisol peaking about 20 to 30 minutes after the test begins, heart rate up within minutes",
      "credit": "Chart: Ask a Neuroscientist, from von Dawans et al. (2026) data",
      "url": "https://doi.org/10.1016/j.cpnec.2026.100383",
      "card": false
     },
     {
-     "where": "Slide 4",
+     "where": "Slide 2",
+     "what": "Sun and Zhou (2026), Fig. 2: verification model diagram, the path model linking stage anxiety, self-efficacy, attentional control and piano performance with standardized estimates (the paper's own result figure)",
+     "credit": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2 (CC BY 4.0)",
+     "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
      "what": "Table 2 of the 2026 paper by Sun and Zhou",
      "credit": "Sun and Zhou (2026), Frontiers in Psychology, Table 2 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Table 3 of the 2026 paper by Sun and Zhou",
      "credit": "Sun and Zhou (2026), Frontiers in Psychology, Table 3 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
@@ -121018,14 +120940,14 @@
     {
      "where": "Slide 5",
      "what": "Brown TM et al. (2022), Fig 3: Impact of divergent spectral composition of electrical white light sources on melanopic efficiency",
-     "credit": "Brown TM et al. (2022), PLoS biology, Fig 3 (CC BY)",
+     "credit": "Brown TM et al. (2022), PLoS biology, cropped from Fig 3, panels B and D (CC BY)",
      "url": "https://doi.org/10.1371/journal.pbio.3001571",
      "card": false
     },
     {
      "where": "Slide 6",
      "what": "Akgun SG et al. (2026), Fig. 2: Associations between light exposure metrics and wearable-derived sleep parameters",
-     "credit": "Akgun SG et al. (2026), Npj biological timing and sleep, Fig. 2 (CC BY)",
+     "credit": "Akgun SG et al. (2026), Npj biological timing and sleep, cropped from Fig. 2B (CC BY)",
      "url": "https://doi.org/10.1038/s44323-026-00087-z",
      "card": false
     },
@@ -121460,34 +121382,6 @@
     },
     {
      "where": "Slide 2",
-     "what": "Table 1 of the 2022 paper by Mayeli and colleagues",
-     "credit": "Mayeli et al. (2022), Brain Sciences, cropped from Table 1 (CC BY 4.0)",
-     "url": "https://doi.org/10.3390/brainsci12020233",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Badge-ribbon printer (draft), Chart: Ask a Neuroscientist, from Wöstmann & Obleser (2016) data: digits recalled by younger adults while ignoring background talk, 66 percent with muffled talk (2 channels), 60 (8 channels), 58 with clear talk (32 channels)",
-     "credit": "Chart: Ask a Neuroscientist, from Wöstmann & Obleser (2016) data",
-     "url": "https://doi.org/10.3389/fnhum.2016.00538",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Badge-ribbon printer (draft), Chart: Ask a Neuroscientist, from Zhou et al. (2021) data: KSS sleepiness score (1 to 9) at the last test after lunch, 17 students who usually nap: 5.5 when they stayed up, 3.5 with extra bright light, 2.4 after a nap",
-     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
-     "url": "https://doi.org/10.3389/fpubh.2021.652849",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Badge-ribbon printer (draft), Chart: Ask a Neuroscientist, from Xiao et al. (2021) data: odor intensity on a 0 to 10 scale, 68 adults: 7.5 at the start, 4.6 after 60 seconds; median time until it faded, 6 to 7 minutes",
-     "credit": "Chart: Ask a Neuroscientist, from Xiao et al. (2021) data",
-     "url": "https://doi.org/10.1186/s12576-021-00822-0",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
      "what": "Chart drawn to scale for this post in code by Claude, persona Badge-ribbon printer (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: tiredness 2 to 3 hours after acting sociable, none in the same hour",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
@@ -121940,7 +121834,7 @@
    "id": "MJBPP02",
    "title": "Child resistant: how the test with real children works, and where packaging fails",
    "origin": null,
-   "series": "MJBizCon",
+   "series": "Cannabis Science",
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
@@ -122704,7 +122598,7 @@
     {
      "where": "Slide 1",
      "what": "Kang et al. (2026), Fig. 2: representative red-leaf lettuce 'Rouxai' plants after 28 days indoors under two fixed and four stepped light schedules, photographed from above (the study's own photographs)",
-     "credit": "Kang, Ding and Meng (2026), Frontiers in Plant Science, Fig. 2 (CC BY 4.0)",
+     "credit": "Kang, Ding and Meng (2026), Frontiers in Plant Science, cropped from Fig. 2 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fpls.2026.1763702",
      "card": false
     },
@@ -122717,27 +122611,20 @@
     },
     {
      "where": "Slide 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Grow-bar diode strip (draft), Chart: Ask a Neuroscientist, from Kang et al. (2026) data: mature lettuce under brighter against dimmer fixed light, fresh mass and mass per unit of light",
-     "credit": "Chart: Ask a Neuroscientist, from Kang et al. (2026) data",
-     "url": "https://doi.org/10.3389/fpls.2026.1763702",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "Chart drawn to scale for this post in code by Claude, persona Grow-bar diode strip (draft), Chart: Ask a Neuroscientist, from Kang et al. (2026) data: light use efficiency of the stepped schedule against bright fixed light, one schedule as big with less light",
      "credit": "Chart: Ask a Neuroscientist, from Kang et al. (2026) data",
      "url": "https://doi.org/10.3389/fpls.2026.1763702",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Tomato plants under red and blue LED lights, photo Cory Huston / NASA. Dwarf tomatoes fruiting in a growth chamber lit only by red and blue LEDs, with no far red, Kennedy Space Center, March 7, 2018 (NASA KSC-20180307-PH_CSH01_0015)",
      "credit": "Photo: Cory Huston, NASA (public domain)",
      "url": "https://images.nasa.gov/details/KSC-20180307-PH_CSH01_0015",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Chart drawn to scale for this post in code by Claude, persona Grow-bar diode strip (draft), Chart: AaN, from Fischer et al. (2026) data: share of tomato dry-weight observations that rose, did not change or fell",
      "credit": "Chart: Ask a Neuroscientist, from Fischer et al. (2026) data",
      "url": "https://doi.org/10.1111/ppl.71141",
