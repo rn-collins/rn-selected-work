@@ -116535,44 +116535,44 @@
    "images": [
     {
      "where": "Slide 1",
+     "what": "A juvenile semicircle angelfish (Pomacanthus semicirculatus), the genus whose skin stripes Kondo and Asai (1995) studied, the fish work Lacalli (2022) says gave Turing's theory a boost",
+     "credit": "Photo: daan_hoffmann, iNaturalist, CC BY",
+     "url": "https://www.inaturalist.org/observations/39076010",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Lacalli (2022), Fig. 1A and 1B, photos T. C. Lacalli: the desmid Micrasterias rotata, a single cell whose edge branches in a Turing-type pattern, and the shoot tip of the fern Psilotum nudum, forking again and again",
+     "credit": "Lacalli (2022), cropped from Fig. 1A and 1B, CC BY",
+     "url": "https://doi.org/10.3389/fcell.2022.871950",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
      "what": "The Cocktales 10 poster, design Bas de Beer",
      "credit": "Design: Bas de Beer, Cocktales 10, DDW 2026 press kit",
      "url": "https://app-api.ddw.nl/programme/3256/press-kit.zip",
      "card": false
     },
     {
-     "where": "Slide 2",
-     "what": "Lacalli (2022), Fig. 1A, photo T. C. Lacalli: the desmid Micrasterias rotata, a single cell whose edge branches in a Turing-type pattern",
-     "credit": "Lacalli (2022), cropped from Fig. 1A, CC BY",
-     "url": "https://doi.org/10.3389/fcell.2022.871950",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
+     "where": "Story 1",
      "what": "A juvenile semicircle angelfish (Pomacanthus semicirculatus), the genus whose skin stripes Kondo and Asai (1995) studied, the fish work Lacalli (2022) says gave Turing's theory a boost",
      "credit": "Photo: daan_hoffmann, iNaturalist, CC BY",
      "url": "https://www.inaturalist.org/observations/39076010",
      "card": false
     },
     {
-     "where": "Story 1",
-     "what": "The Cocktales 10 poster, design Bas de Beer: the DDW 2026 art event where Ralf Jacobs presented his embroidered ode to Alan Turing (press-kit image, whole)",
-     "credit": "Design: Bas de Beer, Cocktales 10, DDW 2026 press kit",
-     "url": "https://app-api.ddw.nl/programme/3256/press-kit.zip",
-     "card": false
-    },
-    {
      "where": "Story 2",
-     "what": "Lacalli (2022), Fig. 1A, photo T. C. Lacalli: the desmid Micrasterias rotata, a single cell whose edge branches in a Turing-type pattern",
-     "credit": "Lacalli (2022), cropped from Fig. 1A, CC BY",
+     "what": "Lacalli (2022), Fig. 1A and 1B, photos T. C. Lacalli: the desmid Micrasterias rotata, a single cell whose edge branches in a Turing-type pattern, and the shoot tip of the fern Psilotum nudum, forking again and again",
+     "credit": "Lacalli (2022), cropped from Fig. 1A and 1B, CC BY",
      "url": "https://doi.org/10.3389/fcell.2022.871950",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "A juvenile semicircle angelfish (Pomacanthus semicirculatus), the genus whose skin stripes Kondo and Asai (1995) studied, the fish work Lacalli (2022) says gave Turing's theory a boost",
-     "credit": "Photo: daan_hoffmann, iNaturalist, CC BY",
-     "url": "https://www.inaturalist.org/observations/39076010",
+     "what": "The Cocktales 10 poster, design Bas de Beer",
+     "credit": "Design: Bas de Beer, Cocktales 10, DDW 2026 press kit",
+     "url": "https://app-api.ddw.nl/programme/3256/press-kit.zip",
      "card": false
     }
    ],
