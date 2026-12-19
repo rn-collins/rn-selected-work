@@ -34207,9 +34207,9 @@
     },
     {
      "where": "Slide 5",
-     "what": "From the discussion of Zhu and colleagues' 2022 study",
-     "credit": "Text: Zhu, Feng and Culbertson (2022), Frontiers in Computer Science 4:826637, CC BY 4.0",
-     "url": "https://doi.org/10.3389/fcomp.2022.826637",
+     "what": "Löken et al. (2022), Fig 2A-B: spikes from one C-tactile unit in the peroneal nerve, in response to a fast brush stroke (A, 30 cm/s: a couple of impulses) and a slow brush stroke (B, 3 cm/s: a vigorous response); cropped to panels A and B and set at true size (1.0x) on white, nothing enlarged",
+     "credit": "Löken et al. (2022), Journal of Neurophysiology, cropped from Fig. 2A-B, CC BY",
+     "url": "https://doi.org/10.1152/jn.00310.2021",
      "card": false
     },
     {
@@ -117857,7 +117857,7 @@
      "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54901788724/"
     },
     {
-     "label": "Sound, Animated Reel (09:00): Sound: \"Last Days of Summer\" by Peter Rudenko, Free Music Archive / Internet Archive, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: A Clock in the Kingdom (CC0); Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
+     "label": "Sound, Animated Reel (09:00): Sound: \"Last Days of Summer\" by Peter Rudenko, Free Music Archive / Internet Archive, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Computer keyboard key: Michael Mol, \"Sounds of Typing\", Internet Archive, CC BY 3.0 US (https://archive.org/details/SoundsOfTyping); Book page turn: Patrick Lauser, \"Book sound effects\", Internet Archive, CC0 1.0 (https://archive.org/details/book-sound-effects); Telephone dial click: Patrick Lauser, \"Auldhame phone\", Internet Archive, CC0 1.0 (https://archive.org/details/phone-auldhame); Felt-tip pen: stephan, \"writing with feltpen\", PDSounds.org via Wikimedia Commons, public domain (https://commons.wikimedia.org/wiki/File:Writing_with_feltpen.ogg).",
      "url": "https://archive.org/details/Incomplete-12589"
     },
     {
@@ -135831,8 +135831,8 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chart drawn to scale for this post: one free fall on the clock and as remembered",
-     "credit": "Stetson et al. (2007), PLoS ONE",
+     "what": "Chart drawn to scale for this post: a fall people watched, as estimated (2.17 s), and their own fall, as recalled (2.96 s)",
+     "credit": "Chart: Ask a Neuroscientist, from Stetson et al. (2007) data",
      "url": "https://doi.org/10.1371/journal.pone.0001295",
      "card": false
     },
