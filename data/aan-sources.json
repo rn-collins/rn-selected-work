@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -132370,6 +132370,117 @@
      "file": "PSAW01-d3.csv"
     }
    ]
+  },
+  {
+   "slug": "mjbbodspine",
+   "date": "2026-12-21",
+   "time": "07:00 HST",
+   "id": "MJBBODSPINE",
+   "title": "Your neck has 7 bones. Why do textbooks give it 8 nerves?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Chaynes, P., Carfagna, L., Poinsignon, M., & De Barros, A. (2025). Sœmmerring's error: the root of the story. The C8 nerve is a misconception. A historical review and anatomical perspectives. Frontiers in Neuroanatomy, 19, 1568824 (CC BY 4.0)",
+     "url": "https://doi.org/10.3389/fnana.2025.1568824"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "A human spine with its ribs and hip bones, side view, in a case at BODIES The Exhibition, Luxor, Las Vegas, photographed on Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart drawn to scale from zero of the textbook count of spinal nerve pairs: neck 8, chest 12, lower back 5, sacrum 5, tailbone 1",
+     "credit": "Chart: Ask a Neuroscientist, from Chaynes et al. (2025)",
+     "url": "https://doi.org/10.3389/fnana.2025.1568824",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "The same spine from the front, with the rib cage above the hips, at BODIES The Exhibition, photographed on Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "The base of the spine and the hip bones from the side, at BODIES The Exhibition, photographed on Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    }
+   ],
+   "how_sure": "This is about how nerves are named, not a missing nerve. It's one group's historical and anatomical argument, and textbooks still say 8.",
+   "extra": {
+    "last_checked": "2026-12-18",
+    "start_here": {
+     "summary": [
+      "Your neck has 7 bones, but textbooks list 8 pairs of neck nerves among 31 pairs of spinal nerves in all.",
+      "The usual explanation is that the 8th neck nerve, C8, runs out between the last neck bone and the first chest bone, a numbering set in 1798.",
+      "In 2025, a team of anatomists argued that C8 doesn't exist and proposed 7 neck nerves and 2 at the tailbone, still 31 pairs in all."
+     ],
+     "how_sure": "early",
+     "how_sure_note": "This is about how the nerves are named, not about a missing nerve. It's one group's argument from history and anatomy, and textbooks have not changed.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "Textbooks count 31 pairs of spinal nerves: 8 in the neck, 12 in the chest, 5 in the lower back, 5 sacral and 1 at the tailbone.",
+      "source": "Chaynes et al. 2025",
+      "where": "Introduction",
+      "study": "historical review with anatomical perspectives"
+     },
+     {
+      "claim": "The usual answer is that the 8th neck nerve runs out between the last neck bone and the first chest bone, a numbering that goes back to Sœmmerring in 1798.",
+      "source": "Chaynes et al. 2025",
+      "where": "Introduction and historical review",
+      "study": "historical review"
+     },
+     {
+      "claim": "The authors argue that C8 doesn't exist and propose 7 neck nerves and 2 at the tailbone.",
+      "source": "Chaynes et al. 2025",
+      "where": "Conclusion",
+      "study": "one group's proposal"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Chaynes et al. 2025, Frontiers in Neuroanatomy",
+      "doi": "10.3389/fnana.2025.1568824",
+      "open_access": true,
+      "group": "review",
+      "note": "A historical review and anatomical argument from one team. It proposes a new way to number the nerves; it does not report a new dissection series."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Other anatomists may not accept the proposal, and textbooks still give 8 neck nerves.",
+      "source": "Chaynes et al. 2025",
+      "url": "https://doi.org/10.3389/fnana.2025.1568824"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Spinal nerve",
+      "plain": "A nerve that leaves the spinal cord through a gap between two bones of the spine. They come in left and right pairs."
+     },
+     {
+      "term": "C8",
+      "plain": "The 8th cervical (neck) nerve in the usual textbook count."
+     },
+     {
+      "term": "Cervical",
+      "plain": "To do with the neck."
+     }
+    ]
+   }
   },
   {
    "slug": "p172",
