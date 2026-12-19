@@ -14192,9 +14192,9 @@
     },
     {
      "where": "Story 1",
-     "what": "Max Klinger, A Couple on the Grass, An Embrace in a Landscape, 1879, etching, The Met 2021.16.2, cut to the couple from the 3214 x 2431 Open Access file (2420 x 1580)",
+     "what": "Max Klinger, Paar im Grase–Umarmung in einer Landschaft (A Couple on the Grass–An Embrace in a Landscape), 1879, pen and brown ink and pale brown wash (a drawing, not an etching), The Met 2021.16.2, cut to the couple from the 3214 x 2431 Open Access file (2420 x 1580)",
      "credit": "Max Klinger, A Couple on the Grass, The Metropolitan Museum of Art, Gift of Jacqueline Loewe Fowler, 2020 (public domain)",
-     "url": "https://wellcomecollection.org/works/wcx2k3gg",
+     "url": "https://www.metmuseum.org/art/collection/search/769197",
      "card": false
     },
     {
@@ -115726,8 +115726,8 @@
       "Classic heart rate variability biofeedback pairs live heart-rate feedback with slow breathing near six breaths a minute, and across 14 trials it eased depressive symptoms by a moderate amount.",
       "None of those trials could hide the treatment from participants, and a placebo-controlled breathing trial of 400 adults found slow breathing did no better than a matched placebo."
      ],
-     "how_sure": "mixed",
-     "how_sure_note": "Pooled trials point to benefit, but none was blinded, many were at risk of bias, and a well-controlled breathing trial found no difference; nothing has tested SoundSelf itself.",
+     "how_sure": "moderate",
+     "how_sure_note": "Many small trials agree, none blinded participants, and one blinded placebo trial of slow breathing found no extra effect (Fincham et al., 2023b).",
      "reading_minutes": 4
     },
     "claims": [
@@ -115895,22 +115895,16 @@
     "listen_watch": [],
     "charts": [
      {
-      "title": "Pace of breathing: usual against resonance (slide 3)",
+      "title": "Pace of breathing: usual against resonance (slide 2)",
       "csv": "chart-breathing-rates.csv",
       "source_table": "Lehrer and Gevirtz 2014, text on breathing rates and resonance",
       "file": "chart-breathing-rates.csv"
      },
      {
-      "title": "Depression, 14 trials: pooled effect and its ranges (slide 5)",
+      "title": "Depression, 14 trials: pooled effect and its ranges (slide 4)",
       "csv": "chart-depression-effect.csv",
       "source_table": "Pizzoli et al. 2021, Results",
       "file": "chart-depression-effect.csv"
-     },
-     {
-      "title": "Effect sizes, two analyses (slide 7)",
-      "csv": "chart-effect-sizes.csv",
-      "source_table": "Pizzoli et al. 2021, including Goessl et al. 2017 as reported",
-      "file": "chart-effect-sizes.csv"
      },
      {
       "title": "People in the 14 trials (Shorts cover)",
@@ -116066,16 +116060,12 @@
    },
    "chart_csvs": [
     {
-     "where": "Slide 3",
+     "where": "Slide 2",
      "file": "PDAW02-d1.csv"
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "file": "PDAW02-d2.csv"
-    },
-    {
-     "where": "Slide 7",
-     "file": "PDAW02-d3.csv"
     },
     {
      "where": "shorts cover",
@@ -120528,7 +120518,7 @@
     "start_here": {
      "summary": [
       "Being judged, with little control over how it goes, switches on two stress systems: heart rate rises within minutes, and the stress hormone cortisol peaks about 20 to 30 minutes after the start.",
-      "At real solo recitals, 39 music students' cortisol rose before they played and stayed up for at least 30 minutes after.",
+      "At real solo recitals, 39 music students' cortisol rose with the performance and stayed up for at least 30 minutes after; in the 24 women it was already up before they played.",
       "In 298 piano students in China, more stage anxiety went with lower expert ratings of their playing, partly through lower confidence and weaker attention control; it was one snapshot, so it shows a link, not a cause."
      ],
      "how_sure": "moderate",
@@ -120591,13 +120581,13 @@
       "study": "one cross-sectional study, 298 piano students"
      },
      {
-      "claim": "At solo recitals, 39 music students' cortisol rose before they played and stayed up for at least 30 minutes after.",
+      "claim": "At solo recitals, 39 music students' cortisol rose with the performance and stayed up for at least 30 minutes after; in the 24 women it was already up before they played.",
       "source": "Turan et al. 2022",
       "where": "Results and Discussion",
       "study": "one field study, 39 students, two recitals each"
      },
      {
-      "claim": "Five judges' averages were within 0.03 of each other on a 10-point scale.",
+      "claim": "Five judges' averages ran from 6.055 to 6.088 on a 10-point scale.",
       "source": "Sun and Zhou 2026",
       "where": "Method: performance rating (rater means 6.055 to 6.088)",
       "study": "one cross-sectional study, 298 piano students"
