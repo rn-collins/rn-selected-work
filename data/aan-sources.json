@@ -33798,6 +33798,7 @@
    "title": "When human overrides fall to nearly zero: automation bias as a warning sign",
    "origin": null,
    "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
    "research": [
     {
      "label": "Lyell D, Magrabi F, Raban MZ, Pont LG, Baysari MT, Day RO, Coiera E (2017), Automation bias in electronic prescribing, BMC Medical Informatics and Decision Making 17:28, doi 10.1186/s12911-017-0425-5 (abstract, PMC5356416)",
@@ -132586,6 +132587,286 @@
      {
       "term": "Cecum",
       "plain": "The pouch at the start of the large intestine; the appendix hangs from it."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjbbodorgans",
+   "date": "2026-12-15",
+   "time": "07:00 HST",
+   "id": "MJBBODORGANS",
+   "title": "How much of your blood goes to your liver and kidneys?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Popovic, D., Blagojevic, N., Dragasevic Vucicevic, S., Dragovic, M., Blagojevic, D., Glisic, T., Mijac, D., Stojkovic-Lalosevic, M., Filipovic, B., Bogdanovic, J., Bogdanovic, L., Nikolic, N., & Stojanovic, M. (2026). Heart-liver interactions: Pathophysiology and diagnosis of hypoxic hepatitis, congestive hepatopathy, and cirrhotic cardiomyopathy. Diagnostics, 16(19), 3126 (CC BY 4.0)",
+     "url": "https://doi.org/10.3390/diagnostics16193126"
+    },
+    {
+     "label": "Rahmani, S., Jafree, D. J., Lee, P. D., Tafforeau, P., Brunet, J., Nandanwar, S., Zhou, Y., Jacob, J., Bellier, A., Ackermann, M., Jonigk, D. D., Shipley, R. J., Long, D. A., & Walsh, C. L. (2025). Mapping the arterial vascular network in an intact human kidney using hierarchical phase-contrast tomography. npj Imaging, 3, 39 (CC BY 4.0)",
+     "url": "https://doi.org/10.1038/s44303-025-00090-2"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "The Dec 16 film's posted cover: a red cast of the blood vessels of two kidneys (placard 'Blood Vessels of Kidney', LBTL07.387), BODIES The Exhibition, Luxor, Las Vegas, photographed 2:38 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Dec 15 slideshow Reel frame (4 s): a cast of a liver and gallbladder's blood vessels and ducts, BODIES The Exhibition, photographed 2:53 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Dec 15 slideshow Reel frame (8 s): a real plastinated human liver with printed labels (placard 'Liver'), BODIES The Exhibition, photographed 2:47 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Dec 16 film frame (12 s): bars drawn from zero of the heart's output at rest, liver 20 to 25% (bar at the middle of its range) and kidneys up to 20%",
+     "credit": "Chart: Ask a Neuroscientist, from Popovic et al. (2026) and Rahmani et al. (2025) data",
+     "url": "https://doi.org/10.3390/diagnostics16193126",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Dec 16 film frame (28 s): bars drawn from zero of where the liver's blood comes from, portal vein 70 to 80% and hepatic artery 20 to 30% (bars at the middle of each range)",
+     "credit": "Chart: Ask a Neuroscientist, from Popovic et al. (2026) data",
+     "url": "https://doi.org/10.3390/diagnostics16193126",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
+     "what": "Dec 15 slideshow Reel frame (20 s): a preserved aorta with both kidneys, BODIES The Exhibition, photographed 2:38 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 7",
+     "what": "The Dec 15 slideshow Reel's posted cover (25.5 s): a heart kept as a cast of its own blood vessels, in red, blue and yellow, BODIES The Exhibition, photographed 2:54 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 8",
+     "what": "Dec 15 slideshow Reel frame (28 s): a plastinated human heart with labels on its coronary arteries and right ventricle, BODIES The Exhibition, photographed 2:58 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    }
+   ],
+   "how_sure": "The liver numbers are standard ranges from a review. The kidney map comes from one man's kidney, and the filter count is an estimate.",
+   "extra": {
+    "last_checked": "2026-12-19",
+    "start_here": {
+     "summary": [
+      "Your liver gets about 20 to 25% of the blood your heart pumps.",
+      "About 70 to 80% of the liver's blood comes up the portal vein from the organs in your belly; the other 20 to 30%, oxygen-rich, comes through the hepatic artery.",
+      "Your kidneys are about 1% of your body weight but get up to 20% of the blood your heart pumps. In one donor's kidney, scientists traced 10,190 arteries."
+     ],
+     "how_sure": "moderate",
+     "how_sure_note": "The blood-flow shares are standard ranges quoted in a review and a kidney imaging paper, not measurements of you. The kidney map comes from one man's kidney, and the filter count is an estimate.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "The liver receives about 20 to 25% of cardiac output.",
+      "source": "Popovic et al. 2026",
+      "where": "Section 3.2",
+      "study": "narrative review"
+     },
+     {
+      "claim": "The portal vein brings oxygen-poor blood from the abdominal organs and supplies about 70 to 80% of the liver's blood flow; the hepatic artery supplies the other 20 to 30%, oxygen-rich.",
+      "source": "Popovic et al. 2026",
+      "where": "Section 3.2",
+      "study": "narrative review"
+     },
+     {
+      "claim": "The kidneys are about 1% of body weight but receive up to 20% of cardiac output.",
+      "source": "Rahmani et al. 2025",
+      "where": "Introduction",
+      "study": "imaging study background"
+     },
+     {
+      "claim": "In one intact kidney from a 63-year-old man, 10,190 arteries were traced and about 1.2 million glomeruli estimated.",
+      "source": "Rahmani et al. 2025",
+      "where": "Results",
+      "study": "one donor kidney"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Popovic et al. 2026, Diagnostics",
+      "doi": "10.3390/diagnostics16193126",
+      "open_access": true,
+      "group": "review",
+      "note": "A review of how the heart and liver affect each other; the blood-flow shares are textbook ranges it quotes."
+     },
+     {
+      "source": "Rahmani et al. 2025, npj Imaging",
+      "doi": "10.1038/s44303-025-00090-2",
+      "open_access": true,
+      "group": "primary",
+      "note": "X-ray imaging of one whole donor kidney at several scales, used to map its artery tree."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The kidney map is from one man's kidney, and the 1.2 million filters is an extrapolated estimate.",
+      "source": "Rahmani et al. 2025",
+      "url": "https://doi.org/10.1038/s44303-025-00090-2"
+     },
+     {
+      "point": "Blood-flow shares change with exercise, meals and illness; these are typical values at rest.",
+      "source": "Popovic et al. 2026",
+      "url": "https://doi.org/10.3390/diagnostics16193126"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Cardiac output",
+      "plain": "How much blood your heart pumps in a minute."
+     },
+     {
+      "term": "Portal vein",
+      "plain": "The vein that carries blood from the stomach, gut, spleen and pancreas to the liver."
+     },
+     {
+      "term": "Hepatic artery",
+      "plain": "The artery that brings oxygen-rich blood to the liver."
+     },
+     {
+      "term": "Glomerulus",
+      "plain": "One of the kidney's tiny filters, a knot of small blood vessels."
+     },
+     {
+      "term": "Plastination",
+      "plain": "A way of preserving body parts by replacing their water and fat with plastic."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjsci03",
+   "date": "2026-12-17",
+   "time": "13:30 HST",
+   "id": "MJSCI03",
+   "title": "Does lugging a heavy bag mess with your focus?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Eddy, M. D., Hasselquist, L., Giles, G., Hayes, J. F., Howe, J., Rourke, J., Coyne, M., O'Donovan, M., Batty, J., Brunyé, T. T., & Mahoney, C. R. (2015). The effects of load carriage and physical fatigue on cognitive performance. PLOS ONE, 10(7), e0130817 (CC0)",
+     "url": "https://doi.org/10.1371/journal.pone.0130817"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "The posted film's cover frame (1.0 s): the title question over a column chart drawn from zero of wrong presses on hold-back trials, 9.7% with no load and 19% with a 40 kg load",
+     "credit": "Chart: Ask a Neuroscientist, from Eddy et al. (2015) data",
+     "url": "https://doi.org/10.1371/journal.pone.0130817",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame at 6.0 s: a bar from 0 to 100% showing the 40 kg pack as 48.6% of body weight, the average of the 10 men",
+     "credit": "Chart: Ask a Neuroscientist, from Eddy et al. (2015) data",
+     "url": "https://doi.org/10.1371/journal.pone.0130817",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame at 22.5 s: horizontal bars drawn from zero of the time to spot a visual target in hour two, 866 ms with no load and 908 ms with 40 kg",
+     "credit": "Chart: Ask a Neuroscientist, from Eddy et al. (2015) data",
+     "url": "https://doi.org/10.1371/journal.pone.0130817",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame at 29.0 s: the 40 kg pack as 48.6% of body weight on average, with the range across the 10 men, 38.7% to 56.8%",
+     "credit": "Chart: Ask a Neuroscientist, from Eddy et al. (2015) data",
+     "url": "https://doi.org/10.1371/journal.pone.0130817",
+     "card": false
+    }
+   ],
+   "how_sure": "One small study of 10 young men, and 40 kg is way more than a suitcase. Nobody tested a travel bag.",
+   "extra": {
+    "last_checked": "2026-12-19",
+    "start_here": {
+     "summary": [
+      "In a 2015 study, 10 male soldiers walked 2 hours on a treadmill on four separate days, some days with nothing and some carrying 40 kg, about half their body weight.",
+      "With the load, they hit the button by mistake on 19% of the listening trials where they should have held back, vs 9.7% without.",
+      "In hour two, spotting a visual target took 908 ms with the load and 866 ms without, a gap of 42 ms."
+     ],
+     "how_sure": "early",
+     "how_sure_note": "It's one small study of 10 young men carrying 40 kg, way more than a suitcase. Nobody tested a travel bag.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "10 male soldiers walked 2 hours on a treadmill on four test days, with no load or with 40 kg, 48.6% of their body weight on average (range 38.7% to 56.8%).",
+      "source": "Eddy et al. 2015",
+      "where": "Methods",
+      "study": "within-subject lab study, 10 people"
+     },
+     {
+      "claim": "With the load, false alarms on the go/no-go listening task were 19% of no-go trials, vs 9.7% without.",
+      "source": "Eddy et al. 2015",
+      "where": "Results, auditory go/no-go task; Fig 4",
+      "study": "10 people"
+     },
+     {
+      "claim": "In hour two, the time to spot a visual target was 908 ms with the load and 866 ms without.",
+      "source": "Eddy et al. 2015",
+      "where": "Results, visual target detection task",
+      "study": "10 people"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Eddy et al. 2015, PLOS ONE",
+      "doi": "10.1371/journal.pone.0130817",
+      "open_access": true,
+      "group": "primary",
+      "note": "A small US Army lab study: the same 10 soldiers walked with and without a 40 kg load while doing a listening task and a visual task."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Ten young men carrying 40 kg on a treadmill may not tell you much about a travel bag or about other people.",
+      "source": "Eddy et al. 2015",
+      "url": "https://doi.org/10.1371/journal.pone.0130817"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Go/no-go task",
+      "plain": "A test where you press a button for one signal and hold back for another."
+     },
+     {
+      "term": "False alarm",
+      "plain": "Pressing when you should have held back."
+     },
+     {
+      "term": "ms",
+      "plain": "Milliseconds, thousandths of a second."
      }
     ]
    }
