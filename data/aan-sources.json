@@ -34152,6 +34152,10 @@
     {
      "label": "Ackerley, R., et al. (2014). Human C-tactile afferents are tuned to the temperature of a skin-stroking caress. Journal of Neuroscience, 34(8), 2879-2883 (full text read Oct 28, 2026, PMC3931502; facts only)",
      "url": "https://doi.org/10.1523/JNEUROSCI.2847-13.2014"
+    },
+    {
+     "label": "Löken LS, Backlund Wasling H, Olausson H, McGlone F, Wessberg J (2022), A topographical and physiological exploration of C-tactile afferents and their response to menthol and histamine, Journal of Neurophysiology 127(2):463-473 (full text read Dec 19, 2026, PMC9190740, CC BY)",
+     "url": "https://doi.org/10.1152/jn.00310.2021"
     }
    ],
    "other": [
@@ -34283,13 +34287,13 @@
       "study": "one lab study, 20 adults, recorded gestures replayed at five speeds"
      },
      {
-      "claim": "Skin nerve fibres called C-tactiles respond most to stroking at about 1 to 10 cm/s.",
-      "source": "Zhu, X., Feng, T., & Culbertson, H. (2022). Understanding the effect of speed on human emotion perception in mediated social touch using voice coil actuators. Frontiers in Computer Science, 4, 826637 (full text read by FNM)",
-      "where": "Introduction, citing Löken et al. (2009)",
-      "study": "background statement in a lab study"
+      "claim": "Skin nerve fibres called C-tactiles fire hard to a slow stroke of about 3 centimeters per second and only a few times to a fast one.",
+      "source": "Löken, L. S., Backlund Wasling, H., Olausson, H., McGlone, F., & Wessberg, J. (2022). A topographical and physiological exploration of C-tactile afferents and their response to menthol and histamine. Journal of Neurophysiology, 127(2), 463-473. https://doi.org/10.1152/jn.00310.2021 (full text read Dec 19, 2026, PMC9190740, CC BY)",
+      "where": "Results: 'A fast brush stroke (30 cm/s, Fig. 2A) typically only evokes a couple of impulses in these units, whereas a slow brush stroke (3 cm/s, Fig. 2B) typically evokes a vigorous response.'",
+      "study": "one microneurography study, 39 C-tactile units in arm and leg nerves (replaces Zhu et al.'s 1 to 10 cm/s, which was their background citation of Löken et al., 2009, Dec 19, 2026)"
      },
      {
-      "claim": "C-tactiles fire most to slow stroking near 3 cm/s at skin temperature, but they were recorded in hairy forearm skin; a palm holding an object is untested.",
+      "claim": "C-tactiles fire most to slow stroking at skin temperature, but they were recorded in hairy forearm skin; a palm holding an object is untested.",
       "source": "Ackerley, R., et al. (2014). Human C-tactile afferents are tuned to the temperature of a skin-stroking caress. Journal of Neuroscience, 34(8), 2879-2883 (full text read Oct 28, 2026, PMC3931502; facts only)",
       "where": "Results and Discussion (20 CT fibres; probe at 0.3 to 30 cm/s and 18, 32 and 42 C)",
       "study": "one microneurography study, 20 volunteers, plus ratings from 30 others"
@@ -44339,7 +44343,7 @@
       "doi": "https://doi.org/10.1093/sleep/zsad253",
       "open_access": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782501/",
       "group": "primary",
-      "note": "Scored sleep regularity from a week of wrist tracker data in 60,977 UK Biobank adults; over 6.3 years, the more regular four fifths had 20% to 48% lower risk of death, and regularity outpredicted duration. Limits the authors list: one week of data, an older, mostly white sample, covariates measured years earlier, and correlational design.",
+      "note": "Scored sleep regularity from a week of wrist tracker data in 60,977 UK Biobank adults; over 6.3 years, the more regular four fifths had a 20% to 30% lower risk of death than the least regular fifth after full adjustment (Table 2; 28% to 48% in the minimally adjusted model, so the abstract gives 20% to 48%), and regularity outpredicted duration. Limits the authors list: one week of data, an older, mostly white sample, covariates measured years earlier, and correlational design.",
       "funding": "not stated in the article (full text read Nov 20, 2026)",
       "conflicts": "AJKP and SWC have received research funding from Delos and Versalux and are co-founders and co-directors of Circadian Health Innovations PTY LTD; SWC has also received research funding from Beacon Lighting and has consulted for Dyson. Nonfinancial disclosure: none."
      },
@@ -45254,6 +45258,10 @@
     {
      "label": "Ackerley R, Backlund Wasling H, Liljencrantz J, Olausson H, Johnson RD, Wessberg J (2014), Human C-tactile afferents are tuned to the temperature of a skin-stroking caress, Journal of Neuroscience 34(8):2879-2883 (full text read Oct 30, 2026, University of Gothenburg repository PDF gup.ub.gu.se/file/127425 and Europe PMC PMC3931502; facts only)",
      "url": "https://doi.org/10.1523/JNEUROSCI.2847-13.2014"
+    },
+    {
+     "label": "Löken LS, Backlund Wasling H, Olausson H, McGlone F, Wessberg J (2022), A topographical and physiological exploration of C-tactile afferents and their response to menthol and histamine, Journal of Neurophysiology 127(2):463-473 (full text read Dec 19, 2026, PMC9190740, CC BY)",
+     "url": "https://doi.org/10.1152/jn.00310.2021"
     },
     {
      "label": "Ackerley, Saar et al. 2014, Front. Behav. Neurosci. 8:34 (CC BY)",
