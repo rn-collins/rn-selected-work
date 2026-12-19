@@ -2139,8 +2139,8 @@
       "In lab tests across three experiments, people remembered art they photographed or screenshotted worse than art they only looked at, and screenshots hurt memory most.",
       "Surveys and interviews link keeping too many files to stress and emotional security, and brain research shows that forgetting is an active process, mostly studied in flies."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The photo and screenshot cost is repeated across several labs, but other studies find no cost or a gain under some conditions, and the hoarding studies are single surveys and interviews.",
+     "how_sure": "early",
+     "how_sure_note": "Moderate for the photo-taking cost (three experiments here, and it repeats earlier work, though one earlier study found the opposite); early for screenshots being worst (one lab, two experiments, students, art on screens).",
      "reading_minutes": 6
     },
     "claims": [
@@ -7180,7 +7180,7 @@
       "Golgi and Cajal shared the 1906 Nobel Prize and defended opposite views in their lectures; the electron microscope showed the gap between cells in the 1950s."
      ],
      "how_sure": "strong",
-     "how_sure_note": "Scientists have known for decades that the nervous system is made of separate cells; the electron microscope has shown it directly since the 1950s. One exception: at electrical synapses (gap junctions) some cells are joined directly. The Berlin story rests on one witness writing years later.",
+     "how_sure_note": "The gap has been measured directly with electron microscopes since the 1950s.",
      "reading_minutes": 3
     },
     "claims": [
@@ -13300,8 +13300,8 @@
       "Ten food experts met over a workshop dinner and built quick, rough prototypes the team calls magical elements.",
       "A 2025 Canadian survey of 1,500 people shows why: most allergic diners felt restaurants underestimate allergies, and most restaurant reactions happened even though staff had been told."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "One large survey of 1,500 people in Canada, with self-reported answers; the patient-group sample was drawn from a patient organization and is not representative of all allergic diners.",
+     "how_sure": "early",
+     "how_sure_note": "One large survey, self-reported, and the 82% and 91% come from members of a patient group, who may differ from other allergic diners (the general sample gave 71% and 70%).",
      "reading_minutes": 4
     },
     "claims": [
@@ -14221,8 +14221,8 @@
       "In two people who had lost their fast touch nerves, soft brushing still felt pleasant, and only the back of the insular cortex lit up.",
       "Hugs go with calmer body measures and, in one study of 404 adults, a lower risk of infection after a cold virus, but these are links, not proof that hugs cause the change."
      ],
-     "how_sure": "low to moderate",
-     "how_sure_note": "The C-tactile tuning comes from careful lab recordings, but the brain finding rests on two patients, the hug and body-measure links are correlational, and the 2024 meta-analysis warns of small-study bias and no blinding.",
+     "how_sure": "early",
+     "how_sure_note": "Moderate for touch helping (137 studies, with small-study bias); early for hugs and colds (one observational study of 404 adults).",
      "reading_minutes": 4
     },
     "claims": [
@@ -14597,7 +14597,7 @@
       "The light sensor is phytochrome, the plant's response to a night break rises and falls on a daily rhythm, and temperature shifts the timing in poinsettias."
      ],
      "how_sure": "strong",
-     "how_sure_note": "Night length and the night break have been shown in many plants for about a century; how plants actually keep the count is still debated, as the 2025 review says.",
+     "how_sure_note": "Night-break and red/far-red results have been repeated for decades; only the clock model behind them is still argued.",
      "reading_minutes": 3
     },
     "claims": [
@@ -15373,7 +15373,7 @@
       "The lab idea of willpower running out has also weakened: a 36-lab test found an effect of d = 0.06 that was not significant, and a large nurse study found no decision fatigue."
      ],
      "how_sure": "mixed",
-     "how_sure_note": "The drop is in the data, but why it happened is still debated, and the willpower idea behind it failed a large replication.",
+     "how_sure_note": "The drop is in the data; whether hunger or fatigue causes it is disputed.",
      "reading_minutes": 5
     },
     "claims": [
@@ -15830,11 +15830,11 @@
     "start_here": {
      "summary": [
       "A popular garden claim says soil microbes, even the dirt under your nails, help make serotonin; it traces to a 2007 study that injected killed soil bacteria into mice.",
-      "In those mice a small group of their own serotonin neurons became more active and serotonin turnover rose in one front brain area; treated mice were less still in a swim test at 12 hours, but not at 36.",
+      "In those mice a small group of their own serotonin neurons became more active and serotonin rose in two front brain areas, and its breakdown product in one; treated mice were less still in a swim test at 12 hours, but not at 36.",
       "No human study shows soil microbes lift mood over time; small single-session soil studies exist, and gardening itself is linked to better mood in a 2017 review."
      ],
      "how_sure": "early",
-     "how_sure_note": "The serotonin finding comes from mice given injected killed bacteria; human evidence is limited to single sessions, and the gardening review cannot separate microbes from the activity.",
+     "how_sure_note": "One mouse study with injected, killed bacteria and one small single-session human study; the gardening review (strong for gardening itself) did not test microbes.",
      "reading_minutes": 4
     },
     "claims": [
@@ -15851,7 +15851,7 @@
       "study": "mouse experiments"
      },
      {
-      "claim": "Serotonin turnover rose in one front area of the mouse brain, measured 12 hours after the last injection.",
+      "claim": "Serotonin rose in two front areas of the mouse brain (prelimbic and infralimbic), and its breakdown product in one, measured 12 hours after the last injection.",
       "source": "Lowry et al. 2007",
       "where": "Fig. 4 (medial prefrontal cortex)",
       "study": "mouse experiments"
@@ -16290,7 +16290,7 @@
       "A slow brain signal builds before self-paced movements, but scans and recordings show where and when activity changes; none of these studies reads what a person is thinking."
      ],
      "how_sure": "mixed",
-     "how_sure_note": "The scan findings come from small studies, REBUS is an untested hypothesis, and the meaning of the readiness potential is still argued over.",
+     "how_sure_note": "The readiness-potential reading is contested between models; the psilocybin scan result is one small 2012 study (15 and 15).",
      "reading_minutes": 5
     },
     "claims": [
@@ -17233,7 +17233,7 @@
       "The study is large and careful but it is one team's work, and it did not test how far away a lamp starts to pull insects in."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "Field videos, lab tracking and a model agree within one study; no failed replication or formal reply turned up among 100 citing papers screened in November 2026, and the range of the effect is untested.",
+     "how_sure_note": "One study, but 3D tracking in the lab and the field across several insect groups; the authors did not test how far a light draws insects in.",
      "reading_minutes": 6
     },
     "claims": [
@@ -17619,7 +17619,7 @@
       "In a 2013 study of 20 men, the network quieted less than usual after THC during a focus task, and scores fell; no study has tested meditation and THC together."
      ],
      "how_sure": "early",
-     "how_sure_note": "Both key studies are small, the meditation study compared two groups once, and later THC studies at rest disagree with each other.",
+     "how_sure_note": "Two small studies (12 vs 12, and 20 men), one a single comparison, the other a single lab session; no study tested the two together.",
      "reading_minutes": 5
     },
     "claims": [
@@ -18047,8 +18047,8 @@
       "Earlier work reported in a 2021 wool review put the threshold at fibre ends that push with about 0.74 millinewtons, and found that moist skin makes the nerve response stronger.",
       "At DDW 2026, Lilian Marie Furrer felted discarded Austrian wool straight into objects with a CNC machine and a robot; no one has measured whether felting changes prickle."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The prickle science is decades old and well replicated in wool research, but it reaches this post through one review written by wool scientists, and felted objects were never tested.",
+     "how_sure": "strong",
+     "how_sure_note": "Strong for fiber diameter and prickle (decades of wearer trials, reviewed); whether felting tames the prickle is untested, as the caption says.",
      "reading_minutes": 4
     },
     "claims": [
@@ -18344,8 +18344,8 @@
       "Soil is harder: the EPA says plant cleanup may take several years and mostly reaches the top foot, and the pollution leaves only when the plants are harvested and handled as waste.",
       "Results vary by plant and place; in a 12-hour test with local soil and well water on the Navajo Nation, 13 sunflower seedlings did not lower arsenic or uranium."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "Uptake is well documented in lab and pilot tests, but field cleanup of soil is slow and site-specific, and the EPA called the Chernobyl method pilot scale.",
+     "how_sure": "early",
+     "how_sure_note": "Water tests and one pilot pond worked; soil cleanup is slow and the one direct soil test was small and short.",
      "reading_minutes": 4
     },
     "claims": [
@@ -18694,8 +18694,8 @@
       "Part of that colour is made by you: three cone types in the eye send signals that are compared in pairs, and in monkey visual cortex those pairs combine in patches that prefer particular hues.",
       "Moving helps too: in a study of 9 students, image motion made surfaces look glossier, and motion matched to their own head movement more so."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "Scientists agree on how cones and opponent signals work; the cortex finding comes from one imaging study in seven monkeys, and the gloss result from one small study.",
+     "how_sure": "early",
+     "how_sure_note": "Early for the brain part (one imaging study in anesthetized monkeys) and for the motion part (9 people); the three cone types themselves are long established.",
      "reading_minutes": 4
     },
     "claims": [
@@ -19456,8 +19456,8 @@
       "Each bird responded to a fixed number of neighbors, 6.5 on average, however near or far, rather than to every bird within a set distance.",
       "In the team's computer model of a predator attack, that rule left far fewer stragglers (5 percent of the pieces against 43 percent), but that part is a simulation, not real birds."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The 3D measurements are careful and the result is clear, but they come from 10 flocks over one roost in one winter, and the reasons given are the authors' interpretation and a simulation.",
+     "how_sure": "early",
+     "how_sure_note": "One study, 10 flocks, one roost, one winter, though later work has built on it.",
      "reading_minutes": 6
     },
     "claims": [
@@ -19630,7 +19630,7 @@
       "A 2026 scoping review of 34 evidence sources reports that children often give AI relationship-like qualities and that no study showed AI can safely replace human relationships."
      ],
      "how_sure": "early",
-     "how_sure_note": "The robot study is one lab study with a remotely operated robot, the voice assistant study is known here only through later papers, and the 2026 review could be read only as an abstract.",
+     "how_sure_note": "One 2012 lab study of 90 children, and a 2026 review that calls the evidence varied and mostly short-term.",
      "reading_minutes": 5
     },
     "claims": [
@@ -20522,7 +20522,7 @@
       "So short mindfulness courses have not been shown to change brain structure; effects on brain function, and of much longer practice, are still open questions."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "The early gains came from small, non-randomized samples, and the two large randomized trials agree on no structural change from short courses.",
+     "how_sure_note": "Moderate that an eight-week course doesn't change gray matter (two large randomized trials agree; one small early study said it did).",
      "reading_minutes": 4
     },
     "claims": [
@@ -21509,7 +21509,7 @@
       "It is one study of one community; later pooled data agree on the Hadza, while other studies argue that energy use keeps rising with activity in some groups."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "The method is well validated and a 2025 pooled study repeated the Hadza result, but the sample is small, resting energy was estimated, and how firm the limit is remains disputed.",
+     "how_sure_note": "A gold-standard energy method, but one study of 30 adults.",
      "reading_minutes": 3
     },
     "claims": [
@@ -115727,7 +115727,7 @@
       "None of those trials could hide the treatment from participants, and a placebo-controlled breathing trial of 400 adults found slow breathing did no better than a matched placebo."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "Many small trials agree, none blinded participants, and one blinded placebo trial of slow breathing found no extra effect (Fincham et al., 2023b).",
+     "how_sure_note": "Many small trials agree, none blinded participants, and one blinded placebo trial of slow breathing found no extra effect.",
      "reading_minutes": 4
     },
     "claims": [
@@ -116174,7 +116174,7 @@
       "The supplement maker funded the trial, two authors profit from the program, and a 2026 Yale reanalysis of the public data with 12 clocks did not confirm the result."
      ],
      "how_sure": "early",
-     "how_sure_note": "One small pilot trial with one clock, corrected once, funded by an interested company, and not confirmed when other researchers reanalysed its data.",
+     "how_sure_note": "One small, supplement-maker-funded pilot, one clock, and a reanalysis that did not reproduce the drop.",
      "reading_minutes": 4
     },
     "claims": [
@@ -116575,8 +116575,8 @@
       "A 2022 review says the idea got a boost from fish skin and digit patterns, while fruit fly stripes turned out to use a different, step-by-step genetic mechanism.",
       "The review also argues that brain wiring may be where Turing's ideas matter most, which is still a proposal."
      ],
-     "how_sure": "mixed",
-     "how_sure_note": "Turing-type patterning is well supported for some animal patterns and ruled out for others, and the brain idea is one author's proposal.",
+     "how_sure": "early",
+     "how_sure_note": "Moderate for skin patterns in fish (a review of many studies); early for brain wiring, which is a proposal.",
      "reading_minutes": 4
     },
     "claims": [
@@ -116910,7 +116910,7 @@
       "Gamers did not, on average, underestimate how long they had played, and the one tested clock reminder, a pop-up in online blackjack, made no difference."
      ],
      "how_sure": "early",
-     "how_sure_note": "The clock claim is untested; the related studies are small, tested gamblers or gamers rather than casino visitors, and several come from one lab.",
+     "how_sure_note": "Small studies of gamblers and gamers; the clock claim itself is untested.",
      "reading_minutes": 4
     },
     "claims": [
@@ -117316,8 +117316,8 @@
       "In 5,907 US adults over 70, scores on naming objects barely moved from 2004 to 2012, while naming the President and Vice President fell from 1.75 to 1.49 out of 2.",
       "Linking a face to a name is arbitrary, which makes it demanding, and the front of the temporal lobes plays a part in recalling names."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The survey is large and the gap between names and objects is long known, but it used only two items of each kind and the names changed after the 2008 election.",
+     "how_sure": "early",
+     "how_sure_note": "Moderate for names slipping faster than object words (one large 8-year panel, but only two items of each kind); early for the brain-stimulation finding (14 people).",
      "reading_minutes": 4
     },
     "claims": [
@@ -117677,8 +117677,8 @@
       "Caffeine is one: it blocks A1 and A2A adenosine receptors, so adenosine, which helps make you feel sleepy, cannot act there.",
       "In 5 people with Parkinson's disease, PET scans after coffee showed caffeine occupying 52% to 69% of striatal A2A receptors."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "Caffeine blocking adenosine receptors is well established in reviews; the receptor-occupancy figure comes from one small PET study of 5 people with Parkinson's disease and no separate control group.",
+     "how_sure": "early",
+     "how_sure_note": "Strong for caffeine blocking adenosine receptors (structures and decades of pharmacology); early for the occupancy numbers (5 people with Parkinson's disease).",
      "reading_minutes": 6
     },
     "claims": [
@@ -118285,7 +118285,7 @@
       "In a survey of 1,078 office workers, most named lost concentration as the main effect of colleagues' chatter; no study here measured a trade show hall."
      ],
      "how_sure": "early",
-     "how_sure_note": "The memory cost of background speech is an old, often repeated finding, but the clarity result here rests on one study of 22 people and the office numbers are self-report.",
+     "how_sure_note": "Early for the lab result (one study, 22 people); moderate for open-plan sick leave (five observational studies, all Scandinavian).",
      "reading_minutes": 4
     },
     "claims": [
@@ -118715,7 +118715,7 @@
       "Adding a second task to walking has a cost: in small studies, a hand task slowed 12 young adults by 15 percent, and harder memory tasks worsened both walking and answers."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "The exercise effects come from large meta-analyses but are small and vary a lot; the dual-task costs come from small single studies.",
+     "how_sure_note": "Large reviews agree one bout of exercise gives a small lift and walking alone shows no clear effect; the costs of a second task come from small single studies.",
      "reading_minutes": 4
     },
     "claims": [
@@ -119076,8 +119076,8 @@
       "In one lab, 17 students who usually nap skipped their nap; bright bluish light cut their sleepiness and helped working memory, though a nap helped more on some measures.",
       "In a second lab, bluish and reddish office light shifted brain waves toward alertness in 20 men, but sleepiness and scores did not beat normal office light."
      ],
-     "how_sure": "mixed",
-     "how_sure_note": "Two small lab studies with different lights point in different directions, and reviews of daytime light find small, uneven effects.",
+     "how_sure": "early",
+     "how_sure_note": "Two small lab studies with different lights, people and tasks, and they disagree on whether light helps scores.",
      "reading_minutes": 4
     },
     "claims": [
@@ -119461,7 +119461,7 @@
       "A 2011 review found little evidence that everyday dehydration harms thinking in healthy young adults; the steadiest results come from children given a drink of water."
      ],
      "how_sure": "mixed",
-     "how_sure_note": "Studies in adults disagree, are small and are hard to blind, and the one primary study here had 12 men, no control group and a practice effect.",
+     "how_sure_note": "Few adult studies, most add heat or exercise; the steadiest results are in children; the 36-hour study is small, uncontrolled and industry-funded.",
      "reading_minutes": 4
     },
     "claims": [
@@ -119906,8 +119906,8 @@
       "The serotonin transporter carries serotonin from the synapse back into the sending cell, which ends the signal (UniProt; Yang & Gouaux, 2021).",
       "Its structures show one helix swinging outward to open a path for serotonin into the cell; a second serotonin stays bound at a side site."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The definition and the transporter's job come from UniProt; the shape change comes from one cryo-EM study, and its idea that the side-site serotonin starts the next round is the authors' hypothesis.",
+     "how_sure": "early",
+     "how_sure_note": "Strong for what the structures show (cryo-EM at 3.1 to 3.9 angstroms, several states), early for how it runs in a living brain.",
      "reading_minutes": 6
     },
     "claims": [
@@ -120128,8 +120128,8 @@
       "A long record of studies shows that a drink's colour can change which flavour people name: a cherry drink dyed green was called lime by 26% of tasters.",
       "In one 2020 study, a headset changed only how far light and dark spread across a cake, and 13 students rated the same cake less moist and less delicious; sweetness did not change."
      ],
-     "how_sure": "mixed",
-     "how_sure_note": "Colour's pull on naming a flavour has been shown many times; the contrast study is two small experiments of 13 students with small effects that have not been repeated.",
+     "how_sure": "early",
+     "how_sure_note": "Strong that color changes which flavor people name; early for contrast and texture (one small study, small effects).",
      "reading_minutes": 4
     },
     "claims": [
@@ -120521,8 +120521,8 @@
       "At real solo recitals, 39 music students' cortisol rose with the performance and stayed up for at least 30 minutes after; in the 24 women it was already up before they played.",
       "In 298 piano students in China, more stage anxiety went with lower expert ratings of their playing, partly through lower confidence and weaker attention control; it was one snapshot, so it shows a link, not a cause."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The lab stress response is well studied across many experiments; the link between stage anxiety and rated playing comes from one cross-sectional study in one province.",
+     "how_sure": "early",
+     "how_sure_note": "Strong that being judged raises heart rate and cortisol; early for the anxiety-to-score link (one cross-sectional study in one province).",
      "reading_minutes": 4
     },
     "claims": [
@@ -132417,7 +132417,7 @@
       "In 2025, a team of anatomists argued that C8 doesn't exist and proposed 7 neck nerves and 2 at the tailbone, still 31 pairs in all."
      ],
      "how_sure": "early",
-     "how_sure_note": "This is about how the nerves are named, not about a missing nerve. It's one group's argument from history and anatomy, and textbooks have not changed.",
+     "how_sure_note": "The anatomy itself is not in doubt; renaming C8 is one group's proposal and textbooks have not changed.",
      "reading_minutes": 2
     },
     "claims": [
@@ -132535,7 +132535,7 @@
       "The small intestine took 3.3 to 5.7 hours, and the stomach took 2.4 to 3.5 hours to empty after a meal."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "These are the lowest and highest values reported across many studies of healthy adults, with no pooled average. They moved with how each study was run, so yours can be different.",
+     "how_sure_note": "Many studies agree on the ranges, but they shift with how each study was run, especially for the stomach.",
      "reading_minutes": 2
     },
     "claims": [
