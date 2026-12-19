@@ -2391,7 +2391,7 @@
      {
       "kind": "figure",
       "title": "Berry, Guhle and Davis (2024), Molecular Psychiatry, Fig. 6",
-      "what": "Figure 6 (Berry, Guhle and Davis, 2024): active forgetting at the network level, a connection between existing memory cells pruned by a modulatory neuron and microglia while neurogenesis adds a new cell's link.",
+      "what": "A diagram of active forgetting: a modulatory neuron and immune cells called microglia cut a link between two existing memory cells, while a newborn neuron adds a new link.",
       "file": "47-berry-fig6.jpg",
       "credit": "Berry, Guhle and Davis (2024), Molecular Psychiatry, Fig. 6, CC BY 4.0",
       "licence": "CC BY 4.0",
@@ -7410,7 +7410,7 @@
      {
       "kind": "image",
       "title": "S. Ramón y Cajal (1889), Plate XVIII; Biodiversity Heritage Library via Internet Archive",
-      "what": "Cajal's own drawings, Plate XVIII (printed 'Taf. XVIII'; Fig. 1 to 4), 'Cervelet des Mammifères', from his 1889 French article: cells and fibers of the mammalian cerebellum (plate printed sideways, shown turned upright).",
+      "what": "Cajal's own 1889 drawings of the cells and fibres of the mammalian cerebellum, from his French article 'Cervelet des Mammifères' (Plate XVIII).",
       "file": "TL01-cajal1889-plate-XVIII.jpg",
       "credit": "S. Ramón y Cajal (1889), Plate XVIII; Biodiversity Heritage Library via Internet Archive, public domain",
       "licence": "public domain",
@@ -7421,7 +7421,7 @@
      {
       "kind": "figure",
       "title": "S. Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
-      "what": "Cajal's own side-by-side schematic, Fig. 9 of Recuerdos de mi vida (Madrid, 1923): (I) Golgi's conception of the spinal cord with a diffuse interstitial network, (II) the result of Cajal's own investigations, collaterals ending freely in contact with motor cells.",
+      "what": "Cajal's own side-by-side drawing of the spinal cord from his 1923 memoir: on the left, Golgi's idea that nerve fibres join in one continuous web; on the right, Cajal's finding that the side branches end freely, touching the motor cells.",
       "file": "e8-cajal-golgi-vs-cajal.jpg",
       "credit": "S. Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
       "licence": "public domain",
@@ -7432,7 +7432,7 @@
      {
       "kind": "image",
       "title": "Santiago Ramón y Cajal, photograph in left profile captioned as professor of histology in Madrid (NLM image B021624); Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
-      "what": "Santiago Ramón y Cajal, Portrait photograph of the histologist who argued nerve cells are separate.",
+      "what": "A portrait photograph of Santiago Ramón y Cajal in profile, the scientist who argued that nerve cells are separate.",
       "file": "e3-cajal-portrait.jpg",
       "credit": "Santiago Ramón y Cajal, photograph in left profile captioned as professor of histology in Madrid (NLM image B021624); Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
       "licence": "public domain",
@@ -7443,7 +7443,7 @@
      {
       "kind": "image",
       "title": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
-      "what": "Albert von Kölliker, Portrait photograph of the histologist Cajal convinced in Berlin in 1889, head and shoulders, as a young man (NLM photoprint B016676).",
+      "what": "A portrait photograph of Albert von Kölliker as a young man; he was the leading anatomist Cajal won over in Berlin in 1889.",
       "file": "e5-kolliker-portrait-nlm-101420730.jpg",
       "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
       "licence": "public domain",
@@ -13184,7 +13184,7 @@
      {
       "kind": "figure",
       "title": "Khorisantono, Veldhuizen and Seubert (2025), Nature Communications 16, cropped from Fig. 4A",
-      "what": "Khorisantono et al. (2025), Figure 4A: searchlight map of crossmodal decoding (odor to taste) in the ventral anterior insula.",
+      "what": "Brain scans with arrows on three areas, among them the insula, where the brain's response to a sweet or savoury smell also predicted a sweet or savoury taste, with each area's score grid below.",
       "file": "04-khorisantono-fig4.png",
       "credit": "Khorisantono, Veldhuizen and Seubert (2025), Nature Communications 16, cropped from Fig. 4A, CC BY",
       "licence": "CC BY 4.0",
@@ -14831,7 +14831,7 @@
      {
       "kind": "figure",
       "title": "Gendron and Staiger (2023), cropped from Fig. 1",
-      "what": "Gendron and Staiger (2023), Fig. 1, 'Model for photoperiod measurement', short-day half: across a 24-h day the plant is first light-expectant (photophilic), then dark-expectant (skotophilic); a 24-h timer sets the two states.",
+      "what": "A diagram of a short day: the plant spends the first part of its daily cycle expecting light and the rest expecting dark, and dusk arriving while it still expects light sets off short-day growth.",
       "file": "kb08-gfig1.jpg",
       "credit": "Gendron and Staiger (2023), cropped from Fig. 1, CC BY",
       "licence": "CC BY 4.0",
@@ -15656,7 +15656,7 @@
      {
       "kind": "figure",
       "title": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 3",
-      "what": "Glöckner A (2016), Figure 3: Distribution of decision times (left panel): favorable cases take longer than non-favorable ones, as in the original data.",
+      "what": "How long rulings take: favourable rulings (dashed line) take longer than unfavourable ones (solid line), as they did in the original judges' data.",
       "file": "mjbyb01-glockner-fig3-times.jpg",
       "credit": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 3 (CC BY)",
       "licence": "CC BY 3.0",
@@ -15667,7 +15667,7 @@
      {
       "kind": "figure",
       "title": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 2",
-      "what": "Glöckner A (2016), Figure 2: Simulated favorability ratings of a perfectly rational judge who starts a new session for each case that would go over the time limit (right panel, normal decision times).",
+      "what": "In a simulation of a perfectly rational judge, the share of favourable rulings still falls across a session, from about 44% on the first case to about 15% on the 13th.",
       "file": "mjbyb01-glockner-fig2-normal.jpg",
       "credit": "Glöckner A (2016), Judgment and Decision Making, cropped from Fig. 2 (CC BY)",
       "licence": "CC BY 3.0",
@@ -15678,7 +15678,7 @@
      {
       "kind": "figure",
       "title": "Andersson D et al. (2025), Communications Psychology, cropped from Fig. 6",
-      "what": "Andersson D et al. (2025), Fig. 6, right panel: overall proportion of personal-default urgency ratings at call orders -5 to +5 around an 8 to 40 minute break (breaks subsample, n = 2,779 calls); the bars stay level across the break.",
+      "what": "In 2,779 calls handled around an 8 to 40 minute break, the share of calls given the default urgency rating stays level from five calls before the break to five calls after it.",
       "file": "mjbyb01-andersson2025-fig6-right.png",
       "credit": "Andersson D et al. (2025), Communications Psychology, cropped from Fig. 6 (CC BY)",
       "licence": "CC BY 4.0",
@@ -16130,7 +16130,7 @@
      {
       "kind": "figure",
       "title": "Lowry et al. (2007), Neuroscience 146(2):756-772, cropped from Fig. 2",
-      "what": "Lowry et al. (2007), Figure 2: panel c: dorsal raphe serotonergic neurons after killed M. vaccae or an ovalbumin challenge, each beside its vehicle control; black arrows mark activated neurons (cropped).",
+      "what": "Microscope images of serotonin-making nerve cells in the mouse brainstem after a dose of killed soil bacteria (M. vaccae) or of a control protein, each beside its untreated match; black arrows mark cells that switched on.",
       "file": "kb01-lowry-f2-slide1.png",
       "credit": "Lowry et al. (2007), Neuroscience 146(2):756-772, cropped from Fig. 2, CC BY 3.0",
       "licence": "CC BY 4.0",
@@ -16671,7 +16671,7 @@
      {
       "kind": "figure",
       "title": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 5",
-      "what": "Bogler, Grujičić and Haynes (2023), Figure 5: a linear ballistic accumulator simulation, another model of when a spontaneous move starts.",
+      "what": "Another computer model of when a spontaneous movement starts: it gives the same slow build-up before the move (bottom) as the earlier model.",
       "file": "CLRA1-threads-first-reply.jpg",
       "credit": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 5, CC BY",
       "licence": "CC BY 4.0",
@@ -16682,7 +16682,7 @@
      {
       "kind": "figure",
       "title": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 8",
-      "what": "Bogler, Grujičić and Haynes (2023), Figure 8: a single simulated trial: the imperative keeps pushing toward the threshold while the noise pulls the other way.",
+      "what": "One simulated run of the model: the steady push to move (blue) climbs, random noise (red) drags the other way, and the total (black) creeps up to the threshold.",
       "file": "CLRA1-x.jpg",
       "credit": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 8, CC BY",
       "licence": "CC BY 4.0",
@@ -16693,7 +16693,7 @@
      {
       "kind": "figure",
       "title": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 6",
-      "what": "Bogler, Grujičić and Haynes (2023), Figure 6: the cumulative input into the accumulator: the imperative is one deterministic line, the noise 1,000 random traces.",
+      "what": "What goes into the model over time: the steady push to move is a single straight line, while the random noise is 1,000 different wandering traces.",
       "file": "CLRA1-instagram-single.jpg",
       "credit": "Bogler, Grujičić and Haynes (2023), Frontiers in Psychology, Fig. 6, CC BY",
       "licence": "CC BY 4.0",
@@ -17431,7 +17431,7 @@
      {
       "kind": "figure",
       "title": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1",
-      "what": "Fabian et al. (2024), Figure 1a to c, bottom row, the three field panels set in two rows at native size: overlaid video frames of insects orbiting a hanging UV bulb (top left), stalling beside an upright bulb (top right) and inverting over a bulb (bottom).",
+      "what": "Three photos from the field, two above and one below, each stacking video frames of one insect's flight: circling a hanging UV bulb, stalling beside an upright bulb, and flipping over above a bulb.",
       "file": "DDWBS02-fabian-fig1-field-2row.png",
       "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1, CC BY",
       "licence": "CC BY 4.0",
@@ -17442,7 +17442,7 @@
      {
       "kind": "figure",
       "title": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1c",
-      "what": "Fabian et al. (2024), Figure 1c, top: the paper's drawing of inverting behavior (total inversion of the dorsal axis over a light below).",
+      "what": "The paper's drawing of a moth flying over a light below it, rolling until its back points down at the bulb.",
       "file": "DDWBS02-fabian-fig1c-diagram.png",
       "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 1c, CC BY",
       "licence": "CC BY 4.0",
@@ -18879,7 +18879,7 @@
      {
       "kind": "figure",
       "title": "Li et al. (2022), Nature Communications, cropped from Fig. 3",
-      "what": "Li et al. (2022) Fig. 3b to d: maps of visual cortex responding to L-, M- and S-cone-isolating light, one per cone type (cropped from the CC BY figure).",
+      "what": "Maps of a monkey's visual cortex, one for each of the three colour-sensing cone types (L, M and S), showing the patches that respond to light only that cone can see.",
       "file": "P253-tiktok.png",
       "credit": "Li et al. (2022), Nature Communications, cropped from Fig. 3, CC BY",
       "licence": "CC BY 4.0",
@@ -18890,7 +18890,7 @@
      {
       "kind": "figure",
       "title": "Li et al. (2022), Nature Communications, cropped from Fig. 6c",
-      "what": "Li et al. (2022) Fig. 6c, two zoomed rows: the hue map in macaque visual cortex, with pinwheel and linear arrangements marked (cropped from the CC BY figure).",
+      "what": "Colour maps of a monkey's visual cortex, where each colour marks the hue a patch responds to best, with pinwheel and straight-line layouts marked.",
       "file": "P253-slide5.png",
       "credit": "Li et al. (2022), Nature Communications, cropped from Fig. 6c, CC BY",
       "licence": "CC BY 4.0",
@@ -21870,7 +21870,7 @@
     {
      "where": "Slide 3",
      "what": "Figure 2, change in weekly migraine days after psilocybin and after placebo, bar graph, from Schindler et al. (2021), Neurotherapeutics",
-     "credit": "Schindler et al., Neurotherapeutics (2021), U.S. government work",
+     "credit": "Schindler et al., Neurotherapeutics (2021), Fig. 2, U.S. government work",
      "url": "https://link.springer.com/doi/10.1007/s13311-020-00962-y",
      "card": false
     },
@@ -23994,7 +23994,7 @@
      {
       "kind": "image",
       "title": "Drawing: Hubert Airy, lithograph by G. West, Philosophical Transactions of the Royal Society of London, vol. 160, Plate XXVI (1870), scan from the Internet Archive",
-      "what": "Plate XXVI from Airy (1870): two circles of spreading arcs (figs 1 and 2) tracking the zigzag arch as it spread outward from the point of sight, and a fading zigzag band (fig 3); a Franklin Institute Library stamp is on fig 2 (whole plate).",
+      "what": "Hubert Airy's 1870 drawings of his own migraine aura: two circles tracing how the zigzag arc spread outward from the point he was looking at, and below them a fading zigzag band.",
       "file": "fn06-airy-1870-plate26.jpg",
       "credit": "Drawing: Hubert Airy, lithograph by G. West, Philosophical Transactions of the Royal Society of London, vol. 160, Plate XXVI (1870), scan from the Internet Archive, public domain",
       "licence": "public domain",
@@ -24005,7 +24005,7 @@
      {
       "kind": "figure",
       "title": "Image from the RCSB PDB (RCSB.org) of PDB ID 6E3Y, deposited by Liang, Y.L., Khoshouei, M., Deganutti, G., et al. (2018)",
-      "what": "Cryo-EM model of the human CGRP receptor with CGRP bound (PDB 6E3Y, 2018), RCSB assembly image at its native 454 px on a white canvas (RCSB white background; no pixel of the image edited).",
+      "what": "A 3D model of the human CGRP receptor, a target of newer migraine drugs, with CGRP bound to it, from a 2018 cryo-electron microscopy study.",
       "file": "fn06-cgrp-receptor-6e3y.jpg",
       "credit": "Image from the RCSB PDB (RCSB.org) of PDB ID 6E3Y, deposited by Liang, Y.L., Khoshouei, M., Deganutti, G., et al. (2018), CC BY 4.0",
       "licence": "public domain",
@@ -24016,7 +24016,7 @@
      {
       "kind": "figure",
       "title": "Image from the RCSB PDB (RCSB.org) of PDB ID 6BTI, deposited by Silvaroli, J.A., Blaner, W.S., Lodowski, D.T., Golczak, M. (2018)",
-      "what": "Assembly image of PDB 6BTI: human cellular retinol binding protein 2 (CRBP2) with anandamide (N-arachidonoylethanolamine, ligand E7Y) bound, crystal structure released Dec 12, 2018.",
+      "what": "A 3D model of the protein CRBP2 holding anandamide, one of the body's own cannabinoids, from a crystal structure released in 2018.",
       "file": "fn06-anandamide-6bti-native.jpg",
       "credit": "Image from the RCSB PDB (RCSB.org) of PDB ID 6BTI, deposited by Silvaroli, J.A., Blaner, W.S., Lodowski, D.T., Golczak, M. (2018), CC BY 4.0",
       "licence": "CC BY 4.0",
@@ -29727,7 +29727,7 @@
      {
       "kind": "figure",
       "title": "Feng & Zhou (2019), eLife, cropped from Fig. 1, figure supplement 1",
-      "what": "Feng and Zhou (2019), Fig. 1, figure supplement 1: each person's accuracy before and after training in Experiment 1, for the trained and the untrained nostril (the two panels set one above the other).",
+      "what": "Feng and Zhou (2019), Fig. 1, figure supplement 1: each person's accuracy before and after training in Experiment 1, for the trained nostril (top) and the untrained nostril (bottom).",
       "file": "CHIR01-fz2019-fig1s1-stacked.png",
       "credit": "Feng & Zhou (2019), eLife, cropped from Fig. 1, figure supplement 1, CC BY",
       "licence": "CC BY 4.0",
@@ -116032,7 +116032,7 @@
      {
       "kind": "figure",
       "title": "Pizzoli et al. (2021), Scientific Reports, Fig. 1",
-      "what": "Study selection flowchart: 721 records screened down to 14 randomized trials.",
+      "what": "A flowchart of how 721 search results were narrowed down to the 14 randomized trials in the review.",
       "file": "PDAW02-instagram-single.jpg",
       "credit": "Pizzoli et al. (2021), Scientific Reports, Fig. 1, CC BY",
       "licence": "CC BY 4.0",
@@ -116043,7 +116043,7 @@
      {
       "kind": "figure",
       "title": "Pizzoli et al. (2021), Scientific Reports, Fig. 4",
-      "what": "Funnel plot of the 14 trials' effect sizes around the pooled effect.",
+      "what": "A funnel plot of the 14 trials: each dot is one trial's result, spread around the overall effect (the vertical line).",
       "file": "PDAW02-threads.jpg",
       "credit": "Pizzoli et al. (2021), Scientific Reports, Fig. 4, CC BY",
       "licence": "CC BY 4.0",
@@ -116054,7 +116054,7 @@
      {
       "kind": "figure",
       "title": "Lehrer & Gevirtz (2014), Frontiers in Psychology, Fig. 4",
-      "what": "Heartbeat-evoked potential at session 1 and session 4 for the biofeedback and relaxation groups.",
+      "what": "The brain's response to each heartbeat grew from session 1 to session 4 in the breathing biofeedback group (blue), but not in the muscle relaxation group (red).",
       "file": "PDAW02-threads-first-reply.jpg",
       "credit": "Lehrer & Gevirtz (2014), Frontiers in Psychology, Fig. 4, CC BY",
       "licence": "CC BY 4.0",
@@ -117221,7 +117221,7 @@
      {
       "kind": "figure",
       "title": "Tobin S et al. (2010), PloS one, Figure 1",
-      "what": "Tobin S et al. (2010), Figure 1: Mean estimated to target duration ratio for each target duration condition (12, 35 and 58 minutes) with each paradigm (prospective and retrospective).",
+      "what": "How long gamers thought 12, 35 and 58 minutes of play had lasted, as a share of the real time (1.0 is spot on): people told in advance to keep track of time (light bars) overestimated more than people asked only afterwards (dark bars).",
       "file": "mjbyb08-tobin-fig1.jpg",
       "credit": "Tobin S et al. (2010), PloS one, Figure 1 (CC BY)",
       "licence": "CC BY 4.0",
@@ -118161,7 +118161,7 @@
      {
       "kind": "figure",
       "title": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 2",
-      "what": "Insect biomass through the season.",
+      "what": "Each dot is one trap's daily catch of flying insects, by weight, from April to November; the later years (orange) sit well below the early years (blue).",
       "file": "EAMN01-x.jpg",
       "credit": "Hallmann et al. (2017), PLOS ONE, cropped from Fig. 2, CC BY",
       "licence": "CC BY 4.0",
@@ -118172,7 +118172,7 @@
      {
       "kind": "figure",
       "title": "Soga & Gaston (2024), BioScience, cropped from Fig. 2",
-      "what": "Where the baseline studies were done.",
+      "what": "A world map of the studies on how people's sense of normal nature shifts, with each circle sized by the number of measures and coloured by the kind of environmental loss.",
       "file": "EAMN01-threads.jpg",
       "credit": "Soga & Gaston (2024), BioScience, cropped from Fig. 2, CC BY",
       "licence": "CC BY 4.0",
@@ -118612,7 +118612,7 @@
      {
       "kind": "figure",
       "title": "Wöstmann & Obleser (2016), Frontiers in Human Neuroscience, cropped from Fig. 1",
-      "what": "Panel D of the hero study's Figure 1, the ignored sentences at three levels of detail.",
+      "what": "Sound pictures of the ignored sentences, one easy to predict and one hard to predict, each shown at three levels of detail, from blurry to clear.",
       "file": "mjbyb02-fig1d.png",
       "credit": "Wöstmann & Obleser (2016), Frontiers in Human Neuroscience, cropped from Fig. 1 (CC BY)",
       "licence": "CC BY 4.0",
@@ -118976,7 +118976,7 @@
      {
       "kind": "figure",
       "title": "Garrett J et al. (2024), Communications Psychology, cropped from Fig. 3b",
-      "what": "Garrett J et al. (2024), Communications Psychology, Fig. 3b, cropped to its 'Type' panel: the estimated effect of one bout of exercise on cognition by exercise type (113 studies, 651 effect sizes); walking sits on zero, with its likely range crossing zero, beside running, cycling, HIIT and others.",
+      "what": "Garrett J et al. (2024), Fig. 3b: the estimated effect of one bout of exercise on thinking skills by type of exercise (113 studies, 651 effect sizes); walking sits on zero, with its likely range crossing zero, beside running, cycling, HIIT and others.",
       "file": "mjbyb05-garrett2024-fig3b-type.jpg",
       "credit": "Garrett J et al. (2024), Communications Psychology, cropped from Fig. 3b, CC BY",
       "licence": "CC BY 4.0",
@@ -119348,7 +119348,7 @@
      {
       "kind": "figure",
       "title": "Zhou Y et al. (2021), Frontiers in public health, Figure 2",
-      "what": "Zhou Y et al. (2021), Figure 2: Spectral power distributions measured at eye level for normal light (100 lx, 4,000 K) and blue-enriched bright light (1,000 lx, 6,500 K) conditions.",
+      "what": "The light reaching the eye under ordinary room light (dashed line, 100 lx, 4,000 K) and bright bluish-white light (solid line, 1,000 lx, 6,500 K): the bright light has a much bigger blue peak.",
       "file": "mjbyb10-fig2.png",
       "credit": "Zhou Y et al. (2021), Frontiers in public health, Figure 2 (CC BY)",
       "licence": "CC BY 4.0",
@@ -119359,7 +119359,7 @@
      {
       "kind": "figure",
       "title": "Zhou Y et al. (2021), Frontiers in public health, Figure 6",
-      "what": "Zhou Y et al. (2021), Figure 6: Go/no-go task performance.",
+      "what": "Accuracy and reaction speed on a go/no-go test after a nap, after no nap, and after no nap under bright bluish light: the three bars are close.",
       "file": "mjbyb10-fig6.png",
       "credit": "Zhou Y et al. (2021), Frontiers in public health, Figure 6 (CC BY)",
       "licence": "CC BY 4.0",
@@ -119370,7 +119370,7 @@
      {
       "kind": "figure",
       "title": "Zhou Y et al. (2021), Frontiers in public health, Figure 3",
-      "what": "Zhou Y et al. (2021), Figure 3: Subjective sleepiness assessed by KSS.",
+      "what": "Sleepiness scores (1 to 9) at three times in the afternoon: without a nap people got sleepier, and by the last test the bright bluish light had brought their sleepiness down.",
       "file": "mjbyb10-fig3.png",
       "credit": "Zhou Y et al. (2021), Frontiers in public health, Figure 3 (CC BY)",
       "licence": "CC BY 4.0",
@@ -119781,7 +119781,7 @@
      {
       "kind": "figure",
       "title": "Zhang et al. (2019), cropped from Table 4",
-      "what": "Digit span and digit-symbol scores at the three sessions.",
+      "what": "Digit span and digit-symbol test scores at the start, when dehydrated and after drinking water again: digit span dips slightly when dehydrated, and both scores are highest after rehydration.",
       "file": "mjbyb11-tab4.png",
       "credit": "Zhang et al. (2019), cropped from Table 4, CC BY 4.0",
       "licence": "CC BY 4.0",
@@ -120409,7 +120409,7 @@
      {
       "kind": "figure",
       "title": "Ueda, Spence & Okajima (2020), Scientific Reports, Fig. 3",
-      "what": "Luminance histograms of the cake image at K = 0.5, 1.0, 2.0 and 3.0 with the table of mean, SD, skewness and kurtosis: the spread widens, the mean stays at about 76.",
+      "what": "Brightness charts of the same cake photo at four contrast settings (K = 0.5 to 3.0): as contrast rises, the spread from dark to light widens, while the average brightness stays at about 76.",
       "file": "PDAW03-threads-first-reply.jpg",
       "credit": "Ueda, Spence & Okajima (2020), Scientific Reports, Fig. 3, CC BY",
       "licence": "CC BY 4.0",
@@ -120864,7 +120864,7 @@
      {
       "kind": "figure",
       "title": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2",
-      "what": "Sun and Zhou (2026), Fig. 2: verification model diagram, the path model linking stage anxiety, self-efficacy, attentional control and piano performance with standardized estimates (the paper's own result figure).",
+      "what": "A diagram of the paper's statistical model: stage anxiety goes with lower self-belief and weaker attention control, both of which go with poorer piano playing, and stage anxiety also goes with poorer playing directly.",
       "file": "MJBSEST05-sun2026-fig2.jpg",
       "credit": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2 (CC BY 4.0)",
       "licence": "CC BY 4.0",
@@ -121816,7 +121816,7 @@
      {
       "kind": "figure",
       "title": "Leota et al. (2022), Frontiers in Physiology, cropped from Fig. 3A",
-      "what": "Leota et al. (2022) Fig. 3A: NBA home teams' points differential with no, 1 h and 2 h of eastward jet lag (about +2.5, +1.7 and -2.8 points; 11,481 games), the result pin 1 states (cropped from Fig. 3A, CC BY).",
+      "what": "Leota et al. (2022), Fig. 3A: NBA home teams' average points margin with no jet lag, 1 hour and 2 hours of eastward jet lag (about +2.5, +1.7 and -2.8 points across 11,481 games).",
       "file": "mjbyb14-leota-fig3a.jpg",
       "credit": "Leota et al. (2022), Frontiers in Physiology, cropped from Fig. 3A, CC BY",
       "licence": "CC BY 4.0",
@@ -122972,7 +122972,7 @@
      {
       "kind": "figure",
       "title": "Kang, Ding and Meng (2026), Frontiers in Plant Science, Fig. 2",
-      "what": "Kang et al. (2026), Fig. 2: representative red-leaf lettuce 'Rouxai' plants after 28 days indoors under two fixed and four stepped light schedules, photographed from above (the study's own photographs).",
+      "what": "Kang et al. (2026), Fig. 2: red-leaf lettuce plants after 28 days indoors under two fixed and four stepped light schedules, photographed from above.",
       "file": "MJBCAT02N-kang2026-fig2-all.jpg",
       "credit": "Kang, Ding and Meng (2026), Frontiers in Plant Science, Fig. 2 (CC BY 4.0)",
       "licence": "CC BY 4.0",
@@ -122983,7 +122983,7 @@
      {
       "kind": "image",
       "title": "Photo: Bryan Onate, NASA",
-      "what": "Lettuce in a prototype Veggie unit, photo Bryan Onate / NASA.",
+      "what": "Red lettuce growing inside a prototype of NASA's Veggie plant unit, glowing pink under its LED lights.",
       "file": "MJBCAT02N-nasa-veggie-lettuce-3567.jpg",
       "credit": "Photo: Bryan Onate, NASA (public domain)",
       "licence": "public domain",
@@ -125969,7 +125969,7 @@
      {
       "kind": "figure",
       "title": "Watanabe et al. (2013), eLife, cropped from Fig. 2",
-      "what": "Watanabe et al. (2013), Fig. 2E: a 900 nm reconstruction of a nerve ending's membrane from serial sections, with fusing and docked vesicles marked.",
+      "what": "Watanabe et al. (2013), Fig. 2E: a 3D model of a nerve ending's membrane, built from a stack of very thin slices, with vesicles (tiny sacs of signalling chemicals) fusing with it and others docked and waiting.",
       "file": "WOTW06-watanabe2013-fig2E.jpg",
       "credit": "Watanabe et al. (2013), eLife, cropped from Fig. 2 (CC BY 3.0)",
       "licence": "CC BY 3.0",
@@ -126984,7 +126984,7 @@
      {
       "kind": "figure",
       "title": "Müller F et al. (2026), Nature Medicine, cropped from Extended Data Fig. 6",
-      "what": "Müller et al. (2026), Extended Data Fig. 6: each of the 10 lupus patients' disease-activity score (SLEDAI) from week 0 to week 24 (the panels set in a new grid).",
+      "what": "Müller et al. (2026), Extended Data Fig. 6: each of the 10 lupus patients' disease-activity score (SLEDAI) from week 0 to week 24; every score drops after treatment, most of them to zero.",
       "file": "bswc01-story2-edfig6-sledai.png",
       "credit": "Müller F et al. (2026), Nature Medicine, cropped from Extended Data Fig. 6, CC BY",
       "licence": "CC BY 4.0",
