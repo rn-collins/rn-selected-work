@@ -132483,6 +132483,647 @@
    }
   },
   {
+   "slug": "mjbbodgut",
+   "date": "2026-12-29",
+   "time": "07:00 HST",
+   "id": "MJBBODGUT",
+   "title": "How long does food take to get through you?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Nandhra, G. K., Chaichanavichkij, P., Birch, M., & Scott, S. M. (2023). Gastrointestinal transit times in health as determined using ingestible capsule systems: A systematic review. Journal of Clinical Medicine, 12(16), 5272 (CC BY 4.0)",
+     "url": "https://doi.org/10.3390/jcm12165272"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "The organs of a chest and belly in place (lungs, diaphragm and coiled intestines) at BODIES The Exhibition, Luxor, Las Vegas, photographed on Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart from zero of hours food spent in each part of the gut in healthy adults, bars at the middle of each range: stomach after a meal 2.4 to 3.5, small intestine 3.3 to 5.7, colon 15.9 to 28.9",
+     "credit": "Chart: Ask a Neuroscientist, from Nandhra et al. (2023) data",
+     "url": "https://doi.org/10.3390/jcm12165272",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Pieces of human small intestine at BODIES The Exhibition, photographed on Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "A loop of ileum, the last part of the small intestine, with the fan of blood vessels between its folds, at BODIES The Exhibition, photographed on Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "A colour cast of the blood vessels of the ileum, cecum and appendix in a clear case at BODIES The Exhibition, photographed on Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    }
+   ],
+   "how_sure": "These are reference ranges pulled together from many studies of healthy adults. The numbers moved with how each study was run, especially for the stomach, so yours can be different.",
+   "extra": {
+    "last_checked": "2026-12-19",
+    "start_here": {
+     "summary": [
+      "In 22 studies, 1,885 healthy people swallowed sensor capsules that tracked food's trip through the gut.",
+      "The whole trip took 23 to 37.4 hours, and the colon took longest, 15.9 to 28.9 hours.",
+      "The small intestine took 3.3 to 5.7 hours, and the stomach took 2.4 to 3.5 hours to empty after a meal."
+     ],
+     "how_sure": "moderate",
+     "how_sure_note": "These are the lowest and highest values reported across many studies of healthy adults, with no pooled average. They moved with how each study was run, so yours can be different.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "In 22 studies, 1,885 healthy people swallowed sensor capsules.",
+      "source": "Nandhra et al. 2023",
+      "where": "Abstract",
+      "study": "systematic review, no meta-analysis"
+     },
+     {
+      "claim": "The whole trip took 23 to 37.4 hours, and the colon took 15.9 to 28.9 hours.",
+      "source": "Nandhra et al. 2023",
+      "where": "Table 4",
+      "study": "reference ranges across studies"
+     },
+     {
+      "claim": "Food took 3.3 to 5.7 hours to pass through the small intestine.",
+      "source": "Nandhra et al. 2023",
+      "where": "Table 4",
+      "study": "reference ranges across studies"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Nandhra et al. 2023, Journal of Clinical Medicine",
+      "doi": "10.3390/jcm12165272",
+      "open_access": true,
+      "group": "review",
+      "note": "A systematic review of capsule studies in healthy adults. It reports the range of values the studies found; it does not pool them into one number."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Stomach emptying times changed a lot with the study protocol, for example whether a meal was given with the capsule.",
+      "source": "Nandhra et al. 2023",
+      "url": "https://doi.org/10.3390/jcm12165272"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Transit time",
+      "plain": "How long food, or a capsule, takes to pass through part of the gut."
+     },
+     {
+      "term": "Ileum",
+      "plain": "The last stretch of the small intestine, which joins the large intestine."
+     },
+     {
+      "term": "Cecum",
+      "plain": "The pouch at the start of the large intestine; the appendix hangs from it."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjbvwslot",
+   "date": "2027-01-10",
+   "time": "07:00 HST",
+   "id": "MJBVWSLOT",
+   "title": "Why slot machines celebrate when you lose",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Myles, D., Bennett, D., Carter, A., Yücel, M., Albertella, L., de Lacy-Vawdon, C., & Livingstone, C. (2023). \"Losses disguised as wins\" in electronic gambling machines contribute to win overestimation in a large online sample. Addictive Behaviors Reports, 18, 100500 (open access)",
+     "url": "https://doi.org/10.1016/j.abrep.2023.100500"
+    },
+    {
+     "label": "Barton, K. R., Yazdani, A., Ayer, N., Kalvapalle, S., Brown, S., Stapleton, J., Brown, D. G., & Harrigan, K. A. (2017). The effect of losses disguised as wins and near misses in electronic gaming machines: A systematic review. Journal of Gambling Studies, 33(4), 1241-1260 (CC BY 4.0)",
+     "url": "https://doi.org/10.1007/s10899-017-9688-0"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Bar chart of the payouts of 10 slot spins at $6 a spin in one test video; spins 4, 7 and 10 paid $2.40, $3.60 and $3.60, less than the bet",
+     "credit": "Chart: Ask a Neuroscientist, from Myles et al. (2023) data",
+     "url": "https://doi.org/10.1016/j.abrep.2023.100500",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart of spin 7: a $6.00 bet that paid back $3.60",
+     "credit": "Chart: Ask a Neuroscientist, from Myles et al. (2023) data",
+     "url": "https://doi.org/10.1016/j.abrep.2023.100500",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Bar chart of the average guess of how many of 10 spins were wins: 2 real wins, 2.14 without disguised losses, 3.02 with 3 disguised losses",
+     "credit": "Chart: Ask a Neuroscientist, from Myles et al. (2023) data",
+     "url": "https://doi.org/10.1016/j.abrep.2023.100500",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Bar chart of the 449 people who saw the disguised losses: about 39% called all 3 wins, about 38% called all 3 losses, about 23% gave mixed answers",
+     "credit": "Chart: Ask a Neuroscientist, from Myles et al. (2023) data",
+     "url": "https://doi.org/10.1016/j.abrep.2023.100500",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Bar chart of 51 slot studies in one review by what they tested: 40 near misses, 10 disguised losses, 1 both",
+     "credit": "Chart: Ask a Neuroscientist, from Barton et al. (2017) data",
+     "url": "https://doi.org/10.1007/s10899-017-9688-0",
+     "card": false
+    }
+   ],
+   "how_sure": "One large online study with no real money, backed by a review of 51 slot studies that found the same effect.",
+   "extra": {
+    "last_checked": "2026-12-19",
+    "start_here": {
+     "summary": [
+      "A loss disguised as a win is a slot spin that pays back less than you bet but still plays the win lights and sounds.",
+      "In an online study, 940 people watched 10 spins with 2 real wins. People shown 3 disguised losses guessed they had won about 3 times.",
+      "A review of 51 slot studies says the win lights and sounds drive this effect."
+     ],
+     "how_sure": "moderate",
+     "how_sure_note": "The main study was large but online, with no real money and after a long survey. The review backs the effect across many lab studies.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "A $6 spin that paid back $3.60 played the same lights and sounds as a win, leaving the player $2.40 down.",
+      "source": "Myles et al. 2023",
+      "where": "Table 1",
+      "study": "online experiment, 940 people"
+     },
+     {
+      "claim": "People shown 3 disguised losses guessed 3.02 wins on average; the others guessed 2.14. There were 2 real wins.",
+      "source": "Myles et al. 2023",
+      "where": "Results",
+      "study": "online experiment, 940 people"
+     },
+     {
+      "claim": "About 39% counted all 3 disguised losses as wins and about 38% counted them all as losses.",
+      "source": "Myles et al. 2023",
+      "where": "Results",
+      "study": "449 people in the disguised-loss group"
+     },
+     {
+      "claim": "Of 51 slot studies, 40 tested near misses, 10 disguised losses and 1 both.",
+      "source": "Barton et al. 2017",
+      "where": "Results",
+      "study": "systematic review"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Myles et al. 2023, Addictive Behaviors Reports",
+      "doi": "10.1016/j.abrep.2023.100500",
+      "open_access": true,
+      "group": "primary",
+      "note": "An online experiment with videos of real slot machine spins; nobody bet money."
+     },
+     {
+      "source": "Barton et al. 2017, Journal of Gambling Studies",
+      "doi": "10.1007/s10899-017-9688-0",
+      "open_access": true,
+      "group": "review",
+      "note": "A systematic review of 51 studies of near misses and disguised losses."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "People watching videos online, with no money at stake, may count wins differently from people playing with their own money in a casino.",
+      "source": "Myles et al. 2023",
+      "url": "https://doi.org/10.1016/j.abrep.2023.100500"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Loss disguised as a win",
+      "plain": "A slot spin that pays back less than the bet but plays the lights and sounds of a win."
+     },
+     {
+      "term": "Near miss",
+      "plain": "A losing spin that stops just short of a win, such as two jackpot symbols and a third just off the line."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjbvwdance",
+   "date": "2027-01-11",
+   "time": "13:00 HST",
+   "id": "MJBVWDANCE",
+   "title": "Why does dancing with a crowd feel so good?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Tarr, B., Launay, J., & Dunbar, R. I. M. (2016). Silent disco: Dancing in synchrony leads to elevated pain thresholds and social closeness. Evolution and Human Behavior, 37(5), 343-349 (open access, Europe PMC PMC4985033)",
+     "url": "https://doi.org/10.1016/j.evolhumbehav.2016.02.004"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Two-way bar chart of the change in pain threshold after 13 minutes of dancing, in mmHg of cuff pressure: +12.0 in sync, -12.4 partly in sync, -3.2 out of sync (too small to count as real)",
+     "credit": "Chart: Ask a Neuroscientist, from Tarr et al. (2016) data",
+     "url": "https://doi.org/10.1016/j.evolhumbehav.2016.02.004",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart of how many of the 94 people danced in each condition: 53 in sync, 22 partly in sync, 19 out of sync",
+     "credit": "Chart: Ask a Neuroscientist, from Tarr et al. (2016) data",
+     "url": "https://doi.org/10.1016/j.evolhumbehav.2016.02.004",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Bar chart of closeness to fellow dancers on a 1 to 7 scale: 5.05 in sync, 4.23 partly in sync",
+     "credit": "Chart: Ask a Neuroscientist, from Tarr et al. (2016) data",
+     "url": "https://doi.org/10.1016/j.evolhumbehav.2016.02.004",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Bar chart of who took part: 74 women and 20 men, average age 24",
+     "credit": "Chart: Ask a Neuroscientist, from Tarr et al. (2016) data",
+     "url": "https://doi.org/10.1016/j.evolhumbehav.2016.02.004",
+     "card": false
+    }
+   ],
+   "how_sure": "One study, mostly women. Pain threshold only hints at endorphins, and good mood rose in every group, in sync or not.",
+   "extra": {
+    "last_checked": "2026-12-19",
+    "start_here": {
+     "summary": [
+      "In a silent-disco study, 94 people danced in groups of 4 strangers for 13 minutes.",
+      "Groups who moved in sync could take more cuff pressure before it hurt, by 12 mmHg, and felt closer to each other.",
+      "Good mood went up in every group, in sync or not."
+     ],
+     "how_sure": "early",
+     "how_sure_note": "One study, mostly women. Pain threshold is used as a stand-in for endorphins, not a direct measure of them.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "94 people danced in groups of 4 strangers for 13 minutes, with silent-disco headphones.",
+      "source": "Tarr et al. 2016",
+      "where": "Methods",
+      "study": "one experiment, 94 people"
+     },
+     {
+      "claim": "Pain threshold rose 12.0 mmHg in sync, fell 12.4 partly in sync and fell 3.2 out of sync (not significant).",
+      "source": "Tarr et al. 2016",
+      "where": "Results",
+      "study": "one experiment"
+     },
+     {
+      "claim": "In-sync dancers felt closer to each other: 5.05 out of 7, vs 4.23 partly in sync.",
+      "source": "Tarr et al. 2016",
+      "where": "Results",
+      "study": "one experiment"
+     },
+     {
+      "claim": "Good mood rose in every group.",
+      "source": "Tarr et al. 2016",
+      "where": "Results",
+      "study": "one experiment"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Tarr, Launay and Dunbar 2016, Evolution and Human Behavior",
+      "doi": "10.1016/j.evolhumbehav.2016.02.004",
+      "open_access": true,
+      "group": "primary",
+      "note": "Groups of 4 strangers heard the same or different music on headphones, so how much they moved in sync was set by the experiment."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Pain threshold only hints at endorphin release; the study did not measure endorphins directly.",
+      "source": "Tarr et al. 2016",
+      "url": "https://doi.org/10.1016/j.evolhumbehav.2016.02.004"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Pain threshold",
+      "plain": "How much pressure, here from a blood-pressure cuff, a person can take before it starts to hurt."
+     },
+     {
+      "term": "Synchrony",
+      "plain": "Moving in time with other people."
+     },
+     {
+      "term": "Endorphins",
+      "plain": "The body's own opioid-like chemicals, linked to pain relief and good feelings."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "gift-brain1685",
+   "date": "2027-01-26",
+   "time": "16:30 HST",
+   "id": "GIFT-BRAIN1685",
+   "title": "A brain drawn in 1685, read by a neuroscientist",
+   "origin": null,
+   "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Wolpert, D. M., Miall, R. C., & Kawato, M. (1998). Internal models in the cerebellum. Trends in Cognitive Sciences, 2(9), 338-347",
+     "url": "https://doi.org/10.1016/S1364-6613%2898%2901221-2"
+    },
+    {
+     "label": "Chaynes, P., Carfagna, L., Poinsignon, M., & De Barros, A. (2025). Sœmmerring's error: the root of the story. The C8 nerve is a misconception. Frontiers in Neuroanatomy, 19, 1568824 (CC BY 4.0)",
+     "url": "https://doi.org/10.3389/fnana.2025.1568824"
+    },
+    {
+     "label": "Axelrod, J., & Weissbach, H. (1960). Enzymatic O-methylation of N-acetylserotonin to melatonin. Science, 131(3409), 1312 (PubMed record)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/13795316/"
+    }
+   ],
+   "other": [
+    {
+     "label": "Bidloo, G. (1685). Anatomia humani corporis. Amsterdam. Plate 10 and its key: Anatomische studie van de hersenen, Pieter van Gunst after Gerard de Lairesse, Rijksmuseum RP-P-OB-70.627 (public domain)",
+     "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-70.627"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Plate 10 of Govard Bidloo's Anatomia humani corporis (Amsterdam, 1685): a brain cut open from above, with the cerebellum and spinal cord below",
+     "credit": "Pieter van Gunst after Gerard de Lairesse, Anatomische studie van de hersenen, 1685, Rijksmuseum, RP-P-OB-70.627, Public Domain",
+     "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-70.627",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Detail of plate 10: the cerebellum cut across, its white matter branching like a tree",
+     "credit": "Pieter van Gunst after Gerard de Lairesse, Anatomische studie van de hersenen, 1685, Rijksmuseum, RP-P-OB-70.627, Public Domain (cropped)",
+     "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-70.627",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Detail of plate 10: the spinal cord pinned open on a board, its nerve roots numbered down each side",
+     "credit": "Pieter van Gunst after Gerard de Lairesse, Anatomische studie van de hersenen, 1685, Rijksmuseum, RP-P-OB-70.627, Public Domain (cropped)",
+     "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-70.627",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Detail of plate 10, Fig. 2: boiled brain tissue seen through lenses and drawn as clusters of round 'glands'",
+     "credit": "Pieter van Gunst after Gerard de Lairesse, Anatomische studie van de hersenen, 1685, Rijksmuseum, RP-P-OB-70.627, Public Domain (cropped, Fig. 2)",
+     "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-70.627",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Detail of plate 10: deep brain parts, with Q marking the pineal",
+     "credit": "Pieter van Gunst after Gerard de Lairesse, Anatomische studie van de hersenen, 1685, Rijksmuseum, RP-P-OB-70.627, Public Domain (cropped)",
+     "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-70.627",
+     "card": false
+    }
+   ],
+   "how_sure": "The 1685 numbers come straight from the book's key to plate 10; today's count is the standard textbook one.",
+   "extra": {
+    "last_checked": "2026-12-19",
+    "start_here": {
+     "summary": [
+      "This is plate 10 of Govard Bidloo's anatomy book from 1685, now in the Rijksmuseum.",
+      "Bidloo counted 30 pairs of spinal nerves. Textbooks today count 31: the neck was one pair short and the tailbone pair was missing.",
+      "He drew the cut cerebellum branching like a tree and marked the pineal Q. Today we know pineal cells make melatonin."
+     ],
+     "how_sure": "strong",
+     "how_sure_note": "The 1685 counts come straight from the book's own key to the plate, and today's count is the standard textbook one.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "Bidloo counted 30 pairs of spinal nerves: 7 in the neck, 12 in the back, 6 in the lower back and 5 at the sacrum.",
+      "source": "Bidloo 1685",
+      "where": "Key to plate 10",
+      "study": "historical anatomy book"
+     },
+     {
+      "claim": "Textbooks today count 31: 8 in the neck, 12, 5, 5 and 1 at the tailbone.",
+      "source": "Chaynes et al. 2025",
+      "where": "Introduction",
+      "study": "historical review"
+     },
+     {
+      "claim": "The cerebellum compares the brain's movement commands with feedback from the body.",
+      "source": "Wolpert et al. 1998",
+      "where": "Main text",
+      "study": "review"
+     },
+     {
+      "claim": "The enzyme that makes melatonin is found in the pineal gland.",
+      "source": "Axelrod and Weissbach 1960",
+      "where": "Main text",
+      "study": "laboratory study"
+     }
+    ],
+    "history_culture": [
+     {
+      "title": "Anatomische studie van de hersenen (Rijksmuseum RP-P-OB-70.627)",
+      "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-70.627",
+      "why": "The museum's record of the plate, with its makers and date, and its full-resolution public-domain download."
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Cerebellum",
+      "plain": "The small, folded part at the back of the brain that helps time and smooth movement."
+     },
+     {
+      "term": "Pineal gland",
+      "plain": "A small gland deep in the middle of the brain whose cells make melatonin."
+     },
+     {
+      "term": "Gray matter",
+      "plain": "Brain tissue made mostly of nerve cell bodies and their branches (dendrites)."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "gift-hand",
+   "date": "2027-01-28",
+   "time": "12:00 HST",
+   "id": "GIFT-HAND",
+   "title": "How do you build a hand? An iron hand from 1585 and a brain-driven hand from 2026",
+   "origin": null,
+   "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Chandrasekaran, S., et al. (2026). A neuroprosthesis for restoring hand movement and sensation in a person with complete tetraplegia. Nature Medicine, 32, 2591-2601 (CC BY 4.0)",
+     "url": "https://doi.org/10.1038/s41591-026-04498-0"
+    }
+   ],
+   "other": [
+    {
+     "label": "Paré, A. (1628). Les Oeuvres d'Ambroise Paré, 8th edition (Paris), with the 1585 woodcuts of the iron hand, pp. 902-903. BIU Santé, Paris, via the Internet Archive (Licence Ouverte)",
+     "url": "https://archive.org/details/BIUSante_00249D"
+    },
+    {
+     "label": "Paré, A. (1585). Les Oeuvres. Paris: Gabriel Buon. Description de la Main de fer, p. IX.cXVI. BIU Santé, Paris, via the Internet Archive",
+     "url": "https://archive.org/details/BIUSante_01709"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Paré's woodcut of his iron hand, the palm cut away to show the gears, catches and springs",
+     "credit": "Ambroise Paré, Les Oeuvres (1628 edition of the 1585 woodcuts), BIU Santé, Paris, Licence Ouverte (cropped)",
+     "url": "https://archive.org/details/BIUSante_00249D",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "The same woodcut beside Paré's numbered key in old French, naming each gear, catch and spring",
+     "credit": "Ambroise Paré, Les Oeuvres (1628 edition of the 1585 woodcuts), BIU Santé, Paris, Licence Ouverte (cropped)",
+     "url": "https://archive.org/details/BIUSante_00249D",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Paré's woodcut of a lighter hand holding a quill, joined at the wrist to a ridged sleeve",
+     "credit": "Ambroise Paré, Les Oeuvres (1628 edition of the 1585 woodcuts), BIU Santé, Paris, Licence Ouverte (cropped)",
+     "url": "https://archive.org/details/BIUSante_00249D",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Fig. 1b of Chandrasekaran et al. (2026): the brain surface with squares marking the five electrode arrays, above a 3D brain map",
+     "credit": "Cropped from Fig. 1b, Chandrasekaran et al. (2026), Nature Medicine, CC BY 4.0",
+     "url": "https://doi.org/10.1038/s41591-026-04498-0",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Fig. 3b of Chandrasekaran et al. (2026): the paralyzed hand opened by muscle stimulation, then grasping another person's hand",
+     "credit": "Cropped from Fig. 3b, Chandrasekaran et al. (2026), Nature Medicine, CC BY 4.0",
+     "url": "https://doi.org/10.1038/s41591-026-04498-0",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
+     "what": "Bar chart from zero of eggshell grasps under the safe force over 5 sessions each: 87% with the computer helper, 27% without",
+     "credit": "Chart: Ask a Neuroscientist, from Chandrasekaran et al. (2026) data",
+     "url": "https://doi.org/10.1038/s41591-026-04498-0",
+     "card": false
+    }
+   ],
+   "how_sure": "Very early. It's one man, and the system needs a trained team to run it.",
+   "extra": {
+    "last_checked": "2026-12-19",
+    "start_here": {
+     "summary": [
+      "In 1585, the French surgeon Ambroise Paré published a design for an iron hand: catches lock each finger, and a button and springs open it again.",
+      "In 2026, a man paralyzed by a diving accident moved his own hand with brain signals, felt touch again and held his sister's hand.",
+      "With a computer helper setting his grip, he held an eggshell under the safe force in 87% of tries, vs 27% without."
+     ],
+     "how_sure": "early",
+     "how_sure_note": "It's one man, and the system needs a trained team to run it.",
+     "reading_minutes": 3
+    },
+    "claims": [
+     {
+      "claim": "Paré's iron hand: catches lock each finger, and a button and springs open the hand again.",
+      "source": "Paré 1585",
+      "where": "Description de la Main de fer, keys 1 to 8",
+      "study": "historical surgical book"
+     },
+     {
+      "claim": "A 42-year-old man paralyzed by a diving accident got five electrode arrays, two in the movement area and three in the touch area.",
+      "source": "Chandrasekaran et al. 2026",
+      "where": "Methods",
+      "study": "one participant"
+     },
+     {
+      "claim": "His brain signals drove forearm stimulation that moved his hand, and palm sensors fed touch back to his brain; he held his sister's hand and felt it.",
+      "source": "Chandrasekaran et al. 2026",
+      "where": "Results, Fig. 3b",
+      "study": "one participant"
+     },
+     {
+      "claim": "With a computer helper he held an eggshell under the safe force in 87% of tries, vs 27% without.",
+      "source": "Chandrasekaran et al. 2026",
+      "where": "Results, Fig. 4c",
+      "study": "one participant, 5 sessions per condition"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Chandrasekaran et al. 2026, Nature Medicine",
+      "doi": "10.1038/s41591-026-04498-0",
+      "open_access": true,
+      "group": "primary",
+      "note": "A single-participant study of a brain implant that both reads movement signals and sends touch signals back."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "One man's results may not hold for other people, and the system needs a trained team to run it.",
+      "source": "Chandrasekaran et al. 2026",
+      "url": "https://doi.org/10.1038/s41591-026-04498-0"
+     }
+    ],
+    "history_culture": [
+     {
+      "title": "Les Oeuvres d'Ambroise Paré (1628), BIU Santé copy",
+      "url": "https://archive.org/details/BIUSante_00249D",
+      "why": "The scanned book the woodcuts on slides 1 to 3 are cropped from."
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Electrode array",
+      "plain": "A tiny grid of fine needles that records from, or sends signals to, brain cells."
+     },
+     {
+      "term": "Muscle stimulation (NMES)",
+      "plain": "Small electric pulses through pads on the skin that make muscles contract."
+     },
+     {
+      "term": "Tetraplegia",
+      "plain": "Paralysis of all four limbs, usually from a spinal cord injury in the neck."
+     }
+    ]
+   }
+  },
+  {
    "slug": "p172",
    "date": "2027-02-04",
    "time": "09:00 HST",
