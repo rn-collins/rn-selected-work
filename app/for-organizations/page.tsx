@@ -28,8 +28,8 @@ export const metadata: Metadata = {
 const OFFERS = [
   {
     name: "Strategy",
-    what: "A 90-minute working session with written next steps. Want me in your corner every month? Two sessions a month plus written feedback.",
-    price: "$450 a session · $2,000 a month",
+    what: "A 90-minute working session with written next steps. Want me in your corner every month? Two sessions a month plus written feedback, up to 12 hours a month. Need more? Up to 7 hours a week is $4,600 a month, and up to 15 hours a week is $9,900.",
+    price: "$450 a session · from $2,000 a month",
   },
   {
     name: "Content",
@@ -38,8 +38,8 @@ const OFFERS = [
   },
   {
     name: "Operations",
-    what: "I work as your COO and help you use AI. I pick the tools, set up the steps and the team around them, and check what the AI writes against the sources before anything goes out.",
-    price: "$3,500 setup · $2,000 a month",
+    what: "I work as your COO and help you use AI. I pick the tools, set up the steps and the team around them, and check what the AI writes against the sources before anything goes out. Three sizes: up to 12 hours a month for $2,000, up to 7 hours a week for $4,600, or up to 15 hours a week for $9,900.",
+    price: "$3,500 setup · from $2,000 a month",
   },
   {
     name: "Sites and tools",
