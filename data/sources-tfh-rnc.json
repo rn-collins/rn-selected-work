@@ -26426,6 +26426,101 @@
      "card": false
     }
    ]
+  },
+  {
+   "slug": "rnc-tl-waikiki-wetland",
+   "date": "2027-01-17",
+   "id": "rnc-tl-waikiki-wetland",
+   "title": "How did a wetland become Waikīkī?",
+   "series": "Tech From Here: Hawaiʻi",
+   "disclaimer": "How sure: the 3D model is built from today's city building records and federal terrain data, so the early scenes and most building dates are approximate. The Ala Wai Canal's 1921 start and 1928 finish, and the use of what the dredges dug up as fill, come from secondary sources; the U.S. Army Corps of Engineers says only that the canal was built in the 1920s.",
+   "origin": {
+    "kind": "field",
+    "label": "Hawaii Board of Health (L. E. Pinkham, president), Reclamation of the Waikiki District of the City of Honolulu, Territory of Hawaii, 1906. Public domain.",
+    "url": "https://archive.org/details/ajq4229.0001.001.umich.edu"
+   },
+   "research": [
+    {
+     "label": "Hawaii Board of Health (1906). Reclamation of the Waikiki District of the City of Honolulu. PDF page 7: \"deleterious to the public health\"; page 11: \"Persons and residents of private fortune\"; page 13: \"rice and banana culture\"; pages 12 and 15: duck and fish ponds.",
+     "url": "https://archive.org/details/ajq4229.0001.001.umich.edu"
+    },
+    {
+     "label": "Public Law 103-150, 107 Stat. 1510 (1993), the apology resolution: the January 17, 1893 overthrow, the Committee of Safety, the armed U.S. naval forces, and the 1898 annexation.",
+     "url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf"
+    },
+    {
+     "label": "Territory ex rel. Bigelow v. Lum Yip Kee, 31 Haw. 446 (1930): the cost of filling Waikīkī land was \"a charge against the land itself,\" with a lien that \"shall have priority over all other liens\" (R.L. 1925 § 985).",
+     "url": "https://www.courtlistener.com/opinion/3412539/territory-of-hawaii-ex-rel-bigelow-v-lum-yip-kee/"
+    },
+    {
+     "label": "Pukui, Elbert and Mookini (1974). Place Names of Hawaiʻi, entry \"Waikīkī\": \"Literally, spouting water\"",
+     "url": "https://wehe.colo.hawaii.edu/?q=Waikiki"
+    },
+    {
+     "label": "National Register of Historic Places, Moana Hotel (NRIS 72000417), significant year 1901.",
+     "url": "https://npgallery.nps.gov/AssetDetail/NRIS/72000417"
+    },
+    {
+     "label": "SAH Archipedia, Royal Hawaiian Hotel (opened February 1, 1927).",
+     "url": "https://sah-archipedia.org/buildings/HI-01-OA137"
+    },
+    {
+     "label": "U.S. Army Corps of Engineers (2017). Ala Wai Canal Project feasibility study, Appendix A1, p. 9: the canal was built in the 1920s to drain the wetlands; Mānoa, Pālolo and Makiki streams discharge into it.",
+     "url": "https://dlnreng.hawaii.gov/wp-content/uploads/2020/07/Appendix-A-H-H_Part1.pdf"
+    },
+    {
+     "label": "Proclamation 3309, Admission of the State of Hawaii (August 21, 1959), 24 Fed. Reg. 6868.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-1959-08-25/pdf/FR-1959-08-25.pdf"
+    }
+   ],
+   "other": [
+    {
+     "label": "Buildings: City and County of Honolulu, Department of Planning and Permitting, Honolulu Land Information System (HoLIS), building footprints and heights",
+     "url": "https://services.arcgis.com/tNJpAOha4mODLkXz/arcgis/rest/services/Structures_Facilities/FeatureServer/0"
+    },
+    {
+     "label": "Imagery: USGS, The National Map imagery",
+     "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer"
+    },
+    {
+     "label": "Terrain: USGS elevation data, through the Terrain Tiles open dataset",
+     "url": "https://registry.opendata.aws/terrain-tiles/"
+    },
+    {
+     "label": "Streets and coastline: © OpenStreetMap contributors, Open Database License",
+     "url": "https://www.openstreetmap.org/copyright"
+    }
+   ],
+   "images": [
+    {
+     "where": "1893",
+     "what": "Queen Liliʻuokalani, seated, in a black gown and sash, about 1891",
+     "credit": "Photo: J. J. Williams, restored by Adam Cuerden, public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Liliuokalani,_c._1891.jpg",
+     "card": false
+    },
+    {
+     "where": "1906, rice fields",
+     "what": "A rice field behind a dirt bank, which the 1906 report captions as \"a small portion of the area of rice fields\" it proposed to reclaim (PDF page 20)",
+     "credit": "Photo: Hawaii Board of Health, 1906, public domain",
+     "url": "https://archive.org/details/ajq4229.0001.001.umich.edu",
+     "card": false
+    },
+    {
+     "where": "1906, report pages",
+     "what": "Pages 7 and 11 of the 1906 report, with \"deleterious to the public health\" and \"Persons and residents of private fortune\" marked in lime",
+     "credit": "Document: Hawaii Board of Health, 1906, public domain",
+     "url": "https://archive.org/details/ajq4229.0001.001.umich.edu",
+     "card": false
+    },
+    {
+     "where": "The 3D model",
+     "what": "Waikīkī and Lēʻahi (Diamond Head) from the air, built in code from city building records, USGS imagery and terrain, and OpenStreetMap streets and coastline; no AI images",
+     "credit": "Model: RN Collins",
+     "url": "",
+     "card": false
+    }
+   ]
   }
  ]
 }

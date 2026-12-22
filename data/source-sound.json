@@ -267,6 +267,18 @@
     "url": "",
     "licence": "CC0"
    }
+  ],
+  "tfh/rnc-tl-waikiki-wetland": [
+   {
+    "credit": "Music: \"Hawaiian echoes medley,\" Helen Louise and Frank Ferera, Victor, 1916, public domain (Library of Congress National Jukebox)",
+    "url": "https://archive.org/details/loc-jukebox-18499-hawaiian-echoes-medley",
+    "licence": "Public Domain Mark 1.0"
+   },
+   {
+    "credit": "Zebra dove (last 10 seconds): \"Dove and other bird vocalizations with road nearby,\" YouMightLikeThis, Freesound, Honolulu, CC BY 4.0",
+    "url": "https://freesound.org/people/YouMightLikeThis/sounds/785395/",
+    "licence": "CC BY 4.0"
+   }
   ]
  }
 }
