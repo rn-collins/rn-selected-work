@@ -19715,7 +19715,7 @@
   {
    "id": "tfh/tfh-mj-d3-long-form-to-short-form",
    "releasedAt": "2026-12-22",
-   "hold": true,
+   "hold": false,
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/tfh/tfh-mj-d3-long-form-to-short-form",
