@@ -41395,10 +41395,10 @@
      "summary": [
       "Federal law sorts one plant into hemp, Schedule I marijuana and Schedule III drugs, and each label was drawn in its own document.",
       "The hemp line is 0.3 percent THC on a dry weight basis, and whether a plant passes can turn on a lab's measurement of uncertainty, which USDA does not standardize.",
-      "As of November 15, 2026, an April 2026 order had moved FDA-approved and state-licensed medical marijuana to Schedule III, and the broader rule had no decision."
+      "As of December 21, 2026, an April 2026 order had moved FDA-approved and state-licensed medical marijuana to Schedule III. On December 18, a DEA judge recommended that the rest stay in Schedule I. The final decision belongs to DEA's Administrator."
      ],
      "how_sure": "strong",
-     "how_sure_note": "The statutes, rules, letters and orders were read directly, and an independent check corrected 15 rows on November 15, 2026. The DEA hearing and a court challenge were still open then, so check the dockets before relying on the status. Educational information, not legal advice.",
+     "how_sure_note": "The statutes, rules, letters and orders were read directly, and an independent check corrected 15 rows on November 15, 2026. The status line was updated on December 21 from two news reports of the judge's December 18 recommendation; the recommendation itself was not read. Check the dockets before relying on the status. Educational information, not legal advice.",
      "reading_minutes": 30
     },
     "claims": [
@@ -41669,6 +41669,10 @@
      }
     ],
     "corrections": [
+     {
+      "date": "2026-12-21",
+      "change": "Added the DEA judge's December 18, 2026 recommendation that marijuana not already in Schedule III stay in Schedule I. Reported by Marijuana Moment (https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/) and The Marijuana Herald."
+     },
      {
       "date": "2026-11-15",
       "change": "Before publication, an independent check corrected 15 rows and cut 2 lines in the long form, and rechecked the DEA, court and hemp status on November 15, 2026."
