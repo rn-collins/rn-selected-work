@@ -50,7 +50,7 @@ export default async function TfhSourcePage({ params }: { params: Promise<{ slug
   );
   return (
     <CanonicalPage>
-      <SourcesDetail p={p} eyebrow="Tech From Here: NL · Sources" meta={tfhEvent(p) ? `${p.series} · ${tfhEvent(p)}` : p.series} backHref="/sources/tfh" backLabel="All Tech From Here posts and their sources" intro="The work this post covers and every source it draws on, each linked to the original." social="rn" clientLine={false} sound={soundFor(tfhId(p.slug))}
+      <SourcesDetail p={p} eyebrow={`${p.series || "Tech From Here: NL"} · Sources`} meta={tfhEvent(p) ? `${p.series} · ${tfhEvent(p)}` : p.series} backHref="/sources/tfh" backLabel="All Tech From Here posts and their sources" intro="The work this post covers and every source it draws on, each linked to the original." social="rn" clientLine={false} sound={soundFor(tfhId(p.slug))}
         links={<PieceLinks id={tfhId(p.slug)} index={{ href: "/sources/tfh", title: "All Tech From Here posts and their sources" }} prev={ref(order[at - 1])} next={ref(at >= 0 ? order[at + 1] : undefined)} />} />
     </CanonicalPage>
   );
