@@ -45575,7 +45575,7 @@
       "A public OMCCR deck says cannabis gets no organic certification, while state newsletters still encourage organic growing methods."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "The Hawaiʻi rule, federal statutes and rules, USDA instructions and state pages were read directly, with the research log last updated November 8, 2026. USDA's reason for excluding marijuana comes from reported statements, not a published USDA rule, and the rescheduling hearing's outcome was not found. Independently fact checked Nov 24, 2026.",
+     "how_sure_note": "The Hawaiʻi rule, federal statutes and rules, USDA instructions and state pages were read directly, with the research log last updated November 8, 2026. USDA's reason for excluding marijuana comes from reported statements, not a published USDA rule, and the DEA judge's December 18, 2026 recommendation is known only from a news report. Independently fact checked Nov 24, 2026.",
      "reading_minutes": 22
     },
     "claims": [
@@ -45726,6 +45726,14 @@
       "conflicts": "not stated in our notes"
      },
      {
+      "source": "Marijuana Moment, December 18, 2026",
+      "open_access": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+      "group": "secondary",
+      "note": "The DEA judge's recommendation, as reported.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes"
+     },
+     {
       "source": "Congressional Research Service, hemp definition (2026)",
       "open_access": "https://www.everycrsreport.com/files/2026-09-28_IF13136_aa36fad7d69289127cbbbafef54e2aede431b2c4.html",
       "group": "secondary",
@@ -45757,12 +45765,12 @@
       "url": "https://ccof.org/news/organic-cannabis-certification"
      },
      {
-      "point": "The outcome of the hearing on full rescheduling was not found in an official document.",
-      "source": "DEA hearing notice",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-28/pdf/2026-08177.pdf"
+      "point": "On December 18, 2026, a DEA judge recommended that marijuana not already in schedule III stay in schedule I, according to a news report. The ruling itself was not read, and the DEA Administrator decides.",
+      "source": "Marijuana Moment, December 18, 2026",
+      "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
      },
      {
-      "point": "The new federal hemp definition was set to take effect December 11, 2026, which could move some crops out of hemp and its organic path.",
+      "point": "The rest of the new federal hemp definition took effect December 11, 2026, which could move some crops out of hemp and its organic path.",
       "source": "Congressional Research Service",
       "url": "https://www.everycrsreport.com/files/2026-09-28_IF13136_aa36fad7d69289127cbbbafef54e2aede431b2c4.html"
      },
@@ -45834,6 +45842,10 @@
      {
       "date": "2026-11-24",
       "change": "Independent fact check: the hemp dates now say the exclusion for cannabinoids a plant cannot naturally make took effect November 12, 2026, and the rest of the new definition is set to take effect December 11, 2026. The organic sales paragraph now says vegetables led among crops. Slide 3 now notes the exemption from certification."
+     },
+     {
+      "date": "2026-12-22",
+      "change": "Slide 12, the article and this page now carry the DEA judge's December 18, 2026 recommendation, reported by Marijuana Moment, and say the rest of the new hemp definition took effect December 11, 2026."
      }
     ],
     "safety": "Education, not legal advice. For your own situation, ask a Hawaiʻi attorney.",
