@@ -2326,13 +2326,12 @@
   },
   {
    "id": "aan/ddwbs02",
-   "releasedAt": "2026-12-25",
-   "hold": true,
+   "releasedAt": "2027-01-14",
+   "hold": false,
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/ddwbs02",
-   "galleryUrl": "",
-   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
+   "galleryUrl": ""
   },
   {
    "id": "aan/ddwbs03",
@@ -4354,11 +4353,11 @@
    "id": "aan/mjbyb01",
    "releasedAt": "2026-12-22",
    "hold": true,
+   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync",
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/mjbyb01",
-   "galleryUrl": "",
-   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
+   "galleryUrl": ""
   },
   {
    "id": "aan/mjbyb02",
@@ -5192,31 +5191,31 @@
    "id": "aan/nyc01",
    "releasedAt": "2027-04-28",
    "hold": true,
+   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync",
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/nyc01",
-   "galleryUrl": "",
-   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
+   "galleryUrl": ""
   },
   {
    "id": "aan/nyc02",
    "releasedAt": "2027-05-13",
    "hold": true,
+   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync",
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/nyc02",
-   "galleryUrl": "",
-   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
+   "galleryUrl": ""
   },
   {
    "id": "aan/nyc03",
    "releasedAt": "2027-05-17",
    "hold": true,
+   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync",
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/nyc03",
-   "galleryUrl": "",
-   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
+   "galleryUrl": ""
   },
   {
    "id": "aan/oc01",
