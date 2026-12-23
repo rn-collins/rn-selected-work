@@ -122,6 +122,21 @@ export default function LinksPage() {
 
         <section className={s.section} aria-labelledby="rn">
           <h2 id="rn" className={s.label}>RN Collins</h2>
+          {/* Pass the salt (Dec 24, 2026): the post says "link in bio", so the zine sits at the top of the bio link.
+              Words from slide 11 and the placemat's cover; picture: the screen version's red cover panel. */}
+          <section className={s.zine} aria-labelledby="zine">
+            <a className={s.zineImg} href="/zines/pass-the-salt-screen.pdf">
+              <img src="/zines/pass-the-salt-cover.webp" width={240} height={427} decoding="async"
+                alt="The zine's cover: red paper with PASS THE SALT. in big cream letters, and the line What the psilocybin studies found, for the dinner where it comes up." />
+            </a>
+            <div className={s.zineTx}>
+              <p className={s.mono} style={{ marginTop: 0 }}>Free zine</p>
+              <h3 id="zine" className={s.zineT}>Pass the salt</h3>
+              <p className={s.zineD}>A free digital zine with the placemat for your table and what the psilocybin studies found.</p>
+              <a className={s.zineBtn} href="/zines/pass-the-salt-screen.pdf">Read the zine <span className={s.zineSz}>PDF, 3.6 MB</span></a>
+              <a className={s.zineAlt} href="/zines/pass-the-salt-placemat.pdf">Printable placemat <span className={s.zineSz}>PDF, 1.1 MB</span></a>
+            </div>
+          </section>
           {mine.length ? (
             <>
               <p className={s.h}>New <em>posts</em></p>
