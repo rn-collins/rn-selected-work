@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-23",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -7096,14 +7096,14 @@
      "where": "Slide 1",
      "what": "Santiago Ramón y Cajal, Portrait photograph of the histologist who argued nerve cells are separate",
      "credit": "Santiago Ramón y Cajal, photograph in left profile captioned as professor of histology in Madrid (NLM image B021624); Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
-     "url": "http://resource.nlm.nih.gov/101426525",
+     "url": "https://resource.nlm.nih.gov/101426525",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "Camillo Golgi, Portrait of the anatomist who proposed the diffuse nerve network, from a Munich publication (J. F. Lehmann), 1907",
      "credit": "Camillo Golgi, portrait from a 1907 Munich publication (J. F. Lehmann); Courtesy of the National Library of Medicine. Public domain (published 1907)",
-     "url": "http://resource.nlm.nih.gov/101416842",
+     "url": "https://resource.nlm.nih.gov/101416842",
      "card": false
     },
     {
@@ -7117,14 +7117,14 @@
      "where": "Slide 4",
      "what": "Albert von Kölliker, Portrait photograph of the histologist Cajal convinced in Berlin in 1889, head and shoulders, as a young man (NLM photoprint B016676)",
      "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
-     "url": "http://resource.nlm.nih.gov/101420730",
+     "url": "https://resource.nlm.nih.gov/101420730",
      "card": false
     },
     {
      "where": "Slide 5",
      "what": "Wilhelm Waldeyer, Portrait of the Berlin anatomist who named the neuron in 1891, about 1890",
      "credit": "Wilhelm Waldeyer, photograph about 1890, Courtesy of the National Library of Medicine. Public domain",
-     "url": "http://resource.nlm.nih.gov/101431406",
+     "url": "https://resource.nlm.nih.gov/101431406",
      "card": false
     },
     {
@@ -7138,7 +7138,7 @@
      "where": "Slide 7",
      "what": "Cajal's own side-by-side schematic, Fig. 9 of Recuerdos de mi vida (Madrid, 1923): (I) Golgi's conception of the spinal cord with a diffuse interstitial network, (II) the result of Cajal's own investigations, collaterals ending freely in contact with motor cells",
      "credit": "S. Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
-     "url": "http://resource.nlm.nih.gov/101435838",
+     "url": "https://resource.nlm.nih.gov/101435838",
      "card": false
     },
     {
@@ -7159,7 +7159,7 @@
      "where": "Story 2",
      "what": "Albert von Kölliker, Portrait photograph of the histologist Cajal convinced in Berlin in 1889, head and shoulders, as a young man (NLM photoprint B016676)",
      "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
-     "url": "http://resource.nlm.nih.gov/101420730",
+     "url": "https://resource.nlm.nih.gov/101420730",
      "card": false
     },
     {
@@ -7425,8 +7425,8 @@
       "file": "e8-cajal-golgi-vs-cajal.jpg",
       "credit": "S. Ramón y Cajal, Recuerdos de mi vida (Madrid, 1923), Fig. 9; Courtesy of the National Library of Medicine. Public domain (published 1923)",
       "licence": "public domain",
-      "licence_url": "http://resource.nlm.nih.gov/101435838",
-      "source_url": "http://resource.nlm.nih.gov/101435838",
+      "licence_url": "https://resource.nlm.nih.gov/101435838",
+      "source_url": "https://resource.nlm.nih.gov/101435838",
       "checked_on": "2026-12-18"
      },
      {
@@ -7436,8 +7436,8 @@
       "file": "e3-cajal-portrait.jpg",
       "credit": "Santiago Ramón y Cajal, photograph in left profile captioned as professor of histology in Madrid (NLM image B021624); Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
       "licence": "public domain",
-      "licence_url": "http://resource.nlm.nih.gov/101426525",
-      "source_url": "http://resource.nlm.nih.gov/101426525",
+      "licence_url": "https://resource.nlm.nih.gov/101426525",
+      "source_url": "https://resource.nlm.nih.gov/101426525",
       "checked_on": "2026-12-18"
      },
      {
@@ -7447,8 +7447,8 @@
       "file": "e5-kolliker-portrait-nlm-101420730.jpg",
       "credit": "Albert von Kölliker, photograph as a young man (before 1900), Courtesy of the National Library of Medicine. Public domain (NLM public domain statement)",
       "licence": "public domain",
-      "licence_url": "http://resource.nlm.nih.gov/101420730",
-      "source_url": "http://resource.nlm.nih.gov/101420730",
+      "licence_url": "https://resource.nlm.nih.gov/101420730",
+      "source_url": "https://resource.nlm.nih.gov/101420730",
       "checked_on": "2026-12-18"
      }
     ]
@@ -12339,35 +12339,35 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: tiredness estimates for sociable behavior 2 to 3 hours earlier and in the same hour",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver, Chart: Ask a Neuroscientist, from Leikas (2020) data: tiredness estimates for sociable behavior 2 to 3 hours earlier and in the same hour",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: check-ins possible and answered, 1,184 and 1,046",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver, Chart: Ask a Neuroscientist, from Leikas (2020) data: check-ins possible and answered, 1,184 and 1,046",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: observed mean tiredness and sociability at the four check-in times",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver, Chart: Ask a Neuroscientist, from Leikas (2020) data: observed mean tiredness and sociability at the four check-in times",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: later-tiredness estimates for meeting people earlier and acting sociable earlier, one model",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver, Chart: Ask a Neuroscientist, from Leikas (2020) data: later-tiredness estimates for meeting people earlier and acting sociable earlier, one model",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: estimates for work or study and sociable behavior earlier, one model",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver, Chart: Ask a Neuroscientist, from Leikas (2020) data: estimates for work or study and sociable behavior earlier, one model",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
      "card": false
@@ -12381,7 +12381,7 @@
     },
     {
      "where": "Story 1",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: estimates after acting sociable, positive mood +0.13 in the same hour and -0.01 2 to 3 hours later, tiredness -0.02 in the same hour and +0.19 2 to 3 hours later",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver, Chart: Ask a Neuroscientist, from Leikas (2020) data: estimates after acting sociable, positive mood +0.13 in the same hour and -0.01 2 to 3 hours later, tiredness -0.02 in the same hour and +0.19 2 to 3 hours later",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
      "card": false
@@ -12395,7 +12395,7 @@
     },
     {
      "where": "Story 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver (draft), Chart: Ask a Neuroscientist, from Leikas (2020) data: tiredness at the time for conscientious behavior in the same hour, -0.23",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Ticker-tape receiver, Chart: Ask a Neuroscientist, from Leikas (2020) data: tiredness at the time for conscientious behavior in the same hour, -0.23",
      "credit": "Chart: Ask a Neuroscientist, from Leikas (2020) data",
      "url": "https://doi.org/10.1016/j.heliyon.2020.e04033",
      "card": false
@@ -18636,28 +18636,28 @@
      "card": false
     },
     {
-     "where": "Slide 4",
+     "where": "Slide 3",
      "what": "Li et al. (2022) Fig. 1b only: the paired comparisons as axes, L+M- versus M+L- and S+ versus S-, with the color mechanisms between them",
      "credit": "Li et al. (2022), Nature Communications, cropped from Fig. 1b, CC BY",
      "url": "https://doi.org/10.1038/s41467-022-34020-2",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Li et al. (2022) Fig. 6c, two zoomed rows: the hue map in macaque visual cortex, with pinwheel and linear arrangements marked",
      "credit": "Li et al. (2022), Nature Communications, cropped from Fig. 6c, CC BY",
      "url": "https://doi.org/10.1038/s41467-022-34020-2",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Tani et al. (2013) Fig. 5, all-levels panel only: perceived glossiness ratio for head-yoked motion, image motion and observer motion, all above 1 and highest with head-yoked motion",
      "credit": "Tani et al. (2013), PLoS ONE, cropped from Fig. 5, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0054549",
      "card": false
     },
     {
-     "where": "Slide 7",
+     "where": "Slide 6",
      "what": "PRISMA1.0, at a third angle, photo Harim Lee / DDW press kit",
      "credit": "Photo: Harim Lee, DDW press kit (PRISMA1.0)",
      "url": "https://app-api.ddw.nl/programme/2103/press-kit.zip",
@@ -18692,7 +18692,7 @@
      "summary": [
       "Harim Lee's PRISMA1.0, shown at DDW 2026, uses clear and reflective materials so its colours appear, disappear and change as it is turned, with no digital parts.",
       "Part of that colour is made by you: three cone types in the eye send signals that are compared in pairs, and in monkey visual cortex those pairs combine in patches that prefer particular hues.",
-      "Moving helps too: in a study of 9 students, image motion made surfaces look glossier, and motion matched to their own head movement more so."
+      "Moving helps too: in a study of 9 students, a moving image made surfaces look glossier, and following their own head added a little more at some gloss levels."
      ],
      "how_sure": "early",
      "how_sure_note": "Early for the brain part (one imaging study in anesthetized monkeys) and for the motion part (9 people); the three cone types themselves are long established.",
@@ -18730,7 +18730,7 @@
       "study": "imaging and recording study, seven macaque monkeys"
      },
      {
-      "claim": "In 9 students, image motion made surfaces look glossier, and motion matched to their own head more so.",
+      "claim": "In 9 students, a moving image made surfaces look glossier, and following their own head added a little more at some gloss levels.",
       "source": "Tani et al. 2013",
       "where": "Methods: Participants; Results; Fig. 5",
       "study": "one lab study, 9 students"
@@ -18755,7 +18755,7 @@
       "source": "Tani et al. 2013",
       "doi": "https://doi.org/10.1371/journal.pone.0054549",
       "group": "primary",
-      "note": "Nine students compared computer-rendered surfaces that were still, moving on the screen, or moving with their own head. Surfaces looked glossier with image motion, and glossier again with head-matched motion. Limits: nine people, rendered images rather than real objects, and the authors note that the effect varied between people.",
+      "note": "Nine students compared computer-rendered surfaces that were still, moving on the screen, or moving with their own head. Surfaces looked glossier with image motion; head-matched motion added a little more only at some gloss levels (not significant overall, p = 0.10). Limits: nine people, rendered images rather than real objects, and the authors note that the effect varied between people.",
       "funding": "Supported by a Grant-in-Aid for Scientific Research on Innovative Areas (#22135005, for S. Nakauchi); the funders had no role in the study.",
       "conflicts": "The authors have declared that no competing interests exist."
      }
@@ -18897,6 +18897,22 @@
       "licence_url": "https://creativecommons.org/licenses/by/4.0/",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9596481/",
       "checked_on": "2026-12-18"
+     }
+    ],
+    "science_editing_notes": [
+     {
+      "date": "2026-12-19",
+      "fields": [
+       "start_here.summary[2]",
+       "claims (Tani et al. 2013).claim",
+       "annotations (Tani et al. 2013).note"
+      ],
+      "earlier_wording": [
+       "Moving helps too: in a study of 9 students, image motion made surfaces look glossier, and motion matched to their own head movement more so.",
+       "In 9 students, image motion made surfaces look glossier, and motion matched to their own head more so.",
+       "Nine students compared computer-rendered surfaces that were still, moving on the screen, or moving with their own head. Surfaces looked glossier with image motion, and glossier again with head-matched motion. Limits: nine people, rendered images rather than real objects, and the authors note that the effect varied between people."
+      ],
+      "note": "Science editing, Dec 19, 2026: overstated. In Tani et al. (2013), head-matched vs image-only motion was not significant overall (p = 0.102) and was stronger only at specular level 0.35. Public wording: 'following their own head added a little more at some gloss levels'."
      }
     ]
    },
@@ -21906,7 +21922,7 @@
       "Studies add blinding, a comparison group and random assignment; a small 2021 Yale psilocybin study and a 2020 cannabis app study show what each design can and cannot tell us."
      ],
      "how_sure": "early",
-     "how_sure_note": "The psilocybin result comes from 10 people in an exploratory study with a fixed order; the cannabis app data had no placebo group.",
+     "how_sure_note": "One small exploratory crossover trial of 10 people with a fixed placebo-first order, plus app data with no control group. Strong only for the point itself: one person's relief can't show cause.",
      "reading_minutes": 5
     },
     "claims": [
@@ -22408,8 +22424,8 @@
       "Lac is secreted by lac insects, mainly Kerria lacca in India, as a covering for their young; growers cut the coated branches, and industry mostly uses it as the coating called shellac.",
       "Her programme text asks how a material remembers. In the brain, learning leaves lasting changes in a small group of cells, though scientists still debate exactly where a memory is stored."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The award, the work and the lac facts come from official pages and a full review; the memory science is a 2016 expert forum that says the question is still open.",
+     "how_sure": "mixed",
+     "how_sure_note": "Strong that learning leaves lasting changes in a small set of cells whose reactivation can bring a memory back (mouse optogenetics, replicated); mixed on where memory is physically stored (synapses, wiring or DNA marks, still debated in Poo et al., 2016).",
      "reading_minutes": 4
     },
     "claims": [
@@ -22762,7 +22778,7 @@
       "RN's Polymath essay asks what an official notice owes its reader; no study has yet measured what a confusing notice does to the body of the person reading it."
      ],
      "how_sure": "early",
-     "how_sure_note": "The stress finding comes from one small lab study of short-term stress, and the sense of coherence work is correlational; the step from lab to letter is untested.",
+     "how_sure_note": "One lab task with 45 young adults and short-term shock stress; no study here measured an official letter.",
      "reading_minutes": 4
     },
     "claims": [
@@ -23176,8 +23192,8 @@
       "In an EEG study of 88 people aged 8 to 30, children aged 8 to 10 held a light pinch least precisely and adults most precisely, and better grip went with coupling in a grasping network in the brain.",
       "Across 11 studies, young children's hand skills went with maths and reading, but only as correlations; no study here tested a workshop or a toy."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The grip result comes from one careful lab study that compared age groups once; the maths link is a small meta-analysis of correlations.",
+     "how_sure": "early",
+     "how_sure_note": "Moderate that precise grip keeps improving from 8 to 30 (one EEG study of 88 people, cross-sectional, so it shows age differences rather than change within each person); early for hand skills and math (11 correlational studies); no study tested the workshop or children under 8.",
      "reading_minutes": 3
     },
     "claims": [
@@ -52390,11 +52406,11 @@
    "slug": "aanpm13",
    "date": "2027-05-09",
    "id": "AANPM13",
-   "title": "I Tear Up at Every Bluey Episode: tears, being moved and the caregiving brain",
+   "title": "Why quiet, tender scenes make adults cry: tears, being moved and the caregiving brain",
    "origin": {
-    "kind": "article",
-    "label": "Read my full article in The Polymath",
-    "url": "https://polymath-rn-collins.beehiiv.com/p/i-tear-up-at-every-bluey-episode"
+    "kind": "main",
+    "label": "The main source this post is built on",
+    "url": "https://escholarship.org/uc/item/2c09161x"
    },
    "series": "The Polymath",
    "disclaimer": "Education, not medical advice.",
@@ -52421,10 +52437,6 @@
     }
    ],
    "other": [
-    {
-     "label": "Zickfeld, J. H., Schubert, T. W., Seibt, B., et al. (2019). Kama muta: Conceptualizing and measuring the experience often labelled being moved across 19 nations and 15 languages. Emotion, 19(3), 402 to 424. doi 10.1037/emo0000450 (authors' accepted manuscript in the ISCTE-IUL repository, read in full Oct 31, 2026).",
-     "url": "https://escholarship.org/uc/item/2c09161x"
-    },
     {
      "label": "Provine, R. R., Krosnowski, K. A., & Brocato, N. W. (2009). Tearing: Breakthrough in human emotional signaling. Evolutionary Psychology, 7. doi 10.1177/147470490900700107 (not read in full: the SAGE copy couldn't be opened; cited only as Balsters et al., 2013, read in full, report it).",
      "url": "https://doaj.org/article/84f07d27448d40fd86a2d2d173abbf21"
@@ -63579,11 +63591,11 @@
    "slug": "aanpm41",
    "date": "2027-08-15",
    "id": "AANPM41",
-   "title": "The Pool Noodle Test: a sting, the missing anger, and how pain and emotion come apart",
+   "title": "Why a sting doesn't have to become anger: how pain and emotion come apart",
    "origin": {
-    "kind": "article",
-    "label": "Read my full article in The Polymath",
-    "url": "https://polymath-rn-collins.beehiiv.com/p/the-pool-noodle-test"
+    "kind": "main",
+    "label": "The main source this post is built on",
+    "url": "https://doi.org/10.1126/science.277.5328.968"
    },
    "series": "The Polymath",
    "disclaimer": "Education, not medical advice.",
@@ -63591,10 +63603,6 @@
     {
      "label": "Raja SN, Carr DB, Cohen M, et al. (2020). The revised International Association for the Study of Pain definition of pain: concepts, challenges, and compromises. Pain 161(9):1976-1982 (full text read Oct 16, 2026, PMC7680716, author manuscript; facts only); IASP revised definition flysheet",
      "url": "https://www.iasp-pain.org/wp-content/uploads/2022/04/revised-definition-flysheet_R2-1-1-1.pdf"
-    },
-    {
-     "label": "Rainville, P., Duncan, G. H., Price, D. D., Carrier, B., & Bushnell, M. C. (1997). Pain affect encoded in human anterior cingulate but not somatosensory cortex. Science, 277(5328), 968 to 971. doi:10.1126/science.277.5328.968 (no legal open copy; cited only as Miltner et al. (2024) report it, read in full)",
-     "url": "https://doi.org/10.1126/science.277.5328.968"
     },
     {
      "label": "Gross, J. J. (1998). Antecedent- and response-focused emotion regulation: Divergent consequences for experience, expression, and physiology. Journal of Personality and Social Psychology, 74(1), 224 to 237. doi:10.1037/0022-3514.74.1.224 (no legal open copy; cited only as Doré et al. (2016) and Troy et al. (2018) report it, both read in full)",
@@ -63627,8 +63635,8 @@
     {
      "where": "Slide 1",
      "what": "Illustration made for this post from my essay: the sting arrived, then the anger did not arrive",
-     "credit": "RN Collins (2026), \"The Pool Noodle Test\", The Polymath",
-     "url": "https://polymath-rn-collins.beehiiv.com/p/the-pool-noodle-test",
+     "credit": "",
+     "url": "",
      "card": false
     },
     {
@@ -63690,8 +63698,8 @@
     {
      "where": "Story 3",
      "what": "Illustration made for this post from my essay: a bit of a sting, enough space to notice that I was okay, amused with no anger",
-     "credit": "RN Collins (2026), \"The Pool Noodle Test\", The Polymath",
-     "url": "https://polymath-rn-collins.beehiiv.com/p/the-pool-noodle-test",
+     "credit": "",
+     "url": "",
      "card": false
     }
    ],
@@ -109656,7 +109664,7 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): booth listings, companies and exhibiting companies",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor, Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): booth listings, companies and exhibiting companies",
      "credit": "MJBizCon 2026 exhibitor directory (my count, Oct 27, 2026)",
      "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx",
      "card": false
@@ -109670,14 +109678,14 @@
     },
     {
      "where": "Slide 3",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): the three largest groups of booth listings",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor, Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): the three largest groups of booth listings",
      "credit": "MJBizCon 2026 exhibitor directory (my count, Oct 27, 2026)",
      "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor (draft), Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): lab testing, medical and research, impairment testing",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Show-directory compositor, Chart: Ask a Neuroscientist, from MJBizCon 2026 directory data (my count, Oct 27, 2026): lab testing, medical and research, impairment testing",
      "credit": "MJBizCon 2026 exhibitor directory (my count, Oct 27, 2026)",
      "url": "https://mjbiz.a2zinc.net/MJBIZCON2026/public/eventmap.aspx",
      "card": false
@@ -110006,7 +110014,7 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Minutes to fall asleep in the lab, night 1 (20.4) against night 2 a week later (14.0), chart drawn to scale for this post in code by Claude, persona Stipple anatomist (draft); numbers from Wick et al. (2024), Study 1, Results and Table 1",
+     "what": "Minutes to fall asleep in the lab, night 1 (20.4) against night 2 a week later (14.0), chart drawn to scale for this post in code by Claude, persona Stipple anatomist; numbers from Wick et al. (2024), Study 1, Results and Table 1",
      "credit": "Chart: Ask a Neuroscientist, from Wick et al. (2024) data",
      "url": "https://doi.org/10.1093/sleep/zsae179",
      "card": false
@@ -110020,28 +110028,28 @@
     },
     {
      "where": "Slide 3",
-     "what": "Minutes asleep in the lab a week apart (438 then 451) and the share of the night awake at home (4.4 then 3.6 percent), first against second night, chart drawn to scale for this post in code by Claude, persona Stipple anatomist (draft); numbers from Wick et al. (2024), Study 1, Results and Table 1 and Study 2, Table 2",
+     "what": "Minutes asleep in the lab a week apart (438 then 451) and the share of the night awake at home (4.4 then 3.6 percent), first against second night, chart drawn to scale for this post in code by Claude, persona Stipple anatomist; numbers from Wick et al. (2024), Study 1, Results and Table 1 and Study 2, Table 2",
      "credit": "Chart: Ask a Neuroscientist, from Wick et al. (2024) data",
      "url": "https://doi.org/10.1093/sleep/zsae179",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Arousals after odd sounds on night one: over 80 percent followed left-hemisphere trials, against 50 percent by chance, chart drawn to scale for this post in code by Claude, persona Stipple anatomist (draft); numbers from Tamaki et al. (2016), Experiment 2, Results",
+     "what": "Arousals after odd sounds on night one: over 80 percent followed left-hemisphere trials, against 50 percent by chance, chart drawn to scale for this post in code by Claude, persona Stipple anatomist; numbers from Tamaki et al. (2016), Experiment 2, Results",
      "credit": "Chart: Ask a Neuroscientist, from Tamaki et al. (2016) data",
      "url": "https://doi.org/10.1016/j.cub.2016.02.063",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "People in each analysis: Tamaki's three tests (11, 13 and 11) and Wick's two asymmetry analyses (35 and 30), chart drawn to scale for this post in code by Claude, persona Stipple anatomist (draft); numbers from Tamaki et al. (2016), Results and Figure legends (t and z degrees of freedom), and Wick et al. (2024), Results",
+     "what": "People in each analysis: Tamaki's three tests (11, 13 and 11) and Wick's two asymmetry analyses (35 and 30), chart drawn to scale for this post in code by Claude, persona Stipple anatomist; numbers from Tamaki et al. (2016), Results and Figure legends (t and z degrees of freedom), and Wick et al. (2024), Results",
      "credit": "Chart: Ask a Neuroscientist, from Tamaki et al. (2016) and Wick et al. (2024) data",
      "url": "https://doi.org/10.1016/j.cub.2016.02.063",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Minutes awake after sleep onset (57 then 29) and minutes of stage 3 sleep (88 then 100), night 1 against night 2, chart drawn to scale for this post in code by Claude, persona Stipple anatomist (draft); numbers from Mayeli et al. (2022), Table 1",
+     "what": "Minutes awake after sleep onset (57 then 29) and minutes of stage 3 sleep (88 then 100), night 1 against night 2, chart drawn to scale for this post in code by Claude, persona Stipple anatomist; numbers from Mayeli et al. (2022), Table 1",
      "credit": "Chart: Ask a Neuroscientist, from Mayeli et al. (2022) data",
      "url": "https://doi.org/10.3390/brainsci12020233",
      "card": false
@@ -110062,7 +110070,7 @@
     },
     {
      "where": "Story 3",
-     "what": "How many minutes people felt it took to fall asleep, home and lab, night 1 against night 2, chart drawn to scale for this post in code by Claude, persona Stipple anatomist (draft); numbers from Wick et al. (2024), Study 2, Results",
+     "what": "How many minutes people felt it took to fall asleep, home and lab, night 1 against night 2, chart drawn to scale for this post in code by Claude, persona Stipple anatomist; numbers from Wick et al. (2024), Study 2, Results",
      "credit": "Chart: Ask a Neuroscientist, from Wick et al. (2024) data",
      "url": "https://doi.org/10.1093/sleep/zsae179",
      "card": false
@@ -110422,7 +110430,7 @@
     },
     {
      "where": "Slide 3",
-     "what": "Bars drawn to scale for this post, drawn in code by Claude, persona Phosphor terminal (draft): realignment hours per day by direction",
+     "what": "Bars drawn to scale for this post, drawn in code by Claude, persona Phosphor terminal: realignment hours per day by direction",
      "credit": "Chart: Ask a Neuroscientist, from Janse van Rensburg et al. (2021) data",
      "url": "https://doi.org/10.1007/s40279-021-01502-0",
      "card": false
@@ -110443,7 +110451,7 @@
     },
     {
      "where": "Slide 6",
-     "what": "Bars drawn to scale in days for this post, drawn in code by Claude, persona Phosphor terminal (draft): what recovered when",
+     "what": "Bars drawn to scale in days for this post, drawn in code by Claude, persona Phosphor terminal: what recovered when",
      "credit": "Chart: Ask a Neuroscientist, from Willoughby et al. (2025) data",
      "url": "https://doi.org/10.1093/sleep/zsaf077",
      "card": false
@@ -119440,7 +119448,7 @@
     },
     {
      "where": "Story 1",
-     "what": "Chart drawn to scale for this post, persona Wet-strip indicator chemist (draft): body mass lost with no fluids and low-water foods, 1.0 percent after 13 hours and 2.7 percent after 37 hours (Shirreffs et al., 2004, as reported by Benton, 2011)",
+     "what": "Chart drawn to scale for this post, persona Wet-strip indicator chemist: body mass lost with no fluids and low-water foods, 1.0 percent after 13 hours and 2.7 percent after 37 hours (Shirreffs et al., 2004, as reported by Benton, 2011)",
      "credit": "Chart: Ask a Neuroscientist, from Shirreffs et al. (2004) data, as reported by Benton (2011)",
      "url": "https://doi.org/10.3390/nu3050555",
      "card": false
@@ -120981,8 +120989,8 @@
       "In 2022, light scientists agreed three indoor targets for healthy adults aged 18 to 55: at least 250 lux melanopic EDI at the eye by day, at most 10 from 3 hours before bed, and at most 1 during sleep.",
       "In one early field study, 89 UK adults wore light sensors for a week, and longer, steadier daytime light went with earlier sleep timing."
      ],
-     "how_sure": "moderate",
-     "how_sure_note": "The clock and its light input are settled science and the targets are an expert consensus built on lab data; the field results are early and observational.",
+     "how_sure": "early",
+     "how_sure_note": "Strong for the clock mechanism and the direction of the light effect (settled physiology, Blume 2019); the targets are an expert consensus (Brown 2022); early for the wearable link to sleep (one observational study of 89 adults, Akgun 2026).",
      "reading_minutes": 4
     },
     "claims": [
@@ -121418,7 +121426,7 @@
       "Acting sociable went with feeling tired 2 to 3 hours later. No study here measured a trade show, and several are small."
      ],
      "how_sure": "mixed",
-     "how_sure_note": "Each finding comes from one study, ranging from a 64,847-trip wearable dataset to lab studies of 17 to 74 people; the first-night result was not seen in two larger studies.",
+     "how_sure_note": "Strong for travel sleep timing (64,847 trips, observational); mixed for the first night (one small study against two large ones); early for after-lunch light (17 students), the smell fade-out (68 people) and talk-then-tiredness (74 students). No study measured a trade show.",
      "reading_minutes": 5
     },
     "claims": [
@@ -121919,8 +121927,8 @@
       "To pass, at least 85 percent of the children must fail before the demonstration and 80 percent after, and at least 90 percent of 100 adults aged 50 to 70 must open and close it properly.",
       "So some children are expected to get in: in Canadian emergency data, 904 children and youth were hurt by detergent packets from 2011 to 2023, most aged 4 or under and almost all at home."
      ],
-     "how_sure": "strong",
-     "how_sure_note": "The test rules are quoted from the federal regulation; the injury figures come from one large surveillance system that does not cover every hospital.",
+     "how_sure": "moderate",
+     "how_sure_note": "Strong for the test rules (the regulation's own text); moderate for the injury pattern (one national hospital surveillance system, which undercounts cases never seen in its emergency departments).",
      "reading_minutes": 4
     },
     "claims": [
@@ -132764,6 +132772,144 @@
      {
       "term": "Plastination",
       "plain": "A way of preserving body parts by replacing their water and fat with plastic."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjbbodbones",
+   "date": "2026-12-18",
+   "time": "07:00 HST",
+   "id": "MJBBODBONES",
+   "title": "Which bones are the smallest?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Zhang, M., Zhang, Y., Guo, S., Li, X., Zhuo, L., Ren, Y., Chen, W., Feng, Y., Tang, R., Lv, H., Zhao, P., Wang, Z., & Yin, H. (2025). Exploration of automated measurement for ossicular chains based on 3-dimensional geometric information. Cyborg and Bionic Systems, 6, 0305 (CC BY 4.0)",
+     "url": "https://doi.org/10.34133/cbsystems.0305"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "The Dec 18 slideshow Reel's posted cover (1 s): a skeleton taken apart on a white table, BODIES The Exhibition, Luxor, Las Vegas, photographed 3:15 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Dec 18 slideshow Reel frame (6 s): the end of a thigh bone, a kneecap and the shin bones, BODIES The Exhibition, Luxor, Las Vegas, photographed 3:16 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Dec 18 slideshow Reel frame (10 s): a preserved foot with printed bone labels, BODIES The Exhibition, Luxor, Las Vegas, photographed 3:16 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Dec 18 slideshow Reel frame (14 s): the malleus, incus and stapes on a labelled clear dish, BODIES The Exhibition, Luxor, Las Vegas, photographed 3:06 pm Dec 4, 2026",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "The Dec 19 film's posted cover (12 s): bars drawn from zero of the average height of the malleus, incus and stapes, 47 adult ears (7.9, 6.6 and 3.3 mm)",
+     "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2025) data",
+     "url": "https://doi.org/10.34133/cbsystems.0305",
+     "card": false
+    },
+    {
+     "where": "Slide 6",
+     "what": "Dec 19 film frame (19 s): bars drawn from zero of average malleus height in women (7.80 mm) and men (8.07 mm), 226 adult ears",
+     "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2025) data",
+     "url": "https://doi.org/10.34133/cbsystems.0305",
+     "card": false
+    }
+   ],
+   "how_sure": "These are averages from adults scanned at one hospital in Beijing.",
+   "extra": {
+    "last_checked": "2026-12-23",
+    "start_here": {
+     "summary": [
+      "The three bones in your middle ear, the malleus, incus and stapes, pass sound along to your inner ear.",
+      "On CT scans of 47 adult ears, the malleus averaged 7.9 mm tall, the incus 6.6 mm and the stapes just 3.3 mm.",
+      "Across 226 ears, women's malleus averaged 7.80 mm and men's 8.07 mm."
+     ],
+     "how_sure": "moderate",
+     "how_sure_note": "These are averages from adults scanned at one hospital in Beijing, not measurements of you.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "The ossicular chain (malleus, incus, stapes) is crucial for sound transmission to the inner ear.",
+      "source": "Zhang et al. 2025",
+      "where": "Abstract and Introduction",
+      "study": "CT measurement study background"
+     },
+     {
+      "claim": "Manual CT measurements on 47 ears: total height of malleus 7.93 mm, incus 6.57 mm, stapes 3.26 mm.",
+      "source": "Zhang et al. 2025",
+      "where": "Table 4",
+      "study": "ultra-high-resolution CT, 47 ears"
+     },
+     {
+      "claim": "Across 226 ears, total height of the malleus was 7.80 mm in women and 8.07 mm in men.",
+      "source": "Zhang et al. 2025",
+      "where": "Table 5",
+      "study": "ultra-high-resolution CT, 140 patients"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Zhang et al. 2025, Cyborg and Bionic Systems",
+      "doi": "10.34133/cbsystems.0305",
+      "open_access": true,
+      "group": "primary",
+      "note": "Ultra-high-resolution CT of 226 normal ears from 140 adults, used to test automated measurement of the ear bones."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "All the scans came from one hospital in Beijing, so averages elsewhere could differ.",
+      "source": "Zhang et al. 2025",
+      "url": "https://doi.org/10.34133/cbsystems.0305"
+     },
+     {
+      "point": "All three bones could be traced in full in only 47 of the 226 ears, so the three-bone averages rest on the smaller group.",
+      "source": "Zhang et al. 2025",
+      "url": "https://doi.org/10.34133/cbsystems.0305"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Malleus",
+      "plain": "The hammer, the first of the three middle-ear bones."
+     },
+     {
+      "term": "Incus",
+      "plain": "The anvil, the middle one of the three."
+     },
+     {
+      "term": "Stapes",
+      "plain": "The stirrup, the third and smallest."
+     },
+     {
+      "term": "Middle ear",
+      "plain": "The air space behind the eardrum where the three bones sit."
+     },
+     {
+      "term": "CT scan",
+      "plain": "Many X-ray pictures combined by a computer to show the inside of the body."
      }
     ]
    }
