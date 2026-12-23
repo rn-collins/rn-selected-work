@@ -17163,14 +17163,14 @@
      "where": "Slide 1",
      "what": "DDW press kit photo of the moths on two tubes in a stairwell: paper moths gathered on two vertical fluorescent tubes in a dark stairwell",
      "credit": "Photo: Dutch Design Week press kit",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
+     "url": "https://ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "DDW press kit photo of one pink paper moth: close view of a pink paper moth on a lit violet tube",
      "credit": "Photo: Dutch Design Week press kit",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
+     "url": "https://ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
      "card": false
     },
     {
@@ -17205,7 +17205,7 @@
      "where": "Story 1",
      "what": "DDW press kit photo of paper moths on a violet tube: handmade crepe-paper moths clinging to a glowing violet fluorescent tube on a gray wall",
      "credit": "Photo: Dutch Design Week press kit",
-     "url": "https://app-api.ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
+     "url": "https://ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
      "card": false
     },
     {
@@ -17292,7 +17292,7 @@
      },
      {
       "source": "Dutch Design Week. (2026). Noticed but not seen [Programme listing and press kit 1937]. Retrieved Nov 7, 2026",
-      "doi": "https://app-api.ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
+      "doi": "https://ddw.nl/en/programme/archive/2026/noticed-but-not-seen",
       "group": "official",
       "note": "The maker's own account of the work: HKU Product Design 2026, about 500 moths, the materials, the hours per moth and the eight species. It describes intent, and its phrase that the light 'attracts the moths' is the maker's framing; the count and hours are the maker's own figures.",
       "funding": "not applicable (event listing)",
@@ -19580,6 +19580,10 @@
     }
    ],
    "other": [
+    {
+     "label": "Sound, Animated Reel (12:00): Sound: \"Awesome Call\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US); Patrick Lauser (CC0).",
+     "url": "https://archive.org/details/Incompetech"
+    },
     {
      "label": "Sound, Slideshow Reel (15:00): Sound: Musopen, Johann Sebastian Bach · Goldberg Variations, BWV 988 · Variation 16: Overture (2012), Internet Archive, Public Domain Mark. Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
@@ -132504,7 +132508,12 @@
      "url": "https://doi.org/10.3390/jcm12165272"
     }
    ],
-   "other": [],
+   "other": [
+    {
+     "label": "Sound, Animated Reel (12:00): Sound: \"Blip Stream\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US); A Clock in the Kingdom (CC0); Patrick Lauser (CC0).",
+     "url": "https://archive.org/details/Incompetech"
+    }
+   ],
    "images": [
     {
      "where": "Slide 1",
