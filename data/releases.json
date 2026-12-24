@@ -771,11 +771,12 @@
   {
    "id": "aan/89",
    "releasedAt": "2027-03-12",
-   "hold": false,
+   "hold": true,
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/89",
-   "galleryUrl": ""
+   "galleryUrl": "",
+   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
   },
   {
    "id": "aan/92",

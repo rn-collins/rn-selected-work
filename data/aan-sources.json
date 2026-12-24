@@ -8996,7 +8996,7 @@
     ],
     "could_be_wrong": [
      {
-      "point": "Historians disagree on whether the regie cut opium use. Chandra argues that the Great Depression explains much of the fall in sales.",
+      "point": "Historians disagree on whether the regie, the Dutch colonial state's opium monopoly, cut opium use. Chandra argues that the Great Depression explains much of the fall in sales.",
       "source": "Chandra 2000",
       "url": "https://doi.org/10.2307/3351498"
      },
@@ -132508,6 +132508,10 @@
      {
       "term": "Cerebral cortex",
       "plain": "The wrinkly outer layer of the brain's two halves."
+     },
+     {
+      "term": "Hippocampus",
+      "plain": "A brain structure in the limbic system that is essential for learning and for forming new memories of facts and events. People with damage to the hippocampus have great difficulty forming new memories of this kind."
      }
     ]
    }
@@ -137439,8 +137443,8 @@
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart drawn to scale made for this post: pooled standardized mean differences with 95% confidence intervals, peer support versus usual care and versus group CBT (abstract only)",
-     "credit": "Pfeiffer et al. (2011), General Hospital Psychiatry (abstract only)",
+     "what": "Bar chart drawn to scale made for this post: pooled standardized mean differences with 95% confidence intervals, peer support versus usual care and versus group CBT",
+     "credit": "Pfeiffer et al. (2011), General Hospital Psychiatry",
      "url": "https://doi.org/10.1016/j.genhosppsych.2010.10.002",
      "card": false
     },
