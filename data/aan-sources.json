@@ -45673,14 +45673,6 @@
    ],
    "other": [
     {
-     "label": "DDW 2025 archive listing: On Touch",
-     "url": "https://ddw.nl/en/programme/archive/2025/on-touch"
-    },
-    {
-     "label": "DDW archive page: On Touch",
-     "url": "https://archive.ddw.nl/en/programme/15458/on-touch"
-    },
-    {
      "label": "Kazerne event page: On touch",
      "url": "https://www.kazerne-designlab.nl/en/events/on-touch"
     }
@@ -45753,7 +45745,7 @@
      "where": "Story 1",
      "what": "Poll frame made for this post: can a texture change your mood?",
      "credit": "DDW 2025 archive listing, On Touch",
-     "url": "https://ddw.nl/en/programme/archive/2025/on-touch",
+     "url": "https://ddw.nl/en/programme/archive/2025/workshop-on-touch-1",
      "card": false
     },
     {
@@ -46456,6 +46448,14 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
+     "label": "de Lange MA, Birnie K, Richmond RC, Shapland CY, Eastwood SV, Tilling K, Davies NM (2025), Acute effects of daylight saving time clock changes on mental and physical health in England: population based retrospective cohort study, BMJ 391:e085962, doi 10.1136/bmj-2025-085962 (PubMed 41412603; PMC12709669; read by Fact-check Dec 24, 2026)",
+     "url": "https://doi.org/10.1136/bmj-2025-085962"
+    },
+    {
+     "label": "Rezaei M, Rakovski C (2026), Health Outcomes After Daylight Saving Time Transitions, JAMA Netw Open 9(12):e2649204, doi 10.1001/jamanetworkopen.2026.49204 (PubMed 43191523; PMC13875085; read by Fact-check Dec 24, 2026)",
+     "url": "https://doi.org/10.1001/jamanetworkopen.2026.49204"
+    },
+    {
      "label": "Manfredini R, Fabbian F, Cappadona R, De Giorgi A, Bravi F, Carradori T, Flacco ME, Manzoli L (2019), Daylight saving time and acute myocardial infarction: a meta-analysis, J Clin Med 8(3):404, doi 10.3390/jcm8030404 (CC BY)",
      "url": "https://doi.org/10.3390/jcm8030404"
     },
@@ -46546,9 +46546,9 @@
     },
     {
      "where": "Story 3",
-     "what": "Manfredini et al. (2019), Figure S1: forest plot of heart-attack risk in the first week after spring and autumn clock changes against control weeks, 14 datasets from 7 studies, pooled OR 1.03 (1.01 to 1.06) (this package's pinterest image, reused here)",
-     "credit": "Manfredini et al. (2019), J Clin Med, Figure S1, CC BY",
-     "url": "https://doi.org/10.3390/jcm8030404",
+     "what": "Bar chart made for this post: heart attacks on the Monday after the spring change against expected, Michigan registry, heart attacks treated with a stent, relative risk 1.24 (95% CI 1.05 to 1.46; +24%; Sandhu et al., 2014, Table 2) and US claims, 18.3 million patients, IRR 0.98 (95% CI 0.91 to 1.07; Rezaei & Rakovski, 2026)",
+     "credit": "Chart: Ask a Neuroscientist, from Sandhu et al. 2014 and Rezaei & Rakovski 2026 data",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875085/",
      "card": false
     }
    ],
@@ -118597,8 +118597,8 @@
     },
     {
      "where": "Slide 4",
-     "what": "Bars drawn to scale for this post from Beurskens et al. (2016) Table 2A: average alpha activity at Cz (µV), walking only 1.41, walking + tone task 1.31 (a significant drop, p < 0.05), walking + holding two rings apart 1.32; 12 young adults",
-     "credit": "Chart: Ask a Neuroscientist, from Beurskens et al. 2016, Table 2",
+     "what": "Beurskens et al. (2016), Neural Plasticity, Fig. 2d, cropped to the Cz panel: mean average voltage (µV) for alpha (cyan) and beta (black) in walking only, walking + tone task and walking + holding two rings apart; a strip under it gives the Table 2A alpha values 1.41, 1.31 (a significant drop, p < 0.05) and 1.32. 12 young adults",
+     "credit": "Beurskens et al. (2016), Neural Plasticity, cropped from Fig. 2d, CC BY",
      "url": "https://doi.org/10.1155/2016/8032180",
      "card": false
     },
