@@ -61142,7 +61142,7 @@
    "title": "Pass the salt: what the psilocybin studies found, for the dinner where it comes up",
    "series": "The Polymath",
    "extra": {
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "start_here": {
      "summary": [
       "Two large company trials gave psilocybin to people whose depression hadn't lifted on other medicines. In the second, 39 percent on the full dose improved by the company's own bar, so most did not.",
@@ -61273,8 +61273,8 @@
       "doi": "",
       "group": "primary",
       "note": "The second trial's main result, as the company released it.",
-      "funding": "not stated in our notes",
-      "conflicts": "The company makes the drug it tested.",
+      "funding": "Compass Pathways plc, the company that develops COMP360 and runs the trial; the release is the company's own announcement.",
+      "conflicts": "The company reports on its own investigational drug; the release discloses no separate conflicts beyond its forward-looking-statements risk notice.",
       "open_access": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx"
      },
      {
@@ -61283,8 +61283,8 @@
       "doi": "",
       "group": "primary",
       "note": "The company's six-month data from the same trial.",
-      "funding": "not stated in our notes",
-      "conflicts": "The company makes the drug it tested.",
+      "funding": "Compass Pathways plc, the company that develops COMP360 and runs the trial; the release is the company's own announcement.",
+      "conflicts": "The company reports on its own investigational drug; the release discloses no separate conflicts beyond its forward-looking-statements risk notice.",
       "open_access": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx"
      },
      {
@@ -61293,8 +61293,8 @@
       "doi": "",
       "group": "primary",
       "note": "The FDA accepted the application for review. It is not an approval.",
-      "funding": "not stated in our notes",
-      "conflicts": "The company makes the drug it tested.",
+      "funding": "Compass Pathways plc, the company that develops COMP360; the release is the company's own announcement.",
+      "conflicts": "The company reports on its own investigational drug; the release discloses no separate conflicts beyond its forward-looking-statements risk notice.",
       "open_access": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
      },
      {
@@ -61303,8 +61303,8 @@
       "doi": "",
       "group": "primary",
       "note": "The registered design: who could join, the doses, the main measure.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes",
+      "funding": "Lead sponsor: COMPASS Pathways (industry); no collaborators listed.",
+      "conflicts": "Not stated in the source (a registry record has no competing-interests field); the sponsor is the company developing COMP360.",
       "open_access": "https://clinicaltrials.gov/study/NCT05624268"
      },
      {
@@ -61313,8 +61313,8 @@
       "doi": "",
       "group": "primary",
       "note": "The registered design of the second trial, three doses.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes",
+      "funding": "Lead sponsor: COMPASS Pathways (industry); no collaborators listed.",
+      "conflicts": "Not stated in the source (a registry record has no competing-interests field); the sponsor is the company developing COMP360.",
       "open_access": "https://clinicaltrials.gov/study/NCT05711940"
      },
      {
@@ -61323,8 +61323,8 @@
       "doi": "https://doi.org/10.1177/0269881116675513",
       "group": "primary",
       "note": "A small trial in people with cancer; one source of the 60 to 80 percent figures.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes"
+      "funding": "Grants from the Heffter Research Institute, the Riverstyx Foundation, William Linton, the Betsy Gordon Foundation, the McCormick Family, the Fetzer Institute, George Goldsmith and Ekaterina Malievskaia; Griffiths's writing effort partly from NIH grant R01DA03889. Sponsors had no role in data or manuscript, except that Cody Swift of the Riverstyx Foundation was a session monitor for two volunteers.",
+      "conflicts": "Roland Griffiths is on the Board of Directors of the Heffter Research Institute (a funder)."
      },
      {
       "source": "Ross S, et al. Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer: a randomized controlled trial. Journal of Psychopharmacology, 2016;30(12):1165-1180",
@@ -61332,8 +61332,8 @@
       "doi": "https://doi.org/10.1177/0269881116675512",
       "group": "primary",
       "note": "The other small cancer trial behind those figures.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes"
+      "funding": "Grants from the Heffter Research Institute, the RiverStyx Foundation and the NYU-HHC Clinical and Translational Science Institute (NIH NCATS grant UL1 TR000038); trial funding also from Carey and Claudia Turnbull, William Linton, Robert Barnhart, Arthur Altschul, Kelly Fitzsimmons, George Goldsmith and Ekaterina Malievskaia.",
+      "conflicts": "The authors declared no potential conflicts of interest."
      },
      {
       "source": "Hinkle JT, Graziosi M, Nayak SM, Yaden DB. Adverse Events in Studies of Classic Psychedelics: A Systematic Review and Meta-Analysis. JAMA Psychiatry, 2024;81(12):1225-1235",
@@ -61341,8 +61341,8 @@
       "doi": "https://doi.org/10.1001/jamapsychiatry.2024.2546",
       "group": "review",
       "note": "Pools side effects across classic psychedelic studies.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes"
+      "funding": "Not stated in the source (the article has no funding section).",
+      "conflicts": "Drs Nayak and Yaden reported philanthropic support for the Hopkins Center for Psychedelic and Consciousness Research during the study from Tim Ferriss, Matt Mullenweg, Craig Nerenberg, Blake Mycoskie and the Steven and Alexandra Cohen Foundation. No other disclosures."
      },
      {
       "source": "Rieser NM, et al. Psilocybin-assisted therapy for relapse prevention in alcohol use disorder: a phase 2 randomized clinical trial. eClinicalMedicine, 2025;82:103149",
@@ -61350,8 +61350,8 @@
       "doi": "https://doi.org/10.1016/j.eclinm.2025.103149",
       "group": "primary",
       "note": "Alcohol use disorder: no difference from placebo on its main measures.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes"
+      "funding": "Swiss National Science Foundation (Neuron Cofund framework), Swiss Neuromatrix Foundation, and a Heffter Young Investigator Fellowship Award.",
+      "conflicts": "Several authors declare ties: Preller is an employee of Boehringer Ingelheim and Chief Scientist and board member of the Heffter Research Institute; Herdener has consulting fees from Boehringer Ingelheim; Vollenweider is on the Heffter board and advises the Usona Institute and the MIND Foundation; von Rotz is an employee of and owns stock in Reconnect Labs AG; Seifritz lists fees, advisory roles and stocks with several drug companies. All other authors declare none."
      },
      {
       "source": "Mueller L, et al. Safety and Efficacy of Repeated Low-Dose LSD for ADHD Treatment in Adults: A Randomized Clinical Trial. JAMA Psychiatry, 2025;82(6):555-562",
@@ -61359,8 +61359,8 @@
       "doi": "https://doi.org/10.1001/jamapsychiatry.2025.0044",
       "group": "primary",
       "note": "Low-dose LSD for adult ADHD: no better than placebo.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes"
+      "funding": "The study was financed by Mind Medicine (MindMed), which was the legal sponsor, supervised the study and provided data, and had no role in this data analysis or the writing.",
+      "conflicts": "Dr Mueller reported funding from Mind Medicine during the study; Dr Kuypers reported funds to her university from Clerkenwell Health outside this work; Dr Liechti reported consulting fees and grants from Mind Medicine outside this work. No other disclosures."
      },
      {
       "source": "Ellis S, et al. Single-dose psilocybin for U.S. military Veterans with severe treatment-resistant depression - A first-in-kind open-label pilot study. Journal of Affective Disorders, 2025;369:381-389",
@@ -61368,8 +61368,8 @@
       "doi": "https://doi.org/10.1016/j.jad.2024.09.133",
       "group": "primary",
       "note": "15 veterans, one dose, no comparison group.",
-      "funding": "not stated in our notes",
-      "conflicts": "not stated in our notes"
+      "funding": "The trial registry, NCT04433858, lists Sheppard Pratt Health System as lead sponsor and COMPASS Pathways as collaborator.",
+      "conflicts": "TS: stock options from Psilotec outside this work. ML: paid consultant in therapy training for Compass Pathways during the study. MO: consultant for Neurocrine. SA: grants and nonfinancial support (supply of drug) from Compass Pathways during the study, and personal fees from LivaNova, Neuronetics, Genomind and Sage Therapeutics outside this work. No other disclosures."
      },
      {
       "source": "Oregon Health Authority, Oregon Psilocybin Services, 2025 Year-End Data Summary (covers Jan 1 to Dec 31, 2025)",
@@ -61377,8 +61377,8 @@
       "doi": "",
       "group": "official",
       "note": "Oregon's own count of clients and emergency calls for 2025.",
-      "funding": "not stated in our notes",
-      "conflicts": "none",
+      "funding": "",
+      "conflicts": "",
       "open_access": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/2025-Year-End-Data-Summary.pdf"
      },
      {
@@ -61387,8 +61387,8 @@
       "doi": "",
       "group": "official",
       "note": "The ruling the aunt's plate describes.",
-      "funding": "not stated in our notes",
-      "conflicts": "none",
+      "funding": "",
+      "conflicts": "",
       "open_access": "https://www.supremecourt.gov/opinions/boundvolumes/546bv.pdf"
      },
      {
@@ -61397,8 +61397,8 @@
       "doi": "",
       "group": "official",
       "note": "The order the law school plate describes, as published.",
-      "funding": "not stated in our notes",
-      "conflicts": "none",
+      "funding": "",
+      "conflicts": "",
       "open_access": "https://www.federalregister.gov/documents/2026/04/22/2026-07907/accelerating-medical-treatments-for-serious-mental-illness"
      }
     ],
