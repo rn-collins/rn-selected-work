@@ -45465,14 +45465,14 @@
     },
     {
      "where": "Slide 3",
-     "what": "Diagram made for this post from Bajtel et al. (2022): dronabinol is THC itself and nabilone a THC derivative; both are partial agonists of CB1 and CB2 receptors; nabilone is approved for chemotherapy nausea",
+     "what": "Diagram made for this post from Bajtel et al. (2022): dronabinol is lab-made THC and nabilone a lab-made cannabinoid; both are partial agonists of CB1 and CB2 receptors; nabilone is approved for chemotherapy nausea",
      "credit": "Bajtel et al. (2022), Pharmaceuticals 15(1):100",
      "url": "https://doi.org/10.3390/ph15010100",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "NCBI PubChem 2D structure of nabilone (CID 5284592), a synthetic THC derivative",
+     "what": "NCBI PubChem 2D structure of nabilone (CID 5284592), a lab-made cannabinoid",
      "credit": "Structure: NCBI PubChem, nabilone (CID 5284592), public domain",
      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284592",
      "card": false
@@ -45493,7 +45493,7 @@
     },
     {
      "where": "Slide 7",
-     "what": "Illustration made for this post: three things called synthetic: dronabinol is THC itself, nabilone is a THC derivative, street synthetics are different, highly potent full agonists with no CBD, from Bajtel et al. (2022) and Cohen and Weinstein (2018)",
+     "what": "Illustration made for this post: three things called synthetic: dronabinol is lab-made THC, nabilone is a lab-made cannabinoid, street synthetics are different, highly potent full agonists with no CBD, from Bajtel et al. (2022) and Cohen and Weinstein (2018)",
      "credit": "Cohen and Weinstein (2018), Frontiers in Public Health 6:162",
      "url": "https://doi.org/10.3389/fpubh.2018.00162",
      "card": false
@@ -45514,7 +45514,7 @@
     },
     {
      "where": "Story 1",
-     "what": "Poll frame made for this post: did you know dronabinol is THC itself?",
+     "what": "Poll frame made for this post: did you know dronabinol is lab-made THC?",
      "credit": "Bajtel et al. (2022), Pharmaceuticals 15(1):100",
      "url": "https://doi.org/10.3390/ph15010100",
      "card": false
@@ -132408,6 +132408,127 @@
      {
       "term": "Cervical",
       "plain": "To do with the neck."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjbbodneurons",
+   "date": "2026-12-25",
+   "time": "07:00 HST",
+   "id": "MJBBODNEURONS",
+   "title": "Where does your brain keep its neurons?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Herculano-Houzel, S. (2009). The human brain in numbers: a linearly scaled-up primate brain. Frontiers in Human Neuroscience, 3, 31 (open access)",
+     "url": "https://doi.org/10.3389/neuro.09.031.2009"
+    },
+    {
+     "label": "Chaynes, P., Carfagna, L., Poinsignon, M., & De Barros, A. (2025). Sœmmerring's error: the root of the story. The C8 nerve is a misconception. A historical review and anatomical perspectives. Frontiers in Neuroanatomy, 19, 1568824 (CC BY 4.0)",
+     "url": "https://doi.org/10.3389/fnana.2025.1568824"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "A human brain cut down the middle, labelled corpus callosum, cerebellum and pons, at BODIES The Exhibition, Luxor, Las Vegas (IMG_4075)",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart drawn to scale from zero of neurons in an adult human brain: cerebellum 69 billion, cerebral cortex 16 billion",
+     "credit": "Chart: Ask a Neuroscientist, from Herculano-Houzel (2009) data",
+     "url": "https://doi.org/10.3389/neuro.09.031.2009",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "A human brain with part cut away to show the hippocampus, at BODIES The Exhibition (IMG_4074)",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "A spinal cord with nerve roots branching off both sides, at BODIES The Exhibition (IMG_4073)",
+     "credit": "Photo: RN Collins",
+     "url": "",
+     "card": false
+    }
+   ],
+   "how_sure": "The neuron counts come from a method that dissolves brain tissue and counts the cell nuclei, in the brains of adult men, so they are averages, not your exact numbers.",
+   "extra": {
+    "last_checked": "2026-12-24",
+    "start_here": {
+     "summary": [
+      "Your brain has about 86 billion neurons, and most of them aren't in the wrinkly cortex you picture.",
+      "The cerebellum, the small part at the back, is about 10% of the brain's weight but holds 69 billion neurons.",
+      "The cerebral cortex is 82% of the weight and holds 16 billion, about 19% of the brain's neurons."
+     ],
+     "how_sure": "strong",
+     "how_sure_note": "The counts are averages from a method that dissolves brain tissue and counts cell nuclei, in the brains of adult men; your own numbers will differ.",
+     "reading_minutes": 2
+    },
+    "claims": [
+     {
+      "claim": "An adult human brain has about 86 billion neurons.",
+      "source": "Herculano-Houzel 2009",
+      "where": "Table 1",
+      "study": "review of isotropic fractionator counts"
+     },
+     {
+      "claim": "The cerebellum is about 10% of the brain's mass and holds about 69 billion neurons.",
+      "source": "Herculano-Houzel 2009",
+      "where": "Table 1",
+      "study": "review of isotropic fractionator counts"
+     },
+     {
+      "claim": "The cerebral cortex is about 82% of the brain's mass and holds about 16 billion neurons, 19% of the total.",
+      "source": "Herculano-Houzel 2009",
+      "where": "Table 1 and text",
+      "study": "review of isotropic fractionator counts"
+     },
+     {
+      "claim": "Anatomy textbooks count 31 pairs of spinal nerves.",
+      "source": "Chaynes et al. 2025",
+      "where": "Introduction",
+      "study": "historical review"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Herculano-Houzel 2009, Frontiers in Human Neuroscience",
+      "doi": "10.3389/neuro.09.031.2009",
+      "open_access": true,
+      "group": "review",
+      "note": "Summarises counts made with the isotropic fractionator in the brains of adult men."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The counts come from a handful of adult male brains, so they are averages; individual brains differ.",
+      "source": "Herculano-Houzel 2009",
+      "url": "https://doi.org/10.3389/neuro.09.031.2009"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Neuron",
+      "plain": "A nerve cell: the cell that carries electrical signals in the brain and nerves."
+     },
+     {
+      "term": "Cerebellum",
+      "plain": "The small, finely folded part at the back of the brain, under the cortex."
+     },
+     {
+      "term": "Cerebral cortex",
+      "plain": "The wrinkly outer layer of the brain's two halves."
      }
     ]
    }
