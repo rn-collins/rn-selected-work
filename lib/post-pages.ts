@@ -11,6 +11,7 @@ export type PostPage = {
   id: string; slug: string; date: string; time: string; title: string; series: string; summary: string;
   slides: PostSlide[]; sources: { label: string; url: string }[]; sourcesPage: string; longForm: string;
   legalNote: boolean; hold: boolean; holdReason: string;
+  safety?: string[];   // crisis and education lines printed under the summary (build_post_pages.py SAFETY_UNDER_SUMMARY)
   reel: PostReel | null; glossary: { term: string; definition: string }[];
 };
 export type PostReel = { seconds: number; onScreen: string[]; spoken: string[]; sound: string[]; url: string };
