@@ -61134,6 +61134,405 @@
     ],
     "corrections": []
    }
+  },
+  "rnc-pass-the-salt": {
+   "id": "rnc-pass-the-salt",
+   "page": "polymath/rnc-pass-the-salt",
+   "date": "2026-12-24",
+   "title": "Pass the salt: what the psilocybin studies found, for the dinner where it comes up",
+   "series": "The Polymath",
+   "extra": {
+    "last_checked": "2026-12-23",
+    "start_here": {
+     "summary": [
+      "Two large company trials gave psilocybin to people whose depression hadn't lifted on other medicines. In the second, 39 percent on the full dose improved by the company's own bar, so most did not.",
+      "The figures you may have heard, 60 to 80 percent, come from small studies of people with cancer, and most of the people studied were White.",
+      "The risk is real for people who already have a psychiatric condition, which is why trials screen people out."
+     ],
+     "how_sure": "moderate",
+     "how_sure_note": "We checked every source named here against its official record. For the journal papers, that means the PubMed record and abstract. The two largest trials are company data, not yet peer reviewed; PubMed showed no results paper as of Dec 23, 2026. Nobody knows yet how long the benefit lasts outside a trial, or whether it works as well for people the trials screened out.",
+     "reading_minutes": 8
+    },
+    "claims": [
+     {
+      "claim": "Two large trials gave one or two supervised psilocybin sessions to people whose depression hadn't lifted on other medicines, and some improved for months.",
+      "source": "Compass Pathways, news releases, Feb 17 and Jul 7, 2026; ClinicalTrials.gov NCT05624268 (COMP 005); ClinicalTrials.gov NCT05711940 (COMP 006)",
+      "where": "In the zine: Mom, and Main",
+      "study": "company phase 3 results, trial registrations",
+      "urls": [
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx",
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx",
+       "https://clinicaltrials.gov/study/NCT05624268",
+       "https://clinicaltrials.gov/study/NCT05711940"
+      ]
+     },
+     {
+      "claim": "In the second, 39 percent of people on the full dose had their symptoms drop by at least a quarter, the drug maker's own bar, so most did not.",
+      "source": "Compass Pathways, news releases, Feb 17 and Jul 7, 2026; ClinicalTrials.gov NCT05711940 (COMP 006)",
+      "where": "In the zine: Main",
+      "study": "company phase 3 results (COMP006)",
+      "urls": [
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx",
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx",
+       "https://clinicaltrials.gov/study/NCT05711940"
+      ]
+     },
+     {
+      "claim": "One large trial compared a 25 mg dose with a 1 mg dose, and the larger dose did better. Another compared it with a placebo.",
+      "source": "Compass Pathways, news releases, Feb 17 and Jul 7, 2026; ClinicalTrials.gov NCT05624268 (COMP 005); ClinicalTrials.gov NCT05711940 (COMP 006)",
+      "where": "In the zine: Things your uncle will say",
+      "study": "company phase 3 results, trial registrations",
+      "urls": [
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx",
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx",
+       "https://clinicaltrials.gov/study/NCT05624268",
+       "https://clinicaltrials.gov/study/NCT05711940"
+      ]
+     },
+     {
+      "claim": "Most of the people studied were White, and the 60 to 80 percent figures you may have heard come from small studies of people with cancer.",
+      "source": "Ross et al., Journal of Psychopharmacology, 2016; Griffiths et al., Journal of Psychopharmacology, 2016",
+      "where": "In the zine: Main",
+      "study": "randomized trials, 2016",
+      "urls": [
+       "https://pubmed.ncbi.nlm.nih.gov/27909164/",
+       "https://pubmed.ncbi.nlm.nih.gov/27909165/"
+      ]
+     },
+     {
+      "claim": "A 2024 review of 3,504 trial participants found no lasting psychotic disorders, but serious problems, psychosis among them, hit about 4 in 100 people who already had a psychiatric condition.",
+      "source": "Hinkle et al., JAMA Psychiatry, 2024",
+      "where": "In the zine: Things your uncle will say",
+      "study": "systematic review and meta-analysis",
+      "urls": [
+       "https://pubmed.ncbi.nlm.nih.gov/39230883/"
+      ]
+     },
+     {
+      "claim": "I'd like to show you the trials, including the ones that found nothing, and ask what result would change your mind.",
+      "source": "Compass Pathways, news releases, Feb 17 and Jul 7, 2026; Rieser et al., eClinicalMedicine, 2025; Mueller et al., JAMA Psychiatry, 2025",
+      "where": "In the zine: The cousin who's a nurse",
+      "study": "company phase 3 results; two randomized trials that found no difference from placebo",
+      "urls": [
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx",
+       "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx",
+       "https://pubmed.ncbi.nlm.nih.gov/40144690/",
+       "https://pubmed.ncbi.nlm.nih.gov/40105807/"
+      ]
+     },
+     {
+      "claim": "A 2025 placebo-controlled trial of LSD microdosing for adult ADHD found it worked no better than placebo.",
+      "source": "Mueller et al., JAMA Psychiatry, 2025",
+      "where": "In the zine: Dessert, and Things your uncle will say",
+      "study": "randomized clinical trial",
+      "urls": [
+       "https://pubmed.ncbi.nlm.nih.gov/40105807/"
+      ]
+     },
+     {
+      "claim": "A small 2025 study at the VA in Palo Alto gave 15 veterans with severe depression one dose. More than half responded by week three, and there was no comparison group.",
+      "source": "Ellis et al., Journal of Affective Disorders, 2025",
+      "where": "In the zine: Grandpa, who served",
+      "study": "open-label study, no comparison group",
+      "urls": [
+       "https://pubmed.ncbi.nlm.nih.gov/39343309/"
+      ]
+     },
+     {
+      "claim": "In 2025, Oregon's licensed psilocybin centers served 5,935 clients and called emergency services 13 times.",
+      "source": "Oregon Health Authority, Oregon Psilocybin Services, 2025 Year-End Data Summary (covers Jan 1 to Dec 31, 2025)",
+      "where": "In the zine: The uncle",
+      "study": "state program data",
+      "urls": [
+       "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/2025-Year-End-Data-Summary.pdf"
+      ]
+     },
+     {
+      "claim": "In 2006, the Supreme Court ruled 8 to 0 that the government hadn't justified stopping a small church's sacramental tea.",
+      "source": "Gonzales v. O Centro Espírita Beneficente União do Vegetal, 546 U.S. 418 (2006)",
+      "where": "In the zine: The aunt who goes to church",
+      "study": "Supreme Court opinion",
+      "urls": [
+       "https://www.supremecourt.gov/opinions/boundvolumes/546bv.pdf"
+      ]
+     },
+     {
+      "claim": "In April 2026, a presidential order told the FDA to speed up reviews of some psychedelic drugs. It didn't make any of them legal.",
+      "source": "Executive Order 14401, Accelerating Medical Treatments for Serious Mental Illness, signed Apr 18, 2026, 91 FR 21709",
+      "where": "In the zine: The cousin in law school",
+      "study": "executive order",
+      "urls": [
+       "https://www.federalregister.gov/documents/2026/04/22/2026-07907/accelerating-medical-treatments-for-serious-mental-illness"
+      ]
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Compass Pathways, news release, Feb 17, 2026: second Phase 3 trial (COMP006) meets its primary endpoint",
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx",
+      "doi": "",
+      "group": "primary",
+      "note": "The second trial's main result, as the company released it.",
+      "funding": "not stated in our notes",
+      "conflicts": "The company makes the drug it tested.",
+      "open_access": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx"
+     },
+     {
+      "source": "Compass Pathways, news release, Jul 7, 2026: six-month data from the second Phase 3 trial",
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx",
+      "doi": "",
+      "group": "primary",
+      "note": "The company's six-month data from the same trial.",
+      "funding": "not stated in our notes",
+      "conflicts": "The company makes the drug it tested.",
+      "open_access": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx"
+     },
+     {
+      "source": "Compass Pathways, news release, Dec 23, 2026: FDA accepts the COMP360 new drug application",
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx",
+      "doi": "",
+      "group": "primary",
+      "note": "The FDA accepted the application for review. It is not an approval.",
+      "funding": "not stated in our notes",
+      "conflicts": "The company makes the drug it tested.",
+      "open_access": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
+     },
+     {
+      "source": "ClinicalTrials.gov, NCT05624268 (COMP 005), last updated Aug 10, 2026",
+      "url": "https://clinicaltrials.gov/study/NCT05624268",
+      "doi": "",
+      "group": "primary",
+      "note": "The registered design: who could join, the doses, the main measure.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes",
+      "open_access": "https://clinicaltrials.gov/study/NCT05624268"
+     },
+     {
+      "source": "ClinicalTrials.gov, NCT05711940 (COMP 006), last updated Aug 10, 2026",
+      "url": "https://clinicaltrials.gov/study/NCT05711940",
+      "doi": "",
+      "group": "primary",
+      "note": "The registered design of the second trial, three doses.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes",
+      "open_access": "https://clinicaltrials.gov/study/NCT05711940"
+     },
+     {
+      "source": "Griffiths RR, et al. Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer: a randomized double-blind trial. Journal of Psychopharmacology, 2016;30(12):1181-1197",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27909165/",
+      "doi": "https://doi.org/10.1177/0269881116675513",
+      "group": "primary",
+      "note": "A small trial in people with cancer; one source of the 60 to 80 percent figures.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes"
+     },
+     {
+      "source": "Ross S, et al. Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer: a randomized controlled trial. Journal of Psychopharmacology, 2016;30(12):1165-1180",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27909164/",
+      "doi": "https://doi.org/10.1177/0269881116675512",
+      "group": "primary",
+      "note": "The other small cancer trial behind those figures.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes"
+     },
+     {
+      "source": "Hinkle JT, Graziosi M, Nayak SM, Yaden DB. Adverse Events in Studies of Classic Psychedelics: A Systematic Review and Meta-Analysis. JAMA Psychiatry, 2024;81(12):1225-1235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39230883/",
+      "doi": "https://doi.org/10.1001/jamapsychiatry.2024.2546",
+      "group": "review",
+      "note": "Pools side effects across classic psychedelic studies.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes"
+     },
+     {
+      "source": "Rieser NM, et al. Psilocybin-assisted therapy for relapse prevention in alcohol use disorder: a phase 2 randomized clinical trial. eClinicalMedicine, 2025;82:103149",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40144690/",
+      "doi": "https://doi.org/10.1016/j.eclinm.2025.103149",
+      "group": "primary",
+      "note": "Alcohol use disorder: no difference from placebo on its main measures.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes"
+     },
+     {
+      "source": "Mueller L, et al. Safety and Efficacy of Repeated Low-Dose LSD for ADHD Treatment in Adults: A Randomized Clinical Trial. JAMA Psychiatry, 2025;82(6):555-562",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40105807/",
+      "doi": "https://doi.org/10.1001/jamapsychiatry.2025.0044",
+      "group": "primary",
+      "note": "Low-dose LSD for adult ADHD: no better than placebo.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes"
+     },
+     {
+      "source": "Ellis S, et al. Single-dose psilocybin for U.S. military Veterans with severe treatment-resistant depression - A first-in-kind open-label pilot study. Journal of Affective Disorders, 2025;369:381-389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39343309/",
+      "doi": "https://doi.org/10.1016/j.jad.2024.09.133",
+      "group": "primary",
+      "note": "15 veterans, one dose, no comparison group.",
+      "funding": "not stated in our notes",
+      "conflicts": "not stated in our notes"
+     },
+     {
+      "source": "Oregon Health Authority, Oregon Psilocybin Services, 2025 Year-End Data Summary (covers Jan 1 to Dec 31, 2025)",
+      "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/2025-Year-End-Data-Summary.pdf",
+      "doi": "",
+      "group": "official",
+      "note": "Oregon's own count of clients and emergency calls for 2025.",
+      "funding": "not stated in our notes",
+      "conflicts": "none",
+      "open_access": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/2025-Year-End-Data-Summary.pdf"
+     },
+     {
+      "source": "Gonzales v. O Centro Espírita Beneficente União do Vegetal, 546 U.S. 418 (2006)",
+      "url": "https://www.supremecourt.gov/opinions/boundvolumes/546bv.pdf",
+      "doi": "",
+      "group": "official",
+      "note": "The ruling the aunt's plate describes.",
+      "funding": "not stated in our notes",
+      "conflicts": "none",
+      "open_access": "https://www.supremecourt.gov/opinions/boundvolumes/546bv.pdf"
+     },
+     {
+      "source": "Executive Order 14401, Accelerating Medical Treatments for Serious Mental Illness, signed Apr 18, 2026, 91 FR 21709",
+      "url": "https://www.federalregister.gov/documents/2026/04/22/2026-07907/accelerating-medical-treatments-for-serious-mental-illness",
+      "doi": "",
+      "group": "official",
+      "note": "The order the law school plate describes, as published.",
+      "funding": "not stated in our notes",
+      "conflicts": "none",
+      "open_access": "https://www.federalregister.gov/documents/2026/04/22/2026-07907/accelerating-medical-treatments-for-serious-mental-illness"
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The largest trials' results are the company's own and haven't been through peer review. A journal paper could report them differently.",
+      "source": "Compass Pathways, news releases, Feb 17 and Jul 7, 2026",
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx"
+     },
+     {
+      "point": "On Dec 23, 2026, the FDA accepted the drug maker's application to review COMP360 and said it plans to act early. It hasn't approved the drug. If it does, the results may be published in a new form, and this page will be updated.",
+      "source": "Compass Pathways, news release, Dec 23, 2026: FDA accepts the COMP360 new drug application",
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
+     },
+     {
+      "point": "The veterans study had 15 people and no comparison group, so it can't show the drug caused the improvement.",
+      "source": "Ellis S, et al. Single-dose psilocybin for U.S. military Veterans with severe treatment-resistant depression - A first-in-kind open-label pilot study. Journal of Affective Disorders, 2025;369:381-389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39343309/"
+     },
+     {
+      "point": "Oregon's 13 are reports by licensed facilitators and service center staff that they contacted emergency services in 2025. They don't cover use outside the state program.",
+      "source": "Oregon Health Authority, Oregon Psilocybin Services, 2025 Year-End Data Summary (covers Jan 1 to Dec 31, 2025)",
+      "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/2025-Year-End-Data-Summary.pdf"
+     }
+    ],
+    "go_deeper": {
+     "new": [
+      {
+       "title": "Oregon Health Authority, 2025 Year-End Data Summary",
+       "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/2025-Year-End-Data-Summary.pdf",
+       "why": "Plain numbers from the state program."
+      }
+     ],
+     "serious": [
+      {
+       "title": "ClinicalTrials.gov, COMP 006 (NCT05711940)",
+       "url": "https://clinicaltrials.gov/study/NCT05711940",
+       "why": "Who could join and what the trial measured."
+      },
+      {
+       "title": "Hinkle et al., JAMA Psychiatry, 2024",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39230883/",
+       "why": "The side effects, pooled across studies."
+      }
+     ],
+     "expert": [
+      {
+       "title": "Rieser et al., eClinicalMedicine, 2025",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40144690/",
+       "why": "A trial that found no difference from placebo on its main measures."
+      },
+      {
+       "title": "Mueller et al., JAMA Psychiatry, 2025",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40105807/",
+       "why": "The placebo-controlled microdosing trial."
+      }
+     ]
+    },
+    "listen_watch": [],
+    "glossary": [
+     {
+      "term": "Psilocybin",
+      "plain": "The compound studied in these trials. It is found in some mushrooms."
+     },
+     {
+      "term": "Supervised session",
+      "plain": "A dose given in a trial with psychological support from the trial's staff."
+     },
+     {
+      "term": "Depression that hadn't lifted on other medicines",
+      "plain": "People whose depression didn't improve after two to four different medicines, each tried at a proper dose for long enough. The trials call this treatment-resistant depression."
+     },
+     {
+      "term": "The drug maker's own bar",
+      "plain": "The cut-off the company uses for a clinically meaningful improvement, which here means symptoms dropping by at least a quarter on the trial's depression scale."
+     },
+     {
+      "term": "Company data, not yet peer reviewed",
+      "plain": "Results the company released itself, before outside scientists have checked them for a journal."
+     },
+     {
+      "term": "Placebo",
+      "plain": "A dummy treatment used for comparison, so researchers can tell whether the real one did more."
+     },
+     {
+      "term": "Screened out",
+      "plain": "People who were kept out of a trial, for example anyone with bipolar disorder or a psychotic disorder."
+     },
+     {
+      "term": "Executive order",
+      "plain": "A directive from the president to federal agencies. It can tell the FDA to move faster, but it can't change what's legal on its own."
+     },
+     {
+      "term": "Sacramental tea",
+      "plain": "A tea a church uses in its religious services. The 2006 case was about one small church's tea."
+     },
+     {
+      "term": "Licensed psilocybin center",
+      "plain": "A service center licensed by the Oregon Health Authority, where clients take psilocybin while working with a licensed facilitator."
+     },
+     {
+      "term": "988",
+      "plain": "The 988 Suicide & Crisis Lifeline, a free US line you can call, text or chat any time, for mental health struggles, emotional distress or alcohol and drug concerns."
+     }
+    ],
+    "law_policy": [
+     {
+      "citation": "Executive Order 14401, Accelerating Medical Treatments for Serious Mental Illness, signed Apr 18, 2026, 91 FR 21709",
+      "url": "https://www.federalregister.gov/documents/2026/04/22/2026-07907/accelerating-medical-treatments-for-serious-mental-illness",
+      "status": "Signed Apr 18, 2026, published at 91 FR 21709. It directs federal agencies; it doesn't change any drug's legal status on its own. Still in force as of Dec 23, 2026."
+     },
+     {
+      "citation": "Gonzales v. O Centro Espírita Beneficente União do Vegetal, 546 U.S. 418 (2006)",
+      "url": "https://www.supremecourt.gov/opinions/boundvolumes/546bv.pdf",
+      "status": "Decided Feb 21, 2006, 8 to 0."
+     }
+    ],
+    "safety": {
+     "relevant": true,
+     "lines": [
+      "The risk is real. Serious problems, psychosis among them, hit about 4 in 100 trial participants who already had a psychiatric condition. That's why trials screen.",
+      "If you or someone at the table is struggling, call or text 988 (US). In an emergency, call 911.",
+      "Education, not medical or legal advice. Talking about the research isn't advice to use anything."
+     ]
+    },
+    "history_culture": [
+     {
+      "title": "Gonzales v. O Centro, 546 U.S. 418 (2006)",
+      "url": "https://www.supremecourt.gov/opinions/boundvolumes/546bv.pdf",
+      "why": "The church tea case on the aunt's plate."
+     }
+    ],
+    "corrections": []
+   }
   }
  }
 }

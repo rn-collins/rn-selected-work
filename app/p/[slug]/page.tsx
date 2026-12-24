@@ -46,6 +46,7 @@ export default async function PostPageView({ params }: Params) {
         <h1 className={styles.title}>{p.title}</h1>
         <p className={styles.date}><time dateTime={p.date}>{longDate(p.date)}</time></p>
         <p className={styles.summary}>{p.summary}</p>
+        {p.safety && p.safety.length > 0 && <div className={styles.safety}>{p.safety.map((l) => <p key={l}>{l}</p>)}</div>}
         <div className={styles.actions}>
           {p.longForm && <a className={styles.primary} href={p.longForm} target="_blank" rel="noreferrer">Read the long form <span aria-hidden="true">↗</span></a>}
           <a href={POLYMATH_SUBSCRIBE} target="_blank" rel="noreferrer">Subscribe to The Polymath <span aria-hidden="true">↗</span></a>

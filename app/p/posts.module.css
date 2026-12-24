@@ -3,6 +3,7 @@
 .title{margin:8px 0 10px;font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:clamp(32px,6vw,54px);line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
 .date{margin:0 0 22px;color:#5b665f;font-size:14px;font-variant-numeric:tabular-nums}
 .summary{max-width:65ch;margin:0 0 22px;font-size:clamp(18px,2.3vw,21px);line-height:1.5}
+.safety{max-width:65ch;margin:-10px 0 22px;font-size:15px;line-height:1.5}.safety p{margin:0 0 4px}
 .actions{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
 .primary{padding:11px 16px;background:var(--ink);color:var(--paper)!important;text-decoration:none;font-weight:600}
 .block{margin-top:48px;padding-top:18px;border-top:1px solid var(--ink);min-width:0}
