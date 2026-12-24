@@ -518,11 +518,12 @@
   {
    "id": "aan/36",
    "releasedAt": "2027-01-14",
-   "hold": false,
+   "hold": true,
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/36",
-   "galleryUrl": ""
+   "galleryUrl": "",
+   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
   },
   {
    "id": "aan/37",
