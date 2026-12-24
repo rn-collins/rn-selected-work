@@ -119023,27 +119023,34 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chart drawn to scale for this post: AaN, from Zhou et al. (2021) data: rated sleepiness in three conditions",
-     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
-     "url": "https://doi.org/10.3389/fpubh.2021.652849",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
      "what": "Zhou Y et al. (2021), Figure 1, showing the afternoon conditions of the study day: a nap in the dark or nap deprivation at 30 lx, rest, then the light session and tests at 100 lx, 4000 K or 1000 lx, 6500 K (Frontiers in public health)",
      "credit": "Zhou Y et al. (2021), Frontiers in public health, cropped from Figure 1, CC BY",
      "url": "https://doi.org/10.3389/fpubh.2021.652849",
      "card": false
     },
     {
+     "where": "Slide 2",
+     "what": "Chart drawn to scale for this post: AaN, from Zhou et al. (2021) data: rated sleepiness in three conditions",
+     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
+     "url": "https://doi.org/10.3389/fpubh.2021.652849",
+     "card": false
+    },
+    {
      "where": "Slide 3",
-     "what": "Zhou Y et al. (2021), Figure 5, panel A: attention lapse probability on the vigilance test, about 1.7 percent after the nap, 5.3 without it under ordinary light and 2.8 without it under bright light; only the nap difference is marked significant",
-     "credit": "Zhou Y et al. (2021), Frontiers in public health, cropped from Figure 5, CC BY",
+     "what": "Chart drawn to scale for this post in code by Claude, persona Sundial shadow caster, Chart: AaN, from Zhou et al. (2021) data: working memory accuracy in three conditions",
+     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
      "url": "https://doi.org/10.3389/fpubh.2021.652849",
      "card": false
     },
     {
      "where": "Slide 4",
+     "what": "Chart drawn to scale for this post: AaN, from Zhou et al. (2021) data: attention lapses (share of slow or missed responses) 5.3% without the nap, 2.8% without it under bright bluish light, 1.7% after the usual nap; only the nap difference was statistically significant, so the chart says the bright-light drop may be chance",
+     "credit": "Chart: Ask a Neuroscientist, from Zhou et al. (2021) data",
+     "url": "https://doi.org/10.3389/fpubh.2021.652849",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
      "what": "Chart drawn to scale for this post: AaN, from Askaripoor et al. (2019) data: transformed lower alpha power under four lights",
      "credit": "Chart: Ask a Neuroscientist, from Askaripoor et al. (2019) data",
      "url": "https://doi.org/10.2486/indhealth.2018-0030",
@@ -120468,16 +120475,16 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Chart drawn to scale for this post from von Dawans et al. (2026) data: cortisol peaking about 20 to 30 minutes after the test begins, heart rate up within minutes",
-     "credit": "Chart: Ask a Neuroscientist, from von Dawans et al. (2026) data",
-     "url": "https://doi.org/10.1016/j.cpnec.2026.100383",
+     "what": "Sun and Zhou (2026), Fig. 2: verification model diagram, the path model linking stage anxiety, self-efficacy, attentional control and piano performance with standardized estimates (the paper's own result figure)",
+     "credit": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2 (CC BY 4.0)",
+     "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "Sun and Zhou (2026), Fig. 2: verification model diagram, the path model linking stage anxiety, self-efficacy, attentional control and piano performance with standardized estimates (the paper's own result figure)",
-     "credit": "Sun and Zhou (2026), Frontiers in Psychology, Fig. 2 (CC BY 4.0)",
-     "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
+     "what": "Chart drawn to scale for this post from von Dawans et al. (2026) data: cortisol peaking about 20 to 30 minutes after the test begins, heart rate up within minutes",
+     "credit": "Chart: Ask a Neuroscientist, from von Dawans et al. (2026) data",
+     "url": "https://doi.org/10.1016/j.cpnec.2026.100383",
      "card": false
     },
     {
@@ -122605,20 +122612,13 @@
     },
     {
      "where": "Slide 3",
-     "what": "Chart drawn to scale for this post from Kang et al. (2026) data: light use efficiency of the stepped schedule against bright fixed light, one schedule as big with less light",
-     "credit": "Chart: Ask a Neuroscientist, from Kang et al. (2026) data",
-     "url": "https://doi.org/10.3389/fpls.2026.1763702",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "Tomato plants under red and blue LED lights, photo Cory Huston / NASA. Dwarf tomatoes fruiting in a growth chamber lit only by red and blue LEDs, with no far red, Kennedy Space Center, March 7, 2018 (NASA KSC-20180307-PH_CSH01_0015)",
      "credit": "Photo: Cory Huston, NASA (public domain)",
      "url": "https://images.nasa.gov/details/KSC-20180307-PH_CSH01_0015",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Chart drawn to scale for this post: AaN, from Fischer et al. (2026) data: share of tomato dry-weight observations that rose, did not change or fell",
      "credit": "Chart: Ask a Neuroscientist, from Fischer et al. (2026) data",
      "url": "https://doi.org/10.1111/ppl.71141",
