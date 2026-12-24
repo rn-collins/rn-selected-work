@@ -47315,7 +47315,7 @@
     "label": "See the work on the Dutch Design Week programme",
     "url": "https://ddw.nl/en/programme/archive/2026/mass-space-and-biomateriality"
    },
-   "series": "Dutch Design Week",
+   "series": "I CHECKED",
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
@@ -47348,76 +47348,114 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "DDW 2026 press kit render by .unusual: the passage of panels standing under a skylight in a tall glass hall",
-     "credit": ".unusual (Dutch Design Week 2026 press kit)",
-     "url": "https://ddw.nl/programme/2200/press-kit.zip",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
-     "what": "DDW 2026 press kit drawing by Coen van der Heiden: a view from inside, the front and a corner view",
-     "credit": "Coen van der Heiden (Dutch Design Week 2026 press kit)",
-     "url": "https://ddw.nl/programme/2200/press-kit.zip",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Diagram made for this post: the panels' two layers, a bioplastic core from organisms and a coat of algae-based lacquer, per the DDW listing",
-     "credit": "DDW 2026 listing, Mass, Space, and Biomateriality",
+     "what": "Coen van der Heiden's drawings of the passage: inside, front and corner views",
+     "credit": "Drawing: Coen van der Heiden",
      "url": "https://ddw.nl/en/programme/archive/2026/mass-space-and-biomateriality",
      "card": false
     },
     {
+     "where": "Slide 2",
+     "what": "Zhang et al. (2023) Fig. 2: section drawings of the two real galleries the VR scenes came from",
+     "credit": "Zhang et al. (2023), cropped from Fig. 2, CC BY",
+     "url": "https://doi.org/10.3389/fpsyg.2023.1284556",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Chart drawn to scale: the 7 ceiling heights, 2.26 to 9.57 m, with the 4.79 m start",
+     "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2023) data",
+     "url": "https://doi.org/10.3389/fpsyg.2023.1284556",
+     "card": false
+    },
+    {
      "where": "Slide 4",
-     "what": "Chart drawn to scale for this post from Zhang et al. (2023): the seven ceiling heights on one scale, 2.26 to 9.57 m, with the 4.79 m starting room marked",
-     "credit": "Zhang, Fort, Giménez Mateu and Chi (2023), Frontiers in Psychology 14: 1284556",
+     "what": "Zhang et al. (2023) Fig. 8, panel B: joy ratings at each height against 4.79 m",
+     "credit": "Zhang et al. (2023), cropped from Fig. 8, CC BY",
      "url": "https://doi.org/10.3389/fpsyg.2023.1284556",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Zhang et al. (2023), Figure 8, panel B: box plot comparing joy responses at each ceiling height with the 4.79 m reference height (significant at 2.26 m and 9.57 m)",
-     "credit": "Zhang, Fort, Giménez Mateu and Chi (2023), Frontiers in Psychology 14: 1284556, CC BY",
-     "url": "https://doi.org/10.3389/fpsyg.2023.1284556",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Banaei et al. (2017), Figure 4, panel A: samples of virtual rooms in the low and high pleasure and arousal groups",
-     "credit": "Banaei, Hatami, Yazdanfar and Gramann (2017), Frontiers in Human Neuroscience 11: 477, CC BY (cropped)",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627023/",
-     "card": false
-    },
-    {
-     "where": "Slide 7",
-     "what": "Zhang et al. (2023), Fig 4B: the VR gallery's chooser, where participants picked among seven rooms with different ceiling heights for an emotion",
-     "credit": "Cropped from Zhang, Fort, Giménez Mateu and Chi (2023), Frontiers in Psychology, Fig 4B, CC BY",
-     "url": "https://doi.org/10.3389/fpsyg.2023.1284556",
-     "card": false
-    },
-    {
-     "where": "Story 1",
-     "what": "Poll frame made for this post: high ceiling or low, close room?",
-     "credit": "Zhang, Fort, Giménez Mateu and Chi (2023), Frontiers in Psychology 14: 1284556",
-     "url": "https://doi.org/10.3389/fpsyg.2023.1284556",
-     "card": false
-    },
-    {
-     "where": "Story 2",
-     "what": "Question frame made for this post: what does the shape of a passage ask of the people who walk through it?",
-     "credit": "Banaei, Hatami, Yazdanfar and Gramann (2017), Frontiers in Human Neuroscience 11: 477",
+     "what": "Banaei et al. (2017) Fig. 4, panel A: sample virtual rooms in the low and high pleasure and arousal groups",
+     "credit": "Banaei et al. (2017), cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.3389/fnhum.2017.00477",
      "card": false
     },
     {
+     "where": "Slide 6",
+     "what": "Banaei et al. (2017) Fig. 1, panel A: a participant in a VR headset walking the lab's numbered path",
+     "credit": "Banaei et al. (2017), cropped from Fig. 1, CC BY",
+     "url": "https://doi.org/10.3389/fnhum.2017.00477",
+     "card": false
+    },
+    {
+     "where": "Story 1",
+     "what": "The carousel's slide 1 drawings with a quiz",
+     "credit": "Drawing: Coen van der Heiden",
+     "url": "https://ddw.nl/en/programme/archive/2026/mass-space-and-biomateriality",
+     "card": false
+    },
+    {
+     "where": "Story 2",
+     "what": "The 7 ceiling heights chart with a poll",
+     "credit": "Chart: Ask a Neuroscientist, from Zhang et al. (2023) data",
+     "url": "https://doi.org/10.3389/fpsyg.2023.1284556",
+     "card": false
+    },
+    {
      "where": "Story 3",
-     "what": "The title block of the work's DDW 2026 press kit: 'Mass, Space, and Biomateriality / Hosted by: .unusual x Van der Laan Foundation x Heijmans'",
-     "credit": "Text: Mass, Space, and Biomateriality, Dutch Design Week 2026 press kit",
-     "url": "https://ddw.nl/programme/2200/press-kit.zip",
+     "what": "The carousel's slide 6 lab photo with a question box",
+     "credit": "Banaei et al. (2017), cropped from Fig. 1, CC BY",
+     "url": "https://doi.org/10.3389/fnhum.2017.00477",
      "card": false
     }
    ],
-   "region": "design-materials"
+   "how_sure": "Both studies are early: one VR survey of 183 architecture students (Zhang et al., 2023) and one EEG study of 15 people in virtual rooms (Banaei et al., 2017). Feelings were self-reported, and neither study tested this installation.",
+   "region": "design-materials",
+   "extra": {
+    "glossary": [
+     {
+      "term": "Amygdala",
+      "plain": "An almond-shaped structure in the temporal lobe, part of the limbic system, that is important for emotional memory, such as learning to fear something. THC reduced its response to threatening faces in one study."
+     },
+     {
+      "term": "Anterior cingulate cortex",
+      "plain": "A region of the cortex that works with the insula in reading signals from inside the body and in emotional responses such as fear."
+     },
+     {
+      "term": "Brain imaging (fMRI, PET, EEG)",
+      "plain": "Tools for watching the working brain. Functional MRI (fMRI) tracks blood flow, PET scans use a small radioactive tracer, and EEG records electrical activity through the scalp."
+     },
+     {
+      "term": "Environmental psychology",
+      "plain": "The field that studies how people interact with the built and natural places around them."
+     },
+     {
+      "term": "Self-report (patient-reported outcome)",
+      "plain": "Information that comes straight from the person, such as how they rate their own pain or sleep, rather than from a lab test or device."
+     },
+     {
+      "term": "Systematic review",
+      "plain": "A review that uses clear, planned methods to find, select and combine the results of all the studies on a clearly stated question. A meta-analysis is often part of one."
+     },
+     {
+      "term": "Virtual reality (VR)",
+      "plain": "Computer-made surroundings that feel like a real place. A group VR study produced ego-dissolving, connected states that scored like published psychedelic studies on its measures."
+     },
+     {
+      "term": "ACC",
+      "plain": "Short for anterior cingulate cortex: a strip of cortex on the inner surface of the brain, toward the front, involved in attention and emotion."
+     },
+     {
+      "term": "Midcingulate cortex",
+      "plain": "The middle part of the cingulate cortex, on the inner surface of the brain, involved in movement and in feelings tied to action."
+     },
+     {
+      "term": "Sigmoid",
+      "plain": "An S-shaped curve: a value rises slowly, then quickly, then levels off."
+     }
+    ]
+   }
   },
   {
    "slug": "aanpm24",
@@ -48251,6 +48289,10 @@
     {
      "label": "Rum et al. (2026), Molecular Autism, Nuances of double empathy in autistic and non-autistic people: examination using the empathic accuracy paradigm (CC BY-NC-ND)",
      "url": "https://doi.org/10.1186/s13229-026-00723-2"
+    },
+    {
+     "label": "Crompton, C. J., et al. (2025). Nature Human Behaviour, 9(7), 1488-1500. Registered Report (checked Dec 24, 2026 by Fact-check)",
+     "url": "https://doi.org/10.1038/s41562-025-02163-z"
     }
    ],
    "other": [
@@ -48295,7 +48337,7 @@
     {
      "where": "Slide 5",
      "what": "Bar chart drawn to scale for this post, values labelled: mean story details recalled out of 30 along diffusion chains of 8 (72 adults): autistic chains 12.96, non-autistic 12.40, mixed 8.92 (Crompton et al., 2020, Autism)",
-     "credit": "Chart: Ask a Neuroscientist, from Crompton et al. (2020) data",
+     "credit": "Chart: Ask a Neuroscientist, from Crompton et al. (2020) data; replication: Crompton et al. (2025)",
      "url": "https://doi.org/10.1177/1362361320919286",
      "card": false
     },
@@ -48516,7 +48558,7 @@
    "slug": "ng26",
    "date": "2027-04-05",
    "id": "NG26",
-   "title": "What a festival day does to your ears: temporary shifts and hidden signals",
+   "title": "What a festival day does to your ears: hearing shifts and hidden signals",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
@@ -48528,6 +48570,10 @@
     {
      "label": "Wang Q, Yang L, Qian M, et al. (2021), Acute recreational noise-induced cochlear synaptic dysfunction in humans with normal hearing: a prospective cohort study, Frontiers in Neuroscience 15:659011, doi 10.3389/fnins.2021.659011 (CC BY)",
      "url": "https://doi.org/10.3389/fnins.2021.659011"
+    },
+    {
+     "label": "Ramakers, G. G. J., Kraaijenga, V. J. C., Cattani, G., van Zanten, G. A., & Grolman, W. (2016). Effectiveness of earplugs in preventing recreational noise-induced hearing loss: A randomized clinical trial. JAMA Otolaryngology-Head & Neck Surgery, 142(6), 551-558",
+     "url": "https://doi.org/10.1001/jamaoto.2016.0225"
     }
    ],
    "other": [],
@@ -48548,15 +48594,15 @@
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart drawn to scale for this post: average temporary threshold change after 4.5 festival hours, 5.4 dB right ear and 4.0 dB left ear, 51 adults (Kraaijenga et al., 2018)",
-     "credit": "Kraaijenga et al. (2018), JAMA Otolaryngology Head and Neck Surgery 144(6):490-497",
+     "what": "Bar chart drawn to scale for this post: average threshold change right after the festival after 4.5 festival hours, 5.4 dB right ear and 4.0 dB left ear, 51 adults (Kraaijenga et al., 2018)",
+     "credit": "Chart: Ask a Neuroscientist, from Kraaijenga et al. (2018) data",
      "url": "https://doi.org/10.1001/jamaoto.2018.0272",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Diagram made for this post from Kraaijenga et al. (2018): not using earplugs, alcohol and drug use, and male sex were associated with a bigger temporary threshold shift; earplug use was the most important factor",
-     "credit": "Kraaijenga, van Munster and van Zanten (2018), JAMA Otolaryngology-Head and Neck Surgery 144(6):490-497",
+     "what": "Diagram made for this post from Kraaijenga et al. (2018): not using earplugs, alcohol and drug use, and male sex went with a bigger threshold shift (drug use and male sex in the right ear only); earplugs were assigned at random in the trial (Ramakers et al., 2016)",
+     "credit": "Diagram: Ask a Neuroscientist, after Ramakers 2016 and Kraaijenga 2018",
      "url": "https://doi.org/10.1001/jamaoto.2018.0272",
      "card": false
     },
@@ -48750,7 +48796,7 @@
     },
     {
      "label": "Anglia Ruskin University news, Hunger really can make us feel hangry (July 6, 2022)",
-     "url": "https://aru.ac.uk/news/hunger-really-can-make-us-feel-hangry-study"
+     "url": "https://www.aru.ac.uk/news/hunger-really-can-make-us-feel-hangry-study"
     },
     {
      "label": "NIH, 2nd Annual NIH Investigator Meeting for Interoception Research, executive summary (Nov 2023)",
@@ -48762,7 +48808,7 @@
     },
     {
      "label": "Vadillo, Gold and Osman (2016), The bitter truth about sugar and willpower, Psychological Science 27(9):1207-1214 (LSE record)",
-     "url": "https://researchonline.lse.ac.uk/id/eprint/109256"
+     "url": "https://researchonline.lse.ac.uk/id/eprint/109256/"
     },
     {
      "label": "Dang (2016), Commentary on Hagger et al., Frontiers in Psychology 7:1155 (CC BY)",
@@ -48770,7 +48816,7 @@
     },
     {
      "label": "Vohs et al. (2021), A multisite preregistered paradigmatic test of the ego-depletion effect, Psychol Sci 32(10):1566-1581",
-     "url": "http://bura.brunel.ac.uk/bitstream/2438/28246/1/FullText.pdf"
+     "url": "https://bura.brunel.ac.uk/bitstream/2438/28246/1/FullText.pdf"
     },
     {
      "label": "Padilla et al. (2016), Agouti-related peptide neural circuits mediate adaptive behaviors in the starved state, Nature Neuroscience 19:734-741",
@@ -48784,7 +48830,7 @@
     },
     {
      "label": "PsyPost, More evidence for being hangry (Aug 2022)",
-     "url": "https://www.psypost.org/2022/08/more-evidence-for-being-hangry-hunger-associated-with-anger-irritability-and-lower-mood-in-longitudinal-field-study-63827"
+     "url": "https://www.psypost.org/more-evidence-for-being-hangry-hunger-associated-with-anger-irritability-and-lower-mood-in-longitudinal-field-study/"
     },
     {
      "label": "NCCIH, Probing Interoceptive Processes webinar page (July 15, 2020)",
@@ -48839,7 +48885,7 @@
      "where": "Slide 6",
      "what": "Dot chart drawn to scale from Vadillo, Gold and Osman (2016): 19 studies of glucose and self-control, evidential value weak",
      "credit": "Vadillo, Gold and Osman (2016), Psychological Science 27(9): 1207-1214",
-     "url": "https://researchonline.lse.ac.uk/id/eprint/109256",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/109256/",
      "card": false
     },
     {
@@ -48881,7 +48927,7 @@
      "where": "Story 3",
      "what": "Dot chart drawn to scale from Vadillo, Gold and Osman (2016): 19 studies of glucose and self-control, evidential value weak",
      "credit": "Vadillo, Gold and Osman (2016), Psychological Science 27(9): 1207-1214",
-     "url": "https://researchonline.lse.ac.uk/id/eprint/109256",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/109256/",
      "card": false
     }
    ],
@@ -48999,10 +49045,6 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Dowling (2000), George Wald 1906-1997, NAS Biographical Memoirs 78",
-     "url": "https://www.nasonline.org/wp-content/uploads/2024/06/wald-george.pdf"
-    },
-    {
      "label": "PDB-101 Molecule of the Month 147, Rhodopsin (Goodsell, March 2012)",
      "url": "https://pdb101.rcsb.org/motm/147"
     },
@@ -49055,6 +49097,10 @@
     {
      "label": "Nobel Prize facts: George Wald (1967)",
      "url": "https://www.nobelprize.org/prizes/medicine/1967/wald/facts/"
+    },
+    {
+     "label": "Wald (1967), Molecular basis of visual excitation, Nobel lecture (nobelprize.org)",
+     "url": "https://www.nobelprize.org/prizes/medicine/1967/wald/lecture/"
     },
     {
      "label": "WHO (2014), Xerophthalmia and night blindness for the assessment of clinical vitamin A deficiency",
@@ -49442,7 +49488,7 @@
     },
     {
      "where": "Slide 3",
-     "what": "William of Tyre, Historia rerum in partibus transmarinis gestarum, book XX, Recueil des historiens des croisades, Historiens occidentaux, t. I, 2e partie (Paris: Imprimerie royale, 1844), p. 996, scanned page, showing the Latin lines that include 'Hos tam nostri, quam Sarraceni nescimus unde nomine deducto Assissinos vocant' ('Neither Christians nor Saracens know whence this name, the Assassins, is derived')",
+     "what": "William of Tyre, Historia rerum in partibus transmarinis gestarum, book XX, Recueil des historiens des croisades, Historiens occidentaux, t. I, 2e partie (Paris: Imprimerie royale, 1844), p. 996, scanned page, showing the Latin lines that include 'Hos tam nostri, quam Sarraceni nescimus unde nomine deducto Assissinos vocant'",
      "credit": "William of Tyre, Recueil des historiens des croisades (1844), p. 996, Internet Archive (public domain) (cropped)",
      "url": "https://archive.org/details/RecueilDesHistoriensDesCroisadesOccidentaux12",
      "card": false
@@ -49588,7 +49634,7 @@
     },
     {
      "where": "Story 2",
-     "what": "Poll frame made for this post: had you heard of BDNF before?",
+     "what": "Quiz frame made for this post: did BDNF rise after one session of exercise across 29 studies? (Szuhany, Bugatti and Otto, 2015)",
      "credit": "Szuhany, Bugatti and Otto (2015), Journal of Psychiatric Research 60: 56-64",
      "url": "https://pubmed.ncbi.nlm.nih.gov/25455510/",
      "card": false
@@ -49607,7 +49653,7 @@
    "slug": "ht46",
    "date": "2027-04-15",
    "id": "HT46",
-   "title": "What a room's light and ceiling do to the people inside: notes from a 1927 building",
+   "title": "What a room's light and ceiling do to the people inside",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
@@ -115031,7 +115077,7 @@
       "study": "organiser's page"
      },
      {
-      "claim": "Founders Claire Gustavson and Lana Z Porter said in their award video that the design was \"inspired by strata, the layers of the earth.\"",
+      "claim": "Founders Claire Gustavson and Lana Z Porter said in their award video that the design drew on the earth's rock layers.",
       "source": "Psychedelics Design 2026, Day 2 awards session transcript",
       "where": "Tractor Beam passage (machine-made transcript; to be checked against the audio)",
       "study": "event recording"
@@ -116023,7 +116069,7 @@
    "date": "2026-12-20",
    "time": "09:00 HST",
    "id": "PDSC04",
-   "title": "Eight weeks and 3.23 years off biological age, said on stage and checked in the paper",
+   "title": "Eight weeks and 3.23 years off biological age, said in the talk and checked in the paper",
    "origin": null,
    "series": "I CHECKED",
    "disclaimer": "Education, not medical advice.",
@@ -116110,7 +116156,7 @@
     "last_checked": "2026-11-20",
     "start_here": {
      "summary": [
-      "On stage at Psychedelics Design 2026, a speaker said 8 weeks of a diet and lifestyle program took 3.23 years off biological age; the number comes from one pilot trial of 38 analysed men.",
+      "In a talk at Psychedelics Design 2026, a speaker said 8 weeks of a diet and lifestyle program took 3.23 years off biological age; the number comes from one pilot trial of 38 analysed men.",
       "The 3.23 years is the gap between two groups on one DNA clock read from saliva; after a 2024 correction, the program group's clock fell 2.04 years and the controls' rose 1.10, which was not significant.",
       "The supplement maker funded the trial, two authors profit from the program, and a 2026 Yale reanalysis of the public data with 12 clocks did not confirm the result."
      ],
@@ -122156,7 +122202,7 @@
    "date": "2027-01-06",
    "time": "09:00 HST",
    "id": "PDSC06",
-   "title": "One percent better every day, said on stage and checked in the arithmetic",
+   "title": "One percent better every day, said in the talk and checked in the arithmetic",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
@@ -122183,7 +122229,7 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Bar chart worked and drawn to scale for this post: a year of one percent a day as claimed on stage (37 percent better, 1.37 times) and as worked out (1.01^365, about 38 times)",
+     "what": "Bar chart worked and drawn to scale for this post: a year of one percent a day as claimed in the talk (37 percent better, 1.37 times) and as worked out (1.01^365, about 38 times)",
      "credit": "Chart: Ask a Neuroscientist, worked from 1.01^365 (arithmetic, not measured data)",
      "url": "https://doi.org/10.1007/s00591-021-00306-7",
      "card": false
@@ -129799,7 +129845,7 @@
     "last_checked": "2026-11-20",
     "start_here": {
      "summary": [
-      "Alex Valentina won the Art and Photography award at Psychedelics Design 2026 for work about natural forms seen up close, which he said can feel a little uncomfortable.",
+      "Alex Valentina won the Art and Photography award at Psychedelics Design 2026 for work about natural forms seen up close, which he said can feel a bit uncomfortable.",
       "In one online survey of 284 students, everyone found skin disease pictures uncomfortable, while only people who scored high on a trypophobia questionnaire found clusters of holes about as bad.",
       "Most researchers now favour a disgust reflex aimed at signs of disease as the cause, but that idea is still being tested, and simple image statistics did not explain the effect."
      ],
@@ -129821,7 +129867,7 @@
       "study": "organiser's own listing"
      },
      {
-      "claim": "Biology, he said, can be \"weird, messy, and sometimes even a little uncomfortable.\"",
+      "claim": "In his award video, he said biology can be odd, untidy and sometimes a bit uncomfortable.",
       "source": "Psychedelics Design 2026, Day 2 awards session, my cleaned transcript (read Nov 7, 2026)",
       "where": "Day 2 awards session, Valentina's award video; one clause from a cleaned transcript, not yet checked against the audio",
       "study": "the artist's own words"
@@ -130695,8 +130741,8 @@
     },
     {
      "where": "Story 2",
-     "what": "Verbruggen et al. (2019) Fig. 1, stop-trial part, tall: fixation, arrow, then XX as the stop signal (the CC BY figure)",
-     "credit": "Verbruggen et al. (2019), eLife, cropped from Fig. 1, CC BY",
+     "what": "Verbruggen et al. (2019) Fig. 1, whole: a go trial, then a stop trial where XX is the signal to stop, with a plain-words key below (the CC BY figure)",
+     "credit": "Verbruggen et al. (2019), eLife, Fig. 1, CC BY",
      "url": "https://doi.org/10.7554/eLife.46323",
      "card": false
     },
@@ -130715,7 +130761,7 @@
      "summary": [
       "Stopping an action is studied in labs with the stop-signal task: press a key for each arrow, and hold back when XX appears.",
       "Researchers model it as a race between a go runner and a stop runner; if the stop runner finishes first, no response is made.",
-      "Habits run the other way: in 95 students over 6 weeks, a stable place and time made a new study habit more automatic."
+      "Habits run the other way: in 95 students over 6 weeks, a new study habit felt more automatic on the days its setting was steadier."
      ],
      "how_sure": "moderate",
      "how_sure_note": "The race model rests on a consensus guide from many labs; the habit finding is one six-week study of 95 university students.",
@@ -138057,7 +138103,7 @@
    "date": "2027-04-03",
    "time": "09:00 HST",
    "id": "PDSC03",
-   "title": "Mystical experience and fear of death, said on stage and checked in the paper",
+   "title": "Mystical experience and fear of death, said in the talk and checked in the paper",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
@@ -138332,6 +138378,10 @@
     {
      "label": "Image records read Nov 7, 2026: Library of Congress 2025712530 and 92516354 (no known restrictions); Rijksmuseum RP-P-1957-653-51-2 (public domain); Wellcome Collection V0018709 (Public Domain Mark)",
      "url": "https://www.loc.gov/item/2025712530/"
+    },
+    {
+     "label": "Gebler, K. von (1879). Galileo Galilei and the Roman Curia (Mrs. G. Sturge, Trans.). C. Kegan Paul (public domain; cited in the long form, checked by Fact-check Dec 24, 2026)",
+     "url": "https://www.gutenberg.org/ebooks/60215"
     }
    ],
    "images": [
@@ -138443,6 +138493,10 @@
     {
      "label": "Viengkham C, Spehar B (2018), Preference for fractal-scaling properties across synthetic noise images and artworks, Frontiers in Psychology 9:1439 (figure 1 used as an image only, CC BY; abstract only: full read before posting, no claim rests on it)",
      "url": "https://doi.org/10.3389/fpsyg.2018.01439"
+    },
+    {
+     "label": "Spehar, B., & Wilde, Z. (2026). Individual differences in perceived complexity, visual discomfort, and preference for images varying in spectral scaling. Vision, 10(4), 85 (CC BY 4.0; cited in the long form, checked by Fact-check Dec 24, 2026)",
+     "url": "https://doi.org/10.3390/vision10040085"
     }
    ],
    "other": [
@@ -139082,7 +139136,7 @@
    "date": "2027-04-10",
    "time": "09:00 HST",
    "id": "PDSC01",
-   "title": "The Stoned Ape idea, said on stage and checked in the paper",
+   "title": "The Stoned Ape idea, said in the talk and checked in the paper",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
@@ -139385,7 +139439,7 @@
     {
      "where": "Slide 6",
      "what": "Bar chart drawn to scale made for this post: mean motor score at baseline and month 6, abstract only",
-     "credit": "Meng et al. (2022), Movement Disorders (abstract only: full read before posting)",
+     "credit": "Meng et al. (2022), Movement Disorders, abstract",
      "url": "https://doi.org/10.1002/mds.29190",
      "card": false
     },
@@ -139437,8 +139491,8 @@
      "url": "https://askaneuroscientist.vercel.app/reader-qa/#s8-q6"
     },
     {
-     "label": "Ask a Neuroscientist Reader Q&A: Why can't one person's experience prove that cannabis works for migraine?",
-     "url": "https://askaneuroscientist.vercel.app/reader-qa/#s14-q10"
+     "label": "Ask a Neuroscientist Reader Q&A: Does cannabis help migraines?",
+     "url": "https://askaneuroscientist.vercel.app/reader-qa/#s14-q5"
     },
     {
      "label": "National Cancer Institute. (n.d.). Observational study. In NCI Dictionary of Cancer Terms (entry read Nov 8, 2026 through the NCI glossary API, with the pronunciation OB-ser-VAY-shuh-nul STUH-dee; public domain US government text)",
@@ -139824,7 +139878,7 @@
    "research": [
     {
      "label": "USDA Natural Resources Conservation Service. (2026). Plant guide for black mangrove (Avicennia germinans) (Houck & Neill, 2009; edited Jul 10, 2026) (public domain)",
-     "url": "https://nrcs.usda.gov/plantmaterials/lapmcpg15082.pdf"
+     "url": "https://www.nrcs.usda.gov/plantmaterials/lapmcpg15082.pdf"
     },
     {
      "label": "Medina Irizarry, N., & Andreu, M. (2023). Rhizophora mangle, red mangrove (FOR389). EDIS",
@@ -139846,7 +139900,7 @@
     },
     {
      "label": "Florida Fish and Wildlife Conservation Commission. (n.d.). Mangrove forests. FWRI",
-     "url": "https://myfwc.com/research/habitat/coastal-wetlands/information/mangroves/"
+     "url": "https://myfwc.com/research/habitat/coastal-wetlands/mangroves/"
     },
     {
      "label": "Andreu, M. G., Friedman, M. H., McKenzie, M., & Quintana, H. V. (2010). Laguncularia racemosa, white mangrove (FOR 263). UF/IFAS Extension, archival copy",
@@ -139908,14 +139962,14 @@
      "where": "Slide 7",
      "what": "Chart made for this post: black mangrove freeze damage and death temperatures as the USDA guide reports them",
      "credit": "USDA NRCS Plant Guide, Black mangrove (2026), citing Osland et al. (2020)",
-     "url": "https://nrcs.usda.gov/plantmaterials/lapmcpg15082.pdf",
+     "url": "https://www.nrcs.usda.gov/plantmaterials/lapmcpg15082.pdf",
      "card": false
     },
     {
      "where": "Story 1",
      "what": "Number card made for this post",
      "credit": "FWC Mangrove Forests page",
-     "url": "https://myfwc.com/research/habitat/coastal-wetlands/information/mangroves/",
+     "url": "https://myfwc.com/research/habitat/coastal-wetlands/mangroves/",
      "card": true
     },
     {
@@ -139962,7 +140016,7 @@
    "date": "2027-04-17",
    "time": "09:00 HST",
    "id": "PDSC02",
-   "title": "Psilocybin and new neurons, said on stage and checked in the paper",
+   "title": "Psilocybin and new neurons, said in the talk and checked in the paper",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
@@ -140887,7 +140941,7 @@
    "date": "2027-04-24",
    "time": "09:00 HST",
    "id": "PDSC05",
-   "title": "A critical window reopens, said on stage and checked in the paper",
+   "title": "A critical window reopens, said in the talk and checked in the paper",
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
