@@ -73,7 +73,7 @@ export function releasedEssay(key: string, id: string, now = new Date()) {
 export const essayCount = (now = new Date()) => essayAccounts.reduce((n, a) => n + releasedEssays(a.key, now).length, 0);
 export const essayPath = (account: string, id: string) => `/essays/${account}/${id}`;
 export const sourcesPath = (account: string, id: string) => `/sources/${account}/${id}`;
-export const POLYMATH_SUBSCRIBE = "https://polymath-rn-collins.beehiiv.com/subscribe";
+export const POLYMATH_SUBSCRIBE = "https://polymath-rn-collins.beehiiv.com/?modal=signup";
 
 export function longDate(date: string) {
   return new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
