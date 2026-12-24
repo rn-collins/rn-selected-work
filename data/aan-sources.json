@@ -45193,6 +45193,10 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
+     "label": "Watkins, Dione, Ackerley, Backlund Wasling, Wessberg and Löken (2021), Evidence for sparse C-tactile afferent innervation of glabrous human hand skin, Journal of Neurophysiology 125(1):232-237",
+     "url": "https://doi.org/10.1152/jn.00587.2020"
+    },
+    {
      "label": "Ackerley R, Backlund Wasling H, Liljencrantz J, Olausson H, Johnson RD, Wessberg J (2014), Human C-tactile afferents are tuned to the temperature of a skin-stroking caress, Journal of Neuroscience 34(8):2879-2883 (full text read Oct 30, 2026, University of Gothenburg repository PDF gup.ub.gu.se/file/127425 and Europe PMC PMC3931502; facts only)",
      "url": "https://doi.org/10.1523/JNEUROSCI.2847-13.2014"
     },
@@ -45265,9 +45269,9 @@
     },
     {
      "where": "Slide 6",
-     "what": "Ackerley, Saar et al. (2014): 'Overall, the lack of CT afferents in the palm does not exclude the ability to perceive pleasantness as studies have shown a range of affective sensations can be perceived using touch input from glabrous skin (Löken et al., 2011; Klöcker et al., 2012; Ackerley et al., 2014).'",
-     "credit": "Text: Ackerley, Saar et al. (2014), Frontiers in Behavioral Neuroscience, CC BY",
-     "url": "https://doi.org/10.3389/fnbeh.2014.00034",
+     "what": "Bar chart made for this post from Watkins et al. (2021), abstract: estimated C-tactile nerve density, relative, hairy arm skin 7 and the palm's smooth skin 1 ('around seven times lower'); in palm recordings, 1 C-tactile nerve for every 80 myelinated touch nerves",
+     "credit": "Chart: Ask a Neuroscientist, from Watkins et al. 2021 data",
+     "url": "https://doi.org/10.1152/jn.00587.2020",
      "card": false
     },
     {
@@ -50722,10 +50726,6 @@
      "url": "https://ddw.nl/en/locations/klokgebouw-hall-4"
     },
     {
-     "label": "DDW listing (site.ddw.nl, id 17170)",
-     "url": "https://site.ddw.nl/en/programme/17170/your-own-health"
-    },
-    {
      "label": "Medical Delta programme page (Dutch)",
      "url": "https://www.medicaldelta.nl/programmas-en-living-labs/society-transformatie/medical-delta-programma-gezondheid-van-jezelf"
     },
@@ -50968,10 +50968,6 @@
     }
    ],
    "other": [
-    {
-     "label": "DDW 2026 record 16998",
-     "url": "https://site.ddw.nl/en/programme/16998/wave-prototyping-a-neuro-inclusive-future"
-    },
     {
      "label": "DDW location page: Studio Tast",
      "url": "https://ddw.nl/en/locations/studio-tast"
@@ -55391,12 +55387,8 @@
    ],
    "other": [
     {
-     "label": "DDW 2026 programme 18210",
-     "url": "https://site.ddw.nl/en/programme/18210/hidden-potential-of-food-foodie-boulevard"
-    },
-    {
      "label": "DDW 2026 programme 17064: Hidden Potential",
-     "url": "https://site.ddw.nl/en/programme/17064/hidden-potentials-designing-the-future"
+     "url": "https://ddw.nl/en/programme/archive/2026/hidden-potentials-designing-the-future"
     },
     {
      "label": "DDW location page: De Fabriek",
@@ -147954,6 +147946,10 @@
    },
    "series": "Ask a Neuroscientist",
    "research": [
+    {
+     "label": "Watkins, R. H., Dione, M., Ackerley, R., Backlund Wasling, H., Wessberg, J., & Löken, L. S. (2021). Evidence for sparse C-tactile afferent innervation of glabrous human hand skin. Journal of Neurophysiology, 125(1), 232 to 237 (PubMed 33296618, abstract read Dec 24, 2026)",
+     "url": "https://doi.org/10.1152/jn.00587.2020"
+    },
     {
      "label": "Kyriazis, L., Caykara, T., Hefft, D. I., Martinez, A., & Zhang, Z. J. (2026). Quantifying tactile perception of fabrics using both frictional and acoustic methods. Tribology Letters, 74(1), 12 (full text read Oct 30, 2026, Europe PMC PMC12804228, CC BY 4.0; figures not used)",
      "url": "https://doi.org/10.1007/s11249-026-02107-2"
