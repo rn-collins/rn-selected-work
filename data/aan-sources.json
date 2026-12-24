@@ -2962,11 +2962,11 @@
    ],
    "other": [
     {
-     "label": "Dutch Design Week (2026b). Ketelhuisplein, location page (full page read Oct 26, 2026)",
+     "label": "Dutch Design Week (2026b). Ketelhuisplein, location page",
      "url": "https://ddw.nl/en/locations/ketelhuisplein"
     },
     {
-     "label": "Atelier Van Lieshout (n.d.). About Joep van Lieshout (studio site, full page read Oct 26, 2026)",
+     "label": "Atelier Van Lieshout (n.d.). About Joep van Lieshout",
      "url": "https://ateliervanlieshout.com/about/about-joep-van-lieshout/"
     },
     {
@@ -4262,7 +4262,7 @@
     ],
     "could_be_wrong": [
      {
-      "point": "In the Dravet trial, the clearer outcomes were not statistically clear: 43 percent on CBD against 27 percent on placebo had their seizures halved, and 5 against 0 percent became seizure-free, each with P = 0.08.",
+      "point": "In the Dravet trial, convulsive seizures fell more on CBD, but two other results could still be chance: 43 percent on CBD against 27 percent on placebo had their seizures halved, and 5 against 0 percent became seizure-free (P = 0.08 for each).",
       "source": "Devinsky et al. 2017",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28538134/"
      },
@@ -7041,7 +7041,7 @@
      "url": "https://doi.org/10.3389/fnana.2024.1331666"
     },
     {
-     "label": "Bechtel, W. (2023). Minding the gap: discovering the phenomenon of chemical transmission in the nervous system. History and Philosophy of the Life Sciences, 45(4), 37 (electron microscopy and gap-junction passages read Nov 30, 2026, Europe PMC PMC10600054, CC BY)",
+     "label": "Bechtel, W. (2023). Minding the gap: discovering the phenomenon of chemical transmission in the nervous system. History and Philosophy of the Life Sciences, 45(4), 37 (CC BY)",
      "url": "https://doi.org/10.1007/s40656-023-00591-6"
     },
     {
@@ -7484,11 +7484,11 @@
    ],
    "research": [
     {
-     "label": "Van der Weel, F. R., & Van der Meer, A. L. H. (2024). Handwriting but not typewriting leads to widespread brain connectivity: a high-density EEG study with implications for the classroom. Frontiers in Psychology, 14, 1219945 (read cover to cover Oct 31 and again Nov 11, 2026, Europe PMC PMC10853352 full-text XML and the PMC open-access PDF, CC BY 4.0; figures cut from the PDF's own image files)",
+     "label": "Van der Weel, F. R., & Van der Meer, A. L. H. (2024). Handwriting but not typewriting leads to widespread brain connectivity: a high-density EEG study with implications for the classroom. Frontiers in Psychology, 14, 1219945 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fpsyg.2023.1219945"
     },
     {
-     "label": "Pinet, S., & Longcamp, M. (2025). Commentary: Handwriting but not typewriting leads to widespread brain connectivity: a high-density EEG study with implications for the classroom. Frontiers in Psychology, 15, 1517235 (read cover to cover Oct 31 and again Nov 11, 2026, Europe PMC PMC11750765 and the PMC open-access PDF, CC BY 4.0)",
+     "label": "Pinet, S., & Longcamp, M. (2025). Commentary: Handwriting but not typewriting leads to widespread brain connectivity: a high-density EEG study with implications for the classroom. Frontiers in Psychology, 15, 1517235 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fpsyg.2024.1517235"
     }
    ],
@@ -8833,7 +8833,7 @@
       "In the brain, opioids such as morphine act at the mu-opioid receptor; mice bred without it got neither pain relief nor reward from morphine."
      ],
      "how_sure": "strong",
-     "how_sure_note": "The album is a museum record and the receptor finding has been repeated in several mouse lines; how much the regie's rules cut smoking is still argued by historians.",
+     "how_sure_note": "The album is a museum record and the receptor finding has been repeated in several mouse lines; how much the rules of the regie, the Dutch colonial state's opium monopoly, cut smoking is still argued by historians.",
      "reading_minutes": 4
     },
     "claims": [
@@ -9572,23 +9572,23 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390741"
     },
     {
-     "label": "Licciardone JC, et al. (2024), JAMA Network Open (full text, Europe PMC PMC11009829, CC BY)",
+     "label": "Licciardone JC, et al. (2024), JAMA Network Open (CC BY)",
      "url": "https://doi.org/10.1001/jamanetworkopen.2024.6026"
     },
     {
-     "label": "Azoum et al. (2018), PLOS ONE (full text, Europe PMC PMC5908089, CC BY)",
+     "label": "Azoum et al. (2018), PLOS ONE (CC BY)",
      "url": "https://doi.org/10.1371/journal.pone.0194519"
     },
     {
-     "label": "Olson et al. (2025), JAMA Network Open (full text, Europe PMC PMC12492056, CC BY)",
+     "label": "Olson et al. (2025), JAMA Network Open (CC BY)",
      "url": "https://doi.org/10.1001/jamanetworkopen.2025.34976"
     },
     {
-     "label": "Suka and Shimazaki (2023), Archives of Public Health (full text, Europe PMC PMC10704777, CC BY 4.0)",
+     "label": "Suka and Shimazaki (2023), Archives of Public Health (CC BY 4.0)",
      "url": "https://doi.org/10.1186/s13690-023-01226-9"
     },
     {
-     "label": "Park et al. (2018), Environmental Health Insights (full text, Europe PMC PMC6287302, CC BY-NC 4.0)",
+     "label": "Park et al. (2018), Environmental Health Insights (CC BY-NC 4.0)",
      "url": "https://doi.org/10.1177/1178630218812817"
     }
    ],
@@ -9763,19 +9763,19 @@
      },
      {
       "claim": "Patients of very empathic doctors had better pain, function and quality of life over a year.",
-      "source": "Licciardone JC, et al. (2024), JAMA Network Open (full text, Europe PMC PMC11009829, CC BY)",
+      "source": "Licciardone JC, et al. (2024), JAMA Network Open (CC BY)",
       "where": "Results; Fig. 1 (pain 5.7 vs 6.2; disability 13.5 vs 15.6)",
       "study": "cohort study, 1,470 adults with chronic low back pain, 12 months"
      },
      {
       "claim": "110 people who labelled their emotion after a flying cue had smaller rises in anxiety.",
-      "source": "Azoum et al. (2018), PLOS ONE (full text, Europe PMC PMC5908089, CC BY)",
+      "source": "Azoum et al. (2018), PLOS ONE (CC BY)",
       "where": "Results; Fig. 1 (adjusted increase 18.76 vs 27.46, p = .042)",
       "study": "one randomised online experiment, 110 adults"
      },
      {
       "claim": "After 30 days with an AI scribe, burnout among clinicians who answered fell from 51.9% to 38.8%, with no control group.",
-      "source": "Olson et al. (2025), JAMA Network Open (full text, Europe PMC PMC12492056, CC BY)",
+      "source": "Olson et al. (2025), JAMA Network Open (CC BY)",
       "where": "Table 2 (184 to 186 clinicians with burnout data)",
       "study": "quality improvement pre-post survey, 263 clinicians, 6 health systems"
      }
@@ -9838,7 +9838,7 @@
       "conflicts": "not stated"
      },
      {
-      "source": "Licciardone JC, et al. (2024), JAMA Network Open (full text, Europe PMC PMC11009829, CC BY)",
+      "source": "Licciardone JC, et al. (2024), JAMA Network Open (CC BY)",
       "doi": "https://doi.org/10.1001/jamanetworkopen.2024.6026",
       "group": "primary",
       "note": "Adults with chronic low back pain in a US registry rated their doctor's empathy; those with very empathic doctors reported better pain, function and quality of life over 12 months. Limits: volunteers, self-reported outcomes, and early ratings of empathy may have been shaped by how patients already felt.",
@@ -9846,7 +9846,7 @@
       "conflicts": "None reported."
      },
      {
-      "source": "Azoum et al. (2018), PLOS ONE (full text, Europe PMC PMC5908089, CC BY)",
+      "source": "Azoum et al. (2018), PLOS ONE (CC BY)",
       "doi": "https://doi.org/10.1371/journal.pone.0194519",
       "group": "primary",
       "note": "Adults with a range of fear of flying read a neutral then a flight scene; those asked to put their feeling into a sentence had a smaller rise in anxiety. Limits: an online study with imagined scenes, not real flights.",
@@ -9854,7 +9854,7 @@
       "conflicts": "The authors have declared that no competing interests exist."
      },
      {
-      "source": "Olson et al. (2025), JAMA Network Open (full text, Europe PMC PMC12492056, CC BY)",
+      "source": "Olson et al. (2025), JAMA Network Open (CC BY)",
       "doi": "https://doi.org/10.1001/jamanetworkopen.2025.34976",
       "group": "primary",
       "note": "Clinicians at six US health systems answered surveys before and after 30 days with the Abridge ambient AI scribe; reported burnout fell. Limits: no control group, a convenience dataset from quality improvement, and only clinicians who answered both surveys.",
@@ -9876,7 +9876,7 @@
       "conflicts": "not re-checked on Nov 20"
      },
      {
-      "source": "Suka and Shimazaki (2023), Archives of Public Health (full text, Europe PMC PMC10704777, CC BY 4.0)",
+      "source": "Suka and Shimazaki (2023), Archives of Public Health (CC BY 4.0)",
       "doi": "https://doi.org/10.1186/s13690-023-01226-9",
       "group": "primary",
       "note": "A poster study on humour in health messages; humour helped for advance care planning and hurt for four other topics. Dropped from the post's images; kept as a source.",
@@ -9884,7 +9884,7 @@
       "conflicts": "not re-checked on Nov 20"
      },
      {
-      "source": "Park et al. (2018), Environmental Health Insights (full text, Europe PMC PMC6287302, CC BY-NC 4.0)",
+      "source": "Park et al. (2018), Environmental Health Insights (CC BY-NC 4.0)",
       "doi": "https://doi.org/10.1177/1178630218812817",
       "group": "primary",
       "note": "One hospital's records over 15 years: patients in window beds had slightly shorter stays than those in door beds. Observational.",
@@ -10986,7 +10986,7 @@
       "group": "primary",
       "note": "Bereaved women saw photos of the person who died and grief-related words in a scanner. Pain-related areas responded in everyone; the nucleus accumbens responded to grief words only in complicated grief and tracked yearning. Limits: 23 women, one scan each, one photo shown repeatedly. doi 10.1016/j.neuroimage.2008.04.256.",
       "funding": "California Breast Cancer Research Program Grant 10IB-0048 (as recorded from the package's full read, Oct 2026).",
-      "conflicts": "not recorded in the package's full read; the copy could not be re-opened on Nov 20 (Europe PMC has no full text for it)"
+      "conflicts": "not recorded in the package's full read; the copy could not be re-opened on Nov 20"
      },
      {
       "source": "McConnell et al. 2018",
@@ -13901,7 +13901,7 @@
       "url": "https://research.chalmers.se/publication/547948"
      },
      {
-      "point": "No randomised trial has tested whether cleaner outdoor air or air filtration lowers dementia risk; the evidence comes from observational studies (Europe PMC and ClinicalTrials.gov searches, Nov 13, 2026).",
+      "point": "No randomised trial has tested whether cleaner outdoor air or air filtration lowers dementia risk; the evidence comes from observational studies.",
       "source": "My literature search, Nov 13, 2026",
       "url": "https://clinicaltrials.gov/"
      }
@@ -15521,7 +15521,7 @@
        "why": "An open, preregistered field test with 231,076 calls."
       },
       {
-       "title": "A multisite preregistered paradigmatic test of the ego-depletion effect (Vohs et al., 2021, author manuscript)",
+       "title": "A multisite preregistered paradigmatic test of the ego-depletion effect",
        "url": "https://bura.brunel.ac.uk/handle/2438/28246",
        "why": "The open author copy of the 36-lab replication, with methods and all results."
       }
@@ -20929,7 +20929,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (full text opened Oct 30, 2026, Europe PMC, CC BY 4.0)",
+     "label": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (CC BY 4.0)",
      "url": "https://doi.org/10.1016/j.molmet.2015.03.005"
     },
     {
@@ -21076,19 +21076,19 @@
     "claims": [
      {
       "claim": "In 1999, Masayasu Kojima's team purified a 28-amino-acid peptide from rat stomach and named it ghrelin, from ghre, an ancient root of the word grow.",
-      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (full text opened Oct 30, 2026, Europe PMC, CC BY 4.0)",
+      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (CC BY 4.0)",
       "where": "Section 2, discovery of ghrelin (reporting Kojima et al. 1999)",
       "study": "review"
      },
      {
       "claim": "To switch GHSR on, ghrelin needs a fatty acid tag on its third amino acid, attached by an enzyme called GOAT.",
-      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (full text opened Oct 30, 2026, Europe PMC, CC BY 4.0)",
+      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (CC BY 4.0)",
       "where": "Sections on acylation and GOAT; Fig. 2",
       "study": "review"
      },
      {
       "claim": "GHSR sits in hypothalamus areas that regulate food intake; extra ghrelin makes rats and mice eat more, but not mice lacking the receptor or rats with it blocked in the brain.",
-      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (full text opened Oct 30, 2026, Europe PMC, CC BY 4.0)",
+      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (CC BY 4.0)",
       "where": "Sections on the receptor and on food intake",
       "study": "review of rodent studies"
      },
@@ -21119,7 +21119,7 @@
     ],
     "annotations": [
      {
-      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (full text opened Oct 30, 2026, Europe PMC, CC BY 4.0)",
+      "source": "Müller TD, Nogueiras R, Andermann ML, et al. (2015), Ghrelin, Molecular Metabolism 4(6):437-460, doi 10.1016/j.molmet.2015.03.005, PMC4443295 (CC BY 4.0)",
       "doi": "https://doi.org/10.1016/j.molmet.2015.03.005",
       "group": "review",
       "note": "A long review by many ghrelin researchers: discovery, the fatty acid tag and GOAT, where the receptor sits, and ghrelin's many roles. It argues that the narrow view of ghrelin as a hunger hormone has been challenged.",
@@ -21139,7 +21139,7 @@
       "doi": "https://doi.org/10.1210/jcem.86.12.8111",
       "group": "primary",
       "note": "Nine healthy volunteers received a ghrelin or saline drip on two days in random order without knowing which; on ghrelin all nine ate more at a free buffet and reported more appetite. Limits: nine people, one lab buffet, and ghrelin given by drip rather than made by the body.",
-      "funding": "The authors thank the MRC for programme grant support; three authors were Wellcome Trust clinical training fellows and two were MRC funded (author manuscript).",
+      "funding": "The authors thank the MRC for programme grant support; three authors were Wellcome Trust clinical training fellows and two were MRC funded.",
       "conflicts": "not stated in the author manuscript"
      },
      {
@@ -21624,12 +21624,12 @@
      ],
      "serious": [
       {
-       "title": "Pontzer et al. (2021), Daily energy expenditure through the human life course, Science (author manuscript)",
+       "title": "Pontzer et al. (2021), Daily energy expenditure through the human life course, Science",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370708/",
        "why": "6,421 people from 8 days to 95 years: how daily energy changes with age."
       },
       {
-       "title": "Careau et al. (2021), Energy compensation and adiposity in humans, Current Biology (author manuscript)",
+       "title": "Careau et al. (2021), Energy compensation and adiposity in humans, Current Biology",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8551017/",
        "why": "How much activity energy is offset on average, in 1,754 adults."
       },
@@ -21646,7 +21646,7 @@
      ],
      "expert": [
       {
-       "title": "Sayre et al. (2023), Lifestyle and patterns of physical activity in Hadza foragers, American Journal of Biological Anthropology (author manuscript)",
+       "title": "Sayre et al. (2023), Lifestyle and patterns of physical activity in Hadza foragers, American Journal of Biological Anthropology",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720916/",
        "why": "Accelerometer data from 161 Hadza adults aged 19 to 87, with Hadza co-authors."
       },
@@ -21661,7 +21661,7 @@
        "why": "How stable one person's daily energy is over time."
       },
       {
-       "title": "Willis et al. (2022), Physical activity and total daily energy expenditure in older US adults: constrained versus additive models, Medicine and Science in Sports and Exercise (author manuscript)",
+       "title": "Willis et al. (2022), Physical activity and total daily energy expenditure in older US adults: constrained versus additive models, Medicine and Science in Sports and Exercise",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8678174/",
        "why": "A large test that found no plateau in older adults."
       }
@@ -23065,11 +23065,11 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Beck, M. M., Spedden, M. E., Dietz, M. J., Karabanov, A. N., Christensen, M. S., & Lundbye-Jensen, J. (2021). Cortical signatures of precision grip force control in children, adolescents, and adults. eLife, 10, e61018 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC8216716, CC BY 4.0; no figure reproduced)",
+     "label": "Beck, M. M., Spedden, M. E., Dietz, M. J., Karabanov, A. N., Christensen, M. S., & Lundbye-Jensen, J. (2021). Cortical signatures of precision grip force control in children, adolescents, and adults. eLife, 10, e61018 (CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.61018"
     },
     {
-     "label": "Li, Y., Wu, X., Ye, D., Zuo, J., & Liu, L. (2025). Research progress on the relationship between fine motor skills and academic ability in children: A systematic review and meta-analysis. Frontiers in Sports and Active Living, 6, 1386967 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC11754413, CC BY 4.0; no figure reproduced)",
+     "label": "Li, Y., Wu, X., Ye, D., Zuo, J., & Liu, L. (2025). Research progress on the relationship between fine motor skills and academic ability in children: A systematic review and meta-analysis. Frontiers in Sports and Active Living, 6, 1386967 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fspor.2024.1386967"
     },
     {
@@ -24533,15 +24533,15 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Sawers A, Bhattacharjee T, McKay JL, Hackney ME, Kemp CC, Ting LH (2017), Small forces that differ with prior motor experience can communicate movement goals during human-human physical interaction, Journal of NeuroEngineering and Rehabilitation 14:8, doi 10.1186/s12984-017-0217-2 (full text, Europe PMC PMC5282658, CC BY)",
+     "label": "Sawers A, Bhattacharjee T, McKay JL, Hackney ME, Kemp CC, Ting LH (2017), Small forces that differ with prior motor experience can communicate movement goals during human-human physical interaction, Journal of NeuroEngineering and Rehabilitation 14:8, doi 10.1186/s12984-017-0217-2 (CC BY)",
      "url": "https://doi.org/10.1186/s12984-017-0217-2"
     },
     {
-     "label": "Ganesh G, Takagi A, Osu R, Yoshioka T, Kawato M, Burdet E (2014), Two is better than one: physical interactions improve motor performance in humans, Scientific Reports 4:3824, doi 10.1038/srep03824 (full text, Europe PMC PMC3899645, CC BY-NC-SA)",
+     "label": "Ganesh G, Takagi A, Osu R, Yoshioka T, Kawato M, Burdet E (2014), Two is better than one: physical interactions improve motor performance in humans, Scientific Reports 4:3824, doi 10.1038/srep03824 (CC BY-NC-SA)",
      "url": "https://doi.org/10.1038/srep03824"
     },
     {
-     "label": "Takagi A, Hirashima M, Nozaki D, Burdet E (2019), Individuals physically interacting in a group rapidly coordinate their movement by estimating the collective goal, eLife 8:e41328, doi 10.7554/eLife.41328 (full text, Europe PMC PMC6372281, CC BY)",
+     "label": "Takagi A, Hirashima M, Nozaki D, Burdet E (2019), Individuals physically interacting in a group rapidly coordinate their movement by estimating the collective goal, eLife 8:e41328, doi 10.7554/eLife.41328 (CC BY)",
      "url": "https://doi.org/10.7554/eLife.41328"
     }
    ],
@@ -26580,7 +26580,7 @@
       "group": "review",
       "note": "A short perspective from Stockholm University proposing that smell memories are limbic, old, vivid, emotional and rare. It reports that smell-cued memories come mostly from the first decade of life and describes a 2004 scan study of five people. It summarises the group's own work.",
       "funding": "This work was supported by a grant from the Swedish Research Council to Maria Larsson.",
-      "conflicts": "not re-checked (no conflict statement in the Europe PMC full text; the Frontiers page did not load for a script on Nov 20, 2026)"
+      "conflicts": "not re-checked"
      },
      {
       "source": "Bobei, O. I., Cîrneci, D., & Podina, I. R. (2026). Is the Proust phenomenon fact or fiction? A systematic review and meta-analysis of odor-evoked autobiographical memory. Psychonomic Bulletin & Review, 33(8), 264.",
@@ -27389,7 +27389,7 @@
    "series": "Dutch Design Week",
    "research": [
     {
-     "label": "Gomes, Felgueiras, Leite and Soares (2025), Antibiotics 14(5):520, CC BY (Europe PMC full text)",
+     "label": "Gomes, Felgueiras, Leite and Soares (2025), Antibiotics 14(5):520, CC BY",
      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12108507/fullTextXML"
     }
    ],
@@ -27507,7 +27507,7 @@
      },
      {
       "claim": "Some bacterial pigments may degrade or lose function with heat, light or pH changes, and may offer fewer shades than synthetic dyes.",
-      "source": "Gomes, Felgueiras, Leite and Soares (2025), Antibiotics 14(5):520, CC BY (Europe PMC full text)",
+      "source": "Gomes, Felgueiras, Leite and Soares (2025), Antibiotics 14(5):520, CC BY",
       "where": "Section on industrial challenges (stability testing; \"range of colour shades may be more limited\")",
       "study": "narrative review"
      },
@@ -27520,7 +27520,7 @@
     ],
     "annotations": [
      {
-      "source": "Gomes, Felgueiras, Leite and Soares (2025), Antibiotics 14(5):520, CC BY (Europe PMC full text)",
+      "source": "Gomes, Felgueiras, Leite and Soares (2025), Antibiotics 14(5):520, CC BY",
       "doi": "https://doi.org/10.3390/antibiotics14050520",
       "open_access": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12108507/",
       "group": "review",
@@ -29094,7 +29094,7 @@
      {
       "claim": "Re-charge #3 by HuisKamerCollab was shown at Dutch Design Week, Oct 17 to 25: a long table, warm soup and an invitation to stay.",
       "source": "DDW listing: Re-charge #3",
-      "where": "Listing header and description; dates as recorded from the Oct 6 listing (the archived page no longer shows them)",
+      "where": "Listing header and description; dates as recorded from the Oct 6 listing",
       "study": "official festival listing"
      },
      {
@@ -29942,7 +29942,7 @@
       "doi": "https://doi.org/10.1002/alz.13135",
       "group": "primary",
       "note": "1,583 Black adults in Jackson, Mississippi, asked about discrimination in 2000 to 2004 and followed for a median 13.6 years: everyday, lifetime and burden of discrimination did not predict dementia (381 cases). People reporting more discrimination were younger, more educated and better off, and the questions did not ask the reason for unfair treatment.",
-      "funding": "not re-checked (Europe PMC holds no full text of the author manuscript, Nov 20, 2026; the long form's full read did not log funding)",
+      "funding": "not re-checked",
       "conflicts": "The authors declare no conflicts of interest (as logged in the long form's full read, Nov 13, 2026)."
      }
     ],
@@ -31637,12 +31637,12 @@
     "could_be_wrong": [
      {
       "point": "The figure legends call the receptors in the tomograms 'putative' ionotropic glutamate receptors: they were identified by their shape in the maps and by averaging many of them, not by a label. The abstract, the slides and the long form state them without that qualifier; the long form's image caption now says putative.",
-      "source": "Peukes et al. (2025), eLife, Figure 4B and 4D legends and abstract (Europe PMC PMC12463394, read Nov 29, 2026)",
+      "source": "Peukes et al. (2025), eLife, Figure 4B and 4D legends and abstract",
       "url": "https://doi.org/10.7554/eLife.100335"
      },
      {
       "point": "One of the paper's reviewers found the comparison with fixed, heavy-metal-stained samples 'somewhat forced', judged the in-tissue tomograms (the ones that back the gap width in tissue) of poor quality, said earlier cryo-electron tomography studies of synapses were downplayed, and raised the 20% dextran used for high-pressure freezing; the eLife assessment still calls the findings important and the ultrastructures compelling. The missing postsynaptic density is one lab's result in mice.",
-      "source": "Peukes et al. (2025), eLife assessment and Reviewer #1 public review (Europe PMC PMC12463394, read Nov 29, 2026)",
+      "source": "Peukes et al. (2025), eLife assessment and Reviewer #1 public review",
       "url": "https://doi.org/10.7554/eLife.100335"
      }
     ],
@@ -33634,7 +33634,7 @@
     },
     {
      "where": "Slide 2",
-     "what": "Chart drawn to scale from zero: only 12 of 44 mothers of boys with congenital color vision deficiency were aware of their son's color-related difficulties, 32 were not (Thomas et al., 2026, Results, read in the Europe PMC full text Dec 12, 2026)",
+     "what": "Chart drawn to scale from zero: only 12 of 44 mothers of boys with congenital color vision deficiency were aware of their son's color-related difficulties, 32 were not",
      "credit": "Chart: Ask a Neuroscientist, from Thomas et al. (2026) data",
      "url": "https://doi.org/10.1371/journal.pone.0353847",
      "card": false
@@ -34821,22 +34821,22 @@
     "could_be_wrong": [
      {
       "point": "The long form says the cells 'began to gather within 24 hours of seeding'. The paper says they 'began to aggregate, starting 24 h after seeding', and its abstract says the microtissues formed 'during the initial 4-5 days of culture'. So the gathering began at about 24 hours, not before it.",
-      "source": "Rogers et al. (2024), Frontiers in Toxicology, Results ('Thyrocytes in 3D culture form microtissues') and abstract (Europe PMC PMC11303298, read Nov 29, 2026)",
+      "source": "Rogers et al. (2024), Frontiers in Toxicology, Results ('Thyrocytes in 3D culture form microtissues') and abstract",
       "url": "https://doi.org/10.3389/ftox.2024.1408808"
      },
      {
       "point": "Figure 1D and 1E, the thyroglobulin and thyroxine bars the long form and slide 6 rely on, are labeled 'Representative data from one donor', while the same legend gives 'n = 3 replicates from three donor lots'. The long form's 'replicates from three donor lots' follows the legend; the plotted bars show one donor. The long-form caption for Figure 1E now says the data shown are from one donor.",
-      "source": "Rogers et al. (2024), Figure 1 legend (Europe PMC PMC11303298, read Nov 29, 2026)",
+      "source": "Rogers et al. (2024), Figure 1 legend",
       "url": "https://doi.org/10.3389/ftox.2024.1408808"
      },
      {
       "point": "In Figure 1E, the 3D microtissues without TSH show no thyroxine, but the Figure 5 legend reports that unstimulated microtissues produced T4 (17.63 +/- 1 ng per million cells per 48 h, a different experiment and normalization). The long form's 'little to none' refers to the flat cultures only, as the paper's text does, so no claim changes; a reader comparing the two figures may be confused.",
-      "source": "Rogers et al. (2024), Figure 1E and Figure 5 legend (Europe PMC PMC11303298, read Nov 29, 2026)",
+      "source": "Rogers et al. (2024), Figure 1E and Figure 5 legend",
       "url": "https://doi.org/10.3389/ftox.2024.1408808"
      },
      {
       "point": "All 13 authors were employed by LifeNet Health, which funded the study and obtained the donor tissue (conflict-of-interest, funding and ethics statements). The long form calls the study 'a careful lab measurement' and does not mention this.",
-      "source": "Rogers et al. (2024), conflict of interest, funding and ethics statements (Europe PMC PMC11303298, read Nov 29, 2026)",
+      "source": "Rogers et al. (2024), conflict of interest, funding and ethics statements",
       "url": "https://doi.org/10.3389/ftox.2024.1408808"
      }
     ],
@@ -34857,7 +34857,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Rotter et al. (2025), Clinical pathways for secondary care and the effects on professional practice, patient outcomes, length of stay and hospital costs, Cochrane Database of Systematic Reviews, CD006632.pub3, full review read (Europe PMC PMC12076547); doi 10.1002/14651858.CD006632.pub3 (title, authors Rotter, Kinsman et al. and year 2025 checked on Crossref, Nov 20, 2026)",
+     "label": "Rotter et al. (2025), Clinical pathways for secondary care and the effects on professional practice, patient outcomes, length of stay and hospital costs, Cochrane Database of Systematic Reviews, CD006632.pub3, full review read; doi 10.1002/14651858.CD006632.pub3 (title, authors Rotter, Kinsman et al. and year 2025 checked on Crossref, Nov 20, 2026)",
      "url": "https://doi.org/10.1002/14651858.CD006632.pub3"
     },
     {
@@ -35064,7 +35064,7 @@
       "conflicts": "not stated"
      },
      {
-      "source": "Rotter et al. (2025), Clinical pathways for secondary care and the effects on professional practice, patient outcomes, length of stay and hospital costs, Cochrane Database of Systematic Reviews, CD006632.pub3, full review read (Europe PMC PMC12076547); doi 10.1002/14651858.CD006632.pub3 (title, authors Rotter, Kinsman et al. and year 2025 checked on Crossref, Nov 20, 2026)",
+      "source": "Rotter et al. (2025), Clinical pathways for secondary care and the effects on professional practice, patient outcomes, length of stay and hospital costs, Cochrane Database of Systematic Reviews, CD006632.pub3, full review read; doi 10.1002/14651858.CD006632.pub3 (title, authors Rotter, Kinsman et al. and year 2025 checked on Crossref, Nov 20, 2026)",
       "group": "review",
       "note": "A Cochrane review of 58 studies with 24,841 patients in 19 countries: stand-alone pathways inside hospitals likely cut in-hospital complications and stays, both with moderate certainty, while effects on deaths, readmissions and costs were uncertain. Limits: high risk of bias, mostly because staff knew who was on a pathway, and every study was set in a hospital.",
       "funding": "not re-checked (the full text couldn't be re-opened on Nov 20, 2026)",
@@ -37534,12 +37534,12 @@
     "could_be_wrong": [
      {
       "point": "Resolved Nov 29, 2026 (coordinator ruling): the measurements come from a subset, not from every sample. Pelot and colleagues collected and imaged 37 neck and 32 below-diaphragm human samples from 30 donors, but quantified the morphology of nine left cervical and nine anterior subdiaphragmatic samples per species (the human ones chosen at random within each sex, after excluding donors with known neuropathies). Slide 6, the caption, the LinkedIn text and the long form now say so (69 imaged; 9 neck and 9 below-diaphragm per species measured). For rat nerves below the diaphragm the study used only the largest fascicle, so 'every bundle traced' is said of the human samples only.",
-      "source": "Pelot et al. (2020), Frontiers in Neuroscience, Materials and Methods (Imaging and Image Analysis) and Results, first paragraph (Europe PMC PMC7672126, read Nov 29, 2026)",
+      "source": "Pelot et al. (2020), Frontiers in Neuroscience, Materials and Methods (Imaging and Image Analysis) and Results, first paragraph",
       "url": "https://doi.org/10.3389/fnins.2020.601479"
      },
      {
       "point": "Resolved Nov 29, 2026: Breit et al. say only that the definition of the sympathetic and parasympathetic systems is 'primarily anatomical'. The long form's gloss, 'by where the nerves leave the brain and spinal cord', was not in the source and has been cut.",
-      "source": "Breit et al. (2018), Frontiers in Psychiatry, section 'The Role of Vagus in the Functions of the Autonomic Nervous System' (Europe PMC PMC5859128, read Nov 29, 2026)",
+      "source": "Breit et al. (2018), Frontiers in Psychiatry, section 'The Role of Vagus in the Functions of the Autonomic Nervous System'",
       "url": "https://doi.org/10.3389/fpsyt.2018.00044"
      },
      {
@@ -37549,7 +37549,7 @@
      },
      {
       "point": "The human-donor results come from older adults (54 to over 90) whose bodies were embalmed and had been used in medical training; the authors note their human nerve diameters were smaller than most earlier reports (mean 3.0 mm in three studies) and discuss fixation and shrinkage of about 15 to 30% as possible reasons. Pig samples were fresh and rat nerves perfusion-fixed, so some species differences may partly reflect preparation; the authors say their key conclusions rest on larger effects.",
-      "source": "Pelot et al. (2020), Discussion (Europe PMC PMC7672126, read Nov 29, 2026)",
+      "source": "Pelot et al. (2020), Discussion",
       "url": "https://doi.org/10.3389/fnins.2020.601479"
      }
     ],
@@ -42127,7 +42127,7 @@
       "open_access": "https://europepmc.org/article/PMC/PMC7683441",
       "group": "review",
       "note": "A multilevel meta-analysis of 54 studies and 6,984 children: once study quality is accounted for, music training has about zero effect on thinking skills and school grades. Small effects appear only in studies without random allocation and without active control groups.",
-      "funding": "not re-checked (the Europe PMC full text carries no funding statement and the publisher page did not load for a script on Nov 20, 2026)",
+      "funding": "not re-checked",
       "conflicts": "not re-checked (same reason)"
      }
     ],
@@ -42915,11 +42915,11 @@
      "url": "https://mcdermottlab.mit.edu/papers/Norman-Haignere_Kanwisher_McDermott_2013_pitch_fMRI.pdf"
     },
     {
-     "label": "McPherson et al. (2020), Nature Communications, full text (Europe PMC, PMC7270137, CC BY 4.0)",
+     "label": "McPherson et al. (2020), Nature Communications, full text (CC BY 4.0)",
      "url": "https://europepmc.org/article/PMC/PMC7270137"
     },
     {
-     "label": "Gilmore, Pham and Russo (2026), Cerebral Cortex 36(7): bhag111, CC BY 4.0 (Europe PMC, PMC13421781)",
+     "label": "Gilmore, Pham and Russo (2026), Cerebral Cortex 36(7): bhag111, CC BY 4.0",
      "url": "https://doi.org/10.1093/cercor/bhag111"
     }
    ],
@@ -45564,7 +45564,7 @@
      "url": "https://doi.org/10.1371/journal.pone.0044327"
     },
     {
-     "label": "Bekelman JE, Li Y, Gross CP (2003), Scope and impact of financial conflicts of interest in biomedical research: a systematic review, JAMA 289(4):454-465, doi 10.1001/jama.289.4.454. Not read in full: no legal open copy (Europe PMC, Unpaywall, OpenAlex closed); cited only as Daou et al. (2018) and Walcott et al. (2012) report it",
+     "label": "Bekelman JE, Li Y, Gross CP (2003), Scope and impact of financial conflicts of interest in biomedical research: a systematic review, JAMA 289(4):454-465, doi 10.1001/jama.289.4.454. Not read in full: no legal open copy; cited only as Daou et al. (2018) and Walcott et al. (2012) report it",
      "url": "https://doi.org/10.1001/jama.289.4.454"
     }
    ],
@@ -46930,7 +46930,7 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7530115"
     },
     {
-     "label": "Kang et al. (2010), Nature 464:597-600, read in full Oct 15, 2026 (Europe PMC PMC2845738, open access)",
+     "label": "Kang et al. (2010), Nature 464:597-600, read in full Oct 15, 2026",
      "url": "https://doi.org/10.1038/nature08848"
     },
     {
@@ -47643,7 +47643,7 @@
      "url": "https://researchgate.net/profile/Karen-Rubinson/publication/356932266_Pazyryk_Culture_Up_in_the_Altai/links/620bcbb487866404a16c2890/Pazyryk-Culture-Up-in-the-Altai.pdf"
     },
     {
-     "label": "Ren, M., et al. (2019). The origins of cannabis smoking: Chemical residue evidence from the first millennium BCE in the Pamirs. Science Advances 5(6), eaaw1391. no figure used).",
+     "label": "Ren, M., et al. (2019). The origins of cannabis smoking: Chemical residue evidence from the first millennium BCE in the Pamirs. Science Advances 5(6), eaaw1391.",
      "url": "https://doi.org/10.1126/sciadv.aaw1391"
     },
     {
@@ -48347,7 +48347,7 @@
      "url": "https://www.scripps.edu/news-and-events/press-room/2014/20141203patapoutian.html"
     },
     {
-     "label": "Woo et al. (2015), Nat Neurosci 18:1756-1762 (PMC author manuscript)",
+     "label": "Woo et al. (2015), Nat Neurosci 18:1756-1762",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126"
     },
     {
@@ -48632,7 +48632,7 @@
      "url": "https://sportsmedicine-open.springeropen.com/track/pdf/10.1186/s40798-018-0162-z"
     },
     {
-     "label": "Schoep, Leeners and Facer-Childs full texts (Europe PMC)",
+     "label": "Schoep, Leeners and Facer-Childs full texts",
      "url": "https://europepmc.org/article/PMC/PMC6597634"
     }
    ],
@@ -48730,7 +48730,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Swami, Hochstöger, Kargl and Stieger (2022), Hangry in the field, PLOS ONE 17(7) (Europe PMC full text PMC9258883, CC BY)",
+     "label": "Swami, Hochstöger, Kargl and Stieger (2022), Hangry in the field, PLOS ONE 17(7) (CC BY)",
      "url": "https://arro.anglia.ac.uk/id/eprint/707638"
     },
     {
@@ -49277,7 +49277,7 @@
      "url": "https://doi.org/10.1056/NEJMoa1705129"
     },
     {
-     "label": "McGregor HR, Hupfeld KE, Pasternak O, et al. (2023), Impacts of spaceflight experience on human brain structure, Scientific Reports 13:7878, doi 10.1038/s41598-023-33331-8 (full text, Europe PMC PMC10250370, CC BY)",
+     "label": "McGregor HR, Hupfeld KE, Pasternak O, et al. (2023), Impacts of spaceflight experience on human brain structure, Scientific Reports 13:7878, doi 10.1038/s41598-023-33331-8 (CC BY)",
      "url": "https://doi.org/10.1038/s41598-023-33331-8"
     }
    ],
@@ -51607,7 +51607,7 @@
      "url": "https://doi.org/10.1098/rspb.2020.1811"
     },
     {
-     "label": "Ferraro DM, Miller ZD, Ferguson LA, Taff BD, Barber JR, Newman P, Francis CD (2021), Correction to 'The phantom chorus: birdsong boosts human well-being in protected areas', Proceedings of the Royal Society B 288(1943):20210037, doi 10.1098/rspb.2021.0037 (full notice read Oct 16, 2026, Europe PMC PMC7893264; PubMed 33499796)",
+     "label": "Ferraro DM, Miller ZD, Ferguson LA, Taff BD, Barber JR, Newman P, Francis CD (2021), Correction to 'The phantom chorus: birdsong boosts human well-being in protected areas', Proceedings of the Royal Society B 288(1943):20210037, doi 10.1098/rspb.2021.0037",
      "url": "https://doi.org/10.1098/rspb.2021.0037"
     }
    ],
@@ -51732,7 +51732,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Williams, Suzman and Woynaroski (2021), Ear and Hearing (PMC author manuscript)",
+     "label": "Williams, Suzman and Woynaroski (2021), Ear and Hearing",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349927"
     },
     {
@@ -53044,7 +53044,7 @@
      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/16231"
     },
     {
-     "label": "Europe PMC full texts read Oct 15, 2026: Chandrashekar 2010 (PMC2849629, NIH author manuscript), Oka 2013 (PMC3587117, NIH author manuscript), Bigiani 2020 (PMC7230849, CC BY), Noreng 2018 (PMC6197857, CC BY), Noreng 2020 (PMC7413742, CC BY)",
+     "label": "Europe PMC full texts read Oct 15, 2026: Chandrashekar 2010, Oka 2013, Bigiani 2020 (PMC7230849, CC BY), Noreng 2018 (PMC6197857, CC BY), Noreng 2020 (PMC7413742, CC BY)",
      "url": "https://europepmc.org/article/MED/20107438"
     }
    ],
@@ -57027,7 +57027,7 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4374737/"
     },
     {
-     "label": "Zaidi et al. (2007), Curr Biol 17:2122-2128 (author manuscript, Harvard DASH)",
+     "label": "Zaidi et al. (2007), Curr Biol 17:2122-2128",
      "url": "https://dash.harvard.edu/bitstream/handle/1/4853416/2151130.pdf?sequence=1"
     },
     {
@@ -58305,7 +58305,7 @@
      "url": "https://doi.org/10.1289/ehp.1510037"
     },
     {
-     "label": "Cedeño Laurent JG, MacNaughton P, Jones E, Young AS, Bliss M, Flanigan S, Vallarino J, Chen LJ, Cao X, Allen JG (2021), Associations between acute exposures to PM2.5 and carbon dioxide indoors and cognitive function in office workers: a multicountry longitudinal prospective observational study, Environmental Research Letters 16(9):094047, doi 10.1088/1748-9326/ac1bd8 (author manuscript read, Europe PMC PMC8942432, CC BY; abstract, PubMed 35330988)",
+     "label": "Cedeño Laurent JG, MacNaughton P, Jones E, Young AS, Bliss M, Flanigan S, Vallarino J, Chen LJ, Cao X, Allen JG (2021), Associations between acute exposures to PM2.5 and carbon dioxide indoors and cognitive function in office workers: a multicountry longitudinal prospective observational study, Environmental Research Letters 16(9):094047, doi 10.1088/1748-9326/ac1bd8 (CC BY)",
      "url": "https://doi.org/10.1088/1748-9326/ac1bd8"
     },
     {
@@ -59065,7 +59065,7 @@
      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1039334/pdf"
     },
     {
-     "label": "Ohly et al. (2016), systematic review (author manuscript)",
+     "label": "Ohly et al. (2016), systematic review",
      "url": "https://knowledge.lancashire.ac.uk/id/eprint/15772/1/15772_Ohly.pdf"
     }
    ],
@@ -66129,7 +66129,7 @@
    ],
    "other": [
     {
-     "label": "MedlinePlus Genetics (2026), Color vision deficiency, National Library of Medicine (page read Oct 14, 2026)",
+     "label": "MedlinePlus Genetics (2026), Color vision deficiency, National Library of Medicine",
      "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/"
     }
    ],
@@ -68027,19 +68027,19 @@
    "series": "Dutch Design Week",
    "research": [
     {
-     "label": "Liu, Zuo, Zhao and Lu (2025), Frontiers in Psychology (CC BY 4.0, full text, Europe PMC PMC12411960)",
+     "label": "Liu, Zuo, Zhao and Lu (2025), Frontiers in Psychology (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fpsyg.2025.1658797"
     },
     {
-     "label": "Grailey, Murray, Reader and Brett (2021), BMC Health Services Research (CC BY 4.0, full text, Europe PMC PMC8344175)",
+     "label": "Grailey, Murray, Reader and Brett (2021), BMC Health Services Research (CC BY 4.0)",
      "url": "https://doi.org/10.1186/s12913-021-06740-6"
     },
     {
-     "label": "Smith, Cordoza and Basner (2022), Environmental Health Perspectives (public domain, full text, Europe PMC PMC9272916)",
+     "label": "Smith, Cordoza and Basner (2022), Environmental Health Perspectives (public domain)",
      "url": "https://doi.org/10.1289/EHP10197"
     },
     {
-     "label": "Kampfer, Leischnig, Ivens and Spence (2017), PLoS ONE (CC BY, full text, Europe PMC PMC5636136)",
+     "label": "Kampfer, Leischnig, Ivens and Spence (2017), PLoS ONE (CC BY)",
      "url": "https://doi.org/10.1371/journal.pone.0186121"
     }
    ],
@@ -69352,7 +69352,7 @@
      "url": "https://journals.plos.org/plosgenetics/article/info%3Adoi%2F10.1371%2Fjournal.pgen.0010003"
     },
     {
-     "label": "Fushan et al. (2009), Curr Biol 19:1288-1293 (PMC author manuscript)",
+     "label": "Fushan et al. (2009), Curr Biol 19:1288-1293",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2742917"
     },
     {
@@ -74721,11 +74721,11 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Boswell and Kober (2016), Obesity Reviews, full text read (PMC6042864, author manuscript)",
+     "label": "Boswell and Kober (2016), Obesity Reviews, full text read",
      "url": "https://europepmc.org/article/PMC/PMC6042864"
     },
     {
-     "label": "Hall et al. (2019), Cell Metabolism, full text read (PMC7946062, author manuscript)",
+     "label": "Hall et al. (2019), Cell Metabolism, full text read",
      "url": "https://europepmc.org/article/MED/31105044"
     },
     {
@@ -75153,7 +75153,7 @@
     {
      "where": "Slide 6",
      "what": "From Kvavadze and colleagues' 2009 report",
-     "credit": "Text: Kvavadze et al. (2009), Science 325:1359 (author manuscript, Harvard DASH)",
+     "credit": "Text: Kvavadze et al. (2009), Science 325:1359",
      "url": "https://dash.harvard.edu/bitstream/1/4270521/2/BarYosef_PrehistoricLinen.pdf",
      "card": false
     },
@@ -75452,7 +75452,7 @@
      "url": "https://ntrs.nasa.gov/api/citations/19900013641/downloads/19900013641.pdf"
     },
     {
-     "label": "Murdin L, Chamberlain F, Cheema S, Arshad Q, Gresty MA, Golding JF, Bronstein A (2015), Motion sickness in migraine and vestibular disorders, J Neurol Neurosurg Psychiatry 86(5):585-587, doi 10.1136/jnnp-2014-308331, open access (CC BY 4.0), read in full (Europe PMC PMC4413807)",
+     "label": "Murdin L, Chamberlain F, Cheema S, Arshad Q, Gresty MA, Golding JF, Bronstein A (2015), Motion sickness in migraine and vestibular disorders, J Neurol Neurosurg Psychiatry 86(5):585-587, doi 10.1136/jnnp-2014-308331, open access (CC BY 4.0), read in full",
      "url": "https://jnnp.bmj.com/content/86/5/585"
     },
     {
@@ -76231,7 +76231,7 @@
      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2014.00893/pdf"
     },
     {
-     "label": "Fowler, Fowler and Lorenz (2019), Dermatitis 30(3): 198 to 206, full text read (PMC6554012, CC BY-NC-ND; no figure used)",
+     "label": "Fowler, Fowler and Lorenz (2019), Dermatitis 30(3): 198 to 206, full text read (CC BY-NC-ND)",
      "url": "https://doi.org/10.1097/DER.0000000000000449"
     }
    ],
@@ -77977,7 +77977,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Wright et al. (2013), Current Biology, full text (author manuscript, PMC4020279)",
+     "label": "Wright et al. (2013), Current Biology, full text",
      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4020279/"
     },
     {
@@ -77985,7 +77985,7 @@
      "url": "https://experts.colorado.edu/display/pubid_34558"
     },
     {
-     "label": "Stothard et al. (2017), Current Biology, full text (author manuscript, PMC5335920)",
+     "label": "Stothard et al. (2017), Current Biology, full text",
      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5335920/"
     }
    ],
@@ -83155,7 +83155,7 @@
      "url": "https://doi.org/10.1371/journal.pone.0256635"
     },
     {
-     "label": "Hagerhall CM, Purcell T, Taylor R (2004), Fractal dimension of landscape silhouette outlines as a predictor of landscape preference, Journal of Environmental Psychology 24(2):247-255 (not read: no legal open copy and no abstract found on Europe PMC or Crossref; full read before posting; described only as reported by Taylor et al., 2011)",
+     "label": "Hagerhall CM, Purcell T, Taylor R (2004), Fractal dimension of landscape silhouette outlines as a predictor of landscape preference, Journal of Environmental Psychology 24(2):247-255",
      "url": "https://doi.org/10.1016/j.jenvp.2003.12.004"
     }
    ],
@@ -85040,7 +85040,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Rosalie, S. M., and colleagues (2018). Effect of a halo-type structure on neck muscle activation of an open-cockpit race car driver training under qualifying conditions. BMJ Case Reports. doi 10.1136/bcr-2017-224013. no figure used).",
+     "label": "Rosalie, S. M., and colleagues (2018). Effect of a halo-type structure on neck muscle activation of an open-cockpit race car driver training under qualifying conditions. BMJ Case Reports. doi 10.1136/bcr-2017-224013.",
      "url": "https://doi.org/10.1136/bcr-2017-224013"
     },
     {
@@ -88239,7 +88239,7 @@
      "url": "https://www.frontiersin.org/articles/10.3389/fphar.2017.00259/pdf"
     },
     {
-     "label": "Phan, K. L., Angstadt, M., Golden, J., Onyewuenyi, I., Popovska, A., & de Wit, H. (2008). Cannabinoid modulation of amygdala reactivity to social signals of threat in humans. Journal of Neuroscience, 28(10), 2313-2319. No legal open copy could be opened (Europe PMC, jneurosci.org). Cited only as Bloomfield et al. (2019) report it.",
+     "label": "Phan, K. L., Angstadt, M., Golden, J., Onyewuenyi, I., Popovska, A., & de Wit, H. (2008). Cannabinoid modulation of amygdala reactivity to social signals of threat in humans. Journal of Neuroscience, 28(10), 2313-2319. No legal open copy could be opened. Cited only as Bloomfield et al. (2019) report it.",
      "url": "https://www.jneurosci.org/content/28/10/2313"
     },
     {
@@ -88347,11 +88347,11 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Feinberg, I., Jones, R., Walker, J., Cavness, C., & Floyd, T. (1976). Effects of marijuana extract and tetrahydrocannabinol on electroencephalographic sleep patterns. Clinical Pharmacology and Therapeutics, 19(6), 782 to 794. No legal open copy (OpenAlex closed; not in PMC or Europe PMC, Oct 31, 2026); cited only as Angarita et al. (2016) report it.",
+     "label": "Feinberg, I., Jones, R., Walker, J., Cavness, C., & Floyd, T. (1976). Effects of marijuana extract and tetrahydrocannabinol on electroencephalographic sleep patterns. Clinical Pharmacology and Therapeutics, 19(6), 782 to 794. No legal open copy; cited only as Angarita et al. (2016) report it.",
      "url": "https://doi.org/10.1002/cpt1976196782"
     },
     {
-     "label": "Budney, A. J., Hughes, J. R., Moore, B. A., & Novy, P. L. (2001). Marijuana abstinence effects in marijuana smokers maintained in their home environment. Archives of General Psychiatry, 58(10), 917 to 924. No legal open copy (OpenAlex closed; not in PMC or Europe PMC, Oct 31, 2026); cited only as Angarita et al. (2016) report it.",
+     "label": "Budney, A. J., Hughes, J. R., Moore, B. A., & Novy, P. L. (2001). Marijuana abstinence effects in marijuana smokers maintained in their home environment. Archives of General Psychiatry, 58(10), 917 to 924. No legal open copy; cited only as Angarita et al. (2016) report it.",
      "url": "https://doi.org/10.1001/archpsyc.58.10.917"
     },
     {
@@ -89033,7 +89033,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Hartman RL, Huestis MA (2013), Cannabis effects on driving skills, Clinical Chemistry 59(3):478-492, doi 10.1373/clinchem.2012.194381 (full text, PMC3836260 author manuscript, read Oct 17, 2026)",
+     "label": "Hartman RL, Huestis MA (2013), Cannabis effects on driving skills, Clinical Chemistry 59(3):478-492, doi 10.1373/clinchem.2012.194381",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3836260/"
     },
     {
@@ -94866,7 +94866,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Huestis, M. A. (2007). Human cannabinoid pharmacokinetics. Chemistry and Biodiversity, 4(8), 1770-1804. doi:10.1002/cbdv.200790152 (NIH author manuscript, PMC2689518)",
+     "label": "Huestis, M. A. (2007). Human cannabinoid pharmacokinetics. Chemistry and Biodiversity, 4(8), 1770-1804. doi:10.1002/cbdv.200790152",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2689518/"
     },
     {
@@ -97476,7 +97476,7 @@
      "url": "https://www.research.unipd.it/retrieve/e14fb270-2f34-3de1-e053-1705fe0ac030/Fascial%20Innervation%20A%20Systematic%20Review%20of%20the%20Literature.pdf"
     },
     {
-     "label": "Ware, M. A., Jensen, D., Barrette, A., Vernec, A., & Derman, W. (2018). Cannabis and the health and performance of the elite athlete. Clinical Journal of Sport Medicine, (5), 480 to 484 28(5). doi:10.1097/JSM.0000000000000650 (full text, Europe PMC PMC6116792, CC BY)",
+     "label": "Ware, M. A., Jensen, D., Barrette, A., Vernec, A., & Derman, W. (2018). Cannabis and the health and performance of the elite athlete. Clinical Journal of Sport Medicine, (5), 480 to 484 28(5). doi:10.1097/JSM.0000000000000650 (CC BY)",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6116792/"
     }
    ],
@@ -99666,7 +99666,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Zhou K, de Wied D, Carhart-Harris RL, Kettner H (2025), Prediction of hallucinogen persisting perception disorder and thought disturbance symptoms following psychedelic use, PNAS Nexus 4(4):pgae560, doi 10.1093/pnasnexus/pgae560 (full text reread Oct 19, 2026, Europe PMC PMC12012689, CC BY; PubMed 40264850)",
+     "label": "Zhou K, de Wied D, Carhart-Harris RL, Kettner H (2025), Prediction of hallucinogen persisting perception disorder and thought disturbance symptoms following psychedelic use, PNAS Nexus 4(4):pgae560, doi 10.1093/pnasnexus/pgae560 (CC BY)",
      "url": "https://doi.org/10.1093/pnasnexus/pgae560"
     },
     {
@@ -101916,7 +101916,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Griffiths RR, Richards WA, McCann U, Jesse R (2006), Psilocybin can occasion mystical-type experiences having substantial and sustained personal meaning and spiritual significance, Psychopharmacology 187(3):268-283, doi 10.1007/s00213-006-0457-5 (abstract only: full read before posting; PubMed 16826400; no open copy found in Europe PMC, PMC, OpenAlex or Crossref)",
+     "label": "Griffiths RR, Richards WA, McCann U, Jesse R (2006), Psilocybin can occasion mystical-type experiences having substantial and sustained personal meaning and spiritual significance, Psychopharmacology 187(3):268-283, doi 10.1007/s00213-006-0457-5",
      "url": "https://doi.org/10.1007/s00213-006-0457-5"
     },
     {
@@ -103831,7 +103831,7 @@
    ],
    "other": [
     {
-     "label": "U.S. Food and Drug Administration (2018), Step 3: Clinical research, The Drug Development Process (page content current as of 01/04/2018; full page read Oct 15, 2026, federal document)",
+     "label": "U.S. Food and Drug Administration (2018), Step 3: Clinical research, The Drug Development Process",
      "url": "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research"
     }
    ],
@@ -110052,7 +110052,7 @@
       "doi": "https://doi.org/10.1016/j.cub.2016.02.063",
       "group": "primary",
       "note": "Three experiments of 11 to 13 young adults. On night one, the left default-mode network showed shallower deep sleep, reacted more to odd sounds and woke people faster. Limits: small samples, and as of Nov 2026 the only replication is by the same team.",
-      "funding": "NIH grants R01MH091801 and R01EY019466 and NSF grant BCS 1539717 to T.W. and Y.S.; NCRR instrumentation grants (author manuscript on the NSF Public Access Repository).",
+      "funding": "NIH grants R01MH091801 and R01EY019466 and NSF grant BCS 1539717 to T.W. and Y.S.; NCRR instrumentation grants.",
       "conflicts": "not stated in the author manuscript"
      }
     ],
@@ -110098,7 +110098,7 @@
        "why": "The same team's open follow-up nap study, which repeated the left-side pattern in deep sleep and looked at REM sleep."
       },
       {
-       "title": "Night watch in one brain hemisphere during sleep (Tamaki et al., 2016, author manuscript, NSF Public Access Repository)",
+       "title": "Night watch in one brain hemisphere during sleep",
        "url": "https://par.nsf.gov/servlets/purl/10067764",
        "why": "The free author copy of the night-watch paper, with its three experiments."
       }
@@ -111642,11 +111642,11 @@
      "url": "https://doi.org/10.1016/j.landurbplan.2024.105286"
     },
     {
-     "label": "Gobbo, F., Mitchell-Heggs, R., Tse, D., Al Omrani, M., Spooner, P. A., Schultz, S. R., & Morris, R. G. M. (2022). Neuronal signature of spatial decision-making during navigation by freely moving rats by using calcium imaging. PNAS, 119(44), e2212152119 (full text opened Nov 6, 2026, Europe PMC PMC9636941, CC BY; read for the figures and the passages used)",
+     "label": "Gobbo, F., Mitchell-Heggs, R., Tse, D., Al Omrani, M., Spooner, P. A., Schultz, S. R., & Morris, R. G. M. (2022). Neuronal signature of spatial decision-making during navigation by freely moving rats by using calcium imaging. PNAS, 119(44), e2212152119 (CC BY)",
      "url": "https://doi.org/10.1073/pnas.2212152119"
     },
     {
-     "label": "Ulsaker-Janke, I., Waaga, T., Waaga, T., Moser, E. I., & Moser, M.-B. (2023). Grid cells in rats deprived of geometric experience during development. PNAS, 120(41), e2310820120 (full text opened Nov 6, 2026, Europe PMC PMC10576132, CC BY; read for the figures and the passages used)",
+     "label": "Ulsaker-Janke, I., Waaga, T., Waaga, T., Moser, E. I., & Moser, M.-B. (2023). Grid cells in rats deprived of geometric experience during development. PNAS, 120(41), e2310820120 (CC BY)",
      "url": "https://doi.org/10.1073/pnas.2310820120"
     },
     {
@@ -112836,7 +112836,7 @@
       "doi": "https://doi.org/10.1037/emo0000876",
       "group": "primary",
       "note": "60 healthy adults aged 60 to 90 took weekly 15-minute walks for 8 weeks, half told to look for awe; 52 were analysed. Awe walkers reported more awe, joy and warmth and filled less of their photos. Limits: anxiety, depression and helping did not change, the sample was mostly white and highly educated, and there was no follow-up after 8 weeks.",
-      "funding": "Global Brain Health Institute (acknowledgements of the NIH author manuscript).",
+      "funding": "Global Brain Health Institute.",
       "conflicts": "not stated in the author manuscript read"
      },
      {
@@ -115081,7 +115081,7 @@
       "conflicts": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. They also state they used Claude (Anthropic) for language editing and formatting."
      },
      {
-      "source": "Psychedelics Design (2026). Tractor Beam, award winner page (public page read Nov 8, 2026)",
+      "source": "Psychedelics Design (2026). Tractor Beam, award winner page",
       "doi": "https://www.psychedelics.design/award-winners/winner26-tractor-beam",
       "group": "official",
       "note": "The organiser's page names Tractor Beam the 2026 Visual Design and Branding winner and describes it as a speculative and science fiction publication about soilpunk. It lists the founders and credits, including support from Tractor Beverage Company; it makes no claim about how stripes affect the eye.",
@@ -117926,7 +117926,7 @@
       "group": "review",
       "note": "A systematic review of 73 studies in 30 countries: in 55 of 64 measures with a clear direction, older people held higher environmental baselines. All studies were cross-sectional, most were about climate or fisheries, only five about biodiversity, and older people's memories may exaggerate change.",
       "funding": "MS was supported by the Japan Society for the Promotion of Science (grant 23H03583); KJG by the Natural Environment Research Council-funded RENEW project (grant NE/W004941/1).",
-      "conflicts": "not re-checked (the Europe PMC full text carries no conflict statement; the BioScience page was not opened)"
+      "conflicts": "not re-checked"
      },
      {
       "source": "Image record: Photo: Almicheal Fraay / Dutch Design Week",
@@ -119989,7 +119989,7 @@
    ],
    "other": [
     {
-     "label": "Cuervo, J. (2026). Kometa, artist's website (public page read Nov 7, 2026)",
+     "label": "Cuervo, J. (2026). Kometa, artist's website",
      "url": "https://www.kometaverse.art/"
     },
     {
@@ -122948,7 +122948,7 @@
    ],
    "other": [
     {
-     "label": "The Sphinx Gate (n.d.). Project website (public page read Nov 7, 2026)",
+     "label": "The Sphinx Gate (n.d.). Project website",
      "url": "https://thesphinxgate.org/"
     },
     {
@@ -123038,25 +123038,25 @@
     "claims": [
      {
       "claim": "The Sphinx Gate, two 44-foot sphinxes first built for Burning Man 2025, won Architectural & Space at Psychedelics Design 2026.",
-      "source": "Psychedelics Design (2026). The Sphinx Gate: An immersive rite of passage, award winner page (public page read Nov 7, 2026)",
+      "source": "Psychedelics Design (2026). The Sphinx Gate: An immersive rite of passage, award winner page",
       "where": "Winner page heading (\"Winner Architectural & Space\") and Description",
       "study": "organiser's listing"
      },
      {
       "claim": "Visitors name a thought that keeps them stuck, cross four portals, then weave it on a tag into a shared net.",
-      "source": "Psychedelics Design (2026). The Sphinx Gate: An immersive rite of passage, award winner page (public page read Nov 7, 2026)",
+      "source": "Psychedelics Design (2026). The Sphinx Gate: An immersive rite of passage, award winner page",
       "where": "Winner page, Description (Mind, Body, Heart and Story portals; tag and shared net)",
       "study": "organiser's description"
      },
      {
       "claim": "Its makers call it \"Part temple. Part emotional gym. Part quest.\"",
-      "source": "The Sphinx Gate (n.d.). Project website (public page read Nov 7, 2026)",
+      "source": "The Sphinx Gate (n.d.). Project website",
       "where": "Home page, The Invitation",
       "study": "makers' own words"
      },
      {
       "claim": "Its website greets visitors with \"Welcome, Seeker.\"",
-      "source": "The Sphinx Gate (n.d.). Project website (public page read Nov 7, 2026)",
+      "source": "The Sphinx Gate (n.d.). Project website",
       "where": "Home page, top: \"Welcome, Seeker. What if the greatest riddles are within us?\" (re-read Nov 20, 2026). A sign headed Seeker appears only in a frame of the team's award film (IMAGE-AUDIT, slide 3)",
       "study": "makers' own site and film"
      },
@@ -123123,7 +123123,7 @@
      {
       "claim": "No one has studied the Sphinx Gate itself.",
       "source": "Graziosi, M., Chirico, A., Clifton, J. D. W., Rohde, J. S., Chhabra, R., & Yaden, D. B. (2026). A series of replication attempts of experimental awe-induction effects. PLOS One, 21(9), e0356728 (CC BY 4.0)",
-      "where": "My gap search on Nov 20, 2026 (Europe PMC: \"Sphinx Gate\" 0 hits); the paper tests lab inductions only",
+      "where": "My gap search on Nov 20, 2026; the paper tests lab inductions only",
       "study": "absence of evidence"
      }
     ],
@@ -123137,14 +123137,14 @@
       "conflicts": "The authors have declared that no competing interests exist."
      },
      {
-      "source": "Psychedelics Design (2026). The Sphinx Gate: An immersive rite of passage, award winner page (public page read Nov 7, 2026)",
+      "source": "Psychedelics Design (2026). The Sphinx Gate: An immersive rite of passage, award winner page",
       "group": "official",
       "note": "The awards organiser's page for the winning entry: category, design team, the 44-foot size, the four portals, the shared net and the count of about ten thousand visitors. It describes the work in the makers' terms and makes no claim about its effects that has been tested.",
       "funding": "not stated",
       "conflicts": "not stated"
      },
      {
-      "source": "The Sphinx Gate (n.d.). Project website (public page read Nov 7, 2026)",
+      "source": "The Sphinx Gate (n.d.). Project website",
       "group": "official",
       "note": "The makers' own site, with their description of the rite, the 44-foot originals at Burning Man 2025 and plans for smaller portals. It is promotional and includes a visitor testimonial; it reports no study of effects.",
       "funding": "The site says the project raised $250K from community and grants and takes donations through a fiscal sponsor.",
@@ -126136,11 +126136,11 @@
    ],
    "other": [
     {
-     "label": "Psychedelics Design (2026). Winners Gallery 2026 (public page read Nov 8, 2026)",
+     "label": "Psychedelics Design (2026). Winners Gallery 2026",
      "url": "https://psychedelics.design/winners-gallery-2026"
     },
     {
-     "label": "Psychedelics Design (2026). Psychedelics Design Awards 2026 page (public page read Nov 8, 2026)",
+     "label": "Psychedelics Design (2026). Psychedelics Design Awards 2026 page",
      "url": "https://www.psychedelics.design/awards"
     },
     {
@@ -127558,7 +127558,7 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3791693/"
     },
     {
-     "label": "Mullett, T. L., & Stewart, N. (2016). Implications of visual attention phenomena for models of preferential choice. Decision, 3(4), 231 to 253. doi:10.1037/dec0000049 (author manuscript, PMC5058407, read Nov 11, 2026 for this claim)",
+     "label": "Mullett, T. L., & Stewart, N. (2016). Implications of visual attention phenomena for models of preferential choice. Decision, 3(4), 231 to 253. doi:10.1037/dec0000049",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5058407/"
     }
    ],
@@ -127664,7 +127664,7 @@
      },
      {
       "claim": "The gaze cascade may follow the choice rather than cause it.",
-      "source": "Mullett, T. L., & Stewart, N. (2016). Implications of visual attention phenomena for models of preferential choice. Decision, 3(4), 231 to 253. doi:10.1037/dec0000049 (author manuscript, PMC5058407, read Nov 11, 2026 for this claim)",
+      "source": "Mullett, T. L., & Stewart, N. (2016). Implications of visual attention phenomena for models of preferential choice. Decision, 3(4), 231 to 253. doi:10.1037/dec0000049",
       "where": "Late-onset gaze bias section: it 'is predicted by models even when attention is entirely random and independent of the choice process'",
       "study": "modelling and simulation paper"
      },
@@ -127691,8 +127691,8 @@
       "open_access": "https://europepmc.org/article/PMC/PMC10188393",
       "group": "review",
       "note": "An open review of how eye movements are measured and modelled in search and choice: about one percent of the visual field is sharp, first fixations often land near a screen's centre, and the gaze cascade runs over the last 500 to 750 ms. A narrative review, so the shelf numbers it reports come from other studies.",
-      "funding": "no funding statement in the article (Europe PMC full text and publisher page read Nov 20, 2026)",
-      "conflicts": "no conflict statement in the article (Europe PMC full text and publisher page read Nov 20, 2026)"
+      "funding": "no funding statement in the article",
+      "conflicts": "no conflict statement in the article"
      },
      {
       "source": "Gidlöf, K., Wallin, A., Dewhurst, R., & Holmqvist, K. (2013). Using eye tracking to trace a cognitive process: Gaze behaviour during decision making in a natural environment. Journal of Eye Movement Research, 6(1), 1-14 (CC BY 4.0)",
@@ -127711,12 +127711,12 @@
       "conflicts": "not re-checked"
      },
      {
-      "source": "Mullett, T. L., & Stewart, N. (2016). Implications of visual attention phenomena for models of preferential choice. Decision, 3(4), 231 to 253. doi:10.1037/dec0000049 (author manuscript, PMC5058407, read Nov 11, 2026 for this claim)",
+      "source": "Mullett, T. L., & Stewart, N. (2016). Implications of visual attention phenomena for models of preferential choice. Decision, 3(4), 231 to 253. doi:10.1037/dec0000049",
       "open_access": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5058407/",
       "group": "primary",
       "note": "A modelling paper showing that the late gaze bias toward the chosen option appears in models even when attention is random and independent of the choice, so the bias alone is not evidence that looking drives choosing. Simulations and reanalysis, not a new shelf study; the article notes a published correction (Decision, p. 294).",
       "funding": "Economic and Social Research Council Grants ES/K002201/1 and ES/K004948/1, and Leverhulme Grant RP2012-V-022",
-      "conflicts": "no conflict statement in the author manuscript (Europe PMC PMC5058407, read Nov 20, 2026)"
+      "conflicts": "no conflict statement in the author manuscript"
      }
     ],
     "could_be_wrong": [
@@ -129809,13 +129809,13 @@
     "claims": [
      {
       "claim": "Alex Valentina's \"inside, outside, too close or too dirty, etc\" won Art and Photography at Psychedelics Design 2026.",
-      "source": "Psychedelics Design (2026). inside, outside, too close or too dirty, etc, award winner page (public page read Nov 8, 2026)",
+      "source": "Psychedelics Design (2026). inside, outside, too close or too dirty, etc, award winner page",
       "where": "Winner page heading and title",
       "study": "organiser's own listing"
      },
      {
       "claim": "He blends 3D art with photography into worlds of \"fluid forms.\"",
-      "source": "Psychedelics Design (2026). inside, outside, too close or too dirty, etc, award winner page (public page read Nov 8, 2026)",
+      "source": "Psychedelics Design (2026). inside, outside, too close or too dirty, etc, award winner page",
       "where": "About Alex Valentina",
       "study": "organiser's own listing"
      },
@@ -129867,7 +129867,7 @@
       "conflicts": "The authors declare no competing interests."
      },
      {
-      "source": "Psychedelics Design (2026). inside, outside, too close or too dirty, etc, award winner page (public page read Nov 8, 2026)",
+      "source": "Psychedelics Design (2026). inside, outside, too close or too dirty, etc, award winner page",
       "group": "official",
       "note": "The organiser's winner page: names Alex Valentina as Art and Photography winner for \"inside, outside, too close or too dirty, etc\" and gives his short biography. A stray \"Best in Class Visual Design and Branding\" line on the page contradicts its own heading and is not repeated."
      },
@@ -133216,7 +133216,7 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
-     "label": "Tarr, B., Launay, J., & Dunbar, R. I. M. (2016). Silent disco: Dancing in synchrony leads to elevated pain thresholds and social closeness. Evolution and Human Behavior, 37(5), 343-349 (open access, Europe PMC PMC4985033)",
+     "label": "Tarr, B., Launay, J., & Dunbar, R. I. M. (2016). Silent disco: Dancing in synchrony leads to elevated pain thresholds and social closeness. Evolution and Human Behavior, 37(5), 343-349",
      "url": "https://doi.org/10.1016/j.evolhumbehav.2016.02.004"
     }
    ],
@@ -136660,7 +136660,7 @@
      "url": "https://doi.org/10.1037/a0029333"
     },
     {
-     "label": "Van Geert, E., & Wagemans, J. (2024). Prägnanz in visual perception. Psychonomic Bulletin & Review, 31(2), 541 to 567 (full text opened Nov 7, 2026, Europe PMC PMC11061049, CC BY 4.0; PubMed 37787874; abstract and the sections on Gestalt principles, regularity and Prägnanz aspects read closely)",
+     "label": "Van Geert, E., & Wagemans, J. (2024). Prägnanz in visual perception. Psychonomic Bulletin & Review, 31(2), 541 to 567 (CC BY 4.0)",
      "url": "https://doi.org/10.3758/s13423-023-02344-9"
     }
    ],
@@ -140664,11 +140664,11 @@
    ],
    "other": [
     {
-     "label": "U.S. Food and Drug Administration (2024a), Investigation of illnesses: Diamond Shruumz-brand chocolate bars, cones, & gummies (June 2024), content current as of Nov 15, 2024 (full page read Nov 7, 2026, fda.gov; public domain, FDA Website Policies)",
+     "label": "U.S. Food and Drug Administration (2024a), Investigation of illnesses: Diamond Shruumz-brand chocolate bars, cones, & gummies (June 2024), content current as of Nov 15, 2024 (public domain)",
      "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-diamond-shruumz-brand-chocolate-bars-cones-gummies-june-2024"
     },
     {
-     "label": "U.S. Food and Drug Administration (2024b, December 18), FDA alerts industry and consumers about the use of Amanita muscaria or its constituents in food, HFP constituent update (full page read Nov 7, 2026, fda.gov; public domain)",
+     "label": "U.S. Food and Drug Administration (2024b, December 18), FDA alerts industry and consumers about the use of Amanita muscaria or its constituents in food, HFP constituent update (public domain)",
      "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-alerts-industry-and-consumers-about-use-amanita-muscaria-or-its-constituents-food"
     },
     {
@@ -140999,7 +140999,7 @@
    ],
    "other": [
     {
-     "label": "NASA Scientific Visualization Studio. (2012). September Arctic minimum Arctic sea ice 2012 [Visualization], visualizations by Cindy Starr; and (2026). Arctic sea ice minimum 2026 [Visualization], visualizations by Trent L. Schindler (pages and help page read Nov 8, 2026; public domain unless otherwise noted)",
+     "label": "NASA Scientific Visualization Studio. (2012). September Arctic minimum Arctic sea ice 2012 [Visualization], visualizations by Cindy Starr; and (2026). Arctic sea ice minimum 2026 [Visualization], visualizations by Trent L. Schindler",
      "url": "https://svs.gsfc.nasa.gov/3998"
     }
    ],
@@ -142117,7 +142117,7 @@
    ],
    "other": [
     {
-     "label": "Bionic and the Wires (n.d.). Bionic and the Wires, artists' website (public page read Nov 7, 2026)",
+     "label": "Bionic and the Wires (n.d.). Bionic and the Wires, artists' website",
      "url": "https://bionicandthewires.com/"
     }
    ],
@@ -143926,7 +143926,7 @@
      "url": "https://doi.org/10.1021/acs.est.4c03494"
     },
     {
-     "label": "Zarate-Bermudez, M., Casillas, G., Hils, J., Yeh, M., & Carroll, Y. (2025). Human exposures to micro- and nanoplastics in water and data needed to understand potential health effects: A state-of-the-science review. Microplastics, 4(3), 60 (author manuscript read Nov 8, 2026, Europe PMC PMC13055644, CC BY 4.0)",
+     "label": "Zarate-Bermudez, M., Casillas, G., Hils, J., Yeh, M., & Carroll, Y. (2025). Human exposures to micro- and nanoplastics in water and data needed to understand potential health effects: A state-of-the-science review. Microplastics, 4(3), 60 (CC BY 4.0)",
      "url": "https://doi.org/10.3390/microplastics4030060"
     }
    ],
@@ -144330,7 +144330,7 @@
      "url": "https://doi.org/10.1186/s12889-025-21413-3"
     },
     {
-     "label": "Hering, H., Zoschke, C., Kühn, M., Gadicherla, A. K., Weindl, G., Luch, A., & Schreiver, I. (2020). TatS: A novel in vitro tattooed human skin model for improved pigment toxicology research. Archives of Toxicology, 94(7), 2423 (abstract and figure captions read Nov 8, 2026, Europe PMC PMC7367916, CC BY 4.0)",
+     "label": "Hering, H., Zoschke, C., Kühn, M., Gadicherla, A. K., Weindl, G., Luch, A., & Schreiver, I. (2020). TatS: A novel in vitro tattooed human skin model for improved pigment toxicology research. Archives of Toxicology, 94(7), 2423 (CC BY 4.0)",
      "url": "https://doi.org/10.1007/s00204-020-02825-z"
     }
    ],
@@ -144735,7 +144735,7 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Oishi, H., Nakazawa, K., Takahashi, T., Kyutoku, Y., & Dan, I. (2023). Visualizing the IKEA effect: Experiential consumption assessed with fNIRS-based neuroimaging. Frontiers in Neuroergonomics, 4, 1129582 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC10790883, CC BY 4.0; no figure reproduced)",
+     "label": "Oishi, H., Nakazawa, K., Takahashi, T., Kyutoku, Y., & Dan, I. (2023). Visualizing the IKEA effect: Experiential consumption assessed with fNIRS-based neuroimaging. Frontiers in Neuroergonomics, 4, 1129582 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fnrgo.2023.1129582"
     },
     {
@@ -145446,7 +145446,7 @@
      "url": "https://doi.org/10.3389/fnrgo.2023.1129582"
     },
     {
-     "label": "Kikuchi, Y., Noriuchi, M., Isobe, H., Shirato, M., & Hirao, N. (2021). Neural correlates of product attachment to cosmetics. Scientific Reports, 11, 24267 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC8688432, CC BY 4.0; no figure reproduced; no brand named)",
+     "label": "Kikuchi, Y., Noriuchi, M., Isobe, H., Shirato, M., & Hirao, N. (2021). Neural correlates of product attachment to cosmetics. Scientific Reports, 11, 24267 (CC BY 4.0)",
      "url": "https://doi.org/10.1038/s41598-021-03576-2"
     },
     {
@@ -146223,7 +146223,7 @@
      "url": "https://doi.org/10.1038/srep02779"
     },
     {
-     "label": "Roper, O. I., & Youngsteadt, E. (2025). Bee-mediated pollen transport across five urban landscape features: Buildings are important barriers. Ecology and Evolution, 15(4), e71339 (read cover to cover Oct 31, 2026, Europe PMC PMC12019302, CC BY 4.0)",
+     "label": "Roper, O. I., & Youngsteadt, E. (2025). Bee-mediated pollen transport across five urban landscape features: Buildings are important barriers. Ecology and Evolution, 15(4), e71339 (CC BY 4.0)",
      "url": "https://doi.org/10.1002/ece3.71339"
     },
     {
@@ -147080,11 +147080,11 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Valdés-Alarcón, M. E., Benalcázar-Carvajal, L. A., Sánchez-Rodríguez, A., Martínez-Vivar, R., García-Vidal, G., & Pérez-Campdesuñer, R. (2026). Contextual visual cues in dessert evaluation: A mixed-effects analysis of plate color effects on sweetness and bitterness perception. Foods, 15(10), 1629 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC13206682, CC BY 4.0; no figure reproduced)",
+     "label": "Valdés-Alarcón, M. E., Benalcázar-Carvajal, L. A., Sánchez-Rodríguez, A., Martínez-Vivar, R., García-Vidal, G., & Pérez-Campdesuñer, R. (2026). Contextual visual cues in dessert evaluation: A mixed-effects analysis of plate color effects on sweetness and bitterness perception. Foods, 15(10), 1629 (CC BY 4.0)",
      "url": "https://doi.org/10.3390/foods15101629"
     },
     {
-     "label": "Pantović, A., Djekić, I., Petrović, T., & Tomić, N. (2025). The sensory and emotional response to different tableware materials. Foods, 14(18), 3151 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC12469804, CC BY 4.0; no figure reproduced)",
+     "label": "Pantović, A., Djekić, I., Petrović, T., & Tomić, N. (2025). The sensory and emotional response to different tableware materials. Foods, 14(18), 3151 (CC BY 4.0)",
      "url": "https://doi.org/10.3390/foods14183151"
     },
     {
@@ -147096,7 +147096,7 @@
      "url": "https://doi.org/10.3389/fpsyg.2013.00091"
     },
     {
-     "label": "Dunbar, R. I. M. (2017). Breaking bread: The functions of social eating. Adaptive Human Behavior and Physiology, 3(3), 198 to 211 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC6979515, CC BY 4.0; no figure reproduced)",
+     "label": "Dunbar, R. I. M. (2017). Breaking bread: The functions of social eating. Adaptive Human Behavior and Physiology, 3(3), 198 to 211 (CC BY 4.0)",
      "url": "https://doi.org/10.1007/s40750-017-0061-4"
     }
    ],
@@ -147194,15 +147194,15 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Pramod, R. T., Cohen, M. A., Tenenbaum, J. B., & Kanwisher, N. (2022). Invariant representation of physical stability in the human brain. eLife, 11, e71736 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC9150889, CC BY 4.0; no figure reproduced)",
+     "label": "Pramod, R. T., Cohen, M. A., Tenenbaum, J. B., & Kanwisher, N. (2022). Invariant representation of physical stability in the human brain. eLife, 11, e71736 (CC BY 4.0)",
      "url": "https://doi.org/10.7554/eLife.71736"
     },
     {
-     "label": "Liu, Y., Ayzenberg, V., & Lourenco, S. F. (2024). Object geometry serves humans' intuitive physics of stability. Scientific Reports, 14, 1701 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC10799025, CC BY 4.0; no figure reproduced)",
+     "label": "Liu, Y., Ayzenberg, V., & Lourenco, S. F. (2024). Object geometry serves humans' intuitive physics of stability. Scientific Reports, 14, 1701 (CC BY 4.0)",
      "url": "https://doi.org/10.1038/s41598-024-51677-5"
     },
     {
-     "label": "Oishi, H., Nakazawa, K., Takahashi, T., Kyutoku, Y., & Dan, I. (2023). Visualizing the IKEA effect: Experiential consumption assessed with fNIRS-based neuroimaging. Frontiers in Neuroergonomics, 4, 1129582 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC10790883, CC BY 4.0; no figure reproduced)",
+     "label": "Oishi, H., Nakazawa, K., Takahashi, T., Kyutoku, Y., & Dan, I. (2023). Visualizing the IKEA effect: Experiential consumption assessed with fNIRS-based neuroimaging. Frontiers in Neuroergonomics, 4, 1129582 (CC BY 4.0)",
      "url": "https://doi.org/10.3389/fnrgo.2023.1129582"
     }
    ],
@@ -147404,7 +147404,7 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Fan, Y., Guthrie, A., & Levinson, D. Perception of Waiting Time at Transit Stops and Stations. CTS Research Brief 2015-02 (v2, Feb. 2018), Center for Transportation Studies, University of Minnesota (full brief read Oct 26 and Oct 31, 2026; facts and short credited quotes only)",
+     "label": "Fan, Y., Guthrie, A., & Levinson, D. Perception of Waiting Time at Transit Stops and Stations. CTS Research Brief 2015-02 (v2, Feb. 2018), Center for Transportation Studies, University of Minnesota",
      "url": "https://cts-d10resmod-prd.oit.umn.edu/pdf/cts-research-brief-2015-02.pdf"
     },
     {
@@ -147734,7 +147734,7 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Kurihara, K. (2015). Umami the fifth basic taste: History of studies on receptor mechanisms and role as a food flavor. BioMed Research International, 2015, 189402 (full text re-read Oct 31, 2026, Europe PMC PMC4515277, CC BY 3.0 per the article)",
+     "label": "Kurihara, K. (2015). Umami the fifth basic taste: History of studies on receptor mechanisms and role as a food flavor. BioMed Research International, 2015, 189402",
      "url": "https://doi.org/10.1155/2015/189402"
     },
     {
@@ -147742,17 +147742,17 @@
      "url": "https://doi.org/10.1068/i0577ic"
     },
     {
-     "label": "Herman, C. P. (2017). The social facilitation of eating or the facilitation of social eating? Journal of Eating Disorders, 5, 16 (full text re-read Oct 31, 2026, Europe PMC PMC5406877, CC BY 4.0)",
+     "label": "Herman, C. P. (2017). The social facilitation of eating or the facilitation of social eating? Journal of Eating Disorders, 5, 16 (CC BY 4.0)",
      "url": "https://doi.org/10.1186/s40337-017-0146-2"
     },
     {
-     "label": "Such, S., & Czernicka, M. (2026). Next-generation adaptogens. International Journal of Molecular Sciences, 27(19), 8565 (read cover to cover Oct 31, 2026, Europe PMC PMC13665530, CC BY 4.0)",
+     "label": "Such, S., & Czernicka, M. (2026). Next-generation adaptogens. International Journal of Molecular Sciences, 27(19), 8565 (CC BY 4.0)",
      "url": "https://doi.org/10.3390/ijms27198565"
     }
    ],
    "other": [
     {
-     "label": "Dutch Design Week (2026). MU Hybrid Art House, Container Plug-in-City, location page (opened in the item pass)",
+     "label": "Dutch Design Week (2026). MU Hybrid Art House, Container Plug-in-City, location page",
      "url": "https://ddw.nl/en/locations/mu-hybrid-art-house-container-plug-in-city"
     }
    ],
@@ -148595,7 +148595,7 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Ho, H.-N. (2018). Material recognition based on thermal cues: Mechanisms and applications. Temperature, 5(1), 36 to 55 (read cover to cover Oct 31, 2026 from the PMC open dataset, PMC5902225, CC BY 4.0 on the PMC copy; figures not reproduced, numbers redrawn from Table 1)",
+     "label": "Ho, H.-N. (2018). Material recognition based on thermal cues: Mechanisms and applications. Temperature, 5(1), 36 to 55",
      "url": "https://doi.org/10.1080/23328940.2017.1372042"
     },
     {
@@ -148805,7 +148805,7 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Sutherland, C. A. M., & Young, A. W. (2022). Understanding trait impressions from faces. British Journal of Psychology, 113, 1056 to 1078 (read cover to cover Oct 31, 2026, Europe PMC PMC9796653, CC BY 4.0)",
+     "label": "Sutherland, C. A. M., & Young, A. W. (2022). Understanding trait impressions from faces. British Journal of Psychology, 113, 1056 to 1078 (CC BY 4.0)",
      "url": "https://doi.org/10.1111/bjop.12583"
     },
     {
@@ -148813,7 +148813,7 @@
      "url": "https://doi.org/10.3791/3238"
     },
     {
-     "label": "Skowronek, J., Seifert, A., & Lindberg, S. (2023). The mere presence of a smartphone reduces basal attentional performance. Scientific Reports, 13, 9363 (read cover to cover Oct 31, 2026, Europe PMC PMC10249922, CC BY 4.0)",
+     "label": "Skowronek, J., Seifert, A., & Lindberg, S. (2023). The mere presence of a smartphone reduces basal attentional performance. Scientific Reports, 13, 9363 (CC BY 4.0)",
      "url": "https://doi.org/10.1038/s41598-023-36256-4"
     }
    ],
