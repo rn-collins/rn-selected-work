@@ -5,6 +5,7 @@ import social from "../../data/social-links.json";
 import aanSite from "../../data/aan-site.json";
 import { postedSoFar, longDate } from "../../lib/aan-sources";
 import { hawaiiToday } from "../../lib/releases";
+import { SAY_IT_OUT_LOUD_OPENS, zineOpen } from "../../lib/zine-dates";
 import { publicPosts } from "../../lib/post-pages";
 import { sites, carousels, siteHref, siteAddr } from "../../lib/gallery";
 import { IgPhone } from "./ig-phone";
@@ -123,8 +124,8 @@ export default function LinksPage() {
         <section className={s.section} aria-labelledby="rn">
           <h2 id="rn" className={s.label}>RN Collins</h2>
           {/* Say it out loud (Jan 6, 2027): RN approved the zine, this card and /p/say-it-out-loud. Words are the zine's own cover line;
-              picture: the screen version's cover. Newest zine first. */}
-          <section className={s.zine} aria-labelledby="zine-say">
+              picture: the screen version's cover. Newest zine first. Hidden until 8:00 HST on Jan 6 (lib/zine-dates.ts). */}
+          {zineOpen(SAY_IT_OUT_LOUD_OPENS) && <section className={s.zine} aria-labelledby="zine-say">
             <a className={s.zineImg} href="/zines/say-it-out-loud-screen.pdf">
               <img src="/zines/say-it-out-loud-cover.webp" width={240} height={427} decoding="async"
                 alt="Pink zine cover with the words “Psychedelics. You can say it out loud.” in big dark brown letters. Below it, lines that grow larger toward the bottom: to a reporter, to your lawyer, to your pastor, to your senator, to your doctor, and in huge red letters, to your mom. A line of small print runs along the bottom." />
@@ -136,7 +137,7 @@ export default function LinksPage() {
               <a className={s.zineBtn} href="/zines/say-it-out-loud-screen.pdf">Read the zine <span className={s.zineSz}>PDF, 4.6 MB</span></a>
               <a className={s.zineAlt} href="/p/say-it-out-loud">See the post</a>
             </div>
-          </section>
+          </section>}
           {/* Pass the salt (Dec 24, 2026): the post says "link in bio", so the zine sits at the top of the bio link.
               Words from slide 11 and the placemat's cover; picture: the screen version's red cover panel. */}
           <section className={s.zine} aria-labelledby="zine">
