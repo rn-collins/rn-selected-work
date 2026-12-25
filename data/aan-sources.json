@@ -50927,9 +50927,9 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "DDW 2025 press kit photo by Metlery x HiSchmuck: a necklace of dark and white ceramic-like 'beings' along a cord, worn across a woman's back",
-     "credit": "Beings from my familiar inner world press kit, Dutch Design Week 2025 (no credit given in the kit)",
-     "url": "https://app-api.ddw.nl/programme/780/press-kit.zip",
+     "what": "Cogitate Consortium et al. (2025), Fig. 1a, prediction 1: the prefrontal region (green) and posterior region (blue) where the two theories predicted conscious content would be decoded",
+     "credit": "Cogitate Consortium et al. (2025), Nature, cropped from Fig. 1a, CC BY",
+     "url": "https://doi.org/10.1038/s41586-025-08888-1",
      "card": false
     },
     {
@@ -50955,9 +50955,9 @@
     },
     {
      "where": "Slide 5",
-     "what": "Cogitate Consortium et al. (2025), Fig 1a: the predictions of the global neuronal workspace theory (GNWT) and integrated information theory (IIT) for decoding and maintaining conscious content, prefrontal versus posterior brain regions",
-     "credit": "Cropped from Cogitate Consortium et al. (2025), Nature, Fig 1a, CC BY",
-     "url": "https://doi.org/10.1038/s41586-025-08888-1",
+     "what": "Cogitate Consortium et al. (2025), Nature 642: 133-142, Fig. 4: prediction 3, interareal connectivity: intracranial synchrony analyses, fMRI and electrode localisation; the lack of sustained synchronisation within posterior cortex challenges integrated information theory",
+     "credit": "Cogitate Consortium et al. (2025), Nature 642: 133-142, Fig. 4 (CC BY 4.0)",
+     "url": "https://www.nature.com/articles/s41586-025-08888-1",
      "card": false
     },
     {
@@ -50965,13 +50965,6 @@
      "what": "The DDW 2025 listing's words: 'They are in constant exchange, a metabolism.'",
      "credit": "Text: DDW 2025 listing, Beings from my familiar inner world",
      "url": "https://ddw.nl/en/programme/archive/2025/beings-from-my-familiar-inner-world",
-     "card": false
-    },
-    {
-     "where": "Slide 7",
-     "what": "The title block of the DDW 2025 press kit: 'Beings from my familiar inner world'",
-     "credit": "Title: Beings from my familiar inner world press kit, Dutch Design Week 2025",
-     "url": "https://app-api.ddw.nl/programme/780/press-kit.zip",
      "card": false
     },
     {
@@ -52111,14 +52104,14 @@
     {
      "where": "Slide 1",
      "what": "DDW 2025 press kit photo by Esa Kapila: copies of the book Marvelous Materials, its cover showing objects made from bio-based recipes ('Marvelous Materials contains bio-based recipes')",
-     "credit": "Photo: Esa Kapila (Aalto University), Dutch Design Week 2025 press kit",
+     "credit": "Photo: Esa Kapila / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2025/designs-for-the-material-future",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "DDW 2025 press kit photo by Esa Kapila: biodegradable panels made from common reed, laid out with reed stems and chips ('Biodegradable panels from common reed')",
-     "credit": "Photo: Esa Kapila (Aalto University), Dutch Design Week 2025 press kit",
+     "credit": "Photo: Esa Kapila / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2025/designs-for-the-material-future",
      "card": false
     },
@@ -52139,7 +52132,7 @@
     {
      "where": "Slide 5",
      "what": "Chart drawn to scale from Roberts, MacLeod and Fernandes (2022): enactment effect g = 1.23 for doing versus reading and g = 1.06 across all comparisons, 145 behavioral studies",
-     "credit": "Roberts, MacLeod and Fernandes (2022), Psychological Bulletin 148(5-6): 397-434",
+     "credit": "Chart: Ask a Neuroscientist, from Roberts et al. (2022) data: g = 1.23 from the published abstract; g = 1.06 from the accepted manuscript (Table 4)",
      "url": "https://doi.org/10.1037/bul0000360",
      "card": false
     },
@@ -52160,7 +52153,7 @@
     {
      "where": "Story 3",
      "what": "DDW 2025 press kit photo by Esa Kapila: biodegradable panels made from common reed, laid out with reed stems and chips ('Biodegradable panels from common reed')",
-     "credit": "Photo: Esa Kapila (Aalto University), Dutch Design Week 2025 press kit",
+     "credit": "Photo: Esa Kapila / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2025/designs-for-the-material-future",
      "card": false
     }
@@ -52642,6 +52635,10 @@
     {
      "label": "Toyota M, Spencer D, Sawai-Toyota S, et al. (2018), Glutamate triggers long-distance, calcium-based plant defense signaling, Science 361(6407):1112-1115, doi 10.1126/science.aat7744 (no legal open copy; cited only as Calvo et al. 2020 reports it)",
      "url": "https://doi.org/10.1126/science.aat7744"
+    },
+    {
+     "label": "Biegler R (2018), Insufficient evidence for habituation in Mimosa pudica. Response to Gagliano et al. (2014), Oecologia 186(1):33-35, doi 10.1007/s00442-017-4012-3",
+     "url": "https://doi.org/10.1007/s00442-017-4012-3"
     }
    ],
    "other": [],
@@ -52669,9 +52666,9 @@
     },
     {
      "where": "Slide 4",
-     "what": "Vishton and Bartosh (2025), on Gagliano et al. (2014): 'Over repeated trials, plants ceased closing their leaves in response—indicating habituation—and retained this learning for several days.'",
-     "credit": "Text: Vishton and Bartosh (2025), Cognitive Science, CC BY",
-     "url": "https://doi.org/10.1111/cogs.70161",
+     "what": "Photo: a living Mimosa pudica, one leaf open, a pinnule folded shut beside it, and leaflets mid-fold; pink flower head above",
+     "credit": "Photo: Natasha Taylor / iNaturalist, CC BY 4.0",
+     "url": "https://www.inaturalist.org/observations/324597228",
      "card": false
     },
     {
@@ -52690,13 +52687,6 @@
     },
     {
      "where": "Slide 7",
-     "what": "Mallatt et al. (2021), on claim 7: 'Rather than reflecting consciousness, it seems that plant growth patterns are preprogrammed to follow environmental clues.'",
-     "credit": "Text: Mallatt et al. (2021), Protoplasma, CC BY",
-     "url": "https://doi.org/10.1007/s00709-020-01579-w",
-     "card": false
-    },
-    {
-     "where": "Slide 8",
      "what": "Unknown maker, Dionaea muscipula Ellis, herbarium specimen, BOTANYXUX1294939 (Naturalis Biodiversity Center)",
      "credit": "Naturalis Biodiversity Center via Europeana (CC0)",
      "url": "https://www.europeana.eu/item/1323/BOTANYXUX1294939",
@@ -52749,6 +52739,10 @@
     {
      "label": "Ben-Dov E (2014), Bacillus thuringiensis subsp. israelensis and its dipteran-specific toxins, Toxins 6(4):1222-1243, doi 10.3390/toxins6041222",
      "url": "https://doi.org/10.3390/toxins6041222"
+    },
+    {
+     "label": "Land M, Bundschuh M, Hopkins RJ, Poulin B, McKie BG (2023), Effects of mosquito control using the microbial agent Bacillus thuringiensis israelensis (Bti) on aquatic and terrestrial ecosystems: a systematic review, Environmental Evidence 12:26, doi 10.1186/s13750-023-00319-w",
+     "url": "https://doi.org/10.1186/s13750-023-00319-w"
     }
    ],
    "other": [],
@@ -52797,9 +52791,9 @@
     },
     {
      "where": "Slide 7",
-     "what": "Diagram made for this post: resistance, two pictures; Bti and mosquito larvae, about 35 years of field use, a mix of four toxins slows resistance (Ben-Dov, 2014); Bt crops and sprays, resistance cases increasing (Palma et al., 2014)",
-     "credit": "Ben-Dov (2014), Toxins 6(4):1222-1243; Palma et al. (2014), Toxins 6(12):3296-3325",
-     "url": "https://doi.org/10.3390/toxins6041222",
+     "what": "Photo: a male non-biting midge, Sergentia coracina (Chironomidae), with feathery antennae, clear wings and a long abdomen, on a pale surface",
+     "credit": "Photo: Robert Roach, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/162865392",
      "card": false
     },
     {
@@ -121342,7 +121336,7 @@
    ],
    "other": [
     {
-     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Johann Sebastian Bach · Goldberg Variations, BWV 988 · Aria da capo (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
+     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Johann Sebastian Bach · Goldberg Variations, BWV 988 · Aria da capo (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US); Patrick Lauser (CC0).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
     {
@@ -132593,12 +132587,7 @@
      "url": "https://doi.org/10.3390/jcm12165272"
     }
    ],
-   "other": [
-    {
-     "label": "Sound, Animated Reel (12:00): Sound: \"Bicycle\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US); A Clock in the Kingdom (CC0); Patrick Lauser (CC0).",
-     "url": "https://archive.org/details/Incompetech"
-    }
-   ],
+   "other": [],
    "images": [
     {
      "where": "Slide 1",
@@ -141666,7 +141655,7 @@
   },
   {
    "slug": "mwb02",
-   "date": "2027-04-30",
+   "date": "2027-05-02",
    "time": "09:00 HST",
    "id": "MWB02",
    "title": "An octopus thinks with its arms, partly: what the research says",
@@ -141866,7 +141855,7 @@
   },
   {
    "slug": "mwb01",
-   "date": "2027-05-02",
+   "date": "2027-04-30",
    "time": "09:00 HST",
    "id": "MWB01",
    "title": "Plant Machete: what a plant's electrical signal is, and what it is not",
@@ -142510,41 +142499,34 @@
     },
     {
      "where": "Slide 4",
-     "what": "Bar chart drawn to scale made for this post: mean difference in psychological insight scores after psilocybin versus after the placebo session, 50.9 at one day, 29.8 at two weeks, 27.9 at one month, from the Results",
+     "what": "Bar chart drawn to scale made for this post: mean difference in psychological insight scores after psilocybin versus after the low-dose (placebo) session, 50.9 at one day, 29.8 at two weeks, 27.9 at one month, from the Results",
      "credit": "Chart: Ask a Neuroscientist, from Lyons et al. (2026) data",
      "url": "https://doi.org/10.1038/s41467-026-71962-3",
      "card": false
     },
     {
      "where": "Slide 5",
-     "what": "Bar chart drawn to scale made for this post: mean difference in well-being scores after psilocybin versus after the placebo session, 5.8 at two weeks and 4.7 at one month, from the Results",
-     "credit": "Chart: Ask a Neuroscientist, from Lyons et al. (2026) data",
-     "url": "https://doi.org/10.1038/s41467-026-71962-3",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
      "what": "Figure panel from Lyons et al. (2026), Fig. 3, panel D: path diagram: brain entropy two hours in predicts next-day insight (0.55), which predicts well-being change at one month (0.50)",
      "credit": "Lyons et al. (2026), Nature Communications, cropped from Fig. 3D, CC BY 4.0",
      "url": "https://doi.org/10.1038/s41467-026-71962-3",
      "card": false
     },
     {
-     "where": "Slide 7",
-     "what": "Text from Doss et al. (2021), the introduction sentence on acute effects: activation of 5-HT2A receptors with psychedelic drugs has been found to acutely impair cognitive flexibility in humans (page 2)",
-     "credit": "Doss et al. (2021), Translational Psychiatry, text crop, CC BY 4.0",
+     "where": "Slide 6",
+     "what": "Chart drawn to scale from zero for this post from Kase et al. (2026)'s own count: of 5 placebo-controlled studies of cognitive flexibility on the drug, 1 found an improvement and 4 found none",
+     "credit": "Chart: Ask a Neuroscientist, from Kase et al. (2026) data",
      "url": "https://doi.org/10.1038/s41398-021-01706-y",
      "card": false
     },
     {
-     "where": "Slide 8",
+     "where": "Slide 7",
      "what": "Figure panel from Doss et al. (2021), Fig. 1, panel b: perseverative errors on a set-shifting test for each patient, from 8 weeks before to 4 weeks after psilocybin therapy, mostly falling",
      "credit": "Doss et al. (2021), Translational Psychiatry, cropped from Fig. 1b, CC BY 4.0",
      "url": "https://doi.org/10.1038/s41398-021-01706-y",
      "card": false
     },
     {
-     "where": "Slide 9",
+     "where": "Slide 8",
      "what": "Text from Lyons et al. (2026), the sentence on order effects: order confounds, such as practice or habituation effects, cannot be entirely discounted (page 7)",
      "credit": "Lyons et al. (2026), Nature Communications, text crop, CC BY 4.0",
      "url": "https://doi.org/10.1038/s41467-026-71962-3",
@@ -142702,65 +142684,37 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Figure panel from Bradshaw et al. (2026), Fig. 1: in situ photograph of Psilocybe ochraceocentrata (collection BUL 8013), three caps and one upturned mushroom on leaf litter, with its in-figure species label and scale bar (photo by the authors); the fungus shown as botany",
-     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, cropped from Fig. 1, CC BY 4.0",
-     "url": "https://doi.org/10.1098/rspb.2025.2270",
-     "card": false
-    },
-    {
-     "where": "Slide 2",
-     "what": "Figure panel from Bradshaw et al. (2026), Fig. 3: panel A, the holotype collection of Psilocybe ochraceocentrata (BUL 8013), two mushrooms, one showing the ochre-yellow cap center the name refers to (photo credit in the caption: C. Sharp, an author); the fungus shown as botany",
-     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, cropped from Fig. 3A, CC BY 4.0",
-     "url": "https://doi.org/10.1098/rspb.2025.2270",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Figure panel from Bradshaw et al. (2026), Fig. 1: in situ photograph of Psilocybe cubensis (collection BD1406) in grass, with its in-figure species label and scale bar (photo by the authors); the fungus shown as botany",
-     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, cropped from Fig. 1, CC BY 4.0",
-     "url": "https://doi.org/10.1098/rspb.2025.2270",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Bar chart drawn to scale for this post: mean ITS DNA difference within P. ochraceocentrata 0.08%, within P. cubensis 0.06%, between the two species 1.04%, from Results (b)",
-     "credit": "Chart: Ask a Neuroscientist, from Bradshaw et al. (2026) data",
-     "url": "https://doi.org/10.1098/rspb.2025.2270",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Figure panel from Bradshaw et al. (2026), Fig. 1: the top of the maximum clade credibility chronogram, showing P. cubensis (type from Cuba) and P. ochraceocentrata (type from Zimbabwe) joined at a node marked 1.56 Ma (0.71-2.55) with a red arrow, beside P. natalensis and P. chuxiongensis, with the C4 grass and MMCO bars",
-     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, cropped from Fig. 1, CC BY 4.0",
-     "url": "https://doi.org/10.1098/rspb.2025.2270",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
      "what": "Figure panel from Bradshaw et al. (2026), Fig. 1: the world map of records: P. cubensis records as gold dots across the Americas, Asia and Australia, and African records reinterpreted as P. ochraceocentrata as purple dots in southern and eastern Africa, with the legend",
      "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, cropped from Fig. 1, CC BY 4.0",
      "url": "https://doi.org/10.1098/rspb.2025.2270",
      "card": false
     },
     {
-     "where": "Slide 7",
-     "what": "Text from Bradshaw et al. (2026), the Discussion sentence on Africa's native species: only seven species of Psilocybe, including P. ochraceocentrata, are native to Africa, from the cedar forests of northern Africa (P. mairei) to the grasslands of South Africa (P. maluti) (page 7)",
-     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, text crop, CC BY 4.0",
+     "where": "Slide 2",
+     "what": "Figure panel cropped from Bradshaw et al. (2026), Fig. 3: panels G and H, the authors' hand drawings from the type specimens of Psilocybe ochraceocentrata: four spores (G) and the round-headed (capitate) gill-edge cells, cheilocystidia (H), with a 10 micrometre scale bar",
+     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, cropped from Fig. 3G-H, CC BY 4.0",
      "url": "https://doi.org/10.1098/rspb.2025.2270",
      "card": false
     },
     {
-     "where": "Slide 8",
+     "where": "Slide 3",
+     "what": "Bar chart drawn to scale for this post: mean ITS DNA difference within P. ochraceocentrata 0.08%, within P. cubensis 0.06%, between the two species 1.04%, from Results (b)",
+     "credit": "Chart: Ask a Neuroscientist, from Bradshaw et al. (2026) data",
+     "url": "https://doi.org/10.1098/rspb.2025.2270",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Figure panel from Bradshaw et al. (2026), Fig. 1: the top of the maximum clade credibility chronogram, showing P. cubensis (type from Cuba) and P. ochraceocentrata (type from Zimbabwe) joined at a node marked 1.56 Ma (0.71-2.55) with a red arrow, beside P. natalensis and P. chuxiongensis, with the C4 grass and MMCO bars",
+     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, cropped from Fig. 1, CC BY 4.0",
+     "url": "https://doi.org/10.1098/rspb.2025.2270",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
      "what": "Shaun Swanepoel, Corvus albus (Pied Crow), observed 2021-10-08, Pixley ka Seme, Northern Cape, South Africa, photograph, 2021-10-08, observation 97804917, photo 162715046 (iNaturalist). pied crow (Corvus albus), the bird named in the local name of the mushroom Psilocybe maluti, an iNaturalist observation",
      "credit": "Shaun Swanepoel, iNaturalist observation 97804917 (CC BY 4.0)",
      "url": "https://www.inaturalist.org/observations/97804917",
-     "card": false
-    },
-    {
-     "where": "Slide 9",
-     "what": "Text from Bradshaw et al. (2026), the Discussion sentence on the dispersal scenarios: the scenarios are necessarily speculative and circuitous but supported by analogous patterns in other taxa and should not be dismissed as implausible (page 9)",
-     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, text crop, CC BY 4.0",
-     "url": "https://doi.org/10.1098/rspb.2025.2270",
      "card": false
     },
     {
@@ -142779,9 +142733,9 @@
     },
     {
      "where": "Story 3",
-     "what": "Text from Bradshaw et al. (2026), part of the Discussion sentence on traditional knowledge: suggestions that access to the information has been restricted owing to a sense of protected information among traditional healers (the sentence's citations and its last clause are not shown) (page 8)",
-     "credit": "Bradshaw et al. (2026), Proc. R. Soc. B, text crop, CC BY 4.0",
-     "url": "https://doi.org/10.1098/rspb.2025.2270",
+     "what": "Shaun Swanepoel, Corvus albus (Pied Crow), observed 2021-10-08, Pixley ka Seme, Northern Cape, South Africa, photograph, 2021-10-08, observation 97804917, photo 162715046 (iNaturalist). pied crow (Corvus albus), the bird named in the local name of the mushroom Psilocybe maluti, an iNaturalist observation (this package's slide 5 image, reused here)",
+     "credit": "Shaun Swanepoel, iNaturalist observation 97804917 (CC BY 4.0)",
+     "url": "https://www.inaturalist.org/observations/97804917",
      "card": false
     }
    ],
@@ -142973,6 +142927,13 @@
      "card": false
     },
     {
+     "where": "Slide 7",
+     "what": "Photo: a whole māmaki plant (Pipturus albidus) growing in its forest habitat, leaves arching in from the left, a tree trunk, ferns and a mossy rock behind",
+     "credit": "Photo: Damien Wallace, iNaturalist (CC0)",
+     "url": "https://www.inaturalist.org/observations/402129969",
+     "card": false
+    },
+    {
      "where": "Story 1",
      "what": "Type card made for this post",
      "credit": "Koher et al. (2023), Plants",
@@ -143028,22 +142989,22 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "DDW press kit photo of a waterlogged green under a tree in Tuindorp Oostzaan",
-     "credit": "Muzus (DDW press kit, Dutch Design Week)",
+     "what": "Photo of a waterlogged green under a tree in Tuindorp Oostzaan",
+     "credit": "Photo: Muzus / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2026/if-soil-could-speak-als-de-bodem-kan-praten",
      "card": false
     },
     {
      "where": "Slide 2",
-     "what": "DDW press kit photo of a paved front garden in Tuindorp Oostzaan",
-     "credit": "Muzus (DDW press kit, Dutch Design Week)",
+     "what": "Photo of a paved front garden in Tuindorp Oostzaan",
+     "credit": "Photo: Muzus / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2026/if-soil-could-speak-als-de-bodem-kan-praten",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "DDW press kit photo of potted plants with an orange sign reading Weg met die tegels",
-     "credit": "Muzus (DDW press kit, Dutch Design Week)",
+     "what": "Photo of potted plants with an orange sign reading Weg met die tegels",
+     "credit": "Photo: Muzus / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2026/if-soil-could-speak-als-de-bodem-kan-praten",
      "card": false
     },
