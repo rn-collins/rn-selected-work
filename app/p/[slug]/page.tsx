@@ -6,6 +6,8 @@ import { CanonicalPage } from "../../../components/canonical-page";
 import { POLYMATH_SUBSCRIBE } from "../../../lib/essays";
 import { isReleased } from "../../../lib/releases";
 import { isPublicPost, isReviewBuild, longDate, relatedPosts, visiblePost, visiblePosts } from "../../../lib/post-pages";
+import { JsonLd } from "../../../components/json-ld";
+import { postGraph } from "../../../lib/structured-data";
 import styles from "../posts.module.css";
 
 export const dynamicParams = true;
@@ -40,6 +42,7 @@ export default async function PostPageView({ params }: Params) {
   const follow = (social as { rn: { accounts: { id: string; label: string; url: string }[] } }).rn.accounts.filter((a) => FOLLOW.has(a.id));
   return (
     <CanonicalPage>
+      {isPublicPost(p) && <JsonLd data={postGraph(p)} />}
       <article className={`${styles.page} shell`}>
         {isReviewBuild() && !isPublicPost(p) && <p className={styles.review}>Review copy. Not public: {p.holdReason}.</p>}
         <p className="eyebrow">{p.series}</p>

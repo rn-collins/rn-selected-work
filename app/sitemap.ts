@@ -51,7 +51,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...builds.map((b) => ({ url: `${base}/builds/${b.repo}`, changeFrequency: "monthly" as const, priority: 0.5 })),
     { url: `${base}/p`, changeFrequency: "daily", priority: 0.7 },
     { url: `${base}/p/archive`, changeFrequency: "weekly", priority: 0.6 },
-    ...publicPosts().map((p) => ({ url: `${base}/p/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),
+    // lastModified: the post's own date, so search engines can tell new posts from old (Dec 24, 2026)
+    ...publicPosts().map((p) => ({ url: `${base}/p/${p.slug}`, lastModified: p.date, changeFrequency: "monthly" as const, priority: 0.6 })),
     { url: `${base}/sources`, changeFrequency: "daily", priority: 0.6 },
     ...postedSoFar().map((p) => ({ url: `${base}/sources/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.4 })),
     ...accounts.flatMap((a) => [
