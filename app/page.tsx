@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "./gallery.css";
 import { Gallery } from "../components/gallery/gallery";
+import { JsonLd } from "../components/json-ld";
+import { homeGraph } from "../lib/structured-data";
 
 // The home page is "The Gallery" (RN, Nov 27, 2026). The previous home lives on at /archive.
 const description =
@@ -19,6 +21,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main>
+      <JsonLd data={homeGraph()} />
       <Gallery />
     </main>
   );
