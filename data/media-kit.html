@@ -166,6 +166,12 @@ h2{font-weight:800;letter-spacing:-.02em}
 .mkgal img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
 .mkgal span{display:block;padding:8px 10px;font:500 12px var(--mono)}
 @media (max-width:600px){.mkgal{grid-template-columns:1fr 1fr}}
+.mkposts img{height:auto;aspect-ratio:4/5;object-fit:contain;background:#17251d}
+.mksites{font-size:15px;margin:0 0 28px}
+.mkone{margin:0 0 20px;max-width:320px}.mkone img{display:block;width:100%;height:auto;border:3px solid #17251d;box-shadow:5px 5px 0 #ff826d}
+.mkone figcaption{font-size:14px;margin-top:10px}
+.rcg td.plist{line-height:1.6;font-size:14px}
+@media (max-width:560px){.rcg tr,.addon tr{display:block}.rcg td,.addon td{display:block;width:auto}.rcg td.p,.addon td.p{text-align:left;padding-top:4px;white-space:nowrap}.rcg td:not(.p),.addon td:not(.p){border-bottom:0;padding-bottom:0}.addon td.p{padding-left:0}.rcg td.plist{white-space:normal}}
 @media (max-width:520px){.bar{margin:0 -18px;padding:14px 18px}}
 </style>
 </head>
@@ -208,7 +214,7 @@ h2{font-weight:800;letter-spacing:-.02em}
   <article class="prog tfh"><span class="label">Program</span><h3>Tech From Here</h3><p>The technology underneath places and events, who built it, and who the usual history leaves out.</p>
    <ul><li>Hawaiʻi: from a papaya rescue to the ʻokina on computers</li><li>The Netherlands: Dutch Design Week, Oct 2026</li></ul></article>
   <article class="prog io1"><span class="label">Program</span><h3>Institutions of One</h3><p>Who owns the work one person makes, and how they keep it: credit, copyright, likeness.</p>
-   <ul><li>Editions 001 to 008 on The Polymath</li><li>Who owned it: logos, characters, masters</li><li>Your face, their asset: voice, likeness and AI</li></ul></article>
+   <ul><li>Editions 001 to 009 on The Polymath</li><li>Who owned it: logos, characters, masters</li><li>Your face, their asset: voice, likeness and AI</li></ul></article>
   <article class="prog"><span class="label">Newsletter</span><h3>The Polymath</h3><p>Questions too messy for a single discipline, in six departments.</p>
    <ul><li>Hidden Wiring · Institutions of 1 · Built by RN</li><li>In the Field · Unsettled · Formation Notes</li></ul></article>
   <article class="prog"><span class="label">Sibling brand</span><h3>Ask a Neuroscientist</h3><p>Your friendly neighborhood neuroscientist. How people, places, plants and everyday things act on the brain. Began as my column at Fat Nugs Magazine.</p>
@@ -224,20 +230,37 @@ h2{font-weight:800;letter-spacing:-.02em}
  </div>
 </section>
 
-<section class="s" id="work" aria-labelledby="h3">
- <div class="shead"><span class="num">03</span><h2 id="h3">Selected work</h2><p>Every item opens the real thing.</p></div>
+<style>.wayh{margin:28px 0 6px;font-size:20px}.waylead{margin:0 0 12px;max-width:70ch}</style>
+<section class="s" aria-labelledby="h3how">
+ <div class="shead"><span class="num">03</span><h2 id="h3how">How it works</h2><p>Clear up front, so the work can be good.</p></div>
  <div class="body">
-  <ul class="mkgal" aria-label="A look at the work">
-   <li><a href="https://htw-field-kit.vercel.app"><img src="/previews/htw-field-kit.jpg" alt="Tech From Here: Field Kit, home page" loading="lazy"><span>Tech From Here: Field Kit · site</span></a></li>
-   <li><a href="https://law-communication-library.vercel.app"><img src="/previews/law-communication-library.jpg" alt="The Psychedelic Law Library, home page" loading="lazy"><span>The Psychedelic Law Library · site</span></a></li>
-   <li><a href="https://entheogen-atlas.vercel.app"><img src="/previews/entheogen-atlas.jpg" alt="Entheogen Atlas, home page" loading="lazy"><span>Entheogen Atlas · site</span></a></li>
-   <li><a href="https://destig-toolkit.vercel.app"><img src="/previews/destig-toolkit.jpg" alt="Destigmatization Toolkit, home page" loading="lazy"><span>Destigmatization Toolkit · site</span></a></li>
+  <ol class="steps">
+   <li>You send an inquiry: goals, timing and a budget range.</li>
+   <li>A 20-minute call to find the right story.</li>
+   <li>A written proposal with deliverables and dates.</li>
+   <li>Agreement signed and 50% deposit paid; the balance is due within 15 days of delivery. Public and grant-funded buyers can pay in arrears. Work begins when the deposit is received. The license starts only when the invoice is paid in full.</li>
+   <li>Research and production.</li>
+   <li>Approval. For work on your channels, you get two revision rounds and approve it. For work on my channels, you check facts and legal or regulatory claims about your own product within 5 business days.</li>
+   <li>Published, with disclosure on every platform.</li>
+   <li>A results report with platform analytics within 14 days.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="s" id="work" aria-labelledby="h3">
+ <div class="shead"><span class="num">04</span><h2 id="h3">Selected work</h2><p>Every item opens the real thing.</p></div>
+ <div class="body">
+  <ul class="mkgal mkposts" aria-label="Finished posts">
+   <li><a href="/p/glass-spine-cost-of-standing-still"><img src="/p/glass-spine-cost-of-standing-still/slides/01.jpg" alt="Close view of a clear glass back brace with thin red lines branching down its center from a red core, held on a metal stand with black straps. Slide text: Reading a glass spine." loading="lazy" width="720" height="900"><span>Reading a glass spine · Dutch Design Week carousel</span></a></li>
+   <li><a href="/p/why-an-undersea-cable-needs-a-license-to-land-in-hawaii"><img src="/p/why-an-undersea-cable-needs-a-license-to-land-in-hawaii/slides/01.jpg" alt="A grainy old photo of calm water filled with rowboats and canoes, a man standing in a canoe in front, and a crowd on a tree-lined beach behind. Slide text: Why an undersea cable needs a license to land in Hawaiʻi. At the end of 1902 the first section of the American Pacific cable came ashore at Waikīkī, on a president's permission." loading="lazy" width="720" height="900"><span>Why an undersea cable needs a license to land in Hawaiʻi · Carousel and Reel</span></a></li>
+   <li><a href="/p/walk-in-colon-dutch-design-week"><img src="/p/walk-in-colon-dutch-design-week/slides/01.jpg" alt="A pale green walk-in sculpture shaped like an intestine, with a porthole window and sculpted veins, on a city square. Slide text: What a colon looks like, versus the art." loading="lazy" width="720" height="900"><span>What a colon looks like, versus the art · Dutch Design Week carousel</span></a></li>
+   <li><a href="/p/dusk-and-daylight-at-piet-hein-eek"><img src="/p/dusk-and-daylight-at-piet-hein-eek/slides/01.jpg" alt="A courtyard at blue hour with a wet terrace, outdoor tables and a lit glass facade among trees. Slide text: Saturday at blue hour. Sunday by bike. Same building." loading="lazy" width="720" height="900"><span>Dusk and daylight at Piet Hein Eek · Photo carousel</span></a></li>
   </ul>
+  <p class="mksites">Sites I built: <a href="https://htw-field-kit.vercel.app">Tech From Here: Field Kit</a> · <a href="https://law-communication-library.vercel.app">The Psychedelic Law Library</a> · <a href="https://entheogen-atlas.vercel.app">Entheogen Atlas</a> · <a href="https://destig-toolkit.vercel.app">Destigmatization Toolkit</a></p>
   <div class="work">
    <a class="wk" href="https://polymath-rn-collins.beehiiv.com/start-here"><span class="label">Newsletter</span><h3>The Polymath</h3><p>Essays across six departments</p></a>
-   <a class="wk" href="https://polymath-rn-collins.beehiiv.com/institutions-of-one"><span class="label">Series</span><h3>Institutions of One, Editions 001 to 008</h3><p>Build, carry, control, continue</p></a>
+   <a class="wk" href="https://polymath-rn-collins.beehiiv.com/institutions-of-one"><span class="label">Series</span><h3>Institutions of One, Editions 001 to 009</h3><p>Build, carry, control, continue</p></a>
    <a class="wk" href="https://hawaii-tech-week-project-record.vercel.app/"><span class="label">Edition</span><h3>Tech From Here: Hawaiʻi</h3><p>Stories, slides and sources</p></a>
-   <a class="wk" href="https://institutions-of-one-reader.vercel.app/production/cycle-01"><span class="label">Production</span><h3>Institutions of One, Cycle 01</h3><p>34 sets of posts across 10 platforms</p></a>
    <a class="wk" href="https://rn-selected-work.vercel.app/builds"><span class="label">Builds</span><h3>48 live projects I built, plus 11 in progress (as of Dec 22, 2026)</h3></a>
    <a class="wk" href="https://www.fatnugsmag.com/author/rn-collins/"><span class="label">Column</span><h3>Ask a Neuroscientist, Fat Nugs Magazine</h3><p>Neuroscience for general readers</p></a>
    <a class="wk" href="https://cannabislaw.report/rn-collins-federal-drug-policy-april-2026-the-operative-architecture-of-cannabis-rescheduling-the-psychedelic-therapeutic-acceleration-directive-and-the-road-to-june-29/"><span class="label">Legal analysis</span><h3>Federal Drug Policy, April 2026</h3><p>Cannabis Law Report</p></a>
@@ -251,11 +274,25 @@ h2{font-weight:800;letter-spacing:-.02em}
  </div>
 </section>
 
-<section class="s" id="rates" aria-labelledby="h4">
- <div class="shead"><span class="num">04</span><h2 id="h4">Rate card, by piece</h2><p>Prices in U.S. dollars. Every price includes research, scripting and production, posting on my channels when it fits, and 2 years on your own channels. Running it as a paid ad costs extra. You get two revision rounds, and nothing goes to your channels until you approve it.</p></div>
+<section class="s" id="rates" aria-labelledby="h5buy">
+ <div class="shead"><span class="num">05</span><h2 id="h5buy">Six ways to buy</h2><p>Prices in U.S. dollars.</p></div>
  <div class="body">
+  <p class="rcnote" style="margin-top:0">Buy one piece, a campaign, a monthly plan, a site or tool, a license for work I&#x27;ve already made, or a sponsorship in what I publish.</p>
   <div class="rc">
-   <div class="rcg"><h3>Short-form video</h3><table>
+   <div class="rcg"><h3>Six ways to buy</h3><table>
+    <tr><td>1. Single pieces<small>A single-image post</small></td><td class="p">from $250</td></tr>
+    <tr><td>2. Campaigns<small>Dutch Design Week 2026, Eindhoven: three days filmed, months of posts</small></td><td class="p">from $3,000</td></tr>
+    <tr><td>3. Monthly work<small>My own channels, posted every week from my own studio since November 30, 2026</small></td><td class="p">from $235 a week</td></tr>
+    <tr><td>4. Sites and interactive work<small>My own builds: Tech From Here: Field Kit; The Psychedelic Law Library</small></td><td class="p">from $3,000</td></tr>
+    <tr><td>5. Licensing<small>An existing explainer, used on your channels</small></td><td class="p">from $600 a year</td></tr>
+    <tr><td>6. Sponsoring my media<small>The Polymath</small></td><td class="p">from $250</td></tr>
+   </table></div>
+  </div>
+  <h3 class="wayh">1. Single pieces</h3>
+  <figure class="mkone"><a href="/p/the-gate-that-thinks-with-the-tide"><img src="/p/the-gate-that-thinks-with-the-tide/slides/01.jpg" alt="A gate at Heʻeia Fishpond on Oʻahu. A row of upright wooden poles, lashed together, closes the gap between two walls of stacked stone, and white water rushes through the bottom of it. Slide text: This gate lets the fish in and keeps them." loading="lazy" width="720" height="900"></a><figcaption>A single piece: <a href="/p/the-gate-that-thinks-with-the-tide">The gate that thinks with the tide</a>, a carousel.</figcaption></figure>
+  <p class="waylead">Every price includes research, scripting and production, posting on my channels when it fits, and 2 years on your own channels. Running it as a paid ad costs extra. You get two revision rounds, and nothing goes to your channels until you approve it.</p>
+  <div class="rc">
+   <div class="rcg"><h3>Video</h3><table>
     <tr><td>Instagram Reel<small>30 to 60 seconds, researched and scripted</small></td><td class="p">$1,200</td></tr>
     <tr><td>TikTok<small>Standalone, native edit</small></td><td class="p">$1,000</td></tr>
     <tr><td>YouTube Short<small>Standalone</small></td><td class="p">$800</td></tr>
@@ -263,104 +300,141 @@ h2{font-weight:800;letter-spacing:-.02em}
     <tr><td>Animation<small>Up to 60 seconds</small></td><td class="p">from $3,000</td></tr>
     <tr><td>Video made from old documents or archives</td><td class="p">from $2,500</td></tr>
    </table></div>
-   <div class="rcg"><h3>Instagram</h3><table>
+   <div class="rcg"><h3>Instagram and LinkedIn</h3><table>
     <tr><td>Carousel<small>8 to 10 researched, designed frames</small></td><td class="p">$1,000</td></tr>
     <tr><td>Story set<small>5 frames, with a link sticker</small></td><td class="p">$450</td></tr>
     <tr><td>Single-image post</td><td class="p">$250</td></tr>
-   </table></div>
-   <div class="rcg"><h3>LinkedIn</h3><table>
     <tr><td>Post on my personal page<small>Photo or short native video</small></td><td class="p">$600</td></tr>
     <tr><td>Document carousel on my personal page<small>A designed PDF</small></td><td class="p">$900</td></tr>
    </table></div>
-   <div class="rcg"><h3>YouTube long form</h3><table>
-    <tr><td>Integration<small>A 60 to 90 second segment inside one of my long YouTube episodes, planned for late February 2027</small></td><td class="p">$2,000</td></tr>
-    <tr><td>Launch video in a day<small>A launch video for a product or feature, with captions for every platform</small></td><td class="p">$3,000</td></tr>
-   </table></div>
-   <div class="rcg"><h3>Newsletter &amp; audio</h3><table>
-    <tr><td>Placement in The Polymath<small>One sponsor slot in an issue</small></td><td class="p">$250</td></tr>
-    <tr><td>Sponsored deep dive<small>A full issue on a topic, editorially independent</small></td><td class="p">$750</td></tr>
-    <tr><td>Audio essay read<small>30 to 60 seconds, read by me</small></td><td class="p">$300</td></tr>
-    <tr><td>Voiceover in my voice<small>Up to 90 seconds</small></td><td class="p">$400</td></tr>
-    <tr><td>Newsletter edition</td><td class="p">$900</td></tr>
-   </table></div>
-   <div class="rcg"><h3>Written, photo &amp; social</h3><table>
+   <div class="rcg"><h3>Written</h3><table>
     <tr><td>Long-form article<small>About 1,500 words, fully sourced</small></td><td class="p">$1,500</td></tr>
+    <tr><td>Newsletter edition</td><td class="p">$900</td></tr>
+    <tr><td>Thread<small>4 to 6 posts on Bluesky</small></td><td class="p">$350</td></tr>
+   </table></div>
+   <div class="rcg"><h3>Photography</h3><table>
     <tr><td>Photo set<small>10 edited images</small></td><td class="p">$600</td></tr>
     <tr><td>On-site capture day<small>Photo and video at your event; travel days at half rate</small></td><td class="p">$1,400</td></tr>
-    <tr><td>Thread<small>4 to 6 posts on Bluesky</small></td><td class="p">$350</td></tr>
+   </table></div>
+   <div class="rcg"><h3>Sound</h3><table>
+    <tr><td>Audio essay read<small>30 to 60 seconds, read by me</small></td><td class="p">$300</td></tr>
+    <tr><td>Voiceover in my voice<small>Up to 90 seconds</small></td><td class="p">$400</td></tr>
+   </table></div>
+   <div class="rcg"><h3>Add-on</h3><table>
     <tr><td>Pinterest pin<small>Added to any piece</small></td><td class="p">$100</td></tr>
    </table></div>
-   <div class="rcg"><h3>Research &amp; verification</h3><table>
+  </div>
+  <h3 class="wayh">2. Campaigns</h3>
+  <div class="rc">
+   <div class="rcg"><h3>Campaigns</h3><table>
+    <tr><td>Launch bundle<small>1 cross-platform video, 1 Instagram carousel, 1 Story set, 1 post on my personal page</small></td><td class="p">$3,500</td></tr>
+    <tr><td>Festival pilot<small>A remote pilot in the weeks before your festival or event: 4 Instagram carousels, 2 short videos</small></td><td class="p">$6,500</td></tr>
+    <tr><td>Launch video in a day<small>A launch video for a product or feature, with captions for every platform</small></td><td class="p">$3,000</td></tr>
+    <tr><td>Event coverage, 1 day<small>On-site research and filming; 1 short video, 5 Stories, 1 post on my personal page; a written recap</small></td><td class="p">$3,000</td></tr>
+    <tr><td>Event coverage, 3 to 5 days<small>Daily short videos, Stories and posts on my personal page; a recap episode on YouTube; a field report with results</small></td><td class="p">$10,000</td></tr>
+    <tr><td>Short documentary<small>3 to 5 minutes; research, filming and edit; cuts for every platform; a companion article</small></td><td class="p">$6,000</td></tr>
+   </table></div>
+  </div>
+  <h3 class="wayh">3. Monthly work</h3>
+  <div class="rc">
+   <div class="rcg"><h3>Monthly work</h3><table>
+    <tr><td>Content retainer<small>Each month: 4 cross-platform videos, 2 carousels, a weekly post on my personal page</small></td><td class="p">$8,000/mo</td></tr>
+    <tr><td>Posting kits, 1 platform<small>Per week</small></td><td class="p">$235</td></tr>
+    <tr><td>Posting kits, 2 to 3 platforms<small>Per week</small></td><td class="p">$350</td></tr>
+    <tr><td>Posting kits, every platform<small>Per week</small></td><td class="p">$470</td></tr>
+    <tr><td>Account management, 1 platform<small>I run your accounts each week: replies on business days, scheduling and a basic monthly report; 3-month minimum</small></td><td class="p">$1,050/mo</td></tr>
+    <tr><td>Account management, 2 to 3 platforms<small>Per month, 3-month minimum</small></td><td class="p">$1,875/mo</td></tr>
+    <tr><td>Account management, every platform<small>Per month, 3-month minimum</small></td><td class="p">$2,800/mo</td></tr>
+   </table></div>
+  </div>
+  <h3 class="wayh">4. Sites and interactive work</h3>
+  <div class="rc">
+   <div class="rcg"><h3>Sites and interactive work</h3><table>
+    <tr><td>Resource page<small>A single researched, designed, sourced page</small></td><td class="p">$3,000</td></tr>
+    <tr><td>Event microsite or field kit<small>Schedules, guides and checklists people use on site</small></td><td class="p">$3,000</td></tr>
+    <tr><td>Interactive explainer or tool<small>A timeline, map, calculator or visual explainer</small></td><td class="p">$5,000</td></tr>
+    <tr><td>Interactive course from your product<small>A branded, fact-checked course that teaches customers, users or new hires how your product or codebase works</small></td><td class="p">$5,000</td></tr>
+    <tr><td>System map and explainer<small>An interactive map of your product, process or organization, plus a short explainer video</small></td><td class="p">$5,000</td></tr>
+    <tr><td>Resource hub<small>A multi-page knowledge site with sources</small></td><td class="p">$7,500</td></tr>
+    <tr><td>Directory or database site<small>Searchable, structured, maintained</small></td><td class="p">$8,000</td></tr>
+    <tr><td>Monitor or tracker<small>Automated source watching with a dashboard, plus $500 a month to maintain</small></td><td class="p">$12,000</td></tr>
+   </table></div>
+  </div>
+  <h3 class="wayh">5. Licensing</h3>
+  <p class="waylead">Every piece made for you includes 2 years on your own channels. Paid ads cost extra.</p>
+  <div class="rc">
+   <div class="rcg"><h3>Licensing</h3><table>
+    <tr><td>License existing work<small>One of my explainers, carousels or episodes that I made for my own channels, used on yours, per year</small></td><td class="p">$600</td></tr>
+    <tr><td>Photos and video clips from my archive<small>Licensed one by one, for news or education, or for business use. I check every file first, and some can only be licensed for news or education because of the people, artwork or logos in them. Clips come without music unless the music is cleared. Each is for 1 year on your own channels; 2 years is 1.5 times the price. Running it as a paid ad costs extra.</small></td><td class="p plist">Photo, news or education: $150<br>Photo, business use: $350<br>Video clip, news or education: $250<br>Video clip, business use: $500</td></tr>
+    <tr><td>Paid ads run from my account<small>Per 30 days</small></td><td class="p">+40%</td></tr>
+    <tr><td>Your paid ads using the content<small>Per 90 days</small></td><td class="p">+50%</td></tr>
+    <tr><td>Category exclusivity<small>Per 30 days</small></td><td class="p">+50%</td></tr>
+    <tr><td>Perpetual digital use</td><td class="p">+100%</td></tr>
+    <tr><td>Copyright buyout</td><td class="p">By proposal</td></tr>
+    <tr><td>Raw footage</td><td class="p">+40%</td></tr>
+   </table></div>
+  </div>
+  <p class="rcnote">Limits apply; see the agreement.</p>
+  <h3 class="wayh">6. Sponsoring my media</h3>
+  <p class="waylead">Every sponsored piece is in my voice and labeled Ad. You check facts about your own product. Copy approval is an add-on, priced by proposal.</p>
+  <div class="rc">
+   <div class="rcg"><h3>Sponsoring my media</h3><table>
+    <tr><td>Sponsored short video on my channels<small>I make a short video on a topic you sponsor and post it on my channels. It isn&#x27;t included for your channels.</small></td><td class="p">$250</td></tr>
+    <tr><td>Placement in The Polymath<small>One sponsor slot in an issue</small></td><td class="p">$250</td></tr>
+    <tr><td>Sponsored deep dive<small>A full issue of The Polymath on a topic, editorially independent</small></td><td class="p">$750</td></tr>
+    <tr><td>Founding partner, The Polymath<small>Limited to 3; 3 months: one newsletter placement a month, a read in the audio edition, one feature on my personal page; rate locked for 12 months</small></td><td class="p">$3,000</td></tr>
+    <tr><td>Integration<small>A 60 to 90 second segment inside one of my long YouTube episodes, planned for late February 2027</small></td><td class="p">$2,000</td></tr>
+   </table></div>
+  </div>
+ </div>
+</section>
+
+<section class="s" aria-labelledby="h5also">
+ <div class="shead"><span class="num">·</span><h2 id="h5also">Also: AI, strategy, research and teaching</h2></div>
+ <div class="body">
+  <div class="rc">
+   <div class="rcg"><h3>AI and operations</h3><table>
+    <tr><td>AI integration for your business<small>I choose the AI tools that fit your work, set up how your team uses them, and check what the AI writes against its sources before anything goes out. You can buy it on its own or as part of COO for your business. Then $2,000 a month for up to 12 hours, $4,600 for up to 7 hours a week, or $9,900 for up to 15 hours a week.</small></td><td class="p">$3,500 setup</td></tr>
+    <tr><td>COO for your business<small>Choosing the tools for your business or creative work; setting up the steps and the team around them; checking what the AI writes against the sources before anything goes out. Then $2,000 a month for up to 12 hours, $4,600 for up to 7 hours a week, or $9,900 for up to 15 hours a week.</small></td><td class="p">$3,500 setup</td></tr>
+    <tr><td>Content operations<small>Ready-to-post kits for each platform and scheduling set-up; license audits, workflow design, a brand kit and templates; training for your team</small></td><td class="p">from $3,000</td></tr>
+    <tr><td>Content studio build<small>My own studio, adapted for you: second brain, voice, pillars and funnel stages; verbatim scripts, approvals and scheduling; a weekly list of people worth a real conversation (no scraping, no auto-messaging); verification standards</small></td><td class="p">$7,500</td></tr>
+   </table></div>
+   <div class="rcg"><h3>Strategy</h3><table>
+    <tr><td>Strategy session<small>90 minutes, a focused working session, written next steps</small></td><td class="p">$450</td></tr>
+    <tr><td>Advisory retainer<small>Two sessions a month plus written feedback, up to 12 hours. Up to 7 hours a week: $4,600 a month. Up to 15 hours a week: $9,900 a month</small></td><td class="p">from $2,000/mo</td></tr>
+    <tr><td>Content strategy<small>Content pillars and a 3-, 6- or 12-month calendar; a platform plan and a map of what you already have; the measures that show it&#x27;s working. $5,000 for 6 months, $7,500 for 12.</small></td><td class="p">from $3,500</td></tr>
+    <tr><td>Brand direction<small>A workshop, then voice and visual direction; a one-page brand guide for science content</small></td><td class="p">from $3,000</td></tr>
+    <tr><td>Life-archive harvest<small>Your years of notes, files and chats turned into a sourced content bank</small></td><td class="p">$3,500</td></tr>
+   </table></div>
+   <div class="rcg"><h3>Research and verification</h3><table>
     <tr><td>Evidence brief<small>A sourced, plain-language answer to one question, 2 to 4 pages</small></td><td class="p">$3,000</td></tr>
     <tr><td>Literature scan<small>What the research says on a science or technology topic, with its limits</small></td><td class="p">$3,000</td></tr>
     <tr><td>Claims and source audit<small>Every claim in a deck, site or campaign checked against its sources. Not legal advice</small></td><td class="p">$3,000</td></tr>
     <tr><td>Research report or white paper<small>3,000 to 6,000 words, fully sourced</small></td><td class="p">$4,000</td></tr>
     <tr><td>Fact-checking<small>Hourly, for existing work</small></td><td class="p">$150/hr</td></tr>
    </table></div>
-   <div class="rcg"><h3>Builds &amp; resources</h3><table>
-    <tr><td>Resource page<small>A single researched, designed, sourced page</small></td><td class="p">$3,000</td></tr>
-    <tr><td>Event microsite or field kit<small>Schedules, guides and checklists people use on site</small></td><td class="p">$3,000</td></tr>
-    <tr><td>Interactive explainer or tool<small>A timeline, map, calculator or visual explainer</small></td><td class="p">$5,000</td></tr>
-    <tr><td>Resource hub<small>A multi-page knowledge site with sources</small></td><td class="p">$7,500</td></tr>
-    <tr><td>Directory or database site<small>Searchable, structured, maintained</small></td><td class="p">$8,000</td></tr>
-    <tr><td>Monitor or tracker<small>Automated source watching with a dashboard, plus $500 a month to maintain</small></td><td class="p">$12,000</td></tr>
-    <tr><td>Interactive course from your product<small>A branded, fact-checked course that teaches customers, users or new hires how your product or codebase works</small></td><td class="p">$5,000</td></tr>
-    <tr><td>System map and explainer<small>An interactive map of your product, process or organization, plus a short explainer video</small></td><td class="p">$5,000</td></tr>
-   </table></div>
-   <div class="rcg"><h3>Education</h3><table>
+   <div class="rcg"><h3>Teaching and stage</h3><table>
+    <tr><td>Keynote or talk<small>30 to 60 minutes plus Q&amp;A</small></td><td class="p">$3,500</td></tr>
+    <tr><td>Workshop<small>2 to 3 hours. The Evidence-First Content Studio, Ask a Neuroscientist Live or Know What You Signed (education, not legal advice); materials and a take-home kit</small></td><td class="p">$5,000</td></tr>
     <tr><td>Panel moderation<small>Research and moderation of one session</small></td><td class="p">$3,000</td></tr>
     <tr><td>Curriculum module<small>One 60 to 90 minute module with materials</small></td><td class="p">$3,000</td></tr>
     <tr><td>Online course<small>4 to 6 recorded lessons with materials</small></td><td class="p">$10,000</td></tr>
    </table></div>
-   <div class="rcg"><h3>Retainers &amp; licensing</h3><table>
-    <tr><td>Content retainer<small>Each month: 4 cross-platform videos, 2 carousels, a weekly post on my personal page</small></td><td class="p">$8,000/mo</td></tr>
-    <tr><td>Advisory retainer<small>Two sessions a month plus written feedback, up to 12 hours. Up to 7 hours a week: $4,600/mo. Up to 15 hours a week: $9,900/mo</small></td><td class="p">from $2,000/mo</td></tr>
-    <tr><td>License existing work<small>One of my explainers, carousels or episodes on your channels, per year</small></td><td class="p">$600</td></tr>
-    <tr><td>Life-archive harvest<small>Your years of notes, files and chats turned into a sourced content bank</small></td><td class="p">$3,500</td></tr>
-   </table></div>
-   <div class="rcg"><h3>Time, kits and management</h3><table>
+   <div class="rcg"><h3>Time</h3><table>
     <tr><td>Strategy or brand day</td><td class="p">$1,500</td></tr>
     <tr><td>Half day</td><td class="p">$850</td></tr>
     <tr><td>By the hour<small>1-hour minimum</small></td><td class="p">$250</td></tr>
-    <tr><td>Posting kits, 1 platform<small>Per week</small></td><td class="p">$235</td></tr>
-    <tr><td>Posting kits, 2 to 3 platforms<small>Per week</small></td><td class="p">$350</td></tr>
-    <tr><td>Posting kits, every platform<small>Per week</small></td><td class="p">$470</td></tr>
-    <tr><td>Account management, 1 platform<small>Per month, 3-month minimum</small></td><td class="p">$1,050/mo</td></tr>
-    <tr><td>Account management, 2 to 3 platforms<small>Per month, 3-month minimum</small></td><td class="p">$1,875/mo</td></tr>
-    <tr><td>Account management, every platform<small>Per month, 3-month minimum</small></td><td class="p">$2,800/mo</td></tr>
    </table></div>
   </div>
-  <p class="rcnote">Every piece made for you includes 2 years on your own channels. Paid ads cost extra. Bundled pieces cost less than the sum of their parts (see Projects). Newsletter rates move to a per-subscriber price as the list grows. Builds are made with my own research and production tools and include sources, accessibility and a handover.</p>
+  <p class="rcnote">Single pieces from $250. Projects from $3,000. Sessions, day rates, weekly kits and monthly work have their own prices.</p>
  </div>
 </section>
-
-<section class="s" id="projects" aria-labelledby="h5">
- <div class="shead"><span class="num">05</span><h2 id="h5">Projects &amp; packages</h2><p>A project bundles pieces for less than buying them one by one. Distribution across my channels is included.</p></div>
- <div class="body pk">
-  <div class="pkc"><span class="label">Bundle</span><h3>Launch bundle</h3><div class="price">$3,500</div><ul><li>1 cross-platform video</li><li>1 Instagram carousel</li><li>1 Story set</li><li>1 post on my personal page</li></ul></div>
-  <div class="pkc"><span class="label">Pilot</span><h3>Festival pilot</h3><div class="price">$6,500</div><ul><li>A remote pilot in the weeks before your festival or event</li><li>4 Instagram carousels</li><li>2 short videos</li></ul></div>
-  <div class="pkc"><span class="label">Coverage</span><h3>Event coverage, 1 day</h3><div class="price">$3,000</div><ul><li>On-site research and filming</li><li>1 short video, 5 Stories, 1 post on my personal page</li><li>A written recap</li></ul></div>
-  <div class="pkc"><span class="label">Coverage</span><h3>Event coverage, 3 to 5 days</h3><div class="price">$10,000</div><ul><li>Daily short videos, Stories and posts on my personal page</li><li>A recap episode on YouTube</li><li>A field report with results</li></ul></div>
-  <div class="pkc"><span class="label">Film</span><h3>Short documentary</h3><div class="price">$6,000 <small>3 to 5 min</small></div><ul><li>Research, filming and edit</li><li>Cuts for every platform</li><li>A companion article</li></ul></div>
-  <div class="pkc"><span class="label">Stage</span><h3>Keynote or talk</h3><div class="price">$3,500</div><ul><li>30 to 60 minutes plus Q&amp;A</li><li>Topics: evidence-first content, the brain, technology and place, ownership</li></ul></div>
-  <div class="pkc"><span class="label">Room</span><h3>Workshop</h3><div class="price">$5,000 <small>2 to 3 hours</small></div><ul><li><i>The Evidence-First Content Studio</i>, <i>Ask a Neuroscientist Live</i> or <i>Know What You Signed</i> (education, not legal advice)</li><li>Materials and a take-home kit</li></ul></div>
-  <div class="pkc"><span class="label">Advisory</span><h3>COO for your business</h3><div class="price">$3,500 <small>setup</small></div><p style="margin:-4px 0 8px;font-size:14px">Then $2,000 a month for up to 12 hours, $4,600 for up to 7 hours a week, or $9,900 for up to 15 hours a week.</p><ul><li>Choosing the tools for your business or creative work</li><li>Setting up the steps and the team around them</li><li>Checking what the AI writes against the sources before anything goes out</li></ul></div>
-  <div class="pkc"><span class="label">Advisory</span><h3>Strategy session</h3><div class="price">$450 <small>90 min</small></div><ul><li>A focused working session</li><li>Written next steps</li></ul></div>
-  <div class="pkc"><span class="label">Advisory</span><h3>Content studio build</h3><div class="price">$7,500</div><ul><li>My own studio, adapted for you: second brain, voice, pillars and funnel stages</li><li>Verbatim scripts, approvals and scheduling</li><li>A weekly list of people worth a real conversation (no scraping, no auto-messaging)</li><li>Verification standards</li></ul></div>
-  <div class="pkc"><span class="label">Strategy</span><h3>Brand direction</h3><div class="price">from $3,000</div><ul><li>A workshop, then voice and visual direction</li><li>A one-page brand guide for science content</li></ul></div>
-  <div class="pkc"><span class="label">Strategy</span><h3>Content strategy</h3><div class="price">from $3,500 <small>3 months</small></div><p style="margin:-4px 0 8px;font-size:14px">$5,000 for 6 months, $7,500 for 12.</p><ul><li>Content pillars and a 3-, 6- or 12-month calendar</li><li>A platform plan and a map of what you already have</li><li>The measures that show it's working</li></ul></div>
-  <div class="pkc"><span class="label">Operations</span><h3>Content operations</h3><div class="price">from $3,000</div><ul><li>Ready-to-post kits for each platform and scheduling set-up</li><li>License audits, workflow design, a brand kit and templates</li><li>Training for your team</li></ul></div>
-  <div class="pkc"><span class="label">Operations</span><h3>Content management</h3><div class="price">from $1,050 <small>a month</small></div><ul><li>I run your accounts each week: replies on business days, scheduling and a basic monthly report</li><li>3-month minimum</li></ul></div>
-  <div class="pkc feature"><span class="tag">Limited to 3</span><h3>Founding partner, The Polymath</h3><div class="price">$3,000 <small>3 months</small></div><ul><li>One newsletter placement a month</li><li>A read in the audio edition</li><li>One feature on my personal page</li><li>Rate locked for 12 months</li></ul></div>
- </div>
-</section>
-
 
 <section class="s" aria-labelledby="h6">
- <div class="shead"><span class="num">06</span><h2 id="h6">Terms &amp; how I work</h2><p>Clear up front, so the work can be good.</p></div>
+ <div class="shead"><span class="num">06</span><h2 id="h6">Terms</h2></div>
  <div class="body">
   <div class="two">
-   <div class="addon"><span class="label">Add-ons, on the base price (both kinds of work)</span><table>
+   <div class="addon"><span class="label">Add-ons, on the base price</span><table>
     <tr><td>Paid ads run from my account<br><span style="color:var(--soft);font-size:13px">per 30 days</span></td><td class="p">+40%</td></tr>
     <tr><td>Your paid ads using the content<br><span style="color:var(--soft);font-size:13px">per 90 days</span></td><td class="p">+50%</td></tr>
     <tr><td>Category exclusivity<br><span style="color:var(--soft);font-size:13px">per 30 days</span></td><td class="p">+50%</td></tr>
@@ -369,29 +443,17 @@ h2{font-weight:800;letter-spacing:-.02em}
     <tr><td>Raw footage</td><td class="p">+40%</td></tr>
     <tr><td>Delivery in under 72 hours</td><td class="p">+25%</td></tr>
     <tr><td>Delivery in under 48 hours</td><td class="p">+50%</td></tr>
-    <tr><td>Cancellation, more than 60 days out</td><td class="p">25%</td></tr>
-    <tr><td>Cancellation, 60 to 30 days out</td><td class="p">50%</td></tr>
-    <tr><td>Cancellation, within 30 days</td><td class="p">100%</td></tr>
     <tr><td>Extra revision round</td><td class="p">$250</td></tr>
-   </table></div>
-   <div><span class="label">The process</span><ol class="steps">
-    <li>You send an inquiry: goals, timing, budget range</li>
-    <li>A 20-minute call to find the right story</li>
-    <li>A written proposal with deliverables and dates</li>
-    <li>Agreement signed, 50% deposit paid; the balance is due within 15 days of delivery (public and grant-funded buyers can pay in arrears)</li>
-    <li>Research and production</li>
-    <li>Made for your channels: you approve each piece, with two revision rounds. On my channels: you check facts and legal or regulatory claims about your own product within 5 business days</li>
-    <li>Published, with disclosure on every platform</li>
-    <li>A results report with platform analytics within 14 days</li>
-   </ol></div>
+   </table><p class="rcnote">Limits apply; see the agreement.</p></div>
+   <div><span class="label">Cancellation</span><p>If you cancel, you pay a share of the fee as a fair estimate of the time reserved and work lost: 25% more than 60 days before the first delivery date, 50% from 60 to 30 days, and 100% within 30 days. Payments already made count toward it, and delivered work is paid in full.</p></div>
   </div>
   <div class="std"><span class="label" style="color:#B9BBC0">Standards</span><ul style="margin-top:12px">
-   <li>Every claim has a source, and I say plainly what the sources can't tell us.</li>
+   <li>Every claim has a source, and I say plainly what the sources can&#x27;t tell us.</li>
    <li>Sponsors check facts and legal or regulatory claims about their own product; on Ask a Neuroscientist they never approve copy. For RN Collins brand work, copy approval is available as an add-on, priced by proposal.</li>
    <li>Every sponsored post is labeled Ad.</li>
-   <li>Every paid or gifted partnership is disclosed, on every platform, in every country's required form.</li>
+   <li>I label every paid or gifted post on my channels with the platform&#x27;s paid-partnership tool and the word Ad. When you post a piece on your channels, you label it as your own advertising.</li>
    <li>My voice, or a labeled clone of my own voice. No unlabeled AI voices, and no generated likenesses of real people.</li>
-   <li>If anyone I feature objects, I change or remove it.</li>
+   <li>If anyone I feature objects, I change or remove it, and the agreement asks you to take down or swap your post within 7 days.</li>
    <li>Travel and lodging are covered by the client. Euros on request. Nonprofits and schools: ask about an honorarium.</li>
   </ul></div>
  </div>
@@ -402,7 +464,7 @@ h2{font-weight:800;letter-spacing:-.02em}
  <div class="cta" style="justify-content:flex-start"><a class="btn primary" href="/work-with-me#contact">Message me about a partnership</a><a class="btn" href="https://polymath-rn-collins.beehiiv.com/start-here">Read The Polymath</a></div>
 </section>
 
-<footer><span>RN Collins · Honolulu · Rates current as of December 2026</span><span>Nothing here is legal advice.</span></footer>
+<footer><span>RN Collins · Rates current as of December 2026</span><span>Nothing here is legal advice.</span></footer>
 </div>
 </body>
 </html>

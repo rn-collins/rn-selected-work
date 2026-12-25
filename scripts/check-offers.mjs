@@ -35,8 +35,7 @@ const wwm = readFileSync("app/work-with-me/page.tsx", "utf8");
 const services = [...wwm.matchAll(/\{ name: "([^"]+)", what:/g)].map((m) => m[1]);
 // A Work with me group named differently from the kit points at the kit heading that prices it.
 const KIT_NAME = {
-  "Content production": "Short-form video",
-  "Research and verification": "Research & verification",
+  "Content production": "Single pieces",   // the kit groups pieces under "1. Single pieces" (K1, Dec 25)
   "Sites and tools": "Builds & resources",
   "Talks, workshops and courses": "Keynote or talk",
   "Event coverage and film": "Event coverage",
