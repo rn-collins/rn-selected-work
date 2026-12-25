@@ -127,7 +127,7 @@ export default function LinksPage() {
           <section className={s.zine} aria-labelledby="zine-say">
             <a className={s.zineImg} href="/zines/say-it-out-loud-screen.pdf">
               <img src="/zines/say-it-out-loud-cover.webp" width={240} height={427} decoding="async"
-                alt="The zine's cover: pink paper with Psychedelics. You can say it out loud. in big dark brown letters. Below it, lines that grow larger toward the bottom: to a reporter, to your lawyer, to your pastor, to your senator, to your doctor, and in huge red letters, to your mom." />
+                alt="Pink zine cover with the words “Psychedelics. You can say it out loud.” in big dark brown letters. Below it, lines that grow larger toward the bottom: to a reporter, to your lawyer, to your pastor, to your senator, to your doctor, and in huge red letters, to your mom. A line of small print runs along the bottom." />
             </a>
             <div className={s.zineTx}>
               <p className={s.mono} style={{ marginTop: 0 }}>Free zine</p>
