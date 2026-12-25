@@ -29,21 +29,24 @@ const INSTAGRAM = "https://www.instagram.com/rn_collins/";
 const SERVICES = [
   { name: "Brand direction", what: "A workshop, voice and visual direction, and a one-page brand guide for science content." },
   { name: "Content strategy", what: "Content pillars, a 3-, 6- or 12-month calendar, a platform plan, a map of what you already have, and the measures that show it's working." },
-  { name: "Content production", what: "Carousels, single-image posts, Reels, articles and newsletters. Every one is fact-checked, and every image's license is recorded. Includes on-site capture days: photo and video at your event." },
+  { name: "Content production", what: "Reels, carousels, single-image posts, articles, newsletters, animation, videos made from old documents or archives, photography and voiceover in my voice. Every one is fact-checked, and every image's license is recorded. You can post what you buy on your own channels for 2 years." },
   { name: "Content operations", what: "Ready-to-post kits for each platform, scheduling set-up, license audits, workflow design, a brand kit and templates, and training for your team." },
-  { name: "Content management", what: "I run your accounts each week: replies to your community on business days, scheduling and a basic monthly report." },
+  { name: "Account management", what: "I run your accounts each week: replies to your community on business days, scheduling and a basic monthly report." },
   { name: "Research and verification", what: "Evidence briefs, literature scans, claims and source audits, research reports and white papers, and fact-checking of work you already have." },
-  { name: "Sites and tools", what: "Resource pages and hubs, event microsites and field kits, interactive explainers, searchable directories, source monitors, and courses built from your product." },
+  { name: "Sites and interactive work", what: "Resource pages and hubs, event microsites and field kits, interactive explainers, searchable directories, source monitors, and courses built from your product." },
   { name: "Talks, workshops and courses", what: "Keynotes and talks, workshops, panel moderation, curriculum modules and online courses." },
   { name: "Event coverage and film", what: "On-site coverage for one day or a whole event, launch videos, and short documentaries with cuts for every platform." },
-  { name: "COO for your business", what: "I work as a COO for small businesses and creatives, and help them use AI: choosing the tools, setting up the steps and the team around them, and checking what it writes against the sources before anything goes out." },
+  { name: "AI integration", what: "I choose the AI tools that fit your work, set up how your team uses them, and check what the AI writes against its sources before anything goes out." },
+  { name: "COO for your business", what: "I work as a COO for small businesses and creatives, and set up the tools, steps and people that keep the work running." },
+  { name: "Licensing", what: "You can license explainers, carousels and episodes I've already made, for use on your channels." },
+  { name: "Sponsoring my media", what: "Sponsor a short video on my channels, a slot in The Polymath, or a founding partnership. It's in my voice and labeled Ad." },
 ];
 
 const PROCESS = [
   { step: "Brief", what: "We agree what the work is for, who it's for and what counts as done." },
   { step: "Capture with consent", what: "Photo, video and interviews on site. Makers are credited by name, and no visitor is shown as a subject without their consent." },
   { step: "Science check", what: "Every claim is checked against its primary source, and each post carries a public sources page." },
-  { step: "Approval", what: "Work made for your channels: you approve every piece, with two revision rounds. Coverage or sponsorship on my channels: you check the facts and any legal claims about your own product, and every sponsored post is labeled Ad." },
+  { step: "Approval", what: "For work on your channels, you approve every piece, with two revision rounds. For work on my channels, you check the facts and any legal claims about your own product, and every sponsored post is labeled Ad." },
   { step: "Publish", what: "Ready-to-post kits for each platform, scheduled to the plan." },
   { step: "Report", what: "What went out, where, and how it did, with the date of every figure." },
 ];
@@ -103,7 +106,7 @@ export default function WorkWithMePage() {
         <section className={`${s.section} ${s.split}`} aria-labelledby="services">
           <h2 id="services" className={s.label}>Services</h2>
           <div>
-            <p className={s.headline}>Ten services. Hire me for one, or several.</p>
+            <p className={s.headline}>Here is everything I do for clients. Hire me for one service, or several.</p>
             <ol className={s.entries}>
               {SERVICES.map((x) => (
                 <li key={x.name} className={s.reveal}>

@@ -68,7 +68,7 @@ const FEATURED = [
 ];
 
 const STEPS: [string, string][] = [
-  ["I went as accredited press.", "Dutch Design Week gave me a press pass. There was no payment, and no one at the festival reviewed the posts."],
+  ["I went as accredited press.", "Mahalo to Dutch Design Week for the press pass."],
   ["Everyone I filmed agreed to it.", "Makers are credited by name."],
   ["Every file went into one ledger.", "Each photo and clip has its day and what it shows, so any post traces back to the file it came from."],
   ["Every claim has a source.", "Each one is checked against its primary source, and each post links a public sources page."],
@@ -103,7 +103,7 @@ export default function Page() {
           title="I filmed three days of Dutch Design Week."
           highlight="It became months of posts."
           lede="In October 2026 I covered Dutch Design Week in Eindhoven with a body camera and an iPhone. The footage became posts for two brands and maker interviews. Films come next."
-          disclosure="Press pass provided by Dutch Design Week. No payment, no review of this page."
+          disclosure="Mahalo to Dutch Design Week for the press pass."
           actions={
             <>
               <Link className="rb-btn" href="/contact">Bring me to your event →</Link>

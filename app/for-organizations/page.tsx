@@ -32,18 +32,28 @@ const OFFERS = [
   },
   {
     name: "Content",
-    what: "Reels, carousels, articles, newsletters and short documentaries, researched and sourced. The launch bundle is one video for every platform, a carousel, a Story set and a LinkedIn post.",
+    what: "Reels, carousels, articles, newsletters, animation, archive videos and short documentaries, researched and sourced. Campaigns and monthly plans too. The launch bundle is one video for every platform, a carousel, a Story set and a post on my personal page.",
     price: "Launch bundle $3,500",
   },
   {
-    name: "Operations",
+    name: "AI integration and operations",
     what: "I work as your COO and help you use AI. I pick the tools, set up the steps and the team around them, and check what the AI writes against the sources before anything goes out. Three sizes: up to 12 hours a month for $2,000, up to 7 hours a week for $4,600, or up to 15 hours a week for $9,900.",
     price: "$3,500 setup · from $2,000 a month",
   },
   {
-    name: "Sites and tools",
+    name: "Sites and interactive work",
     what: "A resource page, an event field kit people use on site, or a full resource hub. Each one ships with its sources, accessibility checks and a handover.",
     price: "From $3,000",
+  },
+  {
+    name: "Licensing",
+    what: "Every piece made for you includes 2 years on your own channels. Already-made explainers, carousels or episodes of mine can be licensed for your channels too.",
+    price: "$600 a year",
+  },
+  {
+    name: "Sponsoring my media",
+    what: "Sponsor a short video on my channels, a slot in The Polymath, or a founding partnership. It's in my voice and labeled Ad.",
+    price: "From $250",
   },
 ];
 
@@ -79,13 +89,13 @@ export default function Page() {
           </div>
         </header>
 
-        <Tape words={["Strategy", "Content", "Operations", "Every fact has a source", "Projects from $3,000"]} />
+        <Tape words={["Strategy", "Content", "AI integration", "Sites", "Every fact has a source", "Projects from $3,000"]} />
 
         <section className="rb-sec lime" aria-labelledby="offer">
           <div className="rb-w">
             <Plaque n="01">What I do</Plaque>
             <h2 id="offer">
-              Strategy, content, <i>operations.</i>
+              Strategy, content, <i>AI integration and sites.</i>
             </h2>
             <p className="rb-lede">Hire me for one part, or for the whole run from idea to report.</p>
             <ul className="rb-grid">
@@ -194,7 +204,7 @@ export default function Page() {
               Single pieces start at $250 and projects at $3,000, and a 90-minute strategy session is $450. Each project gets a written
               proposal with its price.
             </p>
-            <p className="rb-note">Everything here is made by me. I do the same for clients: strategy, content, operations. DMs are open.</p>
+            <p className="rb-note">Everything here is made by me. I do the same for clients: strategy, content, AI integration and operations. DMs are open.</p>
             <div className="rb-actions">
               <Link className="rb-btn" href="/contact">Tell me about your project →</Link>
               <Link className="rb-link" style={{ color: "var(--rb-lime)" }} href="/work-with-me">See services and case studies →</Link>
