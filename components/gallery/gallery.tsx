@@ -111,6 +111,7 @@ export function Gallery() {
                 <span className="rec"><i />REC</span><span className="tc">00:00:05:00</span>
                 <p className="who">RN Collins · Neuroscientist, builder, producer and knowledge content creator</p>
                 <h1>TIL, but <span className="x">every fact<Under /></span> has a source.</h1>
+                <p className="intro">I make confusing rules, science and tools easier to understand and use.</p>
                 <p className="intro">I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also work as a COO for small businesses and creatives, and help them use AI.</p>
                 <p className="herocta"><Link className="btn" href="/work-with-me">Work with me →</Link><a className="seework" href="#work">See the work ↓</a></p>
               </div>
