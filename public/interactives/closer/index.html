@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Closer: the selfie effect · RN Collins</title>
+<meta name="description" content="Same face, about 30% wider nose. Drag the camera from 12 inches back to 5 feet and see what a 2018 model found.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Closer: the selfie effect">
+<meta property="og:description" content="Same face. About 30% wider nose at 12 inches. A one-drag game from RN Collins.">
+<meta property="og:image" content="https://rn-selected-work.vercel.app/interactives/closer/og.jpg">
+<meta property="og:url" content="https://rn-selected-work.vercel.app/interactives/closer">
+<link rel="canonical" href="https://rn-selected-work.vercel.app/interactives/closer">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Houdon's marble bust of Benjamin Franklin, with the nose widened by code to demonstrate the selfie effect.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F2559A">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon-v2.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<style>
+@font-face{font-family:Inter;src:url(/interactives/closer/fonts/Inter-latin-500.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(/interactives/closer/fonts/Inter-latin-800.ttf) format("truetype");font-weight:800;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/interactives/closer/fonts/IBMPlexMono-latin-500.ttf) format("truetype");font-weight:500;font-display:swap}
+:root{--pink:#F2559A;--ink:#17251D;--paper:#F7F6F2;--cobalt:#2A47C8}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--pink);color:var(--ink);font:500 17px/1.45 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:520px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 18px calc(28px + env(safe-area-inset-bottom))}
+.kicker{font:500 13px/1.3 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px}
+h1{font:800 clamp(40px,12vw,60px)/.95 Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.line{font:800 clamp(22px,6.4vw,30px)/1.1 Inter,sans-serif;margin:6px 0 14px;min-height:3.3em}
+.stage{position:relative;aspect-ratio:620/730;border-radius:18px;overflow:hidden;background:#c9c9c9}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s ease}
+.stage img.off{opacity:0}
+.tag{position:absolute;left:10px;bottom:10px;right:10px;font:500 12px/1.3 "IBM Plex Mono",monospace;background:rgba(23,37,29,.78);color:var(--paper);padding:6px 8px;border-radius:8px}
+.ctl{margin:18px 0 6px}
+.stage{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.pair{display:none;margin:14px 0 4px}
+.pair.on{display:block}
+.pair h2{font:800 clamp(22px,6.4vw,30px)/1.1 Inter,sans-serif;margin:0 0 10px}
+.pair .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pair figure{margin:0}
+.pair img{display:block;width:100%;height:auto;border-radius:12px}
+.pair figcaption{font:800 18px Inter,sans-serif;margin-top:6px}
+.pair figcaption span{display:block;font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em}
+.hold{font:500 13px "IBM Plex Mono",monospace;letter-spacing:.04em;text-transform:uppercase;margin:8px 0 0}
+.ctl label{display:block;font:500 13px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.track{position:relative;height:56px;border-radius:28px;background:var(--ink);touch-action:none;cursor:grab}
+.knob{position:absolute;top:6px;width:44px;height:44px;border-radius:50%;background:var(--paper);box-shadow:0 2px 0 rgba(0,0,0,.25);left:6px;transition:left .25s ease}
+.track.dragging .knob{transition:none}
+.ends{display:flex;justify-content:space-between;margin-top:6px}
+.ends button{font:800 16px Inter,sans-serif;background:none;border:0;color:var(--ink);padding:10px 4px;min-height:44px;min-width:64px;cursor:pointer}
+.ends button[aria-pressed=true]{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:3px}
+.hint{font:800 18px Inter,sans-serif;margin:0 0 8px}
+.knob::after{content:"";position:absolute;inset:13px;border-radius:50%;border:3px solid var(--ink)}
+.ctl-foot{margin-bottom:18px}
+.share{display:block;width:100%;min-height:56px;border:0;border-radius:16px;background:var(--ink);color:var(--paper);font:800 19px Inter,sans-serif;cursor:pointer}
+.about{background:var(--paper);border-radius:16px;padding:16px 16px 14px;margin-top:18px;font-size:15px}
+.about p{margin:0 0 10px}
+.about .demo{font-weight:800}
+.src{font:500 12.5px/1.45 "IBM Plex Mono",monospace;color:#3b3d41}
+.src a{color:var(--cobalt)}
+footer{font:500 12.5px "IBM Plex Mono",monospace;margin-top:14px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.stage img,.knob{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">The selfie effect</p>
+  <h1 id="title" aria-live="polite">12 inches</h1>
+  <p class="line" id="line">The nose looks about 30% wider than from far away.</p>
+
+  <div class="stage">
+    <img id="near" src="/interactives/closer/franklin-12in.jpg" alt="Houdon's marble bust of Benjamin Franklin, front on, with the nose widened by code to show the effect at 12 inches." width="620" height="730">
+    <img id="far" class="off" src="/interactives/closer/franklin-5ft.jpg" alt="The same photo of the bust, unchanged." width="620" height="730" aria-hidden="true">
+    <div class="tag" id="tag">Demonstration: nose widened</div>
+  </div>
+
+  <p class="hold" id="hold">Press and hold the photo to flip</p>
+
+  <section class="pair" id="pair" aria-label="Side by side">
+    <h2>The two noses, side by side.</h2>
+    <div class="row">
+      <figure><img src="/interactives/closer/nose-12in.jpg" width="280" height="340" alt="Close crop of the bust's nose, widened as at 12 inches."><figcaption>12 in<span>Nose widened</span></figcaption></figure>
+      <figure><img src="/interactives/closer/nose-5ft.jpg" width="280" height="340" alt="Close crop of the same nose, unchanged."><figcaption>5 ft<span>The photo, unchanged</span></figcaption></figure>
+    </div>
+  </section>
+
+  <div class="ctl">
+    <p class="hint" id="hint">Drag the camera back.</p>
+    <label id="ctl-label">Camera distance</label>
+    <div class="track" id="track" role="slider" tabindex="0" aria-labelledby="ctl-label" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0" aria-valuetext="12 inches">
+      <div class="knob" id="knob"></div>
+    </div>
+    <div class="ends">
+      <button type="button" id="b-near" aria-pressed="true">12 in</button>
+      <button type="button" id="b-far" aria-pressed="false">5 ft</button>
+    </div>
+  </div>
+  <div class="ctl-foot"></div>
+
+  <button class="share" id="share" type="button" aria-live="polite">Send before a selfie</button>
+
+  <section class="about" aria-label="What this shows">
+    <p class="demo">This is a demonstration, not a measurement.</p>
+    <p>The face is a photo of a marble bust: Benjamin Franklin by Jean-Antoine Houdon, 1778. At 12 inches, we widened the nose in code to show what a 2018 model found. At 5 feet, the photo is unchanged.</p>
+    <p>The model found that from 12 inches, the nose looked about 30 percent wider in men's faces and 29 percent in women's, compared with a photo from far away. At 5 feet, it found essentially no difference. It uses average faces, so it measures no one person's nose.</p>
+    <p class="src">Study: Ward B, Ward M, Fried O, Paskhover B. Nasal distortion in short-distance photographs: the selfie effect. JAMA Facial Plastic Surgery, 2018. <a href="https://doi.org/10.1001/jamafacial.2018.0009">doi.org/10.1001/jamafacial.2018.0009</a></p>
+    <p class="src">Jean-Antoine Houdon, Benjamin Franklin, 1778, marble. The Metropolitan Museum of Art, Gift of John Bard, 1872 (72.6). Public domain, Met Open Access. <a href="https://www.metmuseum.org/art/collection/search/208578">metmuseum.org</a></p>
+  </section>
+  <footer>RN Collins · Anatomy</footer>
+</main>
+<script>
+(function(){
+  var near=document.getElementById('near'),far=document.getElementById('far'),
+      track=document.getElementById('track'),knob=document.getElementById('knob'),
+      title=document.getElementById('title'),line=document.getElementById('line'),
+      hint=document.getElementById('hint'),tag=document.getElementById('tag'),
+      bn=document.getElementById('b-near'),bf=document.getElementById('b-far');
+  var STATES=[
+    {t:'12 inches',l:'The nose looks about 30% wider than from far away.',h:'Drag the camera back.',g:'Demonstration: nose widened',v:'12 inches'},
+    {t:'5 feet',l:'Essentially no difference.',h:'Same face the whole time.',g:'The photo, unchanged',v:'5 feet'}];
+  var state=0,pair=document.getElementById('pair'),stage=document.querySelector('.stage');
+  function show(n){near.classList.toggle('off',n===1);far.classList.toggle('off',n===0);tag.textContent=STATES[n].g;tag.hidden=(n===0);}
+  var holdT=null,hx=0,hy=0;
+  function stopHold(){clearTimeout(holdT);holdT=null;show(state);}
+  stage.addEventListener('pointerdown',function(e){hx=e.clientX;hy=e.clientY;clearTimeout(holdT);holdT=setTimeout(function(){show(state===0?1:0);},150);});
+  stage.addEventListener('pointermove',function(e){if(holdT&&(Math.abs(e.clientX-hx)>8||Math.abs(e.clientY-hy)>8))stopHold();});
+  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){stage.addEventListener(ev,stopHold);});
+  stage.addEventListener('contextmenu',function(e){e.preventDefault();});
+  function maxLeft(){return track.clientWidth-knob.offsetWidth-6;}
+  function set(s){
+    state=s;var S=STATES[s];
+    near.classList.toggle('off',s===1);far.classList.toggle('off',s===0);near.style.opacity='';far.style.opacity='';
+    near.setAttribute('aria-hidden',s===1);far.setAttribute('aria-hidden',s===0);
+    title.textContent=S.t;line.textContent=S.l;hint.textContent=S.h;tag.textContent=S.g;tag.hidden=(s===0);
+    knob.style.left=(s===0?6:maxLeft())+'px';
+    track.setAttribute('aria-valuenow',s);track.setAttribute('aria-valuetext',S.v);
+    pair.classList.toggle('on',s===1);
+    bn.setAttribute('aria-pressed',s===0);bf.setAttribute('aria-pressed',s===1);
+  }
+  var drag=null;
+  track.addEventListener('pointerdown',function(e){
+    drag={x:e.clientX,start:knob.offsetLeft};track.setPointerCapture(e.pointerId);track.classList.add('dragging');});
+  track.addEventListener('pointermove',function(e){
+    if(!drag)return;var x=Math.max(6,Math.min(maxLeft(),drag.start+e.clientX-drag.x));knob.style.left=x+'px';
+    var f=(x-6)/(maxLeft()-6);near.style.transition=far.style.transition='none';far.classList.remove('off');near.classList.remove('off');far.style.opacity=f;near.style.opacity=1-f;});
+  function end(e){
+    if(!drag)return;var moved=Math.abs(e.clientX-drag.x);track.classList.remove('dragging');near.style.transition=far.style.transition='';
+    var mid=(6+maxLeft())/2;
+    if(moved<6){set(state===0?1:0);}else{set(knob.offsetLeft>mid?1:0);}
+    drag=null;}
+  track.addEventListener('pointerup',end);track.addEventListener('pointercancel',end);
+  track.addEventListener('keydown',function(e){
+    if(['ArrowRight','ArrowUp','End'].indexOf(e.key)>-1){set(1);e.preventDefault();}
+    if(['ArrowLeft','ArrowDown','Home'].indexOf(e.key)>-1){set(0);e.preventDefault();}
+    if(e.key===' '||e.key==='Enter'){set(state===0?1:0);e.preventDefault();}});
+  bn.addEventListener('click',function(){set(0);});
+  bf.addEventListener('click',function(){set(1);});
+  addEventListener('resize',function(){set(state);});
+  var share=document.getElementById('share');
+  share.addEventListener('click',function(){
+    var data={title:'Closer: the selfie effect',text:'Same face. About 30% wider nose at 12 inches.',url:location.href};
+    if(navigator.share){navigator.share(data).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(data.text+' '+location.href).then(function(){share.textContent='Link copied';setTimeout(function(){share.textContent='Send before a selfie';},2000);});}
+  });
+  set(0);
+})();
+</script>
+</body>
+</html>

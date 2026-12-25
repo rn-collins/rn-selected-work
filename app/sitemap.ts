@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${base}/ideas`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/explore`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${base}/interactives/closer`, changeFrequency: "monthly", priority: 0.6 },
     { url: base, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/about`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/archive`, changeFrequency: "weekly", priority: 0.6 },

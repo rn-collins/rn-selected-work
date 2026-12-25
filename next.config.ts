@@ -42,6 +42,11 @@ const nextConfig: NextConfig = {
     process.env.NODE_ENV === "production"
       ? { cpus: 1, staticGenerationMaxConcurrency: 1 }
       : {},
+  // Closer (Dec 25, 2026): a one-drag game, a static page in public/interactives/closer/. It sits outside the
+  // release-gated /interactives/[slug]/[...path] route; public files are served before that route.
+  async rewrites() {
+    return { beforeFiles: [{ source: "/interactives/closer", destination: "/interactives/closer/index.html" }], afterFiles: [], fallback: [] };
+  },
   async redirects() {
     return [...nsagModuleRedirects, ...aanSourcesRedirects];
   },
