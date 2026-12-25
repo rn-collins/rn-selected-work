@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -17143,7 +17143,7 @@
   },
   {
    "slug": "ddwbs02",
-   "date": "2026-12-25",
+   "date": "2027-01-14",
    "id": "DDWBS02",
    "title": "Noticed But Not Seen: 500 paper moths, and why real moths circle a lamp",
    "origin": {
@@ -17200,7 +17200,7 @@
     {
      "where": "Slide 5",
      "what": "Fabian et al. (2024), Figure 2a, bottom row: top-down lab flight tracks of yellow underwing moths (Noctua sp., 123 tracks) and Lorquin's atlas moths (A. lorquinii, 63 tracks) around a central light source",
-     "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 2a, CC BY",
+     "credit": "Fabian et al. (2024), Nature Communications, cropped from Fig. 2a, label added, CC BY",
      "url": "https://doi.org/10.1038/s41467-024-44785-3",
      "card": false
     },
@@ -27778,7 +27778,7 @@
     },
     "claims": [
      {
-      "claim": "No trial has yet changed only the room; a 2021 pilot changed only the music, in 10 people.",
+      "claim": "Only a few small trials have changed one part of a session (Greenway et al., 2026; Heinzerling et al., 2023).",
       "source": "Rowe, T., Hurzeler, T., Towers, E., Louie, E., & Morley, K. (2026). Psychedelic therapy and the role of music: A scoping review of quantitative evidence on subjective and objective outcomes. Brain and Behavior, 16(6), e71533. https://doi.org/10.1002/brb3.71533",
       "where": "Table of included studies: Strickland et al. (2021), open-label feasibility trial, N = 10, music genre changed (Western classical vs overtone); 'no room-only trial' rests on the long form's Europe PMC and ClinicalTrials.gov searches, Nov 20, 2026",
       "study": "scoping review, 19 papers"
@@ -46543,9 +46543,9 @@
     },
     {
      "where": "Slide 8",
-     "what": "ECG trace of an acute anterior myocardial infarction, a heart attack, N0009629 (Wellcome Collection)",
-     "credit": "Wellcome Collection (CC BY 4.0)",
-     "url": "https://wellcomecollection.org/works/jd5bm5pk",
+     "what": "Dot-and-whisker chart made for this post: rate ratios with 95% confidence intervals for the week after the spring clock change against control weeks, England 2008 to 2019 (de Lange et al., 2025, BMJ, Fig. 2 values and text): heart and vessel events 1.02 (1.005 to 1.030), depression 1.00 (0.98 to 1.01), sleep disorders 1.00 (0.96 to 1.03), road traffic injuries 0.99 (0.95 to 1.04)",
+     "credit": "Chart: Ask a Neuroscientist, from de Lange et al. (2025) data",
+     "url": "https://doi.org/10.1136/bmj-2025-085962",
      "card": false
     },
     {
@@ -47548,7 +47548,7 @@
     },
     {
      "where": "Story 1",
-     "what": "Question frame made for this post: what does an Anglo-Saxon hemp remedy treat, labour pain or sore breasts?",
+     "what": "Question frame made for this post: what does an Anglo-Saxon hemp remedy treat, labor pain or sore breasts?",
      "credit": "RN Collins, The Polymath (2026)",
      "url": "https://polymath-rn-collins.beehiiv.com/p/the-midwife-who-was-not-there",
      "card": false
@@ -49122,9 +49122,9 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Jiang and Mahroo (2022), Fig 1A: a human subject's recovery of sensitivity in the dark after bleaches of about 0.5%, 20% and 100%, log threshold elevation against 30 minutes in the dark",
-     "credit": "Cropped from Jiang and Mahroo (2022), Journal of Physiology, Fig 1A, CC BY",
-     "url": "https://doi.org/10.1113/JP283105",
+     "what": "Rhodopsin, the dim-light pigment of rod cells: a render made for this post from PDB 3C9L (ground-state bovine rhodopsin, hexagonal crystal form, 2.65 Å; Stenkamp, 2008, Acta Cryst D 64:902-904), protein as teal ribbons, retinal as amber spheres",
+     "credit": "Rendered for this post from PDB 3C9L (CC0), Stenkamp (2008)",
+     "url": "https://www.rcsb.org/structure/3C9L",
      "card": false
     },
     {
@@ -49963,7 +49963,7 @@
      "where": "Slide 2",
      "what": "Diagram made for this post: a receptor family found in 2000, dozens of members (40 to 80) in people and rodents, in taste buds on the tongue and roof of the mouth, by two research teams (Adler et al., 2000)",
      "credit": "Adler et al. (2000), Cell 100: 693-702",
-     "url": "https://doi.org/10.1016/S0092-8674(00)80706-0",
+     "url": "https://doi.org/10.1016/S0092-8674%2800%2980705-9",
      "card": false
     },
     {
@@ -50162,6 +50162,10 @@
     {
      "label": "Campbell, M. W., & de Waal, F. B. M. (2011). Ingroup-outgroup bias in contagious yawning by chimpanzees supports link to empathy. PLoS ONE, 6(4), e18283 (Emory Living Links PDF, CC BY).",
      "url": "https://www.emory.edu/LIVING_LINKS/publications/articles/Campbell_deWaal_2011.pdf"
+    },
+    {
+     "label": "Franzen, A., Mader, S., & Winter, F. (2018). Contagious yawning, empathy, and their relation to prosocial behavior. Journal of Experimental Psychology: General, 147(12), 1950-1958 (abstract only)",
+     "url": "https://doi.org/10.1037/xge0000422"
     }
    ],
    "other": [
@@ -50360,7 +50364,7 @@
     },
     {
      "where": "Slide 6",
-     "what": "Timeline made for this post: three guesses, 1881 a desert shrub via Iran (Roth, Ephedra), 1891 something in the night sky (Hillebrandt, the moon), 1968 a red-capped mushroom (Wasson, fly agaric), as The Polymath traces them",
+     "what": "Timeline made for this post: three guesses, 1881 a leafless milkweed (Roth, Sarcostemma), 1891 something in the night sky (Hillebrandt, the moon), 1968 a red-capped mushroom (Wasson, fly agaric), as The Polymath traces them",
      "credit": "RN Collins, The Soma That No One Drinks, The Polymath (2026)",
      "url": "https://polymath-rn-collins.beehiiv.com/p/the-soma-that-no-one-drinks",
      "card": false
@@ -50395,7 +50399,7 @@
     },
     {
      "where": "Story 3",
-     "what": "Timeline made for this post: three guesses, 1881 a desert shrub via Iran (Roth, Ephedra), 1891 something in the night sky (Hillebrandt, the moon), 1968 a red-capped mushroom (Wasson, fly agaric), as The Polymath traces them",
+     "what": "Timeline made for this post: three guesses, 1881 a leafless milkweed (Roth, Sarcostemma), 1891 something in the night sky (Hillebrandt, the moon), 1968 a red-capped mushroom (Wasson, fly agaric), as The Polymath traces them",
      "credit": "RN Collins, The Soma That No One Drinks, The Polymath (2026)",
      "url": "https://polymath-rn-collins.beehiiv.com/p/the-soma-that-no-one-drinks",
      "card": false
@@ -50427,10 +50431,6 @@
     {
      "label": "Shergill, Bays, Frith and Wolpert (2003), Two eyes for an eye: the neuroscience of force escalation, Science 301:187 (Wolpert lab PDF)",
      "url": "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/SheBayFri03.pdf"
-    },
-    {
-     "label": "UCL News (July 2003), Playground fights are wired in brain, say UCL scientists",
-     "url": "https://www.ucl.ac.uk/news/2003/jul/playground-fights-are-wired-brain-say-ucl-scientists"
     },
     {
      "label": "Blakemore, Smith, Steel, Johnstone and Frith (2000), Psychological Medicine 30(5):1131-1139 (UCL Discovery record and PDF)",
@@ -51145,7 +51145,7 @@
      "url": "https://sacred-texts.com/afr/tpk/tpk05.htm"
     },
     {
-     "label": "Fitz Balintine Pettersburg, The Royal Parchment Scroll of Black Supremacy, ch. 3, \"The Healing Plough of Creation\" (Internet Sacred Text Archive).",
+     "label": "Fitz Balintine Pettersburgh, The Royal Parchment Scroll of Black Supremacy, ch. 3, \"The Healing Plough of Creation\" (Internet Sacred Text Archive).",
      "url": "https://sacred-texts.com/afr/rps/rps05.htm"
     },
     {
@@ -51239,15 +51239,15 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Unwin, Powell and Jones (2022), Fig 2: the multi-sensory room used in the study, with (a) a touch, sound and light board, (b) a bubble tube, (c) a pin spot for a mirror ball, (d) coloured lights and (e) fibre optics",
-     "credit": "Unwin, Powell and Jones (2022), Autism, Fig 2, CC BY",
+     "what": "Chart drawn to scale from zero from Unwin, Powell and Jones (2022): mean off-task rating 1.88 when the equipment changed for the child versus 1.27 when the child controlled it (higher rating = less attention), 41 autistic children",
+     "credit": "Chart: Ask a Neuroscientist, from Unwin, Powell and Jones (2022) data",
      "url": "https://doi.org/10.1177/13623613211050176",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "Chart drawn to scale for this post from Unwin, Powell and Jones (2022), Autism 26(6):1379-1394: 41 dots, one per autistic child aged 4 to 12, 8 of them female",
-     "credit": "Unwin, Powell and Jones (2022), Autism 26(6):1379-1394, chart drawn for this post",
+     "credit": "Chart: Ask a Neuroscientist, from Unwin, Powell and Jones (2022) data",
      "url": "https://doi.org/10.1177/13623613211050176",
      "card": false
     },
@@ -51260,34 +51260,27 @@
     },
     {
      "where": "Slide 4",
-     "what": "Chart drawn to scale from Unwin, Powell and Jones (2022): mean off-task attention rating 1.88 when the equipment changed without the child versus 1.27 when the child controlled it (higher score = less attention), 41 autistic children",
-     "credit": "Unwin, Powell and Jones (2022), Autism 26(6): 1379-1394",
-     "url": "https://doi.org/10.1177/13623613211050176",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
      "what": "Unwin, Powell and Jones (2022), Fig 3: mean frequency and mean total duration of repetitive motor behaviours in the Active-Change and Passive-Change conditions; both lower with control",
      "credit": "Unwin, Powell and Jones (2022), Autism, Fig 3, CC BY",
      "url": "https://doi.org/10.1177/13623613211050176",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Unwin, Powell and Jones (2022): 'Social behaviour, anxiety, positive affect and arousal were not significantly affected by condition.'",
      "credit": "Text: Unwin, Powell and Jones (2022), Autism, CC BY",
      "url": "https://doi.org/10.1177/13623613211050176",
      "card": false
     },
     {
-     "where": "Slide 7",
+     "where": "Slide 6",
      "what": "Unwin KL et al. (2024), Figure 2b.: (b) Mean overall duration of visits to each piece of equipment in the MSE during the five-minute free play session. (Autism : the international journal of research and practice)",
      "credit": "Unwin KL et al. (2024), Autism : the international journal of research and practice, Figure 2b. (CC BY)",
      "url": "https://doi.org/10.1177/13623613231180266",
      "card": false
     },
     {
-     "where": "Slide 8",
+     "where": "Slide 7",
      "what": "Unwin et al. (2024): 'Our findings show that the multi-sensory environment equipment preferences of autistic children are related to individual differences in sensory behaviours and non-verbal ability.'",
      "credit": "Text: Unwin et al. (2024), Autism, CC BY",
      "url": "https://doi.org/10.1177/13623613231180266",
@@ -51570,7 +51563,7 @@
      "where": "Slide 1",
      "what": "O'Shaughnessy's Calcutta printing (1839), p. 28, scanned page, showing the heading 'Use in Tetanus' and his opening claim that the results warrant 'regarding the powers of the remedy as satisfactorily and incontrovert[ibly established]', the claim the post weighs against one uncontrolled case; no dose shown",
      "credit": "O'Shaughnessy, On the Preparations of the Indian Hemp, or Gunjah (Calcutta, 1839), Wellcome Collection (public domain)",
-     "url": "https://wellcomecollection.org/works/b29342648",
+     "url": "https://wellcomecollection.org/works/yuwk7u76",
      "card": false
     },
     {
@@ -51852,13 +51845,6 @@
      "card": false
     },
     {
-     "where": "Slide 6",
-     "what": "Mallory and Keehn (2021): 'For example, Kinnealey et al. (78) found that implementation of sound absorbing walls led to an increase in students with ASD initiating social interactions with their peers.'",
-     "credit": "Text: Mallory and Keehn (2021), Frontiers in Psychiatry, CC BY",
-     "url": "https://doi.org/10.3389/fpsyt.2021.695825",
-     "card": false
-    },
-    {
      "where": "Story 1",
      "what": "Illustration made for this post (not data): the route from a dense hemp field to a tactile material lab to a soft sensory refuge",
      "credit": "DDW 2026 listing, FROM FIELD TO REFUGE",
@@ -52033,22 +52019,22 @@
     },
     {
      "where": "Slide 2",
-     "what": "DDW 2025 press kit image by Start a Food Story & Foodsafari: the project image, 'The Hidden Taste Trail' over a pink-lit growing hall, with the Foodsafari and Start a Food Story logos",
-     "credit": "Start a Food Story & Foodsafari, Dutch Design Week 2025 press kit",
+     "what": "DDW 2025 press kit image, credited Foodsafari: the project image, 'The Hidden Taste Trail' over a pink-lit growing hall, with the Foodsafari and Start a Food Story logos",
+     "credit": "Foodsafari, Dutch Design Week 2025 press kit",
      "url": "https://ddw.nl/en/programme/archive/2025/the-hidden-taste-trail-1",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "DDW 2025 press kit image by Start a Food Story & Foodsafari: Lydia Sijbers presenting beside a screen of survey results on what motivates food choices",
-     "credit": "Start a Food Story & Foodsafari, Dutch Design Week 2025 press kit",
+     "what": "DDW 2025 press kit image, credited Foodsafari: Lydia Sijbers presenting beside a screen of survey results on what motivates food choices",
+     "credit": "Foodsafari, Dutch Design Week 2025 press kit",
      "url": "https://ddw.nl/en/programme/archive/2025/the-hidden-taste-trail-1",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "DDW 2025 press kit image by Start a Food Story & Foodsafari: Kim de Smit pointing out a spot to a group on a street tour",
-     "credit": "Start a Food Story & Foodsafari, Dutch Design Week 2025 press kit",
+     "what": "DDW 2025 press kit image, credited Foodsafari: Kim de Smit pointing out a spot to a group on a street tour",
+     "credit": "Foodsafari, Dutch Design Week 2025 press kit",
      "url": "https://ddw.nl/en/programme/archive/2025/the-hidden-taste-trail-1",
      "card": false
     },
@@ -52082,8 +52068,8 @@
     },
     {
      "where": "Story 3",
-     "what": "DDW 2025 press kit image by Start a Food Story & Foodsafari: Kim de Smit pointing out a spot to a group on a street tour",
-     "credit": "Start a Food Story & Foodsafari, Dutch Design Week 2025 press kit",
+     "what": "DDW 2025 press kit image, credited Start a Food Story: Mary van Hoek-Hendriks speaking at The Hidden Taste Trail (cropped above the kit's logo band)",
+     "credit": "Start a Food Story, Dutch Design Week 2025 press kit",
      "url": "https://ddw.nl/en/programme/archive/2025/the-hidden-taste-trail-1",
      "card": false
     }
@@ -82309,6 +82295,10 @@
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
    "research": [
+    {
+     "label": "Yano JM, Yu K, Donaldson GP, Shastri GG, Ann P, Ma L, Nagler CR, Ismagilov RF, Mazmanian SK, Hsiao EY (2015), Indigenous bacteria from the gut microbiota regulate host serotonin biosynthesis, Cell 161(2):264-276",
+     "url": "https://doi.org/10.1016/j.cell.2015.02.047"
+    },
     {
      "label": "Terry N, Margolis KG (2017), Serotonergic mechanisms regulating the GI tract: experimental evidence and therapeutic relevance, Handbook of Experimental Pharmacology 239:319-342",
      "url": "https://doi.org/10.1007/164_2016_103"
@@ -116075,6 +116065,10 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
+     "label": "Fitzgerald, K. N., Hodges, R., Hanes, D., Stack, E., Cheishvili, D., Szyf, M., Henkel, J., Twedt, M. W., Giannopoulou, D., Herdell, J., Logan, S., & Bradley, R. (2021). Potential reversal of epigenetic age using a diet and lifestyle intervention: A pilot randomized clinical trial. Aging, 13(7), 9419-9432 (CC BY 3.0)",
+     "url": "https://doi.org/10.18632/aging.202913"
+    },
+    {
      "label": "Fitzgerald, K. N., et al. (2022). Correction for: Potential reversal of epigenetic age using a diet and lifestyle intervention: A pilot randomized clinical trial. Aging, 14(14), 5959 (CC BY 3.0)",
      "url": "https://doi.org/10.18632/aging.204197"
     },
@@ -133653,6 +133647,135 @@
    }
   },
   {
+   "slug": "gift-ears",
+   "date": "2027-02-15",
+   "time": "10:30 HST",
+   "id": "GIFT-EARS",
+   "title": "Dancing all day? What earplugs did for your ears",
+   "origin": null,
+   "series": "Ask a Neuroscientist",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Ramakers, G. G. J., Kraaijenga, V. J. C., Cattani, G., van Zanten, G. A., & Grolman, W. (2016). Effectiveness of earplugs in preventing recreational noise-induced hearing loss: a randomized clinical trial. JAMA Otolaryngology–Head & Neck Surgery, 142(6), 551-558",
+     "url": "https://doi.org/10.1001/jamaoto.2016.0225"
+    }
+   ],
+   "other": [],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Bar chart drawn to scale made for this post: share of ears with a hearing drop of 10 dB or more at 3 and 4 kHz, tested about half an hour after leaving",
+     "credit": "Chart: Ask a Neuroscientist, Ramakers 2016",
+     "url": "https://xsuzoma3b5dwvut1.public.blob.vercel-storage.com/media/review/2027-02-15-GIFT-EARS-slide-01-r1224e-M9xQzQRXBnbgXlOBbEkoGWv9RbCwyy.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bar chart made for this post: share of each group that spent 75% or more of the visit at the stages",
+     "credit": "Chart: Ask a Neuroscientist, Ramakers 2016",
+     "url": "https://xsuzoma3b5dwvut1.public.blob.vercel-storage.com/media/review/2027-02-15-GIFT-EARS-slide-02-r1224d-1rd4FaqUohm6D98VPEI79HBgviod03.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Bar chart made for this post: average hearing lost at 4 kHz, by ear and group",
+     "credit": "Chart: Ask a Neuroscientist, Ramakers 2016",
+     "url": "https://xsuzoma3b5dwvut1.public.blob.vercel-storage.com/media/review/2027-02-15-GIFT-EARS-slide-03-r1224d-kISa9JFZfBIBbIw2epqR6zaqlqkfBt.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Bar chart made for this post: new ear ringing and felt hearing loss, by group",
+     "credit": "Chart: Ask a Neuroscientist, Ramakers 2016",
+     "url": "https://xsuzoma3b5dwvut1.public.blob.vercel-storage.com/media/review/2027-02-15-GIFT-EARS-slide-04-r1224d-o1L4Ji0WJuVNp0savKTen3vLPuLszH.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Bar chart made for this post: drop in the inner ear's echo (DPOAE), 2 to 8 kHz",
+     "credit": "Chart: Ask a Neuroscientist, Ramakers 2016",
+     "url": "https://xsuzoma3b5dwvut1.public.blob.vercel-storage.com/media/review/2027-02-15-GIFT-EARS-slide-05-r1224e-zEOk3jSsriWPH0DnPXldhnF7rPQMLo.jpg",
+     "card": false
+    }
+   ],
+   "how_sure": "It's a randomized trial, but one festival, 51 adults and short-term results only. The earplugs were provided by their maker.",
+   "extra": {
+    "last_checked": "2026-12-24",
+    "start_here": {
+     "summary": [
+      "In a 2015 trial at an Amsterdam festival, 51 adults were randomly given earplugs or not, and stayed about 4.5 hours at about 100 dBA.",
+      "Tested about half an hour after leaving (29 minutes on average), 8% of ears with earplugs had a hearing drop, vs 42% without.",
+      "New ear ringing: 12% vs 40%. And the earplug group spent more of the day at the stages."
+     ],
+     "how_sure": "moderate",
+     "how_sure_note": "It's a randomized trial, but one festival, 51 adults and short-term results only. The earplugs were provided by their maker.",
+     "reading_minutes": 3
+    },
+    "claims": [
+     {
+      "claim": "51 adults at an Amsterdam outdoor festival were randomly split: 25 got earplugs, 26 didn't.",
+      "source": "Ramakers et al. 2016",
+      "where": "Methods",
+      "study": "randomized trial, single-blind"
+     },
+     {
+      "claim": "They stayed about 4.5 hours, at a time-averaged level of about 100 dBA.",
+      "source": "Ramakers et al. 2016",
+      "where": "Methods, Results",
+      "study": "randomized trial"
+     },
+     {
+      "claim": "A hearing drop of 10 dB or more at 3 and 4 kHz: 22 of 52 ears (42%) without earplugs, 4 of 50 (8%) with.",
+      "source": "Ramakers et al. 2016",
+      "where": "Abstract",
+      "study": "randomized trial"
+     },
+     {
+      "claim": "Hearing was tested on average 29 minutes after leaving.",
+      "source": "Ramakers et al. 2016",
+      "where": "Results",
+      "study": "randomized trial"
+     },
+     {
+      "claim": "48% of the earplug group vs 27% without spent 75% or more of the visit at the stages.",
+      "source": "Ramakers et al. 2016",
+      "where": "Table 1",
+      "study": "randomized trial"
+     },
+     {
+      "claim": "At 4 kHz, unprotected ears lost 7.9 dB (right) and 7.1 dB (left); ears with earplugs lost 1.4 and 0.0 dB.",
+      "source": "Ramakers et al. 2016",
+      "where": "Table 2",
+      "study": "randomized trial"
+     },
+     {
+      "claim": "New ear ringing: 40% without earplugs, 12% with. Felt hearing got worse: 58% vs 4%.",
+      "source": "Ramakers et al. 2016",
+      "where": "Abstract, Results",
+      "study": "randomized trial"
+     },
+     {
+      "claim": "The inner ear's echo (DPOAE, 2 to 8 kHz) dropped 2.2 dB without earplugs and 0.6 dB with.",
+      "source": "Ramakers et al. 2016",
+      "where": "Abstract",
+      "study": "randomized trial"
+     },
+     {
+      "claim": "The earplugs were provided by their maker, and only short-term effects were measured.",
+      "source": "Ramakers et al. 2016",
+      "where": "Role of the Funder; Discussion",
+      "study": "randomized trial"
+     }
+    ],
+    "credits": [
+     "Ramakers et al. (2016), JAMA Otolaryngology–Head & Neck Surgery, doi 10.1001/jamaoto.2016.0225",
+     "Charts: Ask a Neuroscientist, from Ramakers et al. (2016) data",
+     "Animation drawn in code; music made in code"
+    ]
+   }
+  },
+  {
    "slug": "p172",
    "date": "2027-02-04",
    "time": "09:00 HST",
@@ -136830,6 +136953,10 @@
     {
      "label": "Boyce, G. R., Gluck-Thaler, E., Slot, J. C., Stajich, J. E., Davis, W. J., James, T. Y., et al. (2019). Psychoactive plant- and mushroom-associated alkaloids from two behavior modifying cicada pathogens. Fungal Ecology, 41, 147-164 (CC BY-NC-ND)",
      "url": "https://doi.org/10.1016/j.funeco.2019.06.002"
+    },
+    {
+     "label": "Meyer, M., & Slot, J. (2023). The evolution and ecology of psilocybin in nature. Fungal Genetics and Biology, 167, 103812 (abstract only: full read before posting; PubMed 37210028; the only open copy found, on SSRN, refused automated access)",
+     "url": "https://doi.org/10.1016/j.fgb.2023.103812"
     }
    ],
    "other": [],
@@ -137357,7 +137484,7 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Unknown maker, De re anatomica libri XV / [Matthaeus Realdus Columbus], accession L0000134",
+     "what": "Unknown maker, De re anatomica libri XV / [Matthaeus Realdus Columbus], accession L0000134, cropped to the engraved title cartouche (595x340+285+55 of the 1154x1670 IIIF original); the dissection scene below it is left out",
      "credit": "Wellcome Collection (public domain)",
      "url": "https://wellcomecollection.org/works/zcjpb265",
      "card": false
@@ -137497,27 +137624,20 @@
     },
     {
      "where": "Slide 3",
-     "what": "Alex Abair, Psilocybe cubensis (Magic Mushroom), observed 2020-05-31, Alachua County, FL, USA, photograph, 2020-05-31, observation 48064219, photo 76243267 (iNaturalist)",
-     "credit": "Alex Abair, iNaturalist observation 48064219 (CC BY 4.0)",
-     "url": "https://www.inaturalist.org/observations/48064219",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "Pleet MM et al. (2023), Fig. 2.: Emotional content of conversations during and after psychedelic experiences ( N = 3386). (Psychedelic medicine (New Rochelle, N.Y.))",
      "credit": "Pleet MM et al. (2023), Psychedelic medicine (New Rochelle, N.Y.), Fig. 2. (CC BY)",
      "url": "https://doi.org/10.1089/psymed.2022.0017",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 4",
      "what": "Bar chart drawn to scale made for this post: pooled standardized mean differences with 95% confidence intervals, peer support versus usual care and versus group CBT",
      "credit": "Pfeiffer et al. (2011), General Hospital Psychiatry",
      "url": "https://doi.org/10.1016/j.genhosppsych.2010.10.002",
      "card": false
     },
     {
-     "where": "Slide 6",
+     "where": "Slide 5",
      "what": "Screenshot of the ClinicalTrials.gov study record NCT07563868, 'Coaching as an Adjunct to Ketamine Therapy for Treatment-Resistant Depression' (Massachusetts General Hospital), showing the title, identifier, sponsor and status box (Recruiting)",
      "credit": "ClinicalTrials.gov, U.S. National Library of Medicine, record NCT07563868",
      "url": "https://clinicaltrials.gov/study/NCT07563868",
@@ -138107,7 +138227,16 @@
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
-   "research": [],
+   "research": [
+    {
+     "label": "Griffiths, R. R., Johnson, M. W., Carducci, M. A., Umbricht, A., Richards, W. A., Richards, B. D., Cosimano, M. P., & Klinedinst, M. A. (2016). Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer: A randomized double-blind trial. Journal of Psychopharmacology, 30(12), 1181-1197 (CC BY 3.0)",
+     "url": "https://doi.org/10.1177/0269881116675513"
+    },
+    {
+     "label": "Ross, S., Bossis, A., Guss, J., Agin-Liebes, G., Malone, T., Cohen, B., Mennenga, S. E., Belser, A., Kalliontzi, K., Babb, J., Su, Z., Corby, P., & Schmidt, B. L. (2016). Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer: A randomized controlled trial. Journal of Psychopharmacology, 30(12), 1165-1180 (CC BY 3.0)",
+     "url": "https://doi.org/10.1177/0269881116675512"
+    }
+   ],
    "other": [],
    "images": [
     {
@@ -140022,8 +140151,20 @@
    "disclaimer": "Education, not medical advice.",
    "research": [
     {
+     "label": "Lima da Cruz, R. V., Leão, R. N., & Moulin, T. C. (2024). Effects of psychedelics on neurogenesis and broader neuroplasticity: A systematic review. Molecular Medicine, 30, 244 (CC BY)",
+     "url": "https://doi.org/10.1186/s10020-024-01013-4"
+    },
+    {
      "label": "Catlow, B. J., Song, S., Paredes, D. A., Kirstein, C. L., & Sanchez-Ramos, J. (2013). Effects of psilocybin on hippocampal neurogenesis and extinction of trace fear conditioning. Experimental Brain Research, 228(4), 481-491 (not read: no legal open copy; cited only as reported by Lima da Cruz et al., 2024)",
      "url": "https://doi.org/10.1007/s00221-013-3579-0"
+    },
+    {
+     "label": "Zhao, X., Du, Y., Yao, Y., Dai, W., Yin, Y., Wang, G., Li, Y., & Zhang, L. (2024). Psilocybin promotes neuroplasticity and induces rapid and sustained antidepressant-like effects in mice. Journal of Psychopharmacology, 38(5), 489-499 (abstract only; the DOI opens SAGE, which returns 403 to automated checks)",
+     "url": "https://doi.org/10.1177/02698811241249436"
+    },
+    {
+     "label": "Ladislavová, L., Kútná, V., Mazochová, K., Šíchová, K., Danda, H., Lhotková, E., Uttl, L., Brejtr, V., Syrová, K., Mazoch, V., Horsley, R., & Páleníček, T. (2026). Chronic psilocin microdosing produces limited behavioral effects and does not enhance neurogenesis in rats. Pharmacology Biochemistry and Behavior, 267, 174231 (abstract only)",
+     "url": "https://doi.org/10.1016/j.pbb.2026.174231"
     }
    ],
    "other": [],
@@ -140303,7 +140444,7 @@
     },
     {
      "label": "US Fish and Wildlife Service. (n.d.). West Indian manatee (Trichechus manatus)",
-     "url": "https://www.fws.gov/species/west-indian-manatee-trichechus-manatus"
+     "url": "https://www.fws.gov/species/manatee-trichechus-manatus"
     },
     {
      "label": "iNaturalist observations 20196612 (Sam Kieschnick), 178439495 (Lucy Keith-Diagne), 333689939 and 335433108 (Melissa Meadows), 297792486 (Eliass Tare); CC BY, research grade, licences read on each photo (Nov 7, 2026)",
@@ -140439,6 +140580,10 @@
     {
      "label": "Collins, K. M., Hounshell, A. G., Kirkpatrick, B., Cook, A., Hubbard, K. A., Tomlinson, M. C., & Stumpf, R. P. (2026). Predicting Karenia brevis induced respiratory irritation at individual southwest Florida beaches using cell abundances plus wind direction and speed. GeoHealth, 10(4), e2025GH001664 (CC BY 4.0)",
      "url": "https://doi.org/10.1029/2025GH001664"
+    },
+    {
+     "label": "Stumpf, R. P., Tomlinson, M. C., Calkins, J. A., Kirkpatrick, B., Fisher, K., Nierenberg, K., Currier, R., & Wynne, T. T. (2009). Skill assessment for an operational algal bloom forecast system. Journal of Marine Systems, 76(1-2), 151-161",
+     "url": "https://doi.org/10.1016/j.jmarsys.2008.05.016"
     }
    ],
    "other": [
@@ -140509,8 +140654,8 @@
     {
      "where": "Story 1",
      "what": "Number card made for this post",
-     "credit": "Collins et al. (2026), citing Stumpf et al. (2009)",
-     "url": "https://doi.org/10.1029/2025GH001664",
+     "credit": "Stumpf et al. (2009), Table 8",
+     "url": "https://doi.org/10.1016/j.jmarsys.2008.05.016",
      "card": true
     },
     {
@@ -140746,7 +140891,7 @@
     {
      "where": "Slide 2",
      "what": "Chart drawn to scale for this post: illnesses counted at each FDA update, Jun 7 to Oct 31, 2024, the page's own as-of dates and totals",
-     "credit": "Chart: AaN, from FDA (2024a) investigation page data",
+     "credit": "Chart: Ask a Neuroscientist, from FDA (2024a) investigation page data",
      "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-diamond-shruumz-brand-chocolate-bars-cones-gummies-june-2024",
      "card": false
     },
@@ -140760,7 +140905,7 @@
     {
      "where": "Slide 4",
      "what": "Bar chart drawn to scale for this post: FDA's 54 samples, the number in which each compound was found",
-     "credit": "Chart: AaN, from FDA (2024a) sample results data",
+     "credit": "Chart: Ask a Neuroscientist, from FDA (2024a) sample results data",
      "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-diamond-shruumz-brand-chocolate-bars-cones-gummies-june-2024",
      "card": false
     },
@@ -140774,14 +140919,14 @@
     {
      "where": "Slide 6",
      "what": "Bar chart drawn to scale for this post: outcomes among cases with information, from Table 1",
-     "credit": "Chart: AaN, from Rumph et al. (2026), MMWR, Table 1 data",
+     "credit": "Chart: Ask a Neuroscientist, from Rumph et al. (2026), MMWR, Table 1 data",
      "url": "https://doi.org/10.15585/mmwr.mm7513a2",
      "card": false
     },
     {
      "where": "Slide 7",
      "what": "Bar chart drawn to scale for this post: other shop products tested by researchers, each bar the share of its own set",
-     "credit": "Chart: AaN, from Michienzi et al. (2024), MMWR, and van Breemen et al. (2025), JAMA Netw Open data",
+     "credit": "Chart: Ask a Neuroscientist, from Michienzi et al. (2024), MMWR, and van Breemen et al. (2025), JAMA Netw Open data",
      "url": "https://doi.org/10.1001/jamanetworkopen.2025.31345",
      "card": false
     },
@@ -140945,7 +141090,12 @@
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
-   "research": [],
+   "research": [
+    {
+     "label": "Nardou, R., Sawyer, E., Song, Y. J., Wilkinson, M., Padovan-Hernandez, Y., de Deus, J. L., Wright, N., Lama, C., Faltin, S., Goff, L. A., Stein-O'Brien, G. L., & Dolen, G. (2023). Psychedelics reopen the social reward learning critical period. Nature, 618(7966), 790-798 (CC BY 4.0)",
+     "url": "https://doi.org/10.1038/s41586-023-06204-3"
+    }
+   ],
    "other": [],
    "images": [
     {
@@ -141639,8 +141789,8 @@
    ],
    "other": [
     {
-     "label": "JiTiBa. (2026). Technology [Company web page]. Retrieved Nov 8, 2026",
-     "url": "https://jitiba.tech/technology/"
+     "label": "JiTiBa. (2026). The algae pearl [Company web page]. Retrieved Dec 24, 2026",
+     "url": "https://jitiba.com/technology"
     },
     {
      "label": "NL Platform. (n.d.). How algae pearls remove pollution from water. Retrieved Nov 8, 2026",
@@ -141736,7 +141886,7 @@
      "url": "https://doi.org/10.1007/s00709-020-01579-w"
     },
     {
-     "label": "Pachú, J. K. S., Macedo, F. C. O., Malaquias, J. B., Ramalho, F. S., Oliveira, R. F., Godoy, W. A. C., & Salustino, A. S. (2023). Electrical signalling and plant response to herbivory: A short review. Plant Signaling & Behavior, 18(1), 2277578 (CC BY 4.0)",
+     "label": "Pachú, J. K. S., Macedo, F. C. O., Malaquias, J. B., Ramalho, F. S., Oliveira, R. F., Godoy, W. A. C., & Salustino, A. S. (2023). Electrical signaling and plant response to herbivory: A short review. Plant Signaling & Behavior, 18(1), 2277578 (CC BY 4.0)",
      "url": "https://doi.org/10.1080/15592324.2023.2277578"
     }
    ],
@@ -142065,11 +142215,11 @@
    "series": "Ask a Neuroscientist",
    "research": [
     {
-     "label": "Reid, C. R. (2023). Thoughts from the forest floor: A review of cognition in the slime mould Physarum polycephalum. Animal Cognition, 26(6), 1783-1797 (CC BY 4.0)",
+     "label": "Reid, C. R. (2023). Thoughts from the forest floor: A review of cognition in the slime mold Physarum polycephalum. Animal Cognition, 26(6), 1783-1797 (CC BY 4.0)",
      "url": "https://doi.org/10.1007/s10071-023-01782-1"
     },
     {
-     "label": "Kay, R., Mattacchione, A., Katrycz, C., & Hatton, B. D. (2022). Stepwise slime mould growth as a template for urban design. Scientific Reports, 12, 1322 (CC BY 4.0)",
+     "label": "Kay, R., Mattacchione, A., Katrycz, C., & Hatton, B. D. (2022). Stepwise slime mold growth as a template for urban design. Scientific Reports, 12, 1322 (CC BY 4.0)",
      "url": "https://doi.org/10.1038/s41598-022-05439-w"
     }
    ],
@@ -142172,12 +142322,52 @@
     {
      "label": "Buffi, M., Kelliher, J. M., Robinson, A. J., Gonzalez, D., Cailleau, G., Macalindong, J. A., Frau, E., Schintke, S., Chain, P. S. G., Stanley, C. E., Künzler, M., Bindschedler, S., & Junier, P. (2025). Electrical signaling in fungi: Past and present challenges. FEMS Microbiology Reviews, 49, fuaf009 (CC BY-NC-ND 4.0)",
      "url": "https://doi.org/10.1093/femsre/fuaf009"
+    },
+    {
+     "label": "Buffi, M., Giangaspero, S., Foiada, V., Puthod, L., Cailleau, G., Robinson, A. J., Kelliher, J. M., Chain, P. S. G., Oberson, D., Künzler, M., Bindschedler, S., Pirrami, L., & Junier, P. (2025b). Detection of electrical signals in fungal mycelia in response to external stimuli. iScience",
+     "url": "https://doi.org/10.1016/j.isci.2025.113484"
+    },
+    {
+     "label": "Ablonczy, M., Patranabish, S., Schyck, S., Sharma, S., Aydoğmus-Sasse, H., Giagka, V., Boutry, C., & Masania, K. (2026). Microelectrode array measurements of fungal mycelium reveal growth-associated electrical activity. MRS Communications, 16(5), 1481-1491",
+     "url": "https://doi.org/10.1557/s43579-026-01041-7"
+    },
+    {
+     "label": "Adamatzky, A. (2026). Propagation of electrical spike trains in substrates colonised by oyster fungi. Scientific Reports, 16, 16332",
+     "url": "https://doi.org/10.1038/s41598-026-47035-2"
+    },
+    {
+     "label": "Adamatzky, A., & Gandia, A. (2022). Fungi anaesthesia. Scientific Reports, 12, 340",
+     "url": "https://doi.org/10.1038/s41598-021-04172-0"
+    },
+    {
+     "label": "Adamatzky, A., Schunselaar, E., Wösten, H. A. B., & Ayres, P. (2023). Multiscalar electrical spiking in Schizophyllum commune. Scientific Reports, 13, 12808",
+     "url": "https://doi.org/10.1038/s41598-023-40163-z"
+    },
+    {
+     "label": "Blatt, M. R., Pullum, G. K., Draguhn, A., Bowman, B. J., Robinson, D. G., & Taiz, L. (2024). Does electrical activity in fungi function as a language? Fungal Ecology, 68, 101326",
+     "url": "https://doi.org/10.1016/j.funeco.2023.101326"
+    },
+    {
+     "label": "Fukasawa, Y., Akai, D., Takehi, T., Takahashi, D., & Osada, Y. (2026). Electrical information flows across the sporocarps of two ectomycorrhizal fungi in the field. Scientific Reports, 16, 12397",
+     "url": "https://doi.org/10.1038/s41598-026-42673-y"
+    },
+    {
+     "label": "Phillips, N., Gandia, A., & Adamatzky, A. (2023). Electrical response of fungi to changing moisture content. Fungal Biology and Biotechnology, 10, 8",
+     "url": "https://doi.org/10.1186/s40694-023-00155-0"
+    },
+    {
+     "label": "Slayman, C. L., Long, W. S., & Gradmann, D. (1976). \"Action potentials\" in Neurospora crassa, a mycelial fungus. Biochimica et Biophysica Acta, 426(4), 732-744",
+     "url": "https://doi.org/10.1016/0005-2736%2876%2990138-3"
     }
    ],
    "other": [
     {
      "label": "Bionic and the Wires (n.d.). Bionic and the Wires, artists' website",
      "url": "https://bionicandthewires.com/"
+    },
+    {
+     "label": "Psychedelics Design (2026). Bionic and the Wires: Winner, Best in Class, Audio and Music",
+     "url": "https://www.psychedelics.design/award-winners/winner26-bionic-and-the-wires"
     }
    ],
    "images": [
@@ -142426,14 +142616,14 @@
     {
      "where": "Slide 1",
      "what": "DDW press kit photo of the Entangled Bodies cabinet on twisted steel legs",
-     "credit": "Elena Nechaeva (DDW press kit, Dutch Design Week)",
+     "credit": "Photo: Elena Nechaeva / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2026/entangled-bodies",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "DDW press kit photo of the cabinet's steel box with branching rods welded across it",
-     "credit": "Elena Nechaeva (DDW press kit, Dutch Design Week)",
+     "credit": "Photo: Elena Nechaeva / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2026/entangled-bodies",
      "card": false
     },
@@ -142461,7 +142651,7 @@
     {
      "where": "Slide 6",
      "what": "DDW press kit photo of steel rods coiled around the lamp's polished steel tube",
-     "credit": "Elena Nechaeva (DDW press kit, Dutch Design Week)",
+     "credit": "Photo: Elena Nechaeva / Dutch Design Week",
      "url": "https://ddw.nl/en/programme/archive/2026/entangled-bodies",
      "card": false
     },
@@ -145391,6 +145581,10 @@
     {
      "label": "Meadow, J. F., Altrichter, A. E., Bateman, A. C., Stenson, J., Brown, G. Z., Green, J. L., & Bohannan, B. J. M. (2015). Humans differ in their personal microbial cloud. PeerJ, 3, e1258 (CC BY 4.0)",
      "url": "https://doi.org/10.7717/peerj.1258"
+    },
+    {
+     "label": "Lunau, K., Camargo, M. G. G., & Ren, Z.-X. (2025). Bees, flowers and UV. Plant Biology, 27, 948 to 961 (CC BY 4.0)",
+     "url": "https://doi.org/10.1111/plb.70050"
     }
    ],
    "other": [
