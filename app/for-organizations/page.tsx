@@ -3,7 +3,6 @@ import Link from "next/link";
 import { CanonicalPage } from "../../components/canonical-page";
 import { Plaque, RecFrame, Tape } from "../../components/brand/brand-parts";
 import { pieceCount } from "../../lib/gallery";
-import { liveSiteCount } from "../../lib/live-sites";
 import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
 
 // For organizations, rewritten in RN's voice and rebuilt on the brand layer (RN, Dec 10, 2026: "i hate the for
@@ -130,8 +129,8 @@ export default function Page() {
             </h2>
             <ul className="rb-proof">
               <li>
-                <b>{liveSiteCount}</b>
-                live sites I built, from a law library to a field kit. <Link className="inline" href="/work">See them</Link>
+                <b>48</b>
+                live projects I built, plus 11 in progress (as of Dec 22, 2026), from a law library to a field kit. <Link className="inline" href="/work">See them</Link>
               </li>
               <li>
                 <b>{pieceCount}</b>

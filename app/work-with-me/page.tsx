@@ -5,7 +5,6 @@ import hub from "../../data/links-hub.json";
 import s from "../../components/specimen.module.css";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
 import { outlets, pieceCount, siteAddr, siteHref, sites } from "../../lib/gallery";
-import { liveSiteCount } from "../../lib/live-sites";
 import { journalArticles, journalName } from "../../lib/journal-articles";
 import w from "./wwm.module.css";
 import "../gallery-skin.css";
@@ -44,7 +43,7 @@ const PROCESS = [
   { step: "Brief", what: "We agree what the work is for, who it's for and what counts as done." },
   { step: "Capture with consent", what: "Photo, video and interviews on site. Makers are credited by name, and no visitor is shown as a subject without their consent." },
   { step: "Science check", what: "Every claim is checked against its primary source, and each post carries a public sources page." },
-  { step: "Approval", what: "Work made for your channels: you approve every piece, with two revision rounds. Coverage or sponsorship on my channels: you check the facts and any legal claims about your own product, and every sponsored post is labelled Ad." },
+  { step: "Approval", what: "Work made for your channels: you approve every piece, with two revision rounds. Coverage or sponsorship on my channels: you check the facts and any legal claims about your own product, and every sponsored post is labeled Ad." },
   { step: "Publish", what: "Ready-to-post kits for each platform, scheduled to the plan." },
   { step: "Report", what: "What went out, where, and how it did, with the date of every figure." },
 ];
@@ -63,6 +62,7 @@ export default function WorkWithMePage() {
           <p className={s.label}>Work with me · RN Collins</p>
           <h1 className={s.hero}>Science content and AI help, <em>checked to the source</em>.</h1>
           <p className={s.title}>{hub.title}</p>
+          <p className={s.lede}>I make confusing rules, science and tools easier to understand and use.</p>
           <p className={s.lede}>I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also work as a COO for small businesses and creatives, and help them use AI.</p>
           <div className={w.ctas}>
             <a className={w.cta} href="#contact">Tell me about your project</a>
@@ -75,7 +75,7 @@ export default function WorkWithMePage() {
           <div>
             <p className={s.headline}>What I’ve made so far.</p>
             <ul className={w.proof}>
-              <li><b>{liveSiteCount}</b><span>live sites I built, from law libraries to field kits</span></li>
+              <li><b>48</b><span>live projects I built, plus 11 in progress (as of Dec 22, 2026), from law libraries to field kits</span></li>
               <li><b>{pieceCount}</b><span><a href="/writing">published pieces</a> across magazines and journals</span></li>
               <li><b>{publicCodeCount}</b><span><a href={GITHUB_PROFILE} rel="noopener">public code projects</a> on GitHub</span></li>
             </ul>
