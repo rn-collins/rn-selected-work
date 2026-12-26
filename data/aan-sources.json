@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -17493,7 +17493,7 @@
    "research": [
     {
      "label": "Brewer, J. A., Worhunsky, P. D., Gray, J. R., Tang, Y.-Y., Weber, J., & Kober, H. (2011). Meditation experience is associated with differences in default mode network activity and connectivity. PNAS, 108(50). doi:10.1073/pnas.1112029108",
-     "url": "https://community.cfmhome.org/uploads/default/510/0af2e6a33f4f1c66.pdf"
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3250176/"
     },
     {
      "label": "Lutz, A., Slagter, H. A., Dunne, J. D., & Davidson, R. J. (2008). Attention regulation and monitoring in meditation. Trends in Cognitive Sciences, 12(4), 163 to 169. doi:10.1016/j.tics.2008.01.005",
@@ -17506,10 +17506,6 @@
     {
      "label": "Image record: Bossong et al. (2013), cropped from Fig. 4, CC BY",
      "url": "https://doi.org/10.1371/journal.pone.0070074"
-    },
-    {
-     "label": "Image record: Chart: Ask a Neuroscientist, from Brewer et al. (2011) and Bossong et al. (2013) data (doi 10.1073/pnas.1112029108, from NCBI's record)",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3250176/"
     },
     {
      "label": "Image record: Bossong, Jansma, van Hell, Jager, Kahn, van Ree and Ramsey (2013), PLoS ONE 8(7): e70074, CC BY",
@@ -17546,7 +17542,7 @@
      "url": "https://www.gbif.org/occurrence/2514717536"
     },
     {
-     "label": "Sound, Animated Reel (12:00): Sound: Musopen, Johann Sebastian Bach · Goldberg Variations, BWV 988 · Variation 28 (2012), Internet Archive, Public Domain Mark. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: A Clock in the Kingdom (CC0); Michael Mol (CC BY 3.0 US); Patrick Lauser (CC0).",
+     "label": "Sound, Animated Reel (18:00): Sound: Musopen, Johann Sebastian Bach · Goldberg Variations, BWV 988 · Variation 28 (2012), Internet Archive, Public Domain Mark. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: A Clock in the Kingdom (CC0); Michael Mol (CC BY 3.0 US); Patrick Lauser (CC0).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
     {
@@ -30210,7 +30206,7 @@
    ],
    "other": [
     {
-     "label": "Sound, Animated Reel (12:00): Sound: \"Night Palette\" by Peter Rudenko, Free Music Archive / Internet Archive, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
+     "label": "Sound, Animated Reel (12:00): Sound: \"Night Palette\" by Peter Rudenko, Free Music Archive / Internet Archive, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US); Patrick Lauser (CC0).",
      "url": "https://archive.org/details/15_Etudes-11839"
     },
     {
@@ -30228,57 +30224,22 @@
     },
     {
      "where": "Slide 2",
-     "what": "McEwen (1998), New England Journal of Medicine, his words: 'The price of this accommodation to stress can be allostatic load, which is the wear and tear that results from chronic overactivity or underactivity of allostatic systems.'",
-     "credit": "Text: McEwen (1998), New England Journal of Medicine",
-     "url": "https://doi.org/10.1056/NEJM199801153380307",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Chart drawn to scale for this post: sound peaks as low as 33 dB can trigger arousals in sleep",
-     "credit": "Basner et al. (2014), The Lancet 383",
-     "url": "https://www.veiligheid.nl/sites/default/files/2022-04/Basner_Lancet_-auditory-and-nonauditory-effects-noise-on-health%20%281%29.pdf",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Basner et al. (2014), The Lancet, their words: 'Investigators have repeatedly noted that noise exposure increases systolic and diastolic blood pressure, changes heart rate, and causes the release of stress hormones (including catecholamines and glucocorticoids).'",
-     "credit": "Text: Basner et al. (2014), The Lancet",
-     "url": "https://doi.org/10.1016/S0140-6736(13)61613-X",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
-     "what": "Casey et al. 2017, Environmental Health Perspectives, Figure 2: race/ethnicity, socioeconomic characteristics and modeled nighttime noise in US block groups",
-     "credit": "Casey et al. (2017), Environmental Health Perspectives 125(7):077017, Figure 2 (public domain)",
+     "what": "Dot chart drawn to scale for this post, values labelled: median estimated nighttime noise in US urban block groups, 42.3 dBA where no residents were Black against 46.3 dBA where 75% were, and 44.0 against 46.9 dBA for 0% against 50% of residents below poverty (Casey et al., 2017, modeled estimates)",
+     "credit": "Chart: Ask a Neuroscientist, from Casey et al. (2017) data",
      "url": "https://doi.org/10.1289/EHP898",
      "card": false
     },
     {
-     "where": "Slide 6",
-     "what": "Bar chart drawn to scale for this post, values labelled: mean frustration on a 1 to 20 scale among 48 people answering email in a lab, 4.73 without interruptions, 6.63 interrupted in the same context and 6.48 in a different context (Mark et al., 2008, Table 3)",
+     "where": "Slide 3",
+     "what": "Dot chart drawn to scale for this post, values labelled: mean frustration on a 1 to 20 scale among 48 people answering email in a lab, 4.73 without interruptions, 6.63 interrupted in the same context and 6.48 in a different context (Mark et al., 2008, Table 3)",
      "credit": "Chart: Ask a Neuroscientist, from Mark, Gudith and Klocke (2008) data",
      "url": "https://doi.org/10.1145/1357054.1357072",
      "card": false
     },
     {
-     "where": "Slide 7",
-     "what": "Fishta and Backé (2015), their words: 'For example, the Whitehall II study found a significant relationship between low decision latitude and risk of MI when using expert reporting of the work exposure.'",
-     "credit": "Text: Fishta and Backé (2015), Int Arch Occup Environ Health, CC BY 4.0",
-     "url": "https://doi.org/10.1007/s00420-015-1019-0",
-     "card": false
-    },
-    {
-     "where": "Slide 8",
-     "what": "Seattle Office of Labor Standards, Secure Scheduling fact sheet, as printed: 'Right to Rest between Work Shifts",
-     "credit": "Text: Seattle Office of Labor Standards (2021)",
-     "url": "https://seattle.gov/documents/Departments/LaborStandards/21_0405_Fact%20Sheet_SSO.pdf",
-     "card": false
-    },
-    {
-     "where": "Slide 9",
-     "what": "Casey et al. (2017), Figure 3: modeled nighttime noise (L50, dBA) against the share of Asian, Black, Hispanic and White residents, in metropolitan areas grouped by segregation; model estimates, not measured health",
-     "credit": "Casey et al. (2017), Environmental Health Perspectives, Fig. 3 (public domain)",
+     "where": "Slide 4",
+     "what": "Casey et al. (2017), Figure 3, whole: modeled nighttime noise (L50, dBA) against the share of Asian, Black, Hispanic and White residents, in metropolitan areas grouped by segregation; the most segregated areas (red line) are loudest in every panel",
+     "credit": "Fig. 3 · Casey et al. 2017 · public domain",
      "url": "https://doi.org/10.1289/EHP898",
      "card": false
     },
@@ -30306,7 +30267,7 @@
    ],
    "region": "amygdala",
    "extra": {
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-25",
     "start_here": {
      "summary": [
       "Noise can stir the body even in sleep: a 2014 review says sound peaks as low as 33 dB can speed the heart, move the body or wake a sleeper, and noise raises blood pressure and stress hormones.",
@@ -30337,9 +30298,9 @@
       "study": "narrative review"
      },
      {
-      "claim": "Modeled nighttime noise was higher in census block groups with more nonwhite and lower-SES residents: 46.3 against 42.3 dBA for 75% against 0% Black residents, and 46.9 against 44.0 dBA for 50% against 0% below poverty (urban block groups).",
+      "claim": "Modeled nighttime noise was higher in census block groups with more nonwhite and lower-SES residents: 46.3 against 42.3 dBA for 75% against 0% Black residents, and 46.9 against 44.0 dBA for 50% against 0% below poverty (urban block groups). Block groups with the highest metropolitan area segregation had the highest estimated noise exposures, regardless of racial composition.",
       "source": "Casey, J. A., Morello-Frosch, R., Mennitt, D. J., Fristrup, K., Ogburn, E. L., & James, P. (2017). Race/ethnicity, socioeconomic status, residential segregation, and spatial variation in noise exposure in the contiguous United States. Environmental Health Perspectives, 125(7), 077017 (public domain). doi:10.1289/EHP898. PMC5744659.",
-      "where": "Abstract and Results; Fig. 1 and 2",
+      "where": "Abstract and Results; Fig. 1 and 2; Results on residential segregation",
       "study": "national geospatial model of sound, cross-sectional"
      },
      {
@@ -30566,6 +30527,26 @@
       "term": "Tachycardia",
       "plain": "A fast heart rate, usually defined as more than 100 beats a minute.",
       "source": "master glossary"
+     },
+     {
+      "term": "Cortisol",
+      "plain": "A hormone made by the adrenal glands and released in larger amounts during stress. It helps the body use sugar, protein and fat."
+     },
+     {
+      "term": "Inflammation",
+      "plain": "The body's protective response to injury or infection, which brings redness, swelling, heat and pain."
+     },
+     {
+      "term": "Odds ratio",
+      "plain": "A way of comparing how likely something is in one group, or at one level, with another. An odds ratio of 1 means no difference; above 1 means higher odds. It shows a link, not a cause."
+     },
+     {
+      "term": "Sleep apnea",
+      "plain": "A sleep disorder in which breathing repeatedly stops or becomes very shallow during sleep, which makes sleep less restful."
+     },
+     {
+      "term": "REM sleep",
+      "plain": "The sleep stage with rapid eye movements and the most vivid dreams."
      }
     ],
     "history_culture": [],
@@ -30573,6 +30554,10 @@
      {
       "date": "2026-11-29",
       "change": "Sources page record created with the long form's images. In the long form, a sentence from my essay is now stated directly instead of quoted, and the Bonde et al. (2026) reference now gives the issue as 52(4), as the journal does (it said 52(5)). No claim changed."
+     },
+     {
+      "date": "2026-12-25",
+      "change": "The carousel is now 4 slides (noise in sleep, the neighborhood noise model, interruptions, segregation). The Casey et al. (2017) claim now also gives the paper's segregation result, which slide 4 states: block groups in the most segregated metro areas had the highest estimated noise, whatever their racial makeup. No other claim changed."
      }
     ]
    }
@@ -122991,7 +122976,7 @@
      "url": "https://psychedelics.design/winners-gallery-2026"
     },
     {
-     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Pyotr Ilyich Tchaikovsky · Symphony No. 6 in B minor, Op. 74, \"Pathétique\" · 3. Allegro molto vivace (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
+     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Pyotr Ilyich Tchaikovsky · Symphony No. 6 in B minor, Op. 74, \"Pathétique\" · 3. Allegro molto vivace (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US); Patrick Lauser (CC0).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
     {
@@ -123009,27 +122994,20 @@
     },
     {
      "where": "Slide 2",
-     "what": "Frame 02 of the Sphinx Gate film, Psychedelics Design 2026: the sphinxes behind the 'Seeker' sign at the entrance, one visitor seen from behind, no face shown",
-     "credit": "Film: The Sphinx Gate team, Psychedelics Design 2026",
-     "url": "https://www.psychedelics.design/award-winners/winner26-the-sphinx-gate",
+     "what": "Dot chart drawn to scale on the 1 to 7 rating scale: mean vastness and smaller-self ratings after the awe video and after the neutral video, Study 1, each pair joined by a line, values labelled",
+     "credit": "Chart: Ask a Neuroscientist, from Graziosi et al. (2026) data",
+     "url": "https://doi.org/10.1371/journal.pone.0356728",
      "card": false
     },
     {
      "where": "Slide 3",
-     "what": "Bar chart drawn to scale: mean vastness and smaller-self ratings after the awe video and after the neutral video, Study 1",
+     "what": "Part-of-whole bar drawn to scale from zero: of 33 outcomes tested across six replication studies, 3 held up and 30 did not (Graziosi et al., 2026, General Discussion; Science editing, Dec 25, 2026)",
      "credit": "Chart: Ask a Neuroscientist, from Graziosi et al. (2026) data",
      "url": "https://doi.org/10.1371/journal.pone.0356728",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Bar chart of Study 1: awe measures (left) rise after the awe video; outcome measures (right) stay level across awe, amusement and neutral videos",
-     "credit": "Graziosi et al. (2026), PLOS One, Fig. 1, CC BY",
-     "url": "https://doi.org/10.1371/journal.pone.0356728",
-     "card": false
-    },
-    {
-     "where": "Slide 5",
      "what": "Frame 07 of the Sphinx Gate film, Psychedelics Design 2026: the sphinxes at sunset with the sun between the heads, the ramp in front",
      "credit": "Film: The Sphinx Gate team, Psychedelics Design 2026",
      "url": "https://www.psychedelics.design/award-winners/winner26-the-sphinx-gate",
@@ -125992,14 +125970,14 @@
     {
      "where": "Slide 1",
      "what": "Agak-Agak, three steel rulers, photo Agak-Agak Unit / DDW press kit",
-     "credit": "Photo: Agak-Agak Unit (host), DDW press kit (Agak-Agak)",
+     "credit": "Photo: Agak-Agak Unit, DDW press kit",
      "url": "https://app-api.ddw.nl/programme/2471/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "Agak-Agak, making a chair by feel, photo Agak-Agak Unit / DDW press kit",
-     "credit": "Photo: Agak-Agak Unit (host), DDW press kit (Agak-Agak)",
+     "credit": "Photo: Agak-Agak Unit, DDW press kit",
      "url": "https://app-api.ddw.nl/programme/2471/press-kit.zip",
      "card": false
     },
@@ -126020,21 +125998,21 @@
     {
      "where": "Slide 5",
      "what": "Readman et al. (2022) Fig. 1: estimated over actual length of full body, torso, leg, arm, head and foot in three groups; torso highest, foot lowest (the CC BY figure)",
-     "credit": "Readman et al. (2022), Psychonomic Bulletin and Review, cropped from Fig. 1, CC BY",
+     "credit": "Readman et al. (2022), cropped from Fig. 1, CC BY · PD = Parkinson's disease",
      "url": "https://doi.org/10.3758/s13423-022-02099-9",
      "card": false
     },
     {
      "where": "Slide 6",
      "what": "Agak-Agak, three Sedia chairs, photo Agak-Agak Unit / DDW press kit",
-     "credit": "Photo: Agak-Agak Unit (host), DDW press kit (Agak-Agak)",
+     "credit": "Photo: Agak-Agak Unit, DDW press kit",
      "url": "https://app-api.ddw.nl/programme/2471/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 7",
      "what": "Agak-Agak, Kuih Lapis on a tray, photo Agak-Agak Unit / DDW press kit",
-     "credit": "Photo: Agak-Agak Unit (host), DDW press kit (Agak-Agak)",
+     "credit": "Photo: Agak-Agak Unit, DDW press kit",
      "url": "https://app-api.ddw.nl/programme/2471/press-kit.zip",
      "card": false
     },
@@ -134834,7 +134812,7 @@
    ],
    "other": [
     {
-     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Johannes Brahms · Symphony No. 3 in F major, Op. 90 · 3. Poco allegretto (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0).",
+     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Johannes Brahms · Symphony No. 3 in F major, Op. 90 · 3. Poco allegretto (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     }
    ],
@@ -134848,48 +134826,34 @@
     },
     {
      "where": "Slide 2",
-     "what": "From the DDW program page of Maarten Baptist's studio",
-     "credit": "Text: Dutch Design Week (2026), programme page",
-     "url": "https://ddw.nl/en/programme/archive/2026/maarten-baptist-studio",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
      "what": "Harrar and Spence (2013), Figure 1a: perceived density of the yogurt, higher from the light spoons than from the heavy ones (35 participants)",
      "credit": "Harrar and Spence (2013), Flavour, cropped from Fig. 1, CC BY",
      "url": "https://doi.org/10.1186/2044-7248-2-21",
      "card": false
     },
     {
-     "where": "Slide 4",
-     "what": "Pramudya and Seo's 2019 review on bowls",
-     "credit": "Text: Pramudya and Seo (2019), Foods, CC BY",
+     "where": "Slide 3",
+     "what": "Figure 1 from Pramudya and Seo (2019): haptic sensation (active touch) splits into tactile sensation (passive touch: pressure, vibration, texture, temperature, pain receptors) and kinesthetic sensation (body position and movement)",
+     "credit": "Pramudya and Seo (2019), Foods, Fig. 1, CC BY",
      "url": "https://doi.org/10.3390/foods8070259",
      "card": false
     },
     {
+     "where": "Slide 4",
+     "what": "Dot chart drawn for this post from Pantovic et al. (2025) Table 4: mean liking of the served meal on a 9-point scale for four meals, with steel/ceramic/glass, wood/cardboard and plastic tableware",
+     "credit": "Chart: Ask a Neuroscientist, from Pantovic et al. (2025) data",
+     "url": "https://doi.org/10.3390/foods14183151",
+     "card": false
+    },
+    {
      "where": "Slide 5",
-     "what": "Harrar and Spence's 2013 discussion on expectation",
-     "credit": "Text: Harrar and Spence (2013), Flavour, CC BY",
-     "url": "https://doi.org/10.1186/2044-7248-2-21",
+     "what": "Dot chart drawn for this post from Pantovic et al. (2025) Table 5: mean atypical flavor intensity for three meals with each tableware set (scale range pending Science editing)",
+     "credit": "Chart: Ask a Neuroscientist, from Pantovic et al. (2025) data",
+     "url": "https://doi.org/10.3390/foods14183151",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Pantovic and colleagues' 2025 abstract on ratings",
-     "credit": "Text: Pantovic et al. (2025), Foods, CC BY",
-     "url": "https://doi.org/10.3390/foods14183151",
-     "card": false
-    },
-    {
-     "where": "Slide 7",
-     "what": "Pantovic and colleagues' 2025 abstract on odor and wood",
-     "credit": "Text: Pantovic et al. (2025), Foods, on odour and wood, CC BY",
-     "url": "https://doi.org/10.3390/foods14183151",
-     "card": false
-    },
-    {
-     "where": "Slide 8",
      "what": "Harrar and Spence (2013), Figure 4b: photo of white and pink yogurt with the colored spoons used to taste it",
      "credit": "Harrar and Spence (2013), Flavour, Fig. 4b, CC BY",
      "url": "https://doi.org/10.1186/2044-7248-2-21",
@@ -134897,23 +134861,23 @@
     },
     {
      "where": "Story 1",
-     "what": "From the DDW program page, on the mornings",
-     "credit": "Text: Dutch Design Week (2026), programme page, on the mornings",
-     "url": "https://ddw.nl/en/programme/archive/2026/maarten-baptist-studio",
+     "what": "Harrar and Spence (2013), Figure 4b: photo of white and pink yogurt with the colored spoons used to taste it",
+     "credit": "Harrar and Spence (2013), Flavour, Fig. 4b, CC BY",
+     "url": "https://doi.org/10.1186/2044-7248-2-21",
      "card": false
     },
     {
      "where": "Story 2",
-     "what": "Pantovic and colleagues' 2025 abstract on wood",
-     "credit": "Text: Pantovic et al. (2025), Foods, on wood, CC BY",
+     "what": "Dot chart drawn for this post from Pantovic et al. (2025) Table 5: mean atypical flavor intensity for three meals with each tableware set (scale range pending Science editing)",
+     "credit": "Chart: Ask a Neuroscientist, from Pantovic et al. (2025) data",
      "url": "https://doi.org/10.3390/foods14183151",
      "card": false
     },
     {
      "where": "Story 3",
-     "what": "From the DDW program page, on the warehouse",
-     "credit": "Text: Dutch Design Week (2026), programme page, on the warehouse",
-     "url": "https://ddw.nl/en/programme/archive/2026/maarten-baptist-studio",
+     "what": "Dot chart drawn for this post from Pantovic et al. (2025) Table 4: mean liking of the served meal on a 9-point scale for four meals, with steel/ceramic/glass, wood/cardboard and plastic tableware",
+     "credit": "Chart: Ask a Neuroscientist, from Pantovic et al. (2025) data",
+     "url": "https://doi.org/10.3390/foods14183151",
      "card": false
     }
    ],
@@ -134923,7 +134887,7 @@
     "start_here": {
      "summary": [
       "In one small 2013 study, yoghurt eaten from lighter plastic spoons was rated denser than the same yoghurt from heavier ones, and the authors say novelty may explain it.",
-      "Earlier work found the reverse for bowls: yoghurt in heavier bowls was rated denser and more expensive, and a 2019 review maps weight as one of many hand-feel cues.",
+      "Earlier work found the reverse for bowls: yoghurt in heavier bowls was rated denser, and a 2019 review maps weight as one of many hand-feel cues.",
       "In a 2025 study of 242 students, the same meals were rated higher with steel, ceramic and glass than with plastic or wood and cardboard, and wooden cutlery added a woody flavour."
      ],
      "how_sure": "mixed",
@@ -134944,7 +134908,7 @@
       "study": "one lab study, 35 adults"
      },
      {
-      "claim": "Bowls went the other way: yoghurt served in heavier bowls was rated denser, and more expensive, than in lighter bowls.",
+      "claim": "Bowls went the other way: yoghurt served in heavier bowls was rated denser than in lighter bowls.",
       "source": "Pramudya and Seo 2019",
       "where": "Review section on weight cues",
       "study": "review reporting an earlier bowl study"
@@ -142886,9 +142850,9 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Expo listing text for Local Boiz Hawaiian Mix Tea",
-     "credit": "Hawaii Cannabis Expo exhibitor listing, Local Boiz Hawaiian Mix Tea",
-     "url": "https://hawaiicannabisexpo.com/exhibitor-archive/local-boiz-hawaiian-mix-tea/",
+     "what": "Photo: a hand holding a sprig of māmaki (Pipturus albidus): bright, quilted, serrated leaves and small flower clusters along the stem",
+     "credit": "Photo: Brynn Fricke, iNaturalist (CC BY)",
+     "url": "https://www.inaturalist.org/observations/395123263",
      "card": false
     },
     {
