@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { hasVcard } from "../../lib/vcard";
-import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
+import { GITHUB_PROFILE, githubPublicRepos } from "../../lib/builds";
 import hub from "../../data/links-hub.json";
 import s from "../../components/specimen.module.css";
 import { GalleryBar } from "../../components/gallery/gallery-bar";
@@ -80,7 +80,7 @@ export default function WorkWithMePage() {
             <ul className={w.proof}>
               <li><b>48</b><span>live projects I built, plus 11 in progress (as of Dec 22, 2026), from law libraries to field kits</span></li>
               <li><b>{pieceCount}</b><span><a href="/writing">published pieces</a> across magazines and journals</span></li>
-              <li><b>{publicCodeCount}</b><span><a href={GITHUB_PROFILE} rel="noopener">public code projects</a> on GitHub</span></li>
+              <li><b>{githubPublicRepos}</b><span><a href={GITHUB_PROFILE} rel="noopener">public code projects</a> on GitHub</span></li>
             </ul>
             <p className={w.pubs}>
               <span>Published in</span>
@@ -195,7 +195,7 @@ export default function WorkWithMePage() {
               <li>
                 <a className={s.row} href={GITHUB_PROFILE} rel="noopener">
                   <span className={s.rowLabel}>My code on GitHub</span>
-                  <span className={s.rowNote}>I build in the open: {publicCodeCount} public projects</span>
+                  <span className={s.rowNote}>I build in the open: {githubPublicRepos} public projects</span>
                   <span className={s.arrow} aria-hidden="true">→</span>
                 </a>
               </li>
