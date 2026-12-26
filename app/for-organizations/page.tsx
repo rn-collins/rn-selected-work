@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CanonicalPage } from "../../components/canonical-page";
 import { Plaque, RecFrame, Tape } from "../../components/brand/brand-parts";
 import { pieceCount } from "../../lib/gallery";
-import { GITHUB_PROFILE, publicCodeCount } from "../../lib/builds";
+import { GITHUB_PROFILE, githubPublicRepos } from "../../lib/builds";
 
 // For organizations, rewritten in RN's voice and rebuilt on the brand layer (RN, Dec 10, 2026: "i hate the for
 // organizations page ... needs complete review of copy as well creative design"). Offers and prices are lines of the
@@ -147,7 +147,7 @@ export default function Page() {
                 published pieces in magazines and journals. <Link className="inline" href="/writing">Read them</Link>
               </li>
               <li>
-                <b>{publicCodeCount}</b>
+                <b>{githubPublicRepos}</b>
                 public code projects. I build in the open. <a className="inline" href={GITHUB_PROFILE} rel="noopener">Open GitHub</a>
               </li>
             </ul>

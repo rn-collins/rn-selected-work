@@ -405,7 +405,7 @@ export async function LabBook({ p, links, brand = "aan", shortPath, page, client
                       {!im.card && im.credit && <span className={s.small}>{firstPerson(im.credit)}</span>}
                       {im.url && <Out href={im.url}>{im.card ? "The study" : brand === "rnc" ? "Source" : "Record"}</Out>}
                       {im.changes && <span className={s.small}>{im.changes}</span>}
-                      {im.licence_url && <Out href={im.licence_url}>Licence: {im.licence_label ?? "terms"}</Out>}
+                      {im.licence_url && <Out href={im.licence_url}>License: {im.licence_label ?? "terms"}</Out>}
                     </li>
                   )} />
                 </>

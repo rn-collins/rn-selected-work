@@ -9,13 +9,13 @@ import hub from "../../data/links-hub.json";
 // Start a conversation, rewritten in RN's voice and rebuilt on the brand layer (RN, Dec 10, 2026: "i hate ... the
 // start a conversation pages that needs complete review of copy as well creative design"). The contact route is the one
 // already decided: DMs on Instagram (@rn_collins) first, LinkedIn for introductions and business (RN, Nov 10: "i can
-// absolutely be reached there"). No address or phone number is printed here. Reply time is the Dec 1 media kit's
-// "Within 5 business days". Audit and desk sign-off: docs/SITE-BRAND-AUDIT-2026-12-10.md.
+// absolutely be reached there"). No address or phone number is printed here. No reply time is promised (RN, Dec 26, 2026: "Cut it").
+// Audit and desk sign-off: docs/SITE-BRAND-AUDIT-2026-12-10.md.
 // Hero is RN's own pick, word for word (Dec 10, on the old "Send me what's stuck" hero: "that limits hat i can do"). The
 // page welcomes every kind of ask: new projects and ideas, collaborations, paid content partnerships and pitches,
 // speaking and teaching, and problems.
 const description =
-  "Bring me the idea, the project or the problem. A new project, a collaboration, a paid content partnership, a talk or a class. DMs are open on Instagram and LinkedIn, and I reply within 5 business days.";
+  "Bring me the idea, the project or the problem. A new project, a collaboration, a paid content partnership, a talk or a class. DMs are open on Instagram and LinkedIn.";
 
 const OG = { url: "/opengraph-image.png", width: 1200, height: 630, alt: "RN Collins: TIL, but every fact has a source. Storytelling strategy, content production, operations and AI integration." };
 
@@ -36,7 +36,7 @@ const ASK = [
 ];
 
 const NEXT: [string, string][] = [
-  ["I read it and tell you if I’m the right fit.", "If I’m not, I say so, and I reply within 5 business days either way."],
+  ["I read it and tell you if I’m the right fit.", "If I’m not, I say so."],
   ["If I am, we talk for 20 minutes.", "We find the story worth telling and how I’d make it."],
   ["You get a written proposal.", "Deliverables, dates and the price. Scope is agreed before any paid work starts."],
   ["Some work needs a licensed professional.", "Legal advice, clinical judgment or a compliance opinion: I’ll tell you, instead of working around it."],
@@ -67,7 +67,7 @@ export default function Page() {
           </div>
         </header>
 
-        <Tape words={["DMs are open", "Instagram @rn_collins", "LinkedIn", "A reply within 5 business days", "Fit or not, you’ll know"]} />
+        <Tape words={["DMs are open", "Instagram @rn_collins", "LinkedIn", "Fit or not, you’ll know"]} />
 
         <section className="rb-sec lime" aria-labelledby="send">
           <div className="rb-w">

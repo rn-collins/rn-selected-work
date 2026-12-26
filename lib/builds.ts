@@ -160,3 +160,6 @@ export const projectCountLine = `${liveCount} live projects, plus ${inProgressCo
 // the Builds page links from, so the number stays true as repos change.
 export const GITHUB_PROFILE = "https://github.com/rn-collins";
 export const publicCodeCount = builds.filter((b) => b.repoUrl).length;
+// Public repos on GitHub, as GitHub counts them (api.github.com/users/rn-collins "public_repos", read Dec 26, 2026; RN, Dec 26:
+// "Fix both now"). Used where a page says "public code projects on GitHub". publicCodeCount above stays for "of them" (the listed builds).
+export const githubPublicRepos = 73;
