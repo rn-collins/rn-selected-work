@@ -559,6 +559,86 @@
    "images": [
     {
      "where": "Slide 1",
+     "what": "A Wurlitzer 1100 jukebox, the model Paul Fuller designed in 1948, at the Museum für Angewandte Kunst in Cologne, against a yellow wall: a glowing red-and-yellow arch over a stack of records, a chrome bar with a striped title strip and the WURLITZER plate, and the upper part of the ribbed clear columns, lit in color on each side of a mesh grille, the machine cut off below. Above it, dark red capitals on the wall read: \"Apple’s Buy button feels like ownership.\"",
+     "credit": "Daderot, Wurlitzer 1100, Museum für Angewandte Kunst Köln (CC0), cropped, wall extended. Words added by RN Collins.",
+     "url": "https://commons.wikimedia.org/wiki/File:Wurlitzer_1100_jukebox,_designed_by_Paul_Fuller,_1948,_metal,_glass,_wood,_plastic_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne,_Germany_-_DSC09472.jpg",
+     "card": false,
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "licence_label": "CC0 1.0"
+    },
+    {
+     "where": "Slide 3 and the film",
+     "what": "Part of an Apple TV sign-in screen, with the words Apple ID. The photo shows the sign-in screen, not the terms",
+     "credit": "Tony Webster, \"Apple TV Apple ID Login Screen,\" Wikimedia Commons, CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Apple_TV_Apple_ID_Login_Screen.jpg",
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+     "licence_label": "CC BY 2.0"
+    },
+    {
+     "where": "Slide 4 and the film",
+     "what": "Section 202 of the Copyright Act: ownership of a copyright is distinct from ownership of the material object, and transferring the object does not convey rights in the work",
+     "credit": "17 U.S.C. § 202, United States Code (2023 edition), GovInfo, public domain",
+     "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap2-sec202.htm",
+     "card": false
+    },
+    {
+     "where": "Slide 5 and the film",
+     "what": "Part of a first-generation Apple iPad with Alice's Adventures in Wonderland open in the Apple Books (then iBooks) app. The photo does not show the Buy button or the terms behind it",
+     "credit": "Evan-Amos, \"1st-Gen-iPad-WiFi-iBooks,\" Wikimedia Commons, public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:1st-Gen-iPad-WiFi-iBooks.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 6 and the film",
+     "what": "An iTunes gift card printed with the Apple logo, lying on a wooden table. The photo does not show the terms of a purchase",
+     "credit": "KKPCW, \"ITunes Card 2014,\" Wikimedia Commons, CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:ITunes_Card_2014.jpg",
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "licence_label": "CC BY-SA 4.0"
+    },
+    {
+     "where": "Slide 8 and the film",
+     "what": "Page 559 of Effects Associates v. Cohen (1990): Cohen paid almost 56,000 dollars for the footage but received only a nonexclusive license; copyright is a bundle of rights and Effects gave up one stick",
+     "credit": "Effects Associates, Inc. v. Cohen, 908 F.2d 555 (9th Cir. 1990), page scan from the Caselaw Access Project, public domain",
+     "url": "https://static.case.law/f2d/908/cases/0555-01.json",
+     "card": false
+    },
+    {
+     "where": "Slide 9 and the film",
+     "what": "Part of a photo of removable storage formats on a pale surface, including floppy disks and an 8mm tape. The photo does not show the files on them",
+     "credit": "avaragado from Cambridge, \"Forty years of Removable Storage,\" Wikimedia Commons, CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Forty_years_of_Removable_Storage.jpg",
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+     "licence_label": "CC BY 2.0"
+    },
+    {
+     "where": "Slide 11 and the film",
+     "what": "Page 557 of Effects Associates v. Cohen (1990): a written agreement forces a party to negotiate with the creator to determine precisely what rights are being transferred and at what price",
+     "credit": "Effects Associates, Inc. v. Cohen, 908 F.2d 555 (9th Cir. 1990), page scan from the Caselaw Access Project, public domain",
+     "url": "https://static.case.law/f2d/908/cases/0555-01.json",
+     "card": false
+    },
+    {
+     "where": "Slide 12 and the film",
+     "what": "A 1954 black-and-white photograph of a hand writing with a pen in a notebook on a table, from a Norwegian national archive. The photo does not show contract terms",
+     "credit": "Riksarkivet (National Archives of Norway), photographer unknown, \"Hånd som skriver,\" Wikimedia Commons, CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hånd_som_skriver._-_Fo30141603290074.jpg",
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "licence_label": "CC BY-SA 4.0"
+    },
+    {
+     "where": "Slide 13 and the film",
+     "what": "A green running-figure exit sign mounted above a wooden door in Australia. The photo does not show a contract",
+     "credit": "\"Exit Sign Above Australian Door,\" Wikimedia Commons, public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Exit_Sign_Above_Australian_Door.jpg",
+     "card": false
+    },
+    {
+     "where": "Film",
      "what": "A phone held at an angle showing the iTunes Music Store page for an album: a blue price button sits beside every track (the visible tracks read $15.00) and one beside the album. The photo shows the buttons, not the terms behind them",
      "credit": "Photo: Grajales, CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:ITunes_Music_Store_in_a_mobile_Phone.jpg",
@@ -567,78 +647,7 @@
      "licence_label": "CC BY-SA 4.0"
     },
     {
-     "where": "Slide 2",
-     "what": "Part of an Apple TV sign-in screen, with the words Apple ID. The photo shows the sign-in screen, not the terms",
-     "credit": "Photo: Tony Webster, CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Apple_TV_Apple_ID_Login_Screen.jpg",
-     "card": false,
-     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-     "licence_label": "CC BY 2.0"
-    },
-    {
-     "where": "Slide 3",
-     "what": "Section 202 of the Copyright Act: ownership of a copyright is distinct from ownership of the material object, and transferring the object does not convey rights in the work",
-     "credit": "Source: 17 U.S.C. 202 (GovInfo), PD",
-     "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title17/html/USCODE-2023-title17-chap2-sec202.htm",
-     "card": false
-    },
-    {
-     "where": "Slide 4a",
-     "what": "Part of a first-generation Apple iPad with Alice's Adventures in Wonderland open in the Apple Books (then iBooks) app. The photo does not show the Buy button or the terms behind it",
-     "credit": "Photo: Evan-Amos, Public domain",
-     "url": "https://commons.wikimedia.org/wiki/File:1st-Gen-iPad-WiFi-iBooks.jpg",
-     "card": false
-    },
-    {
-     "where": "Slide 4b",
-     "what": "An iTunes gift card printed with the Apple logo, lying on a wooden table. The photo does not show the terms of a purchase",
-     "credit": "Photo: KKPCW, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:ITunes_Card_2014.jpg",
-     "card": false,
-     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "licence_label": "CC BY-SA 4.0"
-    },
-    {
-     "where": "Slide 5",
-     "what": "Page 559 of Effects Associates v. Cohen (1990): Cohen paid almost 56,000 dollars for the footage but received only a nonexclusive license; copyright is a bundle of rights and Effects gave up one stick",
-     "credit": "Source: Effects v. Cohen, 908 F.2d 555",
-     "url": "https://static.case.law/f2d/908/cases/0555-01.json",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Part of a photo of removable storage formats on a pale surface, including floppy disks and an 8mm tape. The photo does not show the files on them",
-     "credit": "Photo: avaragado, CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Forty_years_of_Removable_Storage.jpg",
-     "card": false,
-     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
-     "licence_label": "CC BY 2.0"
-    },
-    {
-     "where": "Slide 7",
-     "what": "Page 557 of Effects Associates v. Cohen (1990): a written agreement forces a party to negotiate with the creator to determine precisely what rights are being transferred and at what price",
-     "credit": "Source: Effects v. Cohen, 908 F.2d 555",
-     "url": "https://static.case.law/f2d/908/cases/0555-01.json",
-     "card": false
-    },
-    {
-     "where": "Slide 8a",
-     "what": "A 1954 black-and-white photograph of a hand writing with a pen in a notebook on a table, from a Norwegian national archive. The photo does not show contract terms",
-     "credit": "Photo: Riksarkivet, CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Hånd_som_skriver._-_Fo30141603290074.jpg",
-     "card": false,
-     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "licence_label": "CC BY-SA 4.0"
-    },
-    {
-     "where": "Slide 8b",
-     "what": "A green running-figure exit sign mounted above a wooden door in Australia. The photo does not show a contract",
-     "credit": "Source: Wikimedia Commons, Public domain",
-     "url": "https://commons.wikimedia.org/wiki/File:Exit_Sign_Above_Australian_Door.jpg",
-     "card": false
-    },
-    {
-     "where": "Slide 9",
+     "where": "Film",
      "what": "Photo of a hand holding an Amazon Kindle 2 whose screen reads 'Thank you for your purchase' for a travel guide, with a 'Purchased by Accident? Cancel this Order' link. This is an Amazon screen, not Apple's, and it does not show the license terms",
      "credit": "Photo: David Sifry, CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kindle_2_purchase.jpg",
@@ -647,7 +656,7 @@
      "licence_label": "CC BY 2.0"
     },
     {
-     "where": "Frame",
+     "where": "Film frame",
      "what": "Comptometer adding machine",
      "credit": "Frame: Daderot, CC0, cropped",
      "url": "https://commons.wikimedia.org/wiki/File:Comptometer_adding_machine_-_Ridai_Museum_of_Modern_Science,_Tokyo_-_DSC07532.JPG",
