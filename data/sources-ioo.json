@@ -562,14 +562,18 @@
      "what": "A phone held at an angle showing the iTunes Music Store page for an album: a blue price button sits beside every track (the visible tracks read $15.00) and one beside the album. The photo shows the buttons, not the terms behind them",
      "credit": "Photo: Grajales, CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:ITunes_Music_Store_in_a_mobile_Phone.jpg",
-     "card": false
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "licence_label": "CC BY-SA 4.0"
     },
     {
      "where": "Slide 2",
      "what": "Part of an Apple TV sign-in screen, with the words Apple ID. The photo shows the sign-in screen, not the terms",
      "credit": "Photo: Tony Webster, CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Apple_TV_Apple_ID_Login_Screen.jpg",
-     "card": false
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+     "licence_label": "CC BY 2.0"
     },
     {
      "where": "Slide 3",
@@ -590,7 +594,9 @@
      "what": "An iTunes gift card printed with the Apple logo, lying on a wooden table. The photo does not show the terms of a purchase",
      "credit": "Photo: KKPCW, CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:ITunes_Card_2014.jpg",
-     "card": false
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "licence_label": "CC BY-SA 4.0"
     },
     {
      "where": "Slide 5",
@@ -604,7 +610,9 @@
      "what": "Part of a photo of removable storage formats on a pale surface, including floppy disks and an 8mm tape. The photo does not show the files on them",
      "credit": "Photo: avaragado, CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Forty_years_of_Removable_Storage.jpg",
-     "card": false
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+     "licence_label": "CC BY 2.0"
     },
     {
      "where": "Slide 7",
@@ -618,7 +626,9 @@
      "what": "A 1954 black-and-white photograph of a hand writing with a pen in a notebook on a table, from a Norwegian national archive. The photo does not show contract terms",
      "credit": "Photo: Riksarkivet, CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hånd_som_skriver._-_Fo30141603290074.jpg",
-     "card": false
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "licence_label": "CC BY-SA 4.0"
     },
     {
      "where": "Slide 8b",
@@ -632,14 +642,18 @@
      "what": "Photo of a hand holding an Amazon Kindle 2 whose screen reads 'Thank you for your purchase' for a travel guide, with a 'Purchased by Accident? Cancel this Order' link. This is an Amazon screen, not Apple's, and it does not show the license terms",
      "credit": "Photo: David Sifry, CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kindle_2_purchase.jpg",
-     "card": false
+     "card": false,
+     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+     "licence_label": "CC BY 2.0"
     },
     {
      "where": "Frame",
      "what": "Comptometer adding machine",
      "credit": "Frame: Daderot, CC0, cropped",
      "url": "https://commons.wikimedia.org/wiki/File:Comptometer_adding_machine_-_Ridai_Museum_of_Modern_Science,_Tokyo_-_DSC07532.JPG",
-     "card": false
+     "card": false,
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "licence_label": "CC0 1.0"
     }
    ]
   },
