@@ -27,6 +27,8 @@ export function discoveryItems(now=new Date()):DiscoveryItem[] {
  ...siteProperties.filter(p=>p.public&&p.destination&&p.destination!=='/').map(p=>item(p.name,p.destination!,p.purpose,'Portfolio',p.kind)),
  ...projects.map(p=>item(p.shortTitle,`/work/${p.slug}`,p.thesis,'Case study',p.kind,p.status)),
  ...builds.map(b=>item(b.title,`/builds/${b.repo}`,b.does,'Build',b.category,b.statusKind)),
+ // Closer (Dec 25, 2026): a one-drag game, static page at /interactives/closer. Site design chose this card spot and its words.
+ item('Closer: the selfie effect','/interactives/closer',"Drag the camera back and watch a face change. A demonstration on a public-domain photo of Houdon's bust.",'Build','tools','live'),
  ...publicationArchive.map(p=>item(p.title,p.href,p.series+(p.note ? '. '+p.note : ''),'Writing',p.publication)),
  ...journalArticles.map(p=>item(p.title,`/writing/journal-of-biophilic-design/${p.slug}`,p.standfirst||p.subtitle,'Writing','Journal of Biophilic Design')),
  ...accounts.flatMap(a=>listed(a,now).map(p=>item(p.title,`/sources/${a.key}/${p.slug}`,p.series,'Sources',a.name))),
