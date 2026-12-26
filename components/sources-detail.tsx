@@ -74,7 +74,7 @@ export function SourcesDetail({ p, eyebrow, meta, backHref, backLabel, intro = A
                     {!im.card && im.credit && <span className={styles.credit}>{firstPerson(im.credit)}</span>}
                     {im.url && <a href={im.url} target="_blank" rel="noreferrer">{im.card ? "The study" : "Image source"} <span aria-hidden="true">↗</span></a>}
                     {im.changes && <span className={styles.credit}>{im.changes}</span>}
-                    {im.licence_url && <a href={im.licence_url} target="_blank" rel="noreferrer license">Licence: {im.licence_label ?? "terms"} <span aria-hidden="true">↗</span></a>}
+                    {im.licence_url && <a href={im.licence_url} target="_blank" rel="noreferrer license">License: {im.licence_label ?? "terms"} <span aria-hidden="true">↗</span></a>}
                   </dd>
                 </div>
               ))}
