@@ -17996,8 +17996,8 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Wool figurine top by Lilian Marie Furrer x Anni Chen, photo Werkstätte digitale Fotografie",
-     "credit": "Photos: Werkstätte digitale Fotografie, Lilian Marie Furrer; Mario Ilić. DDW 2026 press kit",
+     "what": "Wool figurine top by Lilian Marie Furrer x Anni Chen, photo Werkstätte digitale Fotografie / Dutch Design Week: Knitted and felted local wool, close on the garment; the model's face is not shown",
+     "credit": "Photos: Werkstätte digitale Fotografie, Lilian Marie Furrer; Mario Ilić / Dutch Design Week (What We Felt)",
      "url": "https://ddw.nl/en/programme/archive/2026/what-we-felt",
      "card": false
     },
@@ -18010,36 +18010,36 @@
     },
     {
      "where": "Slide 3",
-     "what": "Robotic needle felting at the Angewandte Robotics Lab, photo Lilian Marie Furrer / DDW press kit",
-     "credit": "Photo: Lilian Marie Furrer, DDW 2026 press kit",
+     "what": "Robotic needle felting at the Angewandte Robotics Lab, photo Lilian Marie Furrer / Dutch Design Week",
+     "credit": "Photo: Lilian Marie Furrer / Dutch Design Week (What We Felt)",
      "url": "https://ddw.nl/en/programme/archive/2026/what-we-felt",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Wool upholstery on Markus Töll's case study chair, photo Paul V. Schütz / DDW press kit",
-     "credit": "Photos: Paul V. Schütz, Werkstätte digitale Fotografie, DDW 2026 press kit",
+     "what": "Wool upholstery on Markus Töll's case study chair, photo Paul V. Schütz / Dutch Design Week",
+     "credit": "Photos: Paul V. Schütz, Werkstätte digitale Fotografie / Dutch Design Week (What We Felt)",
      "url": "https://ddw.nl/en/programme/archive/2026/what-we-felt",
      "card": false
     },
     {
      "where": "Story 1",
      "what": "On a runway, a red dress with a cream felted wool belt and felted wool boots, shown from the neck down",
-     "credit": "Photo: Mario Ilić, DDW 2026 press kit",
+     "credit": "Photo: Mario Ilić / Dutch Design Week (What We Felt)",
      "url": "https://ddw.nl/en/programme/archive/2026/what-we-felt",
      "card": false
     },
     {
      "where": "Story 2",
      "what": "On a runway, a blue What We Felt look: a gridded apron dress, a red bag and blue shoes, shown from the neck down",
-     "credit": "Photo: Mario Ilić, DDW 2026 press kit",
+     "credit": "Photo: Mario Ilić / Dutch Design Week (What We Felt)",
      "url": "https://ddw.nl/en/programme/archive/2026/what-we-felt",
      "card": false
     },
     {
      "where": "Story 3",
      "what": "A felted wool cushion with a pattern of circles, close up, from the What We Felt upholstery case study",
-     "credit": "Photo: Paul V. Schütz, Werkstätte digitale Fotografie, DDW 2026 press kit",
+     "credit": "Photo: Paul V. Schütz, Werkstätte digitale Fotografie / Dutch Design Week (What We Felt)",
      "url": "https://ddw.nl/en/programme/archive/2026/what-we-felt",
      "card": false
     }
@@ -18049,7 +18049,7 @@
     "last_checked": "2026-11-20",
     "start_here": {
      "summary": [
-      "Wool prickle comes mostly from coarse fibres wider than about 30 micrometres whose stiff ends press into the skin; wool worn next to the skin needs fibres finer than 18.",
+      "Wool prickle comes mostly from coarse fibres wider than about 30 micrometres whose ends poke out and press into the skin; wool worn next to the skin needs fibres finer than 18.",
       "Earlier work reported in a 2021 wool review put the threshold at fibre ends that push with about 0.74 millinewtons, and found that moist skin makes the nerve response stronger.",
       "At DDW 2026, Lilian Marie Furrer felted discarded Austrian wool straight into objects with a CNC machine and a robot; no one has measured whether felting changes prickle."
      ],
@@ -18083,7 +18083,7 @@
       "study": "review reporting earlier wearer and nerve studies"
      },
      {
-      "claim": "Austrian wool from mandatory shearing is mostly discarded, since imports from warmer regions became the norm.",
+      "claim": "Wool from mandatory shearing is \"mostly discarded\", since imports from warmer regions became the norm.",
       "source": "DDW 2026",
       "where": "Programme page",
       "study": "maker's description"
@@ -18186,7 +18186,7 @@
     "glossary": [
      {
       "term": "Prickle",
-      "plain": "The pins-and-needles feeling some fabrics cause when stiff fibre ends press into the skin."
+      "plain": "The pins-and-needles feeling some fabrics cause when coarse fiber ends that poke out press into the skin."
      },
      {
       "term": "Micrometre (micron)",
@@ -18347,7 +18347,7 @@
     "start_here": {
      "summary": [
       "Sunflowers can take up metals and radioactive elements through their roots: in greenhouse tests they pulled lead, zinc, cadmium and uranium out of polluted water, and on a raft near Chernobyl they took up cesium and strontium from a pond.",
-      "Soil is harder: the EPA says plant cleanup may take several years and mostly reaches the top foot, and the pollution leaves only when the plants are harvested and handled as waste.",
+      "Soil is harder: the EPA says plant cleanup may take several years and mostly reaches the top foot, and metals like lead or uranium leave only when the plants are harvested and handled as waste.",
       "Results vary by plant and place; in a 12-hour test with local soil and well water on the Navajo Nation, 13 sunflower seedlings did not lower arsenic or uranium."
      ],
      "how_sure": "early",
@@ -18356,7 +18356,7 @@
     },
     "claims": [
      {
-      "claim": "Phytoremediation: roots take up a pollutant and move it into the plant; the pollution leaves the site only when the plants are harvested.",
+      "claim": "Phytoremediation: roots take up metals like lead or uranium, which leave the site only when the plants are harvested.",
       "source": "US EPA 2000",
       "where": "Phytoextraction section",
       "study": "federal technical report"
@@ -118682,12 +118682,12 @@
       "Adding a second task to walking has a cost: in small studies, a hand task slowed 12 young adults by 15 percent, and harder memory tasks worsened both walking and answers."
      ],
      "how_sure": "moderate",
-     "how_sure_note": "Large reviews agree one bout of exercise gives a small lift and walking alone shows no clear effect; the costs of a second task come from small single studies.",
+     "how_sure_note": "Large reviews agree one bout of exercise gives a small lift and a bout of walking shows no clear effect on thinking-test scores; the costs of a second task come from small single studies.",
      "reading_minutes": 4
     },
     "claims": [
      {
-      "claim": "A 2024 review of 113 studies in adults found no clear effect from walking alone.",
+      "claim": "A 2024 review of 113 studies in adults found no clear effect of a bout of walking on thinking-test scores.",
       "source": "Garrett et al. 2024",
       "where": "Results: moderators by exercise type (walking g = 0.04, 89% range -0.10 to 0.19)",
       "study": "systematic review and Bayesian meta-analysis, 113 studies, 4,390 young adults"
@@ -118767,7 +118767,7 @@
     ],
     "could_be_wrong": [
      {
-      "point": "The overall benefit of one bout of exercise is small and showed signs of publication bias, and walking alone showed no clear effect.",
+      "point": "The overall benefit of one bout of exercise is small and showed signs of publication bias, and a bout of walking showed no clear effect on thinking-test scores.",
       "source": "Garrett et al. 2024",
       "url": "https://doi.org/10.1038/s44271-024-00124-2"
      },
@@ -130647,7 +130647,7 @@
      "url": "https://www.bombadesign.nl/about"
     },
     {
-     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Frédéric Chopin, Mazurka Op. 59 No. 3 in F-sharp minor, Internet Archive, CC0. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: A Clock in the Kingdom (CC0); Patrick Lauser (CC0).",
+     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Frédéric Chopin, Mazurka Op. 59 No. 3 in F-sharp minor, Internet Archive, CC0. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: A Clock in the Kingdom (CC0); Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
      "url": "https://archive.org/details/musopen-chopin"
     },
     {
