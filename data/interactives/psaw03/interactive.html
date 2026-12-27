@@ -15,7 +15,7 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-vis
 <p class="tag">FLORIDA TO PISA · INTERACTIVE</p>
 <h1>Arriving in Pisa</h1>
 <p>Your body clock's daily low falls near 04:00 if you sleep 23:00 to 07:00 at home. Fly east to Pisa and it lands later on Pisa's clock. Pick where you fly from, then step through the days after arrival on Dec 30.</p>
-<div class="row" role="group" aria-label="Fly from"><button data-z="6" aria-pressed="true">Cape Coral, Florida (6 hours east)</button><button data-z="11" aria-pressed="false">Honolulu (11 hours east)</button></div>
+<div class="row" role="group" aria-label="Fly from"><button data-z="6" aria-pressed="true">southwest Florida (6 hours east)</button><button data-z="11" aria-pressed="false">Honolulu (11 hours east)</button></div>
 <div class="row"><label for="day"><strong>Day after arrival</strong></label><input id="day" type="range" min="0" max="6" step="1" value="0" aria-describedby="dv"><span id="dv">arrival day</span></div>
 <p><span class="big" id="low" aria-live="polite"></span></p>
 <svg id="strip" viewBox="0 0 720 150" role="img" aria-labelledby="stt std"><title id="stt">Pisa's 24-hour clock with daylight, the body-clock low and the light windows</title><desc id="std"></desc></svg>
@@ -23,7 +23,7 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-vis
 <p id="say" aria-live="polite"></p>
 
 <h2>Where these numbers come from, and how sure they are</h2>
-<p><strong>Time zones (exact):</strong> Florida keeps UTC minus 5 in winter and Italy UTC plus 1, so Pisa is 6 hours ahead of Cape Coral; Honolulu, at UTC minus 10, is 11 hours behind Pisa (IANA time zone database, 2026). Pisa's sunrise and sunset on Dec 30, 2026 are from the US Naval Observatory.</p>
+<p><strong>Time zones (exact):</strong> Florida keeps UTC minus 5 in winter and Italy UTC plus 1, so Pisa is 6 hours ahead of southwest Florida; Honolulu, at UTC minus 10, is 11 hours behind Pisa (IANA time zone database, 2026). Pisa's sunrise and sunset on Dec 30, 2026 are from the US Naval Observatory.</p>
 <p><strong>The body clock (well established, decades of lab studies):</strong> flying east, the clock runs behind local time and must move earlier. Light before the daily low pushes it later; light after, earlier. For 6 hours east, the paper places the low at 10:00 local time after the flight, projects partial adaptation by day 3 and complete adaptation by day 6; its guide for 9 hours east takes 8 days, and it gives no guide for 11 hours (Roach and Sargent, 2019). This page moves the 6-hour low about 1 hour a day, matching that guide.</p>
 <p class="note">A teaching model: real clocks vary from person to person. Education, not medical advice.<br>
 Sources: Roach, G. D., &amp; Sargent, C. (2019). Interventions to minimize jet lag after westward and eastward flight. Frontiers in Physiology, 10, 927. https://doi.org/10.3389/fphys.2019.00927 · IANA (2026), Time zone database, release 2026c. https://www.iana.org/time-zones · US Naval Observatory (2026), Astronomical Applications API. https://aa.usno.navy.mil/data/api</p>
@@ -41,7 +41,7 @@ function draw(){const d=+$('day').value,guide=Z===6;$('day').disabled=!guide;if(
  for(let h=0;h<=24;h+=6){const t=el('text',{x:X(h),y:118,'text-anchor':h===0?'start':h===24?'end':'middle','font-size':20,fill:'#1e2430'},s);t.textContent=String(h%24).padStart(2,'0')+':00';}
  const lx=X(((low%24)+24)%24);el('line',{x1:lx,y1:22,x2:lx,y2:98,stroke:'#1e2430','stroke-width':4},s);
  let late=0,early=0;for(let h=7+52/60;h<16+50/60;h+=1/60){const r=((h-low)%24+24)%24;if(r>=18)late+=1/60;else if(r<6)early+=1/60;}
- const m=`${guide?(d===0?'On arrival':'Day '+d)+', from Cape Coral':'On arrival, from Honolulu'}: the low falls at ${hh(low)} in Pisa. Of Pisa's daylight, ${late.toFixed(1)} hours fall before the low, where light pushes the clock later (the wrong way after flying east), and ${early.toFixed(1)} hours after it, where light helps.`+(guide&&left===0?' By day 6 the guide projects complete adaptation.':'');
+ const m=`${guide?(d===0?'On arrival':'Day '+d)+', from southwest Florida':'On arrival, from Honolulu'}: the low falls at ${hh(low)} in Pisa. Of Pisa's daylight, ${late.toFixed(1)} hours fall before the low, where light pushes the clock later (the wrong way after flying east), and ${early.toFixed(1)} hours after it, where light helps.`+(guide&&left===0?' By day 6 the guide projects complete adaptation.':'');
  $('say').textContent=m;$('std').textContent=m;}
 document.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{Z=+b.dataset.z;document.querySelectorAll('[data-z]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});$('day').oninput=draw;draw();
 </script></body></html>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -118631,14 +118631,14 @@
     },
     {
      "where": "Slide 3",
-     "what": "Beurskens R et al. (2016), Neural Plasticity, Figure 1a: mean walking speed with walking only, walking plus a tone task and walking while holding two linked rings apart, with a label strip under the figure (Walking only; Walking + tone task; Walking + holding two rings apart; 2.9% slower; 15.1% slower)",
+     "what": "Beurskens R et al. (2016), Neural Plasticity, Figure 1a: mean walking speed with walking only, walking plus a tone task and walking while keeping two linked rings from touching, with a label strip under the figure (Walking only; Walking + tone task; Walking + keeping two rings from touching; 2.9% slower; 15.1% slower)",
      "credit": "Beurskens et al. (2016), Neural Plasticity, cropped from Fig. 1a, CC BY",
      "url": "https://doi.org/10.1155/2016/8032180",
      "card": false
     },
     {
      "where": "Slide 4",
-     "what": "Beurskens et al. (2016), Neural Plasticity, Fig. 2d, cropped to the Cz panel: mean average voltage (µV) for alpha (cyan) and beta (black) in walking only, walking + tone task and walking + holding two rings apart; a strip under it gives the Table 2A alpha values 1.41, 1.31 (a significant drop, p < 0.05) and 1.32. 12 young adults",
+     "what": "Beurskens et al. (2016), Neural Plasticity, Fig. 2d, cropped to the Cz panel: mean average voltage (µV) for alpha (cyan) and beta (black) in walking only, walking + tone task and walking + keeping two rings from touching; a strip under it gives the Table 2A alpha values 1.41, 1.31 (a significant drop, p < 0.05) and 1.32. 12 young adults",
      "credit": "Beurskens et al. (2016), Neural Plasticity, cropped from Fig. 2d, CC BY",
      "url": "https://doi.org/10.1155/2016/8032180",
      "card": false
@@ -118705,7 +118705,7 @@
       "study": "systematic review and meta-analysis"
      },
      {
-      "claim": "Holding two linked rings apart while walking slowed 12 young adults by 15 percent; a tone task slowed them 2.9 percent.",
+      "claim": "Keeping two linked rings from touching while walking slowed 12 young adults by 15 percent; a tone task slowed them 2.9 percent.",
       "source": "Beurskens et al. 2016",
       "where": "Results: gait parameters",
       "study": "one lab study, 12 young adults"
@@ -129205,6 +129205,30 @@
    "origin": null,
    "series": "Ask a Neuroscientist",
    "disclaimer": "Education, not medical advice.",
+   "sound": [
+    {
+     "where": "Animated Reel (09:00)",
+     "what": "Frédéric Chopin · Nocturne Op. 62 No. 2 in E major (not stated on the IA page), Musopen (Complete Chopin Collection, Kickstarter-funded; performer not named on the IA page)",
+     "credit": "Sound: Musopen, Frédéric Chopin, Nocturne Op. 62 No. 2 in E major, Internet Archive, CC0",
+     "url": "https://archive.org/details/musopen-chopin",
+     "house_credit": "Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": [
+      "A Clock in the Kingdom (CC0)",
+      "Michael Mol (CC BY 3.0 US)",
+      "Patrick Lauser (CC0)"
+     ]
+    },
+    {
+     "where": "Slideshow Reel (15:00)",
+     "what": "Frédéric Chopin · Polonaise in E-flat minor, Op. 26 No. 2 (not stated on the IA page), Musopen (Complete Chopin Collection, Kickstarter-funded; performer not named on the IA page)",
+     "credit": "Sound: Musopen, Frédéric Chopin, Polonaise in E-flat minor, Op. 26 No. 2, Internet Archive, CC0",
+     "url": "https://archive.org/details/musopen-chopin",
+     "house_credit": "Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "effects_credits": [
+      "Michael Mol (CC BY 3.0 US)"
+     ]
+    }
+   ],
    "research": [
     {
      "label": "Roach, G. D., & Sargent, C. (2019). Interventions to minimize jet lag after westward and eastward flight. Frontiers in Physiology, 10, 927 (CC BY 4.0)",
@@ -129221,7 +129245,7 @@
      "url": "https://www.ecfr.gov/current/title-49/subtitle-A/part-71/section-71.5"
     },
     {
-     "label": "US Naval Observatory (2026). Astronomical Applications API, one-day sun and moon data for Pisa (43.72 N, 10.40 E) and Honolulu (21.31 N, 157.86 W), Dec 30, 2026, and Cape Coral (26.56 N, 81.95 W), Dec 28 and 29, 2026 (queried Nov 7, 2026; US government data)",
+     "label": "US Naval Observatory (2026). Astronomical Applications API, one-day sun and moon data for Pisa (43.72 N, 10.40 E) and Honolulu (21.31 N, 157.86 W), Dec 30, 2026, and southwest Florida, late December 2026 (queried Nov 7, 2026; US government data)",
      "url": "https://aa.usno.navy.mil/data/api"
     },
     {
@@ -129265,7 +129289,7 @@
     },
     {
      "where": "Slide 4",
-     "what": "Chart drawn to scale made for this post: a Cape Coral clock with sleep from 23:00 to 07:00 and the body-clock low at 04:00, the same moment at 10:00 on the Pisa winter clock (computed from the paper's rule and the IANA offsets)",
+     "what": "Chart drawn to scale made for this post: a southwest Florida clock with sleep from 23:00 to 07:00 and the body-clock low at 04:00, the same moment at 10:00 on the Pisa winter clock (computed from the paper's rule and the IANA offsets)",
      "credit": "Chart: Ask a Neuroscientist, computed from Roach & Sargent (2019) and IANA data",
      "url": "https://doi.org/10.3389/fphys.2019.00927",
      "card": false
@@ -129318,7 +129342,7 @@
     "last_checked": "2026-11-20",
     "start_here": {
      "summary": [
-      "Pisa is 6 hours ahead of Cape Coral, Florida, in winter and in summer, so the flight is a 6 hour jump east.",
+      "Pisa is 6 hours ahead of southwest Florida, in winter and in summer, so the flight is a 6 hour jump east.",
       "The body clock stays on Florida time at first, and moving it earlier is harder than moving it later because its own cycle runs a little over 24 hours.",
       "A 2019 guide projects full adjustment by about day 6 for a 6 hour eastward trip, but those day counts come from lab curves and models, not trials of travellers."
      ],
@@ -129328,7 +129352,7 @@
     },
     "claims": [
      {
-      "claim": "At 9 at night in Pisa in winter, it is 3 in the afternoon in Cape Coral, Florida: 6 hours apart.",
+      "claim": "At 9 at night in Pisa in winter, it is 3 in the afternoon in southwest Florida: 6 hours apart.",
       "source": "IANA time zone database 2026c",
       "where": "Zones Europe/Rome (UTC+1 in winter) and America/New_York (UTC-5 in winter)",
       "study": "official reference data"
@@ -129336,7 +129360,7 @@
      {
       "claim": "Florida keeps UTC minus 5 in winter, Italy UTC plus 1. In July both run an hour later, so the gap is still 6 hours.",
       "source": "IANA time zone database 2026c; 49 CFR 71.5",
-      "where": "Summer rules for both zones (UTC-4 and UTC+2); 49 CFR 71.5 places Cape Coral east of Florida's Eastern-Central line",
+      "where": "Summer rules for both zones (UTC-4 and UTC+2); 49 CFR 71.5 places southwest Florida east of Florida's Eastern-Central line",
       "study": "official reference data and federal rule"
      },
      {
@@ -129346,7 +129370,7 @@
       "study": "guidance review built on lab research"
      },
      {
-      "claim": "For 6 hours east, the paper puts the body-clock low at 10:00 local time after the flight. Computed: 04:00 in Cape Coral is 10:00 in Pisa.",
+      "claim": "For 6 hours east, the paper puts the body-clock low at 10:00 local time after the flight. Computed: 04:00 in southwest Florida is 10:00 in Pisa.",
       "source": "Roach & Sargent 2019",
       "where": "Guide for 6 h east (Doha to Tokyo example), Fig. 5B; conversion computed from IANA offsets",
       "study": "model-based guide, plus our arithmetic"
@@ -129407,14 +129431,14 @@
      {
       "source": "Electronic Code of Federal Regulations (2026). 49 CFR 71.5, Boundary line between eastern and central zones (read Nov 7, 2026, eCFR; US government text)",
       "group": "official",
-      "note": "The federal rule that draws the line between Eastern and Central time in Florida along the Apalachicola River in the panhandle, which keeps Cape Coral on Eastern time.",
+      "note": "The federal rule that draws the line between Eastern and Central time in Florida along the Apalachicola River in the panhandle, which keeps southwest Florida on Eastern time.",
       "funding": "not applicable (regulation)",
       "conflicts": "not applicable (regulation)"
      },
      {
-      "source": "US Naval Observatory (2026). Astronomical Applications API, one-day sun and moon data for Pisa (43.72 N, 10.40 E) and Honolulu (21.31 N, 157.86 W), Dec 30, 2026, and Cape Coral (26.56 N, 81.95 W), Dec 28 and 29, 2026 (queried Nov 7, 2026; US government data)",
+      "source": "US Naval Observatory (2026). Astronomical Applications API, one-day sun and moon data for Pisa (43.72 N, 10.40 E) and Honolulu (21.31 N, 157.86 W), Dec 30, 2026, and southwest Florida, late December 2026 (queried Nov 7, 2026; US government data)",
       "group": "official",
-      "note": "Official sunrise, sunset and solar noon times for Pisa, Honolulu and Cape Coral on the trip dates.",
+      "note": "Official sunrise, sunset and solar noon times for Pisa, Honolulu and southwest Florida in late December.",
       "funding": "not applicable (official data)",
       "conflicts": "not applicable (official data)"
      }
@@ -129680,10 +129704,6 @@
      "file": "PSAW03-d4.csv"
     },
     {
-     "where": "instagram_single",
-     "file": "PSAW03-d6.csv"
-    },
-    {
      "where": "x",
      "file": "PSAW03-d7.csv"
     },
@@ -129692,12 +129712,12 @@
      "file": "PSAW03-d5.csv"
     },
     {
-     "where": "bluesky",
-     "file": "PSAW03-d8.csv"
-    },
-    {
      "where": "linkedin",
      "file": "PSAW03-d11.csv"
+    },
+    {
+     "where": "Story 1",
+     "file": "PSAW03-d2.csv"
     },
     {
      "where": "Story 3",
@@ -133214,7 +133234,15 @@
       "term": "Near miss",
       "plain": "A losing spin that stops just short of a win, such as two jackpot symbols and a third just off the line."
      }
-    ]
+    ],
+    "safety": {
+     "relevant": true,
+     "lines": [
+      "National Problem Gambling Helpline (US): call or text 1-800-MY-RESET (1-800-697-3738)",
+      "Find a helpline where you live: findahelpline.com"
+     ],
+     "note": "If gambling is causing harm, help is free and confidential. Education, not medical advice."
+    }
    }
   },
   {
