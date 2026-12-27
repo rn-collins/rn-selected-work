@@ -896,7 +896,7 @@
   },
   {
    "id": "aan/aanpm07",
-   "releasedAt": "2027-01-18",
+   "releasedAt": "2027-01-14",
    "hold": false,
    "postUrls": {},
    "longFormUrl": "https://polymath-rn-collins.beehiiv.com/p/who-gets-a-protected-nervous-system",
@@ -2328,11 +2328,12 @@
   {
    "id": "aan/ddwbs02",
    "releasedAt": "2027-01-14",
-   "hold": false,
+   "hold": true,
    "postUrls": {},
    "longFormUrl": "",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/ddwbs02",
-   "galleryUrl": ""
+   "galleryUrl": "",
+   "holdReason": "AaN page held (open-dates 2099-12-31); carried by site sync"
   },
   {
    "id": "aan/ddwbs03",
