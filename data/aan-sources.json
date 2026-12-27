@@ -23468,7 +23468,7 @@
      "url": "https://archive.org/details/per_abstracts-of-the-papers-printed-in-the-philoso_1870_160"
     },
     {
-     "label": "Sound, Animated Reel (12:00): Sound: Musopen, Johann Sebastian Bach · Goldberg Variations, BWV 988 · Variation 6: Canon at the second (2012), Internet Archive, Public Domain Mark. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US); Patrick Lauser (CC0).",
+     "label": "Sound, Animated Reel (12:00): Sound: Musopen, Johann Sebastian Bach · Goldberg Variations, BWV 988 · Variation 6: Canon at the second (2012), Internet Archive, Public Domain Mark. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
     {
@@ -23493,9 +23493,9 @@
     },
     {
      "where": "Slide 3",
-     "what": "Human cellular retinol binding protein 2 (chain A, green ribbons) holding anandamide (ligand E7Y, gold spheres), PDB 6BTI (Silvaroli et al., 2018, crystal structure), drawn for this post from the deposited coordinates",
-     "credit": "RCSB PDB 6BTI (Silvaroli et al., 2018), rendered for this post (CC0)",
-     "url": "https://www.rcsb.org/structure/6BTI",
+     "what": "Chemical structure of anandamide (N-arachidonoylethanolamine), PubChem CID 5281969: drawn for this post from PubChem's isomeric SMILES (RDKit CoordGen layout, dark line art on a white card) under the label 'Anandamide, one of the brain's own cannabinoids'. Replaces the PDB 6BTI CRBP2 render, which Science editing ruled a stand-in (Dec 27)",
+     "credit": "Drawn by Ask a Neuroscientist from PubChem CID 5281969 data (public domain)",
+     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5281969",
      "card": false
     },
     {
@@ -122547,7 +122547,7 @@
      "url": "https://images.nasa.gov/details/KSC-2013-3567"
     },
     {
-     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Franz Schubert · Piano Sonata in A minor, D. 845 · 4. Rondo: Allegro vivace (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US); A Clock in the Kingdom (CC0).",
+     "label": "Sound, Animated Reel (09:00): Sound: Musopen, Franz Schubert · Piano Sonata in A minor, D. 845 · 4. Rondo: Allegro vivace (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); A Clock in the Kingdom (CC0).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
     {
@@ -128002,7 +128002,7 @@
     {
      "where": "Slide 6",
      "what": "NEW STUDIO SUPER SHOW, three new chairs, photo Jeroen van der Wielen / DDW press kit",
-     "credit": "Photo: Jeroen van der Wielen, DDW 2026 press kit",
+     "credit": "Photo: Jeroen van der Wielen",
      "url": "https://ddw.nl/en/programme/archive/2026/new-studio-super-show",
      "card": false
     },
