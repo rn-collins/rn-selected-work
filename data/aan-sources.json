@@ -6054,7 +6054,7 @@
      {
       "point": "Feel is not the only way clothes bother skin. A review of a century of reports found no good evidence that wool fiber itself is an allergen, and named disperse dyes used on synthetic fibers as the most common textile dye sensitizers.",
       "source": "Zallmann et al. 2017",
-      "url": "https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2655"
+      "url": "https://doi.org/10.2340/00015555-2655"
      }
     ],
     "go_deeper": {
@@ -6073,7 +6073,7 @@
      "serious": [
       {
        "title": "Debunking the myth of wool allergy (Zallmann et al., 2017, Acta Dermato-Venereologica)",
-       "url": "https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2655",
+       "url": "https://doi.org/10.2340/00015555-2655",
        "why": "An open review of wool allergy claims, fiber width and textile dyes; the authors declare no conflicts of interest."
       },
       {
@@ -18131,7 +18131,7 @@
      {
       "point": "Itch is not always prickle. A review of a century of reports found no good evidence that wool fibre itself is an allergen, and named disperse dyes on synthetic fibres as the most common textile dye sensitizers.",
       "source": "Zallmann et al. 2017",
-      "url": "https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2655"
+      "url": "https://doi.org/10.2340/00015555-2655"
      },
      {
       "point": "Clothing trials in eczema are mixed: a trial of 300 children found no evidence that special silk garments improved eczema severity over standard care alone, so fibre choice alone may matter less than people expect.",
@@ -18155,7 +18155,7 @@
      "serious": [
       {
        "title": "Debunking the myth of wool allergy (Zallmann et al., 2017, Acta Dermato-Venereologica)",
-       "url": "https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2655",
+       "url": "https://doi.org/10.2340/00015555-2655",
        "why": "An open review of wool allergy claims, fibre width and textile dyes; the authors declare no conflicts of interest."
       },
       {
@@ -27434,14 +27434,14 @@
     {
      "where": "Slide 1",
      "what": "Bacteria-dyed cloth over a Frisian meadow, Textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta / Dutch Design Week",
      "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 2",
      "what": "The bacteria-dyed cloth in a cow barn, Textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta / Dutch Design Week",
      "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
@@ -27455,14 +27455,14 @@
     {
      "where": "Story 1",
      "what": "The bacteria-dyed cloth in a cow barn, textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta / Dutch Design Week",
      "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 2",
      "what": "Bacteria-dyed cloth over a Frisian meadow, Textile: Faber Futures, photo: Tryntsje Nauta / DDW press kit",
-     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta, DDW press kit",
+     "credit": "Textile: Faber Futures, photo: Tryntsje Nauta / Dutch Design Week",
      "url": "https://app-api.ddw.nl/programme/1003/press-kit.zip",
      "card": false
     },
