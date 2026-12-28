@@ -8,6 +8,7 @@ import type { SoundCredit } from "../lib/source-sound";
 import { SocialRow } from "./social-row";
 import s from "./lab-book.module.css";
 import { firstPerson } from "../lib/first-person";
+import { withLicenceLinks } from "../lib/licence-links";
 import { YouTubeFacade } from "./yt-facade";
 
 // The lab-book sources page (RN's source-page standard, aan-studio/design/SOURCE-PAGE-STANDARD.md, Nov 20, 2026).
@@ -402,7 +403,7 @@ export async function LabBook({ p, links, brand = "aan", shortPath, page, client
                       {slideSrc(im.where) && <img src={slideSrc(im.where)} alt={`${im.where} of the post`} width={720} height={900} loading="lazy" decoding="async" />}
                       <b>{im.where}</b>
                       <span>{im.card ? `Number card by ${venue}, citing ${im.credit}.` : firstPerson(im.what)}</span>
-                      {!im.card && im.credit && <span className={s.small}>{firstPerson(im.credit)}</span>}
+                      {!im.card && im.credit && <span className={s.small}>{withLicenceLinks(firstPerson(im.credit))}</span>}
                       {im.url && <Out href={im.url}>{im.card ? "The study" : brand === "rnc" ? "Source" : "Record"}</Out>}
                       {im.changes && <span className={s.small}>{im.changes}</span>}
                       {im.licence_url && <Out href={im.licence_url}>License: {im.licence_label ?? "terms"}</Out>}
