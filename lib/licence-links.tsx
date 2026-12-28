@@ -15,8 +15,8 @@ function deed(match: string, parts: string | undefined, version: string | undefi
 
 export function licenceUrl(text: string | undefined): string | undefined {
   if (!text) return undefined;
-  LICENCE.lastIndex = 0;
-  const m = LICENCE.exec(text);
+  // matchAll works on a copy, so the shared pattern never keeps a position from an earlier credit
+  const m = text.matchAll(LICENCE).next().value;
   return m ? deed(m[0], m[1], m[2], m[3]) : undefined;
 }
 
