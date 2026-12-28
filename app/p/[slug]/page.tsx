@@ -1,3 +1,4 @@
+import { licenceUrl, withLicenceLinks } from "../../../lib/licence-links";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -107,7 +108,7 @@ export default async function PostPageView({ params }: Params) {
             <h2 id="credits">Image credits</h2>
             <ol className={styles.credits}>
               {p.slides.map((s, i) => s.credit && (
-                <li key={s.file}><b>Slide {i + 1}</b> {s.url ? <a href={s.url} target="_blank" rel="noreferrer">{s.credit} <span aria-hidden="true">↗</span></a> : s.credit}</li>
+                <li key={s.file}><b>Slide {i + 1}</b> {s.url ? <a href={s.url} target="_blank" rel="noreferrer">{s.credit} <span aria-hidden="true">↗</span></a> : withLicenceLinks(s.credit)}{s.url && licenceUrl(s.credit) && <> · <a href={licenceUrl(s.credit)} target="_blank" rel="license noreferrer">License</a></>}</li>
               ))}
             </ol>
           </section>

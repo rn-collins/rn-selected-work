@@ -15,6 +15,7 @@ import { LabBook } from "../../../../components/lab-book";
 import { labForPage } from "../../../../lib/sources-lab-rnc";
 import styles from "../../sources.module.css";
 import { firstPerson } from "../../../../lib/first-person";
+import { withLicenceLinks } from "../../../../lib/licence-links";
 
 // In this folder [slug] is the account (ddw26, venues, makers, editions) and [id] the post. Next.js allows one
 // parameter name per path level, and Ask a Neuroscientist's /sources/[slug] page already owns it.
@@ -176,7 +177,7 @@ export default async function SourcePage({ params }: Params) {
                   <dt>{im.where}</dt>
                   <dd>
                     {im.card ? <span>My number card, citing {im.credit}.</span> : <span>{firstPerson(im.what)}</span>}
-                    {!im.card && im.credit && <span className={styles.credit}>{firstPerson(im.credit)}</span>}
+                    {!im.card && im.credit && <span className={styles.credit}>{withLicenceLinks(firstPerson(im.credit))}</span>}
                     {source.href && <a href={source.href} target="_blank" rel="noreferrer">{im.card ? "The study" : "Photo source"} <span aria-hidden="true">↗</span></a>}
                     {source.note && <span className={styles.credit}>{source.note}</span>}
                     {im.changes && <span className={styles.credit}>{im.changes}</span>}

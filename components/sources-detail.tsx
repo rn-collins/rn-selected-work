@@ -5,6 +5,7 @@ import { host, type SourceLink, type SourcePost } from "../lib/aan-sources";
 import styles from "../app/sources/sources.module.css";
 import { SocialRow } from "./social-row";
 import { firstPerson } from "../lib/first-person";
+import { withLicenceLinks } from "../lib/licence-links";
 
 // RN's client line (Oct 10, 2026): exact wording, never change it. Sits below the references, outside the lists.
 const CLIENT_LINE = "I'm taking on clients for storytelling strategy and content production and operations. DMs are open.";
@@ -71,7 +72,7 @@ export function SourcesDetail({ p, eyebrow, meta, backHref, backLabel, intro = A
                   <dt>{im.where}</dt>
                   <dd>
                     {im.card ? <span>Number card by Ask a Neuroscientist, citing {im.credit}.</span> : <span>{firstPerson(im.what)}</span>}
-                    {!im.card && im.credit && <span className={styles.credit}>{firstPerson(im.credit)}</span>}
+                    {!im.card && im.credit && <span className={styles.credit}>{withLicenceLinks(firstPerson(im.credit))}</span>}
                     {im.url && <a href={im.url} target="_blank" rel="noreferrer">{im.card ? "The study" : "Image source"} <span aria-hidden="true">↗</span></a>}
                     {im.changes && <span className={styles.credit}>{im.changes}</span>}
                     {im.licence_url && <a href={im.licence_url} target="_blank" rel="noreferrer license">License: {im.licence_label ?? "terms"} <span aria-hidden="true">↗</span></a>}
