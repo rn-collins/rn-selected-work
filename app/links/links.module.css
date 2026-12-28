@@ -132,3 +132,11 @@
   font: 600 .92rem Inter, sans-serif; text-decoration: underline; text-underline-offset: 3px; }
 .zineSz { font: 400 11px 'IBM Plex Mono', monospace; letter-spacing: .04em; opacity: .85; text-decoration: none; }
 @media (max-width: 360px) { .zine { grid-template-columns: 88px minmax(0, 1fr); gap: 12px; } }
+
+/* Top grid (Dec 28): the newest posts as their first slides, three across like the Instagram grid; each opens its sources page. */
+.grid { padding: 18px 0 6px; }
+.gridSub { margin: 2px 0 10px; font-size: .92rem; }
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+.tile { position: relative; display: block; aspect-ratio: 4 / 5; overflow: hidden; background: #eee; }
+.tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile:focus-visible { outline: 3px solid #123524; outline-offset: 2px; }

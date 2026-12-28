@@ -9,6 +9,7 @@ import { SAY_IT_OUT_LOUD_OPENS, zineOpen } from "../../lib/zine-dates";
 import { publicPosts } from "../../lib/post-pages";
 import { sites, carousels, siteHref, siteAddr } from "../../lib/gallery";
 import { IgPhone } from "./ig-phone";
+import { sourcesGrid } from "../../lib/sources-grid";
 import s from "./links.module.css";
 
 // The link hub on RN's business card (QR code and NFC; printed as /l). Redesigned Dec 1, 2026 in the Gallery look of
@@ -21,8 +22,9 @@ import s from "./links.module.css";
 // - Ask a Neuroscientist: the three newest posts live on the AaN site, as their slide 1 covers.
 // - The dated block (MJBizCon) shows only on its Hawaii dates AND when links-hub.json "showDated" is true. RN turned it
 //   off on Dec 1, 2026 while she decides whether she is posting live.
-// Hourly re-render.
-export const revalidate = 3600;
+// - Dec 28: the top grid, the newest posts as their first slides, each opening its sources page (lib/sources-grid.ts).
+// Re-rendered every 10 minutes, so a tile appears within 10 minutes of its post time.
+export const revalidate = 600;
 
 export const metadata: Metadata = {
   title: "RN Collins: links",
@@ -93,6 +95,7 @@ export default function LinksPage() {
   // AaN slides are on the AaN site; the home page keeps full slide sets for its lobby carousels (lib/gallery.ts).
   const aanSet = latest[0] ? carousels.find((c) => c.id === latest[0].slug) : undefined;
   const built = sites.slice(0, 4);
+  const grid = sourcesGrid();
   return (
     <main className={s.page}>
       <header className={s.band}>
@@ -109,6 +112,21 @@ export default function LinksPage() {
       </header>
 
       <div className={s.wrap}>
+        {grid.length > 0 && (
+          <section className={s.grid} aria-labelledby="grid">
+            <h2 id="grid" className={s.label}>Sources for each post</h2>
+            <p className={s.gridSub}>Tap a post to open its sources, with every link.</p>
+            <ul className={s.tiles}>
+              {grid.map((t, i) => (
+                <li key={t.slug}>
+                  <a className={s.tile} href={t.href}>
+                    <img src={t.src} alt={`Sources for “${t.title}”, posted ${shortDate(t.date)}`} width={t.w} height={t.h} loading={i < 6 ? "eager" : "lazy"} decoding="async" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         {dated.map((d) => (
           <section key={d.from} className={s.live} aria-labelledby={`live-${d.from}`}>
             <h2 id={`live-${d.from}`} className={s.label}>{d.heading}</h2>
