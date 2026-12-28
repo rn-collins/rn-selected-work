@@ -8327,7 +8327,7 @@
   {
    "id": "ddw27/essay-archaeology-status",
    "releasedAt": "2027-01-23",
-   "hold": true,
+   "hold": false,
    "postUrls": {},
    "longFormUrl": "https://rn-selected-work.vercel.app/essays/ddw27/essay-archaeology-status",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/ddw27/essay-archaeology-status",
@@ -8372,7 +8372,7 @@
   {
    "id": "ddw27/essay-material-history",
    "releasedAt": "2027-01-20",
-   "hold": true,
+   "hold": false,
    "postUrls": {},
    "longFormUrl": "https://rn-selected-work.vercel.app/essays/ddw27/essay-material-history",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/ddw27/essay-material-history",
@@ -8390,7 +8390,7 @@
   {
    "id": "ddw27/essay-waiting-posture",
    "releasedAt": "2027-01-16",
-   "hold": true,
+   "hold": false,
    "postUrls": {},
    "longFormUrl": "https://rn-selected-work.vercel.app/essays/ddw27/essay-waiting-posture",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/ddw27/essay-waiting-posture",
@@ -8471,7 +8471,7 @@
   {
    "id": "ddw27/new-material-biography",
    "releasedAt": "2027-01-26",
-   "hold": true,
+   "hold": false,
    "postUrls": {},
    "longFormUrl": "https://rn-selected-work.vercel.app/essays/ddw27/new-material-biography",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/ddw27/new-material-biography",
@@ -8480,7 +8480,7 @@
   {
    "id": "ddw27/new-material-credit",
    "releasedAt": "2027-01-28",
-   "hold": true,
+   "hold": false,
    "postUrls": {},
    "longFormUrl": "https://rn-selected-work.vercel.app/essays/ddw27/new-material-credit",
    "sourcePageUrl": "https://rn-selected-work.vercel.app/sources/ddw27/new-material-credit",

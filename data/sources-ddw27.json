@@ -2061,14 +2061,39 @@
     "label": "The Polymath, where RN publishes this article",
     "url": "https://polymath-rn-collins.beehiiv.com/?modal=signup"
    },
-   "research": [],
+   "research": [
+    {
+     "label": "Fan, Guthrie and Levinson, Perception of Waiting Time at Transit Stops and Stations, CTS 16-01, University of Minnesota (2016)",
+     "url": "https://www.cts.umn.edu/publications/report/perception-of-waiting-time-at-transit-stops-and-stations"
+    },
+    {
+     "label": "Department for Transport, Inclusive Mobility",
+     "url": "https://assets.publishing.service.gov.uk/media/61d32bb7d3bf7f1f72b5ffd2/inclusive-mobility-a-guide-to-best-practice-on-access-to-pedestrian-and-transport-infrastructure.pdf"
+    },
+    {
+     "label": "Provincie Zuid-Holland, Haltevisie (in Dutch)",
+     "url": "https://www.zuid-holland.nl/publish/library/55/haltevisie_zuid-holland_publicatie.pdf"
+    },
+    {
+     "label": "Besluit toegankelijkheid van het openbaar vervoer (in Dutch)",
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2011-225.html"
+    },
+    {
+     "label": "Tweede Kamer, Kamerstuk 23645, nr. 785 (in Dutch)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-23645-785.html"
+    },
+    {
+     "label": "NOS, February 24, 2026 (in Dutch)",
+     "url": "https://nos.nl/l/2603791"
+    }
+   ],
    "other": [
     {
      "label": "Current DDW2026 program",
      "url": "https://ddw.nl/en/programme/waiting-for-the-bus-2"
     },
     {
-     "label": "Active Travel England resting-point guidance: comparison context, not local compliance or project evaluation",
+     "label": "Active Travel England, Benches and resting points (activetravelengland.gov.uk), Crown copyright.",
      "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points"
     }
    ],
@@ -2083,7 +2108,7 @@
     {
      "where": "Slide 2",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Source: ddw.nl (2025 listing)",
      "url": "https://ddw.nl/en/programme/archive/2025/waiting-for-the-bus",
      "card": false
     },
@@ -2104,58 +2129,67 @@
     {
      "where": "Slide 4b",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Photo: Max Kneefel/DDW, by permission",
      "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54901781108/",
      "card": false
     },
     {
      "where": "Slide 5",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Source: Active Travel England guidance, Crown copyright",
      "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
      "card": false
     },
     {
      "where": "Slide 6a",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Source: Active Travel England guidance, Crown copyright",
      "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
      "card": false
     },
     {
      "where": "Slide 6b",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
-     "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
-     "card": false
+     "credit": "Source: University of Minnesota, CTS report 16-01 (2016), p. 28",
+     "url": "https://www.cts.umn.edu/publications/report/perception-of-waiting-time-at-transit-stops-and-stations",
+     "card": false,
+     "changes": "Frame: Hannes Grobe, CC BY 3.0 (creativecommons.org/licenses/by/3.0), cropped.",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "licence_label": "CC BY 3.0"
     },
     {
      "where": "Slide 7a",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Source: Active Travel England guidance, Crown copyright",
      "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
      "card": false
     },
     {
      "where": "Slide 7b",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Source: Active Travel England guidance, Crown copyright",
      "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
-     "card": false
+     "card": false,
+     "changes": "Frame: Hannes Grobe, CC BY 3.0 (creativecommons.org/licenses/by/3.0), cropped.",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "licence_label": "CC BY 3.0"
     },
     {
      "where": "Slide 8a",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Source: Active Travel England guidance, Crown copyright",
      "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
      "card": false
     },
     {
      "where": "Slide 8b",
      "what": "",
-     "credit": "Photo: Luca Ortmann",
+     "credit": "Source: Active Travel England guidance, Crown copyright",
      "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
-     "card": false
+     "card": false,
+     "changes": "Frame: Hannes Grobe, CC BY 3.0 (creativecommons.org/licenses/by/3.0), cropped.",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "licence_label": "CC BY 3.0"
     }
    ]
   },
