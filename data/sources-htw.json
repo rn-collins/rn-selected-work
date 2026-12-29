@@ -802,9 +802,9 @@
     },
     {
      "where": "Slide 9",
-     "what": "A 1938 Farm Security Administration photograph of a guitarist playing a steel-bodied guitar at a microphone during a Cajun band contest at the National Rice Festival in Crowley, Louisiana",
-     "credit": "Photo: Russell Lee, FSA, public domain",
-     "url": "https://commons.wikimedia.org/wiki/File:CrowleySteelGuitar1938.jpg",
+     "what": "Sheet 2 of the drawings for U.S. Patent 2,089,171, G. D. Beauchamp, Electrical Stringed Musical Instrument, Aug. 10, 1937: cross sections of the pickup, with its horseshoe magnets and coil, and the output jack and plug",
+     "credit": "Patent drawing: George D. Beauchamp, U.S. Patent 2,089,171, sheet 2, public domain",
+     "url": "https://patents.google.com/patent/US2089171A/en",
      "card": false
     },
     {
@@ -819,6 +819,13 @@
      "what": "A two-neck electric console steel guitar built in Detroit around 1963 by Felton W. Williams Jr. for gospel church music, shown on its steel legs",
      "credit": "Photo: Smithsonian NMAAHC, CC0",
      "url": "https://nmaahc.si.edu/object/nmaahc_2011.64.1a-f",
+     "card": false
+    },
+    {
+     "where": "Frame",
+     "what": "An Ampex Model 300 tape recorder with a JBL Signature monitor speaker, mid-1950s, at the Musical Instrument Museum in Phoenix, Arizona, cropped into the thin frame around every slide.",
+     "credit": "Frame: bobistraveling, CC BY 2.0, cropped",
+     "url": "https://commons.wikimedia.org/wiki/File:Ampex_model_300_%C2%BD%22_3-track_tape_recorder_%26_JBL_Signature_monitor_speaker_(mid-1950s)_-_recording_equipment_-_MIM_Phoenix_AZ_(2017-12-04_14.05.19_by_bobistraveling_140519).jpg",
      "card": false
     }
    ]
