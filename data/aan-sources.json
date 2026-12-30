@@ -20517,13 +20517,6 @@
      "credit": "Hölzel et al. (2011), Psychiatry Research: Neuroimaging",
      "url": "https://doi.org/10.1016/j.pscychresns.2010.08.006",
      "card": true
-    },
-    {
-     "where": "Story 3",
-     "what": "Kral and colleagues on reporting replication attempts",
-     "credit": "Text: Kral et al. (2022), Science Advances, CC BY-NC 4.0",
-     "url": "https://doi.org/10.1126/sciadv.abk3316",
-     "card": false
     }
    ],
    "region": "hippocampus",
@@ -24166,9 +24159,9 @@
     },
     {
      "where": "Story 2",
-     "what": "The DDW listing: 'process, while over 150 children were observed during workshops and inclusive play sessions.'",
-     "credit": "Text: DDW programme page, Huis, een installatie over drempels (archived DDW26 listing)",
-     "url": "https://ddw.nl/en/programme/archive/2026/huis-een-installatie-over-drempels",
+     "what": "Huis's orange stairs with a red zigzag handrail, a pink pegboard of cords and the huis sign, DDW press-kit photo by Neeltje Kleijn, cropped to the stairs, no people (figs/16-press-stairs.jpg, 1354 x 1600, downscaled to 700 x 827 in the house photo frame)",
+     "credit": "Photo: Neeltje Kleijn (@neeltjekleijn), DDW press kit",
+     "url": "",
      "card": false
     },
     {
@@ -120448,20 +120441,6 @@
      "card": false
     },
     {
-     "where": "Slide 3",
-     "what": "Table 2 of the 2026 paper by Sun and Zhou",
-     "credit": "Sun and Zhou (2026), Frontiers in Psychology, Table 2 (CC BY 4.0)",
-     "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
-     "what": "Table 3 of the 2026 paper by Sun and Zhou",
-     "credit": "Sun and Zhou (2026), Frontiers in Psychology, Table 3 (CC BY 4.0)",
-     "url": "https://doi.org/10.3389/fpsyg.2026.1895260",
-     "card": false
-    },
-    {
      "where": "Story 1",
      "what": "Chart drawn to scale for this post from von Dawans et al. (2026) data: minutes per step of the Trier Social Stress Test as described for its versions",
      "credit": "Chart: Ask a Neuroscientist, from von Dawans et al. (2026) data",
@@ -149629,6 +149608,2106 @@
     }
    ],
    "region": "design-materials"
+  },
+  {
+   "slug": "mjbzd1v",
+   "date": "2026-12-03",
+   "time": "07:33 HST",
+   "id": "MJBZD1V",
+   "title": "Flying east: how fast does your body clock catch up?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Janse van Rensburg, D. C., Jansen van Rensburg, A., Fowler, P. M., et al. (2021). Managing travel fatigue and jet lag in athletes: a review and consensus statement. Sports Medicine, 51(10), 2029-2050",
+     "url": "https://doi.org/10.1007/s40279-021-01502-0"
+    }
+   ],
+   "other": [
+    {
+     "label": "Kevin MacLeod's music, incompetech.com (licence: Creative Commons: By Attribution 4.0)",
+     "url": "https://incompetech.com/music/royalty-free/licenses/"
+    },
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Title card of the travel film",
+     "credit": "Ask a Neuroscientist",
+     "url": "https://doi.org/10.1007/s40279-021-01502-0",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "My photo of the plane at gate C3",
+     "credit": "Photo: RN Collins for Ask a Neuroscientist",
+     "url": "https://doi.org/10.1007/s40279-021-01502-0",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "My photo of the seat-back map",
+     "credit": "Photo: RN Collins for Ask a Neuroscientist",
+     "url": "https://doi.org/10.1007/s40279-021-01502-0",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "My footage of the airport sign",
+     "credit": "Photo: RN Collins for Ask a Neuroscientist",
+     "url": "https://doi.org/10.1007/s40279-021-01502-0",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Brain note card from the film",
+     "credit": "Ask a Neuroscientist",
+     "url": "https://doi.org/10.1007/s40279-021-01502-0",
+     "card": false
+    }
+   ],
+   "how_sure": "It's a rule of thumb from a consensus statement written for travelling athletes, not a measurement of any one traveller. The panel keeps the name jet lag for trips across 3 or more time zones, and Honolulu to Las Vegas crosses 2.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 1 was my travel day from Honolulu to Las Vegas for my first MJBizCon.",
+      "Las Vegas is 2 hours ahead of Honolulu, so after the eastward flight the body clock is behind local time and has to move forward.",
+      "An expert panel's rule of thumb is that going east, it catches up about 1 hour a day (Janse van Rensburg et al., 2021)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "moderate",
+     "how_sure_note": "It's a rule of thumb from a consensus statement written for travelling athletes, not a measurement of any one traveller. The panel keeps the name jet lag for trips across 3 or more time zones, and Honolulu to Las Vegas crosses 2."
+    },
+    "claims": [
+     {
+      "claim": "Going east, the body clock catches up at about 1 day per time zone crossed, about 1 hour a day (a rule of thumb).",
+      "source": "Janse van Rensburg et al. 2021",
+      "where": "Jet lag section, rule of thumb",
+      "study": "consensus statement (athletes)"
+     },
+     {
+      "claim": "The consensus statement uses jet lag for air travel across 3 or more time zones.",
+      "source": "Janse van Rensburg et al. 2021",
+      "where": "Definitions",
+      "study": "consensus statement"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Janse van Rensburg, D. C., Jansen van Rensburg, A., Fowler, P. M., et al. (2021). Managing travel fatigue and jet lag in athletes: a review and consensus statement. Sports Medicine, 51(10), 2029-2050",
+      "doi": "10.1007/s40279-021-01502-0",
+      "group": "primary",
+      "note": "An expert panel's review and consensus statement on travel fatigue and jet lag, written for athletes."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "A rule of thumb for athletes may not match how fast your own body clock shifts.",
+      "source": "Janse van Rensburg et al. 2021",
+      "url": "https://doi.org/10.1007/s40279-021-01502-0"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Body clock",
+      "plain": "The roughly 24-hour timing system that sets when you feel awake or sleepy."
+     },
+     {
+      "term": "Jet lag",
+      "plain": "The mismatch between your body clock and local time after fast travel across time zones."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjsci02",
+   "date": "2026-12-08",
+   "time": "07:05 HST",
+   "id": "MJSCI02",
+   "title": "Why is not knowing what's next so stressful?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "de Berker, A. O., Rutledge, R. B., Mathys, C., Marshall, L., Cross, G. F., Dolan, R. J., & Bestmann, S. (2016). Computations of uncertainty mediate acute stress responses in humans. Nature Communications, 7, 10996 (CC BY 4.0)",
+     "url": "https://doi.org/10.1038/ncomms10996"
+    }
+   ],
+   "other": [
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Task diagram (Fig. 1a and 1b)",
+     "credit": "de Berker et al. 2016, cropped from Fig. 1, CC BY 4.0",
+     "url": "https://doi.org/10.1038/ncomms10996",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Odds over 320 trials and the rating screen (Fig. 1c and 1d)",
+     "credit": "de Berker et al. 2016, cropped from Fig. 1, CC BY 4.0",
+     "url": "https://doi.org/10.1038/ncomms10996",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Pupil size and skin conductance by believed odds (Fig. 5b)",
+     "credit": "de Berker et al. 2016, cropped from Fig. 5b, CC BY 4.0",
+     "url": "https://doi.org/10.1038/ncomms10996",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Stress coupling against correct choices (Fig. 6a)",
+     "credit": "de Berker et al. 2016, cropped from Fig. 6a, CC BY 4.0",
+     "url": "https://doi.org/10.1038/ncomms10996",
+     "card": false
+    }
+   ],
+   "how_sure": "One lab study of 45 adults with mild shocks. It didn't test floods or travel.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "In a 2016 study, 45 adults guessed whether a snake was hiding under a rock, and a snake meant a mild electric shock.",
+      "The odds changed every 26 to 38 tries, with no warning.",
+      "Stress, pupil size and sweat were highest when people's best guess was that a shock was 50/50.",
+      "People whose stress rose and fell with the uncertainty guessed right more often (de Berker et al., 2016)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "early",
+     "how_sure_note": "One lab study of 45 adults with mild shocks. It didn't test floods or travel."
+    },
+    "claims": [
+     {
+      "claim": "45 participants; 320 trials; the odds changed every 26 to 38 trials; a snake meant an electric shock to the hand.",
+      "source": "de Berker et al. 2016",
+      "where": "Results, task; Fig. 1",
+      "study": "lab study, 45 adults"
+     },
+     {
+      "claim": "Subjective stress, pupil diameter and skin conductance were predicted by irreducible uncertainty, which is greatest at 50/50.",
+      "source": "de Berker et al. 2016",
+      "where": "Results; Fig. 5",
+      "study": "45 adults"
+     },
+     {
+      "claim": "People whose stress responses tracked uncertainty more closely performed better on the task.",
+      "source": "de Berker et al. 2016",
+      "where": "Results; Fig. 6",
+      "study": "45 adults"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "de Berker, A. O., Rutledge, R. B., Mathys, C., Marshall, L., Cross, G. F., Dolan, R. J., & Bestmann, S. (2016). Computations of uncertainty mediate acute stress responses in humans. Nature Communications, 7, 10996 (CC BY 4.0)",
+      "doi": "10.1038/ncomms10996",
+      "group": "primary",
+      "note": "A lab study that used a learning model to work out how uncertain each person was on each try, then compared that with stress ratings, pupils and skin."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Mild shocks in a guessing game may not tell you much about real-life waiting or bad news.",
+      "source": "de Berker et al. 2016",
+      "url": "https://doi.org/10.1038/ncomms10996"
+     },
+     {
+      "point": "The link between stress tracking and better guessing is a correlation.",
+      "source": "de Berker et al. 2016",
+      "url": "https://doi.org/10.1038/ncomms10996"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Skin conductance",
+      "plain": "A measure of how much the skin is sweating, taken with small sensors on the fingers."
+     },
+     {
+      "term": "Uncertainty",
+      "plain": "Here, how hard the outcome was to predict; it's greatest when the odds are 50/50."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjsci04",
+   "date": "2026-12-09",
+   "time": "07:03 HST",
+   "id": "MJSCI04",
+   "title": "What do 5 minutes of slow breathing a day actually do?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Balban, M. Y., Neri, E., Kogon, M. M., Weed, L., Nouriani, B., Jo, B., Holl, G., Zeitzer, J. M., Spiegel, D., & Huberman, A. D. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine, 4(1), 100895",
+     "url": "https://doi.org/10.1016/j.xcrm.2022.100895"
+    }
+   ],
+   "other": [
+    {
+     "label": "Dave Farnham, Internal structure of the lungs, 3D printed plastic, Wellcome Collection work mv228h6v (CC BY 4.0)",
+     "url": "https://wellcomecollection.org/works/mv228h6v"
+    },
+    {
+     "label": "Dave Farnham, Internal structure of the lungs, 3D printed plastic, Wellcome Collection work h6sez2qx (CC BY 4.0)",
+     "url": "https://wellcomecollection.org/works/h6sez2qx"
+    },
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "3D-printed model of one person's trachea and lungs, made from CT scans",
+     "credit": "Photo: Dave Farnham, Wellcome Collection (CC BY 4.0)",
+     "url": "https://wellcomecollection.org/works/mv228h6v",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Chart of the average drop in state anxiety, drawn from the paper's values",
+     "credit": "Chart: Ask a Neuroscientist, from Balban et al. (2023) data",
+     "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "The same model, close up on the bronchi",
+     "credit": "Photo: Dave Farnham, Wellcome Collection (CC BY 4.0)",
+     "url": "https://wellcomecollection.org/works/h6sez2qx",
+     "card": false
+    }
+   ],
+   "how_sure": "One remote study of 108 adults practicing at home, with small differences between exercises. The anxiety numbers are average daily changes, so not every person or every session went down.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "In a 2023 study, 108 adults did one 5-minute exercise every day for a month: mindfulness meditation, cyclic sighing (long, slow exhales), box breathing or fast breathing with breath holds.",
+      "Averaged over the month, anxiety was lower after a session than before it in all four groups.",
+      "Meditation, sighing and box breathing lowered it by about the same amount, and fast breathing with holds lowered it least.",
+      "Good mood rose a bit more with the breathing exercises than with meditation, most clearly with cyclic sighing (Balban et al., 2023)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "early",
+     "how_sure_note": "One remote study of 108 adults practicing at home, with small differences between exercises. The anxiety numbers are average daily changes, so not every person or every session went down."
+    },
+    "claims": [
+     {
+      "claim": "108 participants: 24 mindfulness meditation, 30 cyclic sighing, 21 box breathing, 33 cyclic hyperventilation with retention; 5 minutes a day.",
+      "source": "Balban et al. 2023",
+      "where": "Methods; Results",
+      "study": "remote randomized study, 108 adults"
+     },
+     {
+      "claim": "Average daily change per person in state anxiety: -3.95 meditation, -3.85 cyclic sighing, -3.75 box breathing, -1.81 hyperventilation with retention.",
+      "source": "Balban et al. 2023",
+      "where": "Results; Fig. 2C",
+      "study": "days 1 to 28"
+     },
+     {
+      "claim": "Negative mood fell by 1.62 (meditation), 1.48 (sighing), 0.83 (box) and 0.62 (hyperventilation) on average.",
+      "source": "Balban et al. 2023",
+      "where": "Results; Fig. 2B",
+      "study": "days 1 to 28"
+     },
+     {
+      "claim": "Breathwork, especially cyclic sighing, raised positive mood more than mindfulness meditation and lowered breathing rate more.",
+      "source": "Balban et al. 2023",
+      "where": "Summary; Results",
+      "study": "108 adults"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Balban, M. Y., Neri, E., Kogon, M. M., Weed, L., Nouriani, B., Jo, B., Holl, G., Zeitzer, J. M., Spiegel, D., & Huberman, A. D. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine, 4(1), 100895",
+      "doi": "10.1016/j.xcrm.2022.100895",
+      "group": "primary",
+      "note": "A remote randomized study run at home during the pandemic; most participants were recruited from a university psychology class."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Most participants were students practicing at home with no one watching.",
+      "source": "Balban et al. 2023",
+      "url": "https://doi.org/10.1016/j.xcrm.2022.100895"
+     },
+     {
+      "point": "There was no group that did nothing, so part of the calm could come from simply taking 5 minutes.",
+      "source": "Balban et al. 2023",
+      "url": "https://doi.org/10.1016/j.xcrm.2022.100895"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Cyclic sighing",
+      "plain": "Two breaths in through the nose, then one long, slow breath out."
+     },
+     {
+      "term": "Box breathing",
+      "plain": "Breathing in, holding, breathing out and holding for the same count."
+     },
+     {
+      "term": "State anxiety",
+      "plain": "How anxious you feel right now."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rnl-expert",
+   "date": "2026-12-09",
+   "time": "16:30 HST",
+   "id": "RNL-EXPERT",
+   "title": "Why do experts explain things so badly?",
+   "origin": null,
+   "series": "Psychology & Behavior",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Ghrear, S. E., Birch, S. A. J., & Bernstein, D. M. (2016). Outcome knowledge and false belief. Frontiers in Psychology, 7, 118",
+     "url": "https://doi.org/10.3389/fpsyg.2016.00118"
+    },
+    {
+     "label": "Plavén-Sigray, P., Matheson, G. J., Schiffler, B. C., & Thompson, W. H. (2017). The readability of scientific texts is decreasing over time. eLife, 6, e27725 (CC BY)",
+     "url": "https://doi.org/10.7554/eLife.27725"
+    },
+    {
+     "label": "Shulman, H. C., & Bullock, O. M. (2020). Don't dumb it down: the effects of jargon in COVID-19 crisis communication. PLOS ONE, 15(10), e0239524",
+     "url": "https://doi.org/10.1371/journal.pone.0239524"
+    }
+   ],
+   "other": [
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Readability of abstracts by year (Fig. 2A)",
+     "credit": "Fig. 2A, Plavén-Sigray et al. 2017 (cropped), CC BY",
+     "url": "https://doi.org/10.7554/eLife.27725",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Twelve jargon words by year (Fig. 6B)",
+     "credit": "Fig. 6B, Plavén-Sigray et al. 2017 (cropped), CC BY",
+     "url": "https://doi.org/10.7554/eLife.27725",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Chart of the share of abstracts with a Flesch Reading Ease score below 0",
+     "credit": "Chart: Ask a Neuroscientist, from Plavén-Sigray et al. (2017) data",
+     "url": "https://doi.org/10.7554/eLife.27725",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Chart of the drop in ease-of-reading ratings with jargon",
+     "credit": "Chart: Ask a Neuroscientist, from Shulman & Bullock (2020) data",
+     "url": "https://doi.org/10.1371/journal.pone.0239524",
+     "card": false
+    }
+   ],
+   "how_sure": "The readability trend comes from a very large set of abstracts. The plain-words test is one online experiment with 393 US adults, and it found no real effect for the COVID-19 message. Neither study tested whether the curse of knowledge caused the harder writing.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "When you know a lot, it's really hard to zoom out and say it simply.",
+      "Even my PI struggled with it.",
+      "Psychologists call it the curse of knowledge (Ghrear et al., 2016).",
+      "In 709,577 science abstracts, the share above college-graduate reading level rose from 14% in 1960 to 22% in 2015 (Plavén-Sigray et al., 2017).",
+      "In a survey experiment, swapping jargon for plain words made flood-risk and emergency-policy messages feel easier to read (Shulman & Bullock, 2020)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "moderate",
+     "how_sure_note": "The readability trend comes from a very large set of abstracts. The plain-words test is one online experiment with 393 US adults, and it found no real effect for the COVID-19 message. Neither study tested whether the curse of knowledge caused the harder writing."
+    },
+    "claims": [
+     {
+      "claim": "The curse of knowledge is the difficulty of setting aside what you know when reasoning about someone who knows less.",
+      "source": "Ghrear et al. 2016",
+      "where": "Abstract; introduction",
+      "study": "mini review"
+     },
+     {
+      "claim": "709,577 abstracts from 123 journals, 1881 to 2015; readability fell and general science jargon rose.",
+      "source": "Plavén-Sigray et al. 2017",
+      "where": "Abstract; Figs. 2 and 6",
+      "study": "corpus study"
+     },
+     {
+      "claim": "14% of abstracts had a Flesch Reading Ease below 0 in 1960 and 22% in 2015.",
+      "source": "Plavén-Sigray et al. 2017",
+      "where": "Discussion (corrected wording: more than a fifth)",
+      "study": "corpus study"
+     },
+     {
+      "claim": "Jargon lowered ease-of-reading ratings by 0.74 (policy) and 0.47 (flood) on a 1 to 7 scale; no significant effect for COVID-19.",
+      "source": "Shulman & Bullock 2020",
+      "where": "Results; Table 1",
+      "study": "survey experiment, 393 adults"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Ghrear, S. E., Birch, S. A. J., & Bernstein, D. M. (2016). Outcome knowledge and false belief. Frontiers in Psychology, 7, 118",
+      "doi": "10.3389/fpsyg.2016.00118",
+      "group": "primary",
+      "note": "A short review of how knowing something gets in the way of picturing someone who doesn't."
+     },
+     {
+      "source": "Plavén-Sigray, P., Matheson, G. J., Schiffler, B. C., & Thompson, W. H. (2017). The readability of scientific texts is decreasing over time. eLife, 6, e27725 (CC BY)",
+      "doi": "10.7554/eLife.27725",
+      "group": "primary",
+      "note": "A large text analysis using two readability formulas."
+     },
+     {
+      "source": "Shulman, H. C., & Bullock, O. M. (2020). Don't dumb it down: the effects of jargon in COVID-19 crisis communication. PLOS ONE, 15(10), e0239524",
+      "doi": "10.1371/journal.pone.0239524",
+      "group": "primary",
+      "note": "An online experiment that gave people the same information with or without jargon."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Readability formulas count syllables, sentence length and familiar words, not whether a reader understands.",
+      "source": "Plavén-Sigray et al. 2017",
+      "url": "https://doi.org/10.7554/eLife.27725"
+     },
+     {
+      "point": "Feeling that a message is easy to read isn't the same as learning more from it.",
+      "source": "Shulman & Bullock 2020",
+      "url": "https://doi.org/10.1371/journal.pone.0239524"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Curse of knowledge",
+      "plain": "Finding it hard to imagine not knowing what you know."
+     },
+     {
+      "term": "Abstract",
+      "plain": "The short summary at the top of a research paper."
+     },
+     {
+      "term": "Jargon",
+      "plain": "Words that people inside a field use and others may not know."
+     },
+     {
+      "term": "PI",
+      "plain": "Principal investigator, the scientist who runs a lab."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjsci06",
+   "date": "2026-12-10",
+   "time": "07:06 HST",
+   "id": "MJSCI06",
+   "title": "What is your brain doing when you find your way?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Javadi, A.-H., Emo, B., Howard, L. R., Zisch, F. E., Yu, Y., Knight, R., Pinelo Silva, J., & Spiers, H. J. (2017). Hippocampal and prefrontal processing of network topology to simulate the future. Nature Communications, 8, 14652 (CC BY 4.0)",
+     "url": "https://doi.org/10.1038/ncomms14652"
+    }
+   ],
+   "other": [
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "My photo of my hotel's elevator lobby, Dec 1, 2026",
+     "credit": "Photo: RN Collins for Ask a Neuroscientist",
+     "url": "https://doi.org/10.1038/ncomms14652",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Street network diagram (Fig. 1a)",
+     "credit": "Javadi et al. 2017, cropped from Fig. 1a, CC BY 4.0",
+     "url": "https://doi.org/10.1038/ncomms14652",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Hippocampus scans and bar charts (Fig. 3b to 3e)",
+     "credit": "Javadi et al. 2017, cropped from Fig. 3b to 3e, CC BY 4.0",
+     "url": "https://doi.org/10.1038/ncomms14652",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Detour diagrams and prefrontal scans (Fig. 5)",
+     "credit": "Javadi et al. 2017, Fig. 5, CC BY 4.0",
+     "url": "https://doi.org/10.1038/ncomms14652",
+     "card": false
+    }
+   ],
+   "how_sure": "One brain-scan study of 24 people, in streets they had studied. Casinos weren't tested.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "In a 2017 study, 24 people learned the streets of London's Soho, then watched filmed routes in a brain scanner and picked which way to go.",
+      "Each time they turned into a new street, activity in the right hippocampus tracked how much the number of connecting streets had changed, and much more when they were choosing the way themselves.",
+      "At forced detours, a part of the front of the brain on both sides worked harder when there were more routes to plan (Javadi et al., 2017)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "early",
+     "how_sure_note": "One brain-scan study of 24 people, in streets they had studied. Casinos weren't tested."
+    },
+    "claims": [
+     {
+      "claim": "24 participants; an area of London's Soho with 26 streets; filmed routes in an fMRI scanner after training.",
+      "source": "Javadi et al. 2017",
+      "where": "Methods",
+      "study": "fMRI, 24 adults"
+     },
+     {
+      "claim": "Right posterior hippocampal activity rose with the change in the number of possible local paths (degree centrality) on entering a street, more during navigation than control routes.",
+      "source": "Javadi et al. 2017",
+      "where": "Results; Fig. 3",
+      "study": "24 adults"
+     },
+     {
+      "claim": "At forced detours, activity in both inferior lateral prefrontal cortices scaled with the demands of a breadth-first search of future paths.",
+      "source": "Javadi et al. 2017",
+      "where": "Results; Fig. 5",
+      "study": "24 adults"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Javadi, A.-H., Emo, B., Howard, L. R., Zisch, F. E., Yu, Y., Knight, R., Pinelo Silva, J., & Spiers, H. J. (2017). Hippocampal and prefrontal processing of network topology to simulate the future. Nature Communications, 8, 14652 (CC BY 4.0)",
+      "doi": "10.1038/ncomms14652",
+      "group": "primary",
+      "note": "A brain-scan study that described each Soho street by how it connects to the others, then matched that to activity as people travelled."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "It was filmed movement in a scanner, not walking, and one small group.",
+      "source": "Javadi et al. 2017",
+      "url": "https://doi.org/10.1038/ncomms14652"
+     },
+     {
+      "point": "The study didn't test casinos or indoor spaces.",
+      "source": "Javadi et al. 2017",
+      "url": "https://doi.org/10.1038/ncomms14652"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Hippocampus",
+      "plain": "A curled structure deep in each side of the brain, important for memory and finding your way."
+     },
+     {
+      "term": "Degree centrality",
+      "plain": "How many streets connect directly to the one you're on."
+     },
+     {
+      "term": "fMRI",
+      "plain": "A scan that follows changes in blood flow linked to brain activity."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "anim-dawn",
+   "date": "2026-12-10",
+   "time": "13:31 HST",
+   "id": "ANIM-DAWN",
+   "title": "Why do birds start singing so early?",
+   "origin": null,
+   "series": "Zoology & Animal Behavior",
+   "research": [
+    {
+     "label": "Da Silva, A., Valcu, M., & Kempenaers, B. (2015). Light pollution alters the phenology of dawn and dusk singing in common European songbirds. Philosophical Transactions of the Royal Society B, 370(1667), 20140126",
+     "url": "https://doi.org/10.1098/rstb.2014.0126"
+    }
+   ],
+   "other": [
+    {
+     "label": "European robin photo by Mattis, iNaturalist observation 401587588 (CC BY 4.0)",
+     "url": "https://www.inaturalist.org/observations/401587588"
+    },
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Opening shot: European robin",
+     "credit": "Photo: Mattis, iNaturalist (CC BY 4.0).",
+     "url": "https://doi.org/10.1098/rstb.2014.0126",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame",
+     "credit": "Photo: Mattis, iNaturalist (CC BY 4.0).",
+     "url": "https://doi.org/10.1098/rstb.2014.0126",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Chart drawn in code from the paper's values",
+     "credit": "Chart: Ask a Neuroscientist, from Da Silva et al. (2015) data",
+     "url": "https://doi.org/10.1098/rstb.2014.0126",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame",
+     "credit": "Chart: Ask a Neuroscientist, from Da Silva et al. (2015) data",
+     "url": "https://doi.org/10.1098/rstb.2014.0126",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Film frame",
+     "credit": "Photo: Mattis, iNaturalist (CC BY 4.0).",
+     "url": "https://doi.org/10.1098/rstb.2014.0126",
+     "card": false
+    }
+   ],
+   "how_sure": "Hundreds of recording days per species, at sites in one region of southern Germany from January to April 2012. Why birds sing at dawn is still a hypothesis.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "The birds next to my house in Hawaii start at 4 a.m.",
+      "At 12 woodland sites in southern Germany, robins started singing about 58 minutes before sunrise and chaffinches about 9 (Da Silva et al., 2015).",
+      "Dawn song is thought to help males defend a territory and win a mate.",
+      "These are averages for six European songbirds, and nobody measured the birds by my house."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "moderate",
+     "how_sure_note": "Hundreds of recording days per species, at sites in one region of southern Germany from January to April 2012. Why birds sing at dawn is still a hypothesis."
+    },
+    "claims": [
+     {
+      "claim": "12 forested sites in southern Germany, 6 January to 17 April 2012; half had street lights.",
+      "source": "Da Silva et al. 2015",
+      "where": "Methods",
+      "study": "field recording study"
+     },
+     {
+      "claim": "Mean dawn song onset in minutes before sunrise: robin 57.7, blackbird 53.2, song thrush 49.1, great tit 31.4, blue tit 16.2, chaffinch 9.1.",
+      "source": "Da Silva et al. 2015",
+      "where": "Results",
+      "study": "522 to 1018 recording days per species"
+     },
+     {
+      "claim": "Dawn and dusk song are thought to function in territory defence and female choice.",
+      "source": "Da Silva et al. 2015",
+      "where": "Introduction",
+      "study": "background statement"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Da Silva, A., Valcu, M., & Kempenaers, B. (2015). Light pollution alters the phenology of dawn and dusk singing in common European songbirds. Philosophical Transactions of the Royal Society B, 370(1667), 20140126",
+      "doi": "10.1098/rstb.2014.0126",
+      "group": "primary",
+      "note": "A field study of six songbirds that asked whether street lights change when birds sing."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The averages come from one region and season, and Hawaii's birds are other species.",
+      "source": "Da Silva et al. 2015",
+      "url": "https://doi.org/10.1098/rstb.2014.0126"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Dawn chorus",
+      "plain": "The burst of bird song around and before sunrise."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rnl-dawn",
+   "date": "2026-12-10",
+   "time": "16:30 HST",
+   "id": "RNL-DAWN",
+   "title": "Why do birds start singing before sunrise?",
+   "origin": null,
+   "series": "Zoology & Animal Behavior",
+   "research": [
+    {
+     "label": "Da Silva, A., Valcu, M., & Kempenaers, B. (2015). Light pollution alters the phenology of dawn and dusk singing in common European songbirds. Philosophical Transactions of the Royal Society B, 370(1667), 20140126",
+     "url": "https://doi.org/10.1098/rstb.2014.0126"
+    },
+    {
+     "label": "Adam, I., Riebel, K., Stål, P., Wood, N., Previs, M. J., & Elemans, C. P. H. (2023). Daily vocal exercise is necessary for peak performance singing in a songbird. Nature Communications, 14, 7787 (CC BY 4.0)",
+     "url": "https://doi.org/10.1038/s41467-023-43592-6"
+    }
+   ],
+   "other": [
+    {
+     "label": "European robin, photo by James Wainscoat, Unsplash",
+     "url": "https://unsplash.com/photos/a-robin-sings-perched-on-a-leafy-branch-lRRhcTTs2Vk"
+    },
+    {
+     "label": "Chaffinch, photo by Siegfried Poepperl, Unsplash",
+     "url": "https://unsplash.com/photos/a-colorful-finch-bird-perched-on-a-branch-C_ewMjSrXCQ"
+    },
+    {
+     "label": "Zebra finch, photo by Nik Demidko, Unsplash",
+     "url": "https://unsplash.com/photos/a-couple-of-birds-sitting-on-top-of-a-tree-branch-6PXVfjecBKc"
+    },
+    {
+     "label": "Unsplash License",
+     "url": "https://unsplash.com/license"
+    },
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "European robin singing",
+     "credit": "Photo: James Wainscoat / Unsplash",
+     "url": "https://unsplash.com/photos/a-robin-sings-perched-on-a-leafy-branch-lRRhcTTs2Vk",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Chart of start times, drawn from the paper's values",
+     "credit": "Chart: Ask a Neuroscientist, from Da Silva et al. (2015) data",
+     "url": "https://doi.org/10.1098/rstb.2014.0126",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Male chaffinch",
+     "credit": "Photo: Siegfried Poepperl / Unsplash",
+     "url": "https://unsplash.com/photos/a-colorful-finch-bird-perched-on-a-branch-C_ewMjSrXCQ",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Adam et al. Fig. 3a and 3b",
+     "credit": "Adam et al. 2023, Fig. 3 (cropped), CC BY",
+     "url": "https://doi.org/10.1038/s41467-023-43592-6",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Male zebra finch",
+     "credit": "Photo: Nik Demidko / Unsplash",
+     "url": "https://unsplash.com/photos/a-couple-of-birds-sitting-on-top-of-a-tree-branch-6PXVfjecBKc",
+     "card": false
+    }
+   ],
+   "how_sure": "Good field data for European songbirds and a lab study of zebra finches, with 6 of 8 females preferring the song from before the break. The Hawaii birds weren't measured.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "The birds next to my house in Hawaii start at 4 a.m.",
+      "In German woods, robins started about 58 minutes before sunrise and chaffinches about 9 (Da Silva et al., 2015).",
+      "Dawn song is thought to help males hold a territory and win a mate.",
+      "Zebra finches kept from singing for a week had slower song muscles, and most females that showed a preference chose the song from before the break (Adam et al., 2023).",
+      "The birds by my house are other species, and nobody measured them."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "moderate",
+     "how_sure_note": "Good field data for European songbirds and a lab study of zebra finches, with 6 of 8 females preferring the song from before the break. The Hawaii birds weren't measured."
+    },
+    "claims": [
+     {
+      "claim": "Robin mean dawn onset 57.7 minutes before sunrise, chaffinch 9.1.",
+      "source": "Da Silva et al. 2015",
+      "where": "Results",
+      "study": "12 woodland sites"
+     },
+     {
+      "claim": "Dusk song stopped before sunset for chaffinches (and great and blue tits); robins stopped 29.8 minutes after sunset.",
+      "source": "Da Silva et al. 2015",
+      "where": "Results",
+      "study": "515 robin recording days"
+     },
+     {
+      "claim": "Seven days without singing slowed song muscle contraction, with no significant change in maximum force.",
+      "source": "Adam et al. 2023",
+      "where": "Results; Fig. 3b",
+      "study": "lab study, zebra finches"
+     },
+     {
+      "claim": "8 of 9 females showed a significant preference, and 6 of those 8 preferred the song from before singing was prevented.",
+      "source": "Adam et al. 2023",
+      "where": "Results; Fig. 4",
+      "study": "operant playback test, 9 females"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Da Silva, A., Valcu, M., & Kempenaers, B. (2015). Light pollution alters the phenology of dawn and dusk singing in common European songbirds. Philosophical Transactions of the Royal Society B, 370(1667), 20140126",
+      "doi": "10.1098/rstb.2014.0126",
+      "group": "primary",
+      "note": "A field study of when six European songbirds start and stop singing."
+     },
+     {
+      "source": "Adam, I., Riebel, K., Stål, P., Wood, N., Previs, M. J., & Elemans, C. P. H. (2023). Daily vocal exercise is necessary for peak performance singing in a songbird. Nature Communications, 14, 7787 (CC BY 4.0)",
+      "doi": "10.1038/s41467-023-43592-6",
+      "group": "primary",
+      "note": "A lab study that stopped zebra finches from singing and measured their song muscles and how females responded."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The female preference test used 9 birds and songs from one male.",
+      "source": "Adam et al. 2023",
+      "url": "https://doi.org/10.1038/s41467-023-43592-6"
+     },
+     {
+      "point": "Start times are averages from one region and season.",
+      "source": "Da Silva et al. 2015",
+      "url": "https://doi.org/10.1098/rstb.2014.0126"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Dawn chorus",
+      "plain": "The burst of bird song around and before sunrise."
+     },
+     {
+      "term": "Twitch",
+      "plain": "One quick squeeze of a muscle; a slower twitch takes longer."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mjsci11",
+   "date": "2026-12-11",
+   "time": "07:04 HST",
+   "id": "MJSCI11",
+   "title": "Why does your voice sound so weird on a recording?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Neamaalkassis, H., Boubenec, Y., Fiebach, C., Muralikrishnan, R., & Tavano, A. (2025). The fundamental frequencies of our own voice. Royal Society Open Science, 12(2), 241081 (CC BY 4.0)",
+     "url": "https://doi.org/10.1098/rsos.241081"
+    }
+   ],
+   "other": [
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Each person's measured and chosen pitch (Fig. 1)",
+     "credit": "Neamaalkassis et al. 2025, cropped from Fig. 1, CC BY 4.0",
+     "url": "https://doi.org/10.1098/rsos.241081",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Chart of average measured and chosen pitch",
+     "credit": "Chart: Ask a Neuroscientist, from Neamaalkassis et al. (2025) data",
+     "url": "https://doi.org/10.1098/rsos.241081",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Chart of the model's estimates for the smallest upward change",
+     "credit": "Chart: Ask a Neuroscientist, from Neamaalkassis et al. (2025) data",
+     "url": "https://doi.org/10.1098/rsos.241081",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Detection by size of change (Fig. 2)",
+     "credit": "Neamaalkassis et al. 2025, cropped from Fig. 2, CC BY 4.0",
+     "url": "https://doi.org/10.1098/rsos.241081",
+     "card": false
+    }
+   ],
+   "how_sure": "One study of 22 young adults with pure tones, not recordings of their own voice. It explains part of the weird feeling, not all of it.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "When you talk, you hear yourself through the air and through the bones in your head, but a mic only gets the air.",
+      "In a 2025 study of 22 young adults, the pitch people picked as their own voice was on average just under a semitone from their measured pitch.",
+      "In a listening test with pure tones, they caught the smallest pitch rise 98% of the time for tones away from their voice, but only about 57% to 67% of the time near it (Neamaalkassis et al., 2025)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "early",
+     "how_sure_note": "One study of 22 young adults with pure tones, not recordings of their own voice. It explains part of the weird feeling, not all of it."
+    },
+    "claims": [
+     {
+      "claim": "Final sample 22 (9 male, 13 female), aged 19 to 29; measured pitch mean 171.25 Hz, chosen pitch mean 167.97 Hz; mean absolute difference 8.52 Hz (0.9 semitones).",
+      "source": "Neamaalkassis et al. 2025",
+      "where": "Results, experiment I",
+      "study": "22 adults"
+     },
+     {
+      "claim": "Model estimates for a one-step upward change: 0.98 control, 0.67 objective pitch, 0.57 subjective pitch.",
+      "source": "Neamaalkassis et al. 2025",
+      "where": "Results, table of estimated means",
+      "study": "22 adults, pure tones"
+     },
+     {
+      "claim": "The authors suggest repeated exposure to your own voice may dull sensitivity to changes near it.",
+      "source": "Neamaalkassis et al. 2025",
+      "where": "Discussion",
+      "study": "authors' explanation, not tested directly"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Neamaalkassis, H., Boubenec, Y., Fiebach, C., Muralikrishnan, R., & Tavano, A. (2025). The fundamental frequencies of our own voice. Royal Society Open Science, 12(2), 241081 (CC BY 4.0)",
+      "doi": "10.1098/rsos.241081",
+      "group": "primary",
+      "note": "A small listening study that first found the pitch each person felt was theirs, then tested how well they noticed changes near it."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Pure tones aren't voices, and the sample was 22 young adults.",
+      "source": "Neamaalkassis et al. 2025",
+      "url": "https://doi.org/10.1098/rsos.241081"
+     },
+     {
+      "point": "The bone-and-air explanation of the recorded-voice feeling wasn't what the listening test measured.",
+      "source": "Neamaalkassis et al. 2025",
+      "url": "https://doi.org/10.1098/rsos.241081"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Pitch",
+      "plain": "How high or low a sound seems."
+     },
+     {
+      "term": "Semitone",
+      "plain": "One step between neighboring piano keys."
+     },
+     {
+      "term": "Pure tone",
+      "plain": "A single steady beep with one frequency."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rnl-raven",
+   "date": "2026-12-11",
+   "time": "16:30 HST",
+   "id": "RNL-RAVEN",
+   "title": "Are ravens really smart?",
+   "origin": null,
+   "series": "Zoology & Animal Behavior",
+   "research": [
+    {
+     "label": "Pika, S., Sima, M. J., Blum, C. R., Herrmann, E., & Mundry, R. (2020). Ravens parallel great apes in physical and social cognitive skills. Scientific Reports, 10, 20617 (CC BY 4.0)",
+     "url": "https://doi.org/10.1038/s41598-020-77060-8"
+    }
+   ],
+   "other": [
+    {
+     "label": "NPS Yellowstone slide file: ravens, magpies and jays",
+     "url": "https://www.nps.gov/features/yell/slidefile/birds/ravensmagpiesjays/Page.htm"
+    },
+    {
+     "label": "National Park Service disclaimer (public domain statement)",
+     "url": "https://www.nps.gov/aboutus/disclaimer.htm"
+    },
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Two common ravens, Yellowstone, 1963",
+     "credit": "Photo: RG Johnsson, NPS, Yellowstone, 1963 (public domain)",
+     "url": "https://www.nps.gov/features/yell/slidefile/birds/ravensmagpiesjays/Page.htm",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Ravens against chimpanzees and orangutans (Fig. 5)",
+     "credit": "Pika et al. 2020, Fig. 5, CC BY",
+     "url": "https://doi.org/10.1038/s41598-020-77060-8",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Raven scores by age (Fig. 4)",
+     "credit": "Pika et al. 2020, Fig. 4 (cropped), CC BY",
+     "url": "https://doi.org/10.1038/s41598-020-77060-8",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "A common raven, Yellowstone, 1977",
+     "credit": "Photo: J. Schmidt, NPS, Yellowstone, 1977 (public domain)",
+     "url": "https://www.nps.gov/features/yell/slidefile/birds/ravensmagpiesjays/Page.htm",
+     "card": false
+    }
+   ],
+   "how_sure": "Only 8 ravens, all hand-raised by the people who tested them. Raising and training can change results.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "My mom always told me ravens were smart.",
+      "In a 2020 study, 8 hand-raised ravens took the same kinds of tests as chimpanzees and orangutans.",
+      "They did about as well as the apes on quantities and on reading intentions, and did worse on spatial tasks.",
+      "They already had these skills at 4 months old (Pika et al., 2020)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "early",
+     "how_sure_note": "Only 8 ravens, all hand-raised by the people who tested them. Raising and training can change results."
+    },
+    "claims": [
+     {
+      "claim": "Eight hand-raised ravens tested with a corvid cognition test battery at 4, 8, 12 and 16 months.",
+      "source": "Pika et al. 2020",
+      "where": "Methods",
+      "study": "8 ravens"
+     },
+     {
+      "claim": "Raven and great ape performance was similar in quantitative and theory of mind skills, slightly lower in causal and communication skills, and lower in spatial skills.",
+      "source": "Pika et al. 2020",
+      "where": "Results; Fig. 5; Table 3",
+      "study": "8 ravens compared with published ape data"
+     },
+     {
+      "claim": "Full skills were present at four months and did not change significantly up to 16 months.",
+      "source": "Pika et al. 2020",
+      "where": "Discussion; Fig. 4",
+      "study": "8 ravens"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Pika, S., Sima, M. J., Blum, C. R., Herrmann, E., & Mundry, R. (2020). Ravens parallel great apes in physical and social cognitive skills. Scientific Reports, 10, 20617 (CC BY 4.0)",
+      "doi": "10.1038/s41598-020-77060-8",
+      "group": "primary",
+      "note": "A test battery adapted from one used with children and apes, given to eight young ravens."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The test called theory of mind includes simpler skills, so it doesn't show ravens read minds the way people do.",
+      "source": "Pika et al. 2020",
+      "url": "https://doi.org/10.1038/s41598-020-77060-8"
+     },
+     {
+      "point": "The ape scores came from an earlier study with different testing conditions.",
+      "source": "Pika et al. 2020",
+      "url": "https://doi.org/10.1038/s41598-020-77060-8"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Causality",
+      "plain": "Working out what causes what."
+     },
+     {
+      "term": "Spatial task",
+      "plain": "A test of keeping track of where things are."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fnd4",
+   "date": "2026-12-12",
+   "time": "10:04 HST",
+   "id": "FND4",
+   "title": "What did my Friday in Las Vegas look like, hour by hour?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "Kevin MacLeod's music, incompetech.com (licence: Creative Commons: By Attribution 4.0)",
+     "url": "https://incompetech.com/music/royalty-free/licenses/"
+    },
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 4, 2026",
+     "credit": "Video: RN Collins",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ipd5boj22k",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 4, 2026",
+     "credit": "Video: RN Collins",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ipd5boj22k",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 4, 2026",
+     "credit": "Video: RN Collins",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ipd5boj22k",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame from my iPhone clips, Dec 4, 2026",
+     "credit": "Video: RN Collins",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ipd5boj22k",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Film frame from my iPhone clips, Dec 4, 2026",
+     "credit": "Video: RN Collins",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ipd5boj22k",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 4 went from a walk down the Strip at 1:15 pm to the Luxor, then the tram to Mandalay Bay at 11 pm.",
+      "I thought the exhibits closed at 5. They're open till 7, so I made it."
+     ],
+     "reading_minutes": 2
+    },
+    "claims": [],
+    "annotations": [],
+    "could_be_wrong": [],
+    "glossary": []
+   }
+  },
+  {
+   "slug": "anim-plastic",
+   "date": "2026-12-13",
+   "time": "14:04 HST",
+   "id": "ANIM-PLASTIC",
+   "title": "Can you really train your brain?",
+   "origin": null,
+   "series": "Neuroscience",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Woollett, K., & Maguire, E. A. (2011). Acquiring \"the Knowledge\" of London's layout drives structural brain changes. Current Biology, 21(24), 2109-2114 (CC BY 3.0)",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018"
+    }
+   ],
+   "other": [
+    {
+     "label": "Open Government Licence v3.0 (OS OpenData map)",
+     "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Opening chart",
+     "credit": "Chart: Ask a Neuroscientist, from Woollett & Maguire (2011) data",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Map of central London",
+     "credit": "Map: contains OS data © Crown copyright 2026",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Map of central London",
+     "credit": "Map: contains OS data © Crown copyright 2026",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Result chart",
+     "credit": "Chart: Ask a Neuroscientist, from Woollett & Maguire (2011) data",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018",
+     "card": false
+    }
+   ],
+   "how_sure": "One small study, all men. It shows that years of hard, real-world learning can change the adult brain, not that quick brain games do.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "To get a license, London taxi drivers have to learn every street within 6 miles of Charing Cross, which usually takes 3 to 4 years.",
+      "Researchers scanned 79 male trainees at the start and again 3 to 4 years later.",
+      "Only the 39 who qualified, after about 35 hours a week of study, grew more gray matter at the back of the hippocampus.",
+      "The 20 who didn't qualify, and 31 men who never trained, showed no such change (Woollett & Maguire, 2011)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "early",
+     "how_sure_note": "One small study, all men. It shows that years of hard, real-world learning can change the adult brain, not that quick brain games do."
+    },
+    "claims": [
+     {
+      "claim": "Trainees learn about 25,000 streets within a 6-mile radius of Charing Cross; it typically takes 3 to 4 years.",
+      "source": "Woollett & Maguire 2011",
+      "where": "Introduction",
+      "study": "background"
+     },
+     {
+      "claim": "79 male trainees scanned at the start and 3 to 4 years later; 39 qualified, 20 did not and were re-scanned; 31 male controls.",
+      "source": "Woollett & Maguire 2011",
+      "where": "Results",
+      "study": "longitudinal MRI study"
+     },
+     {
+      "claim": "Gray matter in the posterior hippocampus increased only in those who qualified; they trained 34.56 hours a week against 16.70.",
+      "source": "Woollett & Maguire 2011",
+      "where": "Results; Table 1",
+      "study": "39 against 20"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Woollett, K., & Maguire, E. A. (2011). Acquiring \"the Knowledge\" of London's layout drives structural brain changes. Current Biology, 21(24), 2109-2114 (CC BY 3.0)",
+      "doi": "10.1016/j.cub.2011.11.018",
+      "group": "primary",
+      "note": "The study scanned the same trainees before and after learning London's layout."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "Everyone was male, and people weren't randomly assigned to qualify or not.",
+      "source": "Woollett & Maguire 2011",
+      "url": "https://doi.org/10.1016/j.cub.2011.11.018"
+     },
+     {
+      "point": "A scan shows volume, not what changed inside the tissue.",
+      "source": "Woollett & Maguire 2011",
+      "url": "https://doi.org/10.1016/j.cub.2011.11.018"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Hippocampus",
+      "plain": "A curled structure deep in each side of the brain, important for memory and finding your way."
+     },
+     {
+      "term": "Gray matter",
+      "plain": "Brain tissue made largely of nerve cell bodies and their short branches."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rnl-plastic",
+   "date": "2026-12-13",
+   "time": "16:30 HST",
+   "id": "RNL-PLASTIC",
+   "title": "What does neuroplasticity research show, and what doesn't it show?",
+   "origin": null,
+   "series": "Neuroscience",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Woollett, K., & Maguire, E. A. (2011). Acquiring \"the Knowledge\" of London's layout drives structural brain changes. Current Biology, 21(24), 2109-2114 (CC BY 3.0)",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018"
+    },
+    {
+     "label": "Owen, A. M., Hampshire, A., Grahn, J. A., Stenton, R., Dajani, S., Burns, A. S., Howard, R. J., & Ballard, C. G. (2010). Putting brain training to the test. Nature, 465(7299), 775-778",
+     "url": "https://doi.org/10.1038/nature09042"
+    }
+   ],
+   "other": [
+    {
+     "label": "Creative Commons Attribution 3.0 licence",
+     "url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "MRI slices (Fig. 2)",
+     "credit": "Image: Woollett & Maguire (2011), cropped from Fig. 2, CC BY 3.0",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Chart of weekly training hours",
+     "credit": "Chart: Ask a Neuroscientist, from Woollett & Maguire (2011) data",
+     "url": "https://doi.org/10.1016/j.cub.2011.11.018",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Chart of effect sizes after six weeks",
+     "credit": "Chart: Ask a Neuroscientist, from Owen et al. (2010) data",
+     "url": "https://doi.org/10.1038/nature09042",
+     "card": false
+    }
+   ],
+   "how_sure": "The taxi study is small and all men. The brain-game study is very large but tested six weeks of online games in healthy adults.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "The adult brain can change with long, hard, real-world learning.",
+      "Trainee London taxi drivers who qualified studied about 35 hours a week for about 3 years, and only they grew more gray matter at the back of the hippocampus (Woollett & Maguire, 2011).",
+      "In 11,430 adults who trained online for six weeks, people got much better at the games they practiced but barely improved on untrained tests, about the same as a trivia-only group (Owen et al., 2010)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "moderate",
+     "how_sure_note": "The taxi study is small and all men. The brain-game study is very large but tested six weeks of online games in healthy adults."
+    },
+    "claims": [
+     {
+      "claim": "39 who qualified trained 34.56 hours a week, 20 who didn't 16.70; gray matter rose in the posterior hippocampus only in those who qualified.",
+      "source": "Woollett & Maguire 2011",
+      "where": "Results; Table 1; Fig. 2",
+      "study": "longitudinal MRI study"
+     },
+     {
+      "claim": "11,430 participants trained online for six weeks.",
+      "source": "Owen et al. 2010",
+      "where": "Abstract",
+      "study": "online trial"
+     },
+     {
+      "claim": "Experimental group 1: effect size 1.63 on a practiced reasoning game, 0.31 on the untrained reasoning test; controls 0.16 on that test.",
+      "source": "Owen et al. 2010",
+      "where": "Tables 1 and 3",
+      "study": "4,678 in group 1; 2,738 controls"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Woollett, K., & Maguire, E. A. (2011). Acquiring \"the Knowledge\" of London's layout drives structural brain changes. Current Biology, 21(24), 2109-2114 (CC BY 3.0)",
+      "doi": "10.1016/j.cub.2011.11.018",
+      "group": "primary",
+      "note": "The study scanned the same trainees before and after learning London's layout."
+     },
+     {
+      "source": "Owen, A. M., Hampshire, A., Grahn, J. A., Stenton, R., Dajani, S., Burns, A. S., Howard, R. J., & Ballard, C. G. (2010). Putting brain training to the test. Nature, 465(7299), 775-778",
+      "doi": "10.1038/nature09042",
+      "group": "primary",
+      "note": "A large online study run with a BBC science programme."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The taxi trainees weren't randomly assigned, and all were men.",
+      "source": "Woollett & Maguire 2011",
+      "url": "https://doi.org/10.1016/j.cub.2011.11.018"
+     },
+     {
+      "point": "Six weeks of online games can't rule out that other kinds of training transfer.",
+      "source": "Owen et al. 2010",
+      "url": "https://doi.org/10.1038/nature09042"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Neuroplasticity",
+      "plain": "The brain's ability to change with experience."
+     },
+     {
+      "term": "Effect size",
+      "plain": "A way to compare how big a change is; 0.2 is usually called small and 0.8 large."
+     },
+     {
+      "term": "Gray matter",
+      "plain": "Brain tissue made largely of nerve cell bodies and their short branches."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fnd2p1",
+   "date": "2026-12-14",
+   "time": "16:31 HST",
+   "id": "FND2P1",
+   "title": "How much dimmer is indoor light than daylight?",
+   "origin": null,
+   "series": "MJBizCon",
+   "disclaimer": "Education, not medical advice.",
+   "research": [
+    {
+     "label": "Brown, T. M., Brainard, G. C., Cajochen, C., et al. (2022). Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults. PLOS Biology, 20(3), e3001571 (CC BY 4.0)",
+     "url": "https://doi.org/10.1371/journal.pbio.3001571"
+    }
+   ],
+   "other": [
+    {
+     "label": "Kevin MacLeod's music, incompetech.com (licence: Creative Commons: By Attribution 4.0)",
+     "url": "https://incompetech.com/music/royalty-free/licenses/"
+    },
+    {
+     "label": "Creative Commons Attribution 4.0 licence",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 2, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ofu23hie2z",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 2, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ofu23hie2z",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 2, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4ofu23hie2z",
+     "card": false
+    }
+   ],
+   "how_sure": "The light targets are an expert consensus built on lab and field studies. The 10 times figure is the paper's statement about the indoor levels that lighting guidelines typically allow.",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Field Notes: Day 2 at MJBizCon 2026, Part 1: Morning.",
+      "Indoor lighting is usually at least 10 times dimmer than daylight outside.",
+      "An expert panel's targets for healthy adults are at least 250 lux of melanopic light at eye level in the daytime, no more than 10 from 3 hours before bed and no more than 1 in the bedroom (Brown et al., 2022)."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "moderate",
+     "how_sure_note": "The light targets are an expert consensus built on lab and field studies. The 10 times figure is the paper's statement about the indoor levels that lighting guidelines typically allow."
+    },
+    "claims": [
+     {
+      "claim": "Lighting guidelines restrict indoor illuminance to levels typically at least 1 order of magnitude below the natural light outdoors.",
+      "source": "Brown et al. 2022",
+      "where": "Introduction",
+      "study": "consensus paper, background statement"
+     },
+     {
+      "claim": "Recommended melanopic EDI at the eye: at least 250 lux in the daytime, no more than 10 lux from 3 hours before bed, no more than 1 lux in the sleep environment.",
+      "source": "Brown et al. 2022",
+      "where": "Recommendations",
+      "study": "expert consensus"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "Brown, T. M., Brainard, G. C., Cajochen, C., et al. (2022). Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults. PLOS Biology, 20(3), e3001571 (CC BY 4.0)",
+      "doi": "10.1371/journal.pbio.3001571",
+      "group": "primary",
+      "note": "An international expert group's recommendations for light in healthy adults."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The targets are for healthy adults with regular daytime schedules, so they may not fit shift workers.",
+      "source": "Brown et al. 2022",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571"
+     }
+    ],
+    "glossary": [
+     {
+      "term": "Melanopic light",
+      "plain": "Light measured by how strongly it drives the eye's melanopsin cells, which help set the body clock."
+     },
+     {
+      "term": "Lux",
+      "plain": "A unit for how much light reaches a surface."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fnd1p1",
+   "date": "2026-12-16",
+   "time": "16:31 HST",
+   "id": "FND1P1",
+   "title": "What does leaving Honolulu for MJBizCon look like?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "Kimiko Ishizaka, The Open Goldberg Variations, Internet Archive item (licence shown there: CC0 1.0 Universal)",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
+    },
+    {
+     "label": "The Open Goldberg Variations, the project's own site (public domain recording)",
+     "url": "https://opengoldbergvariations.org/"
+    },
+    {
+     "label": "Creative Commons CC0 1.0 Universal",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4tgrrdofd2f",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4tgrrdofd2f",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4tgrrdofd2f",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4tgrrdofd2f",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4tgrrdofd2f",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 1, Part 1: the airport under a morning sky, the departures board, my gate, my plane, then takeoff over the sea."
+     ],
+     "reading_minutes": 2
+    },
+    "claims": [],
+    "annotations": [],
+    "could_be_wrong": [],
+    "glossary": []
+   }
+  },
+  {
+   "slug": "fnd1p2",
+   "date": "2026-12-17",
+   "time": "16:30 HST",
+   "id": "FND1P2",
+   "title": "What does flying from Honolulu into Las Vegas look like?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "Kimiko Ishizaka, The Open Goldberg Variations, Internet Archive item (licence shown there: CC0 1.0 Universal)",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
+    },
+    {
+     "label": "The Open Goldberg Variations, the project's own site (public domain recording)",
+     "url": "https://opengoldbergvariations.org/"
+    },
+    {
+     "label": "Creative Commons CC0 1.0 Universal",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4vxa7t3m522",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4vxa7t3m522",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4vxa7t3m522",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4vxa7t3m522",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4vxa7t3m522",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 1, Part 2: the seat-back map at 754 miles to go, the Welcome to Las Vegas sign, my hotel and the roller coaster outside my window."
+     ],
+     "reading_minutes": 2
+    },
+    "claims": [],
+    "annotations": [],
+    "could_be_wrong": [],
+    "glossary": []
+   }
+  },
+  {
+   "slug": "fnd1p3",
+   "date": "2026-12-18",
+   "time": "16:31 HST",
+   "id": "FND1P3",
+   "title": "What does downtown Las Vegas look like on a rainy night?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "Kimiko Ishizaka, The Open Goldberg Variations, Internet Archive item (licence shown there: CC0 1.0 Universal)",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
+    },
+    {
+     "label": "The Open Goldberg Variations, the project's own site (public domain recording)",
+     "url": "https://opengoldbergvariations.org/"
+    },
+    {
+     "label": "Creative Commons CC0 1.0 Universal",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4yhq4xnuk2v",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4yhq4xnuk2v",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4yhq4xnuk2v",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame from my iPhone clips, Dec 1, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n4yhq4xnuk2v",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 1, Part 3: a neon showgirl in the rain, the El Cortez's neon and FLOOR SHOWS over the wet street."
+     ],
+     "reading_minutes": 2
+    },
+    "claims": [],
+    "annotations": [],
+    "could_be_wrong": [],
+    "glossary": []
+   }
+  },
+  {
+   "slug": "fnd3p1",
+   "date": "2026-12-19",
+   "time": "16:31 HST",
+   "id": "FND3P1",
+   "title": "What does a Queen of Hearts tea pop-up look like?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "Kimiko Ishizaka, The Open Goldberg Variations, Internet Archive item (licence shown there: CC0 1.0 Universal)",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
+    },
+    {
+     "label": "The Open Goldberg Variations, the project's own site (public domain recording)",
+     "url": "https://opengoldbergvariations.org/"
+    },
+    {
+     "label": "Creative Commons CC0 1.0 Universal",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n52y6rlcn72c",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n52y6rlcn72c",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n52y6rlcn72c",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n52y6rlcn72c",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n52y6rlcn72c",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 3, Part 1: the sign, tiered cake stands, berry tarts, a checkered teapot and loose-leaf tea poured by hand."
+     ],
+     "reading_minutes": 2
+    },
+    "claims": [],
+    "annotations": [],
+    "could_be_wrong": [],
+    "glossary": []
+   }
+  },
+  {
+   "slug": "fnd3p2",
+   "date": "2026-12-20",
+   "time": "16:31 HST",
+   "id": "FND3P2",
+   "title": "What's inside the Cosmopolitan in Las Vegas?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "Kimiko Ishizaka, The Open Goldberg Variations, Internet Archive item (licence shown there: CC0 1.0 Universal)",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
+    },
+    {
+     "label": "The Open Goldberg Variations, the project's own site (public domain recording)",
+     "url": "https://opengoldbergvariations.org/"
+    },
+    {
+     "label": "Creative Commons CC0 1.0 Universal",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n55in7mrtt2q",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n55in7mrtt2q",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n55in7mrtt2q",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n55in7mrtt2q",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 3, Part 2: a quiet corridor, walls of screens over the carpet, a neon burger sign, the marble lobby and the elevator hall."
+     ],
+     "reading_minutes": 2
+    },
+    "claims": [],
+    "annotations": [],
+    "could_be_wrong": [],
+    "glossary": []
+   }
+  },
+  {
+   "slug": "fnd3p3",
+   "date": "2026-12-21",
+   "time": "16:31 HST",
+   "id": "FND3P3",
+   "title": "What do the Bellagio fountains look like from a balcony at night?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "Kimiko Ishizaka, The Open Goldberg Variations, Internet Archive item (licence shown there: CC0 1.0 Universal)",
+     "url": "https://archive.org/details/The_Open_Goldberg_Variations-11823"
+    },
+    {
+     "label": "The Open Goldberg Variations, the project's own site (public domain recording)",
+     "url": "https://opengoldbergvariations.org/"
+    },
+    {
+     "label": "Creative Commons CC0 1.0 Universal",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n57z53qroa2a",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n57z53qroa2a",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n57z53qroa2a",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Film frame from my iPhone clips, Dec 3, 2026",
+     "credit": "Video: RN Collins for Ask a Neuroscientist",
+     "url": "https://bsky.app/profile/askaneuro.bsky.social/post/3n57z53qroa2a",
+     "card": false
+    }
+   ],
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "Day 3, Part 3: the Bellagio and Caesars, and the fountains going up again and again.",
+      "I'm genuinely so happy and grateful to be here."
+     ],
+     "reading_minutes": 2
+    },
+    "claims": [],
+    "annotations": [],
+    "could_be_wrong": [],
+    "glossary": []
+   }
+  },
+  {
+   "slug": "mjsci-d3-bison",
+   "date": "2026-12-06",
+   "time": "10:31 HST",
+   "id": "MJSCI-D3-BISON",
+   "title": "Do bison really walk into storms?",
+   "origin": null,
+   "series": "MJBizCon",
+   "research": [],
+   "other": [
+    {
+     "label": "National Park Service, Bison Bellows: bison in winter (page last updated October 16, 2018)",
+     "url": "https://www.nps.gov/articles/bison-bellows-12-31-15.htm"
+    },
+    {
+     "label": "National Park Service, Yellowstone's Photo Collection (public domain with credit)",
+     "url": "https://www.nps.gov/features/yell/slidefile/index.htm"
+    }
+   ],
+   "images": [
+    {
+     "where": "Slide 1",
+     "what": "Bison with snow on its face",
+     "credit": "Photo: R. Robinson, NPS, Yellowstone (public domain)",
+     "url": "https://www.nps.gov/features/yell/slidefile/mammals/bison/Images/11389.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 2",
+     "what": "Bison in a snowstorm",
+     "credit": "Photo: J. Schmidt, NPS, Yellowstone, 1977 (public domain)",
+     "url": "https://www.nps.gov/features/yell/slidefile/mammals/bison/Images/07793.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 3",
+     "what": "Bison with a snowball on its chin, Lamar Valley",
+     "credit": "Photo: Jim Peaco, NPS, Yellowstone, 1994 (public domain)",
+     "url": "https://www.nps.gov/features/yell/slidefile/mammals/bison/Images/15484.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 4",
+     "what": "Bison pushing snow, Lamar Valley",
+     "credit": "Photo: Jim Peaco, NPS, Yellowstone, 1997 (public domain)",
+     "url": "https://www.nps.gov/features/yell/slidefile/mammals/bison/Images/15491.jpg",
+     "card": false
+    },
+    {
+     "where": "Slide 5",
+     "what": "Bison in snow",
+     "credit": "Photo: Jim Peaco, NPS, Yellowstone, 1997 (public domain)",
+     "url": "https://www.nps.gov/features/yell/slidefile/mammals/bison/Images/15487.jpg",
+     "card": false
+    }
+   ],
+   "how_sure": "early",
+   "extra": {
+    "last_checked": "2026-12-30",
+    "start_here": {
+     "summary": [
+      "The National Park Service says bison turn toward a winter storm, hunker down and wait for it to pass.",
+      "It also reports that the winter coat is said to insulate so well that snow on it doesn't melt from body heat, and that bison use their heads and necks to clear snow in depths up to four feet.",
+      "I found no study measuring which way bison face in storms, or comparing them with cattle."
+     ],
+     "reading_minutes": 2,
+     "how_sure": "early",
+     "how_sure_note": "A National Park Service article states that bison turn toward a winter storm and wait it out. I found no study measuring which way bison face in storms, or comparing them with cattle."
+    },
+    "claims": [
+     {
+      "claim": "During winter storms, bison turn toward the storm, hunker down and wait for it to pass.",
+      "source": "National Park Service, Bison Bellows",
+      "where": "Article text",
+      "study": "agency article, no study cited"
+     },
+     {
+      "claim": "It is said that the winter coat insulates so well that snow on it will not melt from the heat of the skin.",
+      "source": "National Park Service, Bison Bellows",
+      "where": "Article text",
+      "study": "agency article, worded as hearsay"
+     },
+     {
+      "claim": "Bison use their head, neck and shoulders as snow plows to forage in snow as deep as four feet.",
+      "source": "National Park Service, Bison Bellows",
+      "where": "Article text",
+      "study": "agency article, no study cited"
+     }
+    ],
+    "annotations": [
+     {
+      "source": "National Park Service, Bison Bellows: bison in winter (page last updated October 16, 2018)",
+      "doi": "",
+      "group": "primary",
+      "note": "A short public article from the National Park Service, not a research study."
+     }
+    ],
+    "could_be_wrong": [
+     {
+      "point": "The article gives no study or measurement for the storm behaviour, and it words the point about snow not melting as something that is said.",
+      "source": "National Park Service, Bison Bellows",
+      "url": "https://www.nps.gov/articles/bison-bellows-12-31-15.htm"
+     },
+     {
+      "point": "The article says bison can survive a storm that would kill many domestic livestock, but it gives no side-by-side study of bison and cattle.",
+      "source": "National Park Service, Bison Bellows",
+      "url": "https://www.nps.gov/articles/bison-bellows-12-31-15.htm"
+     }
+    ],
+    "glossary": []
+   }
   }
  ],
  "redirects": {
