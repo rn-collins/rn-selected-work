@@ -1,0 +1,44 @@
+/* The bench home (2.PORTFOLIO-DESK). Palette and type are RN Selected Work's own (Art direction's mock c1). */
+.page{--lime:#D9FF4F;--forest:#202D25;--paper:#FBF8F0;--ink:#1B2420;--coral:#F2735A;background:var(--lime);color:var(--ink);min-height:100vh;padding-bottom:40px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px clamp(16px,2.5vw,32px)}
+.logo{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:30px;letter-spacing:-.5px;color:var(--ink);text-decoration:none}
+.logo b{font-style:normal;font-weight:400;color:var(--coral);font-size:22px;vertical-align:8px;margin-right:2px}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;border:1.5px dashed currentColor;padding:8px 10px;background:transparent;color:var(--ink);text-decoration:none;cursor:pointer}
+.btn:hover,.btn:focus-visible{background:var(--paper)}
+.btn[aria-pressed="true"]{background:var(--paper);border-style:solid}
+.solid{background:var(--forest);color:var(--lime);border-style:solid;border-color:var(--forest)}
+.solid:hover,.solid:focus-visible{background:var(--ink);color:var(--lime)}
+.layout{display:grid;grid-template-columns:minmax(260px,400px) minmax(0,1fr);grid-template-areas:"intro mat" "legend mat";grid-template-rows:auto 1fr;gap:clamp(24px,3vw,56px);align-items:start;padding:24px clamp(16px,2.5vw,40px) 0}
+.intro{grid-area:intro;padding-top:40px}
+.mono{font:400 12px/1.6 "IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;margin:0 0 14px;max-width:360px}
+.intro h1{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:clamp(36px,3.6vw,48px);line-height:1.02;letter-spacing:-1px;margin:0}
+.intro h1 i{font-weight:400}
+.lede{font-size:15px;line-height:1.45;margin:14px 0 0;max-width:300px}
+.legend{grid-area:legend;align-self:start;margin-top:clamp(24px,6vh,100px)}
+.legendHead{font:400 11px/1.9 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;opacity:.6;margin:0}
+.legend ul{list-style:none;margin:0;padding:0}
+.legend a{font:400 11px/1.9 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.legend a:hover,.legend a:focus-visible{text-decoration:underline}
+.legend b{font-weight:500}
+.mat{grid-area:mat;position:relative;aspect-ratio:930/790;background:var(--forest);border-radius:18px;background-image:linear-gradient(rgba(217,255,79,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(217,255,79,.10) 1px,transparent 1px);background-size:4.3% 5.06%;box-shadow:0 18px 40px rgba(0,0,0,.25);container-type:inline-size}
+.mat::after{content:"";position:absolute;inset:1.5%;border:1px dashed rgba(217,255,79,.35);border-radius:10px;pointer-events:none}
+.deco{position:absolute;height:auto;pointer-events:none}
+.shadow{filter:drop-shadow(0 10px 14px rgba(0,0,0,.28)) drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.obj{position:absolute;display:block;z-index:2;border-radius:6px;outline:none}
+.art{display:block;width:100%;height:100%;transform:rotate(var(--rot));transition:transform .25s ease,filter .25s ease;filter:drop-shadow(0 10px 14px rgba(0,0,0,.28)) drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.obj:hover,.obj:focus-visible{z-index:5}
+.obj:hover .art,.obj:focus-visible .art{transform:rotate(var(--rot)) translateY(-2.5%) scale(1.05);filter:drop-shadow(0 28px 26px rgba(0,0,0,.32)) drop-shadow(0 4px 6px rgba(0,0,0,.2))}
+.obj:focus-visible .art{outline:3px solid var(--lime);outline-offset:4px}
+.tag{position:absolute;z-index:3;font:400 clamp(9px,1.2cqi,11px)/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;background:var(--paper);color:var(--ink);padding:5px 8px;border:1px solid var(--ink);white-space:nowrap;box-shadow:2px 2px 0 var(--ink);pointer-events:none}
+.obj:hover .tag,.obj:focus-visible .tag{background:var(--lime)}
+.mat[data-tidy] .art{transform:none}
+.mat[data-tidy] .deco{display:none} /* tidy puts the pens and tape away */
+@media (prefers-reduced-motion:reduce){.art{transition:none}.obj:hover .art,.obj:focus-visible .art{transform:rotate(var(--rot))}}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;grid-template-areas:"intro" "mat" "legend";grid-template-rows:auto}
+  .intro{position:static;padding-top:8px}
+  .legend{margin-top:24px}
+  .tag{display:none}
+  .obj:hover .tag,.obj:focus-visible .tag{display:block}
+}

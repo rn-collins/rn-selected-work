@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import "./gallery.css";
-import { Gallery } from "../components/gallery/gallery";
+import { Bench } from "../components/desk/bench";
 import { JsonLd } from "../components/json-ld";
 import { homeGraph } from "../lib/structured-data";
 
-// The home page is "The Gallery" (RN, Nov 27, 2026). The previous home lives on at /archive.
+// The home page is the bench (2.PORTFOLIO-DESK; RN, Dec 30, 2026: "Bench home, kit and drawer inside").
+// The Gallery (home from Nov 27, 2026) lives on at /gallery; the home before it at /archive.
 const description =
   "RN Collins: neuroscientist, builder, producer and knowledge content creator. I turn knowledge into content across social media platforms and sites I’ve built for institutions, brands and founders. I also work as a COO for small businesses and creatives, and help them use AI.";
 
@@ -22,7 +22,7 @@ export default function Home() {
   return (
     <main>
       <JsonLd data={homeGraph()} />
-      <Gallery />
+      <Bench />
     </main>
   );
 }
