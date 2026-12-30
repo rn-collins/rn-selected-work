@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "host": "rn-selected-work.vercel.app",
  "posts": [
   {
@@ -25658,7 +25658,7 @@
     {
      "where": "Slide 1",
      "what": "DDW press kit photo of Alveo: the fired clay reef module, four open cells on top, hit by a wave on a sandy shore (caption: 'Artificial reef module Alveo gets hit by a wave')",
-     "credit": "Photo: Sven van Leeuwen, DDW press kit",
+     "credit": "Photo: Sven van Leeuwen",
      "url": "https://ddw.nl/en/programme/archive/2026/alveo-a-clay-3d-printed-artificial-reef-system",
      "card": false
     },
@@ -26455,8 +26455,8 @@
     },
     {
      "where": "Slide 8",
-     "what": "From Saive et al.'s 2014 review",
-     "credit": "Text: Saive, Royet and Plailly (2014), Frontiers in Behavioral Neuroscience 8:240 (CC BY)",
+     "what": "Saive et al. (2014) Fig. 4, middle sagittal panel (x = -22, activations a, b, c): brain areas active when odors are recognized through their names, adapted from Lehn et al. (2013); shown at native size with the Science-signed pill 'Brain areas active when smells are recognized by name' under it",
+     "credit": "Saive et al. (2014), Fig. 4, adapted from Lehn et al. (2013), CC BY",
      "url": "https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2014.00240/full",
      "card": false
     },
@@ -114746,8 +114746,8 @@
    "images": [
     {
      "where": "Slide 1",
-     "what": "Shift Hook, keys hanging, photo Mal Yu / DDW press kit",
-     "credit": "Photo: Mal Yu, DDW press kit (Shift Hook)",
+     "what": "Shift Hook, keys hanging, photo Mal Yu / Dutch Design Week",
+     "credit": "Photo: Mal Yu / Dutch Design Week (Shift Hook)",
      "url": "https://app-api.ddw.nl/programme/1954/press-kit.zip",
      "card": false
     },
@@ -114774,22 +114774,22 @@
     },
     {
      "where": "Slide 5",
-     "what": "Shift Hook, a hand loading keys, photo Mal Yu / DDW press kit",
-     "credit": "Photo: Mal Yu, DDW press kit (Shift Hook)",
+     "what": "Shift Hook, a hand loading keys, photo Mal Yu / Dutch Design Week",
+     "credit": "Photo: Mal Yu / Dutch Design Week (Shift Hook)",
      "url": "https://app-api.ddw.nl/programme/1954/press-kit.zip",
      "card": false
     },
     {
      "where": "Slide 6",
-     "what": "Shift Hook, the keyhole, photo Mal Yu / DDW press kit",
-     "credit": "Photo: Mal Yu, DDW press kit (Shift Hook)",
+     "what": "Shift Hook, the keyhole, photo Mal Yu / Dutch Design Week",
+     "credit": "Photo: Mal Yu / Dutch Design Week (Shift Hook)",
      "url": "https://app-api.ddw.nl/programme/1954/press-kit.zip",
      "card": false
     },
     {
      "where": "Story 1",
      "what": "Shift Hook: a brushed aluminum tube on a white wall with a brass keyhole, a bunch of keys hanging from it",
-     "credit": "Photo: Mal Yu, DDW press kit (Shift Hook)",
+     "credit": "Photo: Mal Yu / Dutch Design Week (Shift Hook)",
      "url": "https://app-api.ddw.nl/programme/1954/press-kit.zip",
      "card": false
     },
@@ -114803,7 +114803,7 @@
     {
      "where": "Story 3",
      "what": "Axis Pencil: a black pencil tip on a polished aluminum ball, set on a threaded rod, on a pale background",
-     "credit": "Photo: Mal Yu, DDW press kit (Axis Pencil)",
+     "credit": "Photo: Mal Yu / Dutch Design Week (Axis Pencil)",
      "url": "https://app-api.ddw.nl/programme/1954/press-kit.zip",
      "card": false
     }
@@ -124139,37 +124139,16 @@
     },
     {
      "where": "Slide 2",
-     "what": "Chart drawn to scale for this post: AaN, from Maier et al. (2022) Table 1 data: unadjusted effect by intervention category",
-     "credit": "Chart: Ask a Neuroscientist, from Maier et al. (2022) data",
-     "url": "https://doi.org/10.1073/pnas.2200300119",
-     "card": false
-    },
-    {
-     "where": "Slide 3",
-     "what": "Chart drawn to scale for this post: AaN, from Maier et al. (2022) Table 1 data: unadjusted effect by behavioral domain",
-     "credit": "Chart: Ask a Neuroscientist, from Maier et al. (2022) data",
-     "url": "https://doi.org/10.1073/pnas.2200300119",
-     "card": false
-    },
-    {
-     "where": "Slide 4",
      "what": "Chart drawn to scale for this post: AaN, from Mertens et al. (2022) data, as restated in their reply: sensitivity analysis for publication bias",
      "credit": "Chart: Ask a Neuroscientist, from Mertens et al. (2022) data",
      "url": "https://doi.org/10.1073/pnas.2202928119",
      "card": false
     },
     {
-     "where": "Slide 5",
+     "where": "Slide 3",
      "what": "Maier et al. (2022), Fig. 1, showing the intervention categories and the combined estimate: robust Bayesian model-averaged effect sizes with 95% credible intervals and Bayes factors (the critique's own result figure)",
      "credit": "Maier et al. (2022), PNAS, cropped from Fig. 1, CC BY 4.0",
      "url": "https://doi.org/10.1073/pnas.2200300119",
-     "card": false
-    },
-    {
-     "where": "Slide 6",
-     "what": "Chart drawn to scale for this post: AaN, from Szaszi et al. (2022) data: three bias-correcting estimates on the same database",
-     "credit": "Chart: Ask a Neuroscientist, from Szaszi et al. (2022) data",
-     "url": "https://doi.org/10.1073/pnas.2200732119",
      "card": false
     },
     {
@@ -124529,7 +124508,7 @@
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
     {
-     "label": "Sound, Slideshow Reel (15:00): Sound: \"Off to Osaka\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 License, http://creativecommons.org/licenses/by/3.0/. Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
+     "label": "Sound, Slideshow Reel (15:00): Sound: \"Off to Osaka\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 License, http://creativecommons.org/licenses/by/3.0/. Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Michael Mol (CC BY 3.0 US).",
      "url": "https://archive.org/details/Jazz_Sampler-9619"
     }
    ],
