@@ -203,6 +203,20 @@
       ],
       "images": [
         {
+          "where": "Reel opening, scale",
+          "what": "A laboratory balance, photographed in 2008. For the Reel, the 1887 cannabis plate from Köhler's Medizinal-Pflanzen was added on its pan as a printed sheet, and the display was changed, so it shows no real weight.",
+          "credit": "Scale photo: El Carlos, Wikimedia Commons, CC BY 3.0, changed: cropped, brand marks removed, display reading and 1887 plate added.",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=5138459",
+          "card": false
+        },
+        {
+          "where": "Reel opening, plant",
+          "what": "The Cannabis sativa plate from Köhler's Medizinal-Pflanzen, 1887, drawn by Walther Otto Müller. It shows the plant with details of its flowers and seeds. The copy online is a retouched scan.",
+          "credit": "Plant: W. Müller, Köhler's Medizinal-Pflanzen, 1887, public domain.",
+          "url": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+          "card": false
+        },
+        {
           "where": "Slide 1",
           "what": "Illustrative photo: the Hawaii State Capitol in Honolulu at dusk, a 1973 color photograph by Charles O'Rear for the U.S. National Archives",
           "credit": "Photo: Charles O'Rear",

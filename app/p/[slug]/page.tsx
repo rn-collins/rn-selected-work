@@ -30,6 +30,14 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   };
 }
 
+// A printed web address at the start of a line (as on a zine's sources page) becomes a link. The visible words stay as
+// printed, without https://, which goes only in the link (Zines, Dec 31).
+const ADDRESS = /^((?:[a-z0-9-]+\.)+(?:gov|org|com|net|edu|nl|uk)(?:\/\S*)?)(.*)$/;
+const printLine = (l: string) => {
+  const m = l.match(ADDRESS);
+  return m ? <><a href={`https://${m[1]}`} target="_blank" rel="noreferrer">{m[1]}</a>{withLicenceLinks(m[2])}</> : withLicenceLinks(l);
+};
+const mb = (b: number) => `${(b / 1048576).toFixed(1)} MB`;
 const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const FOLLOW = new Set(["instagram", "youtube", "tiktok", "bluesky", "pinterest"]);
 
@@ -53,8 +61,35 @@ export default async function PostPageView({ params }: Params) {
         {p.safety && p.safety.length > 0 && <div className={styles.safety}>{p.safety.map((l) => <p key={l}>{l}</p>)}</div>}
         <div className={styles.actions}>
           {p.longForm && <a className={styles.primary} href={p.longForm} target="_blank" rel="noreferrer">Read the long form <span aria-hidden="true">↗</span></a>}
+          {p.downloads?.map((d, i) => <a key={d.file} className={i === 0 && !p.longForm ? styles.primary : undefined} href={`/p/${p.slug}/files/${d.file}`} download>{d.label} <span className={styles.quiet}>(PDF, {mb(d.bytes)})</span></a>)}
+          {p.tryIt && <a className={!p.longForm && !p.downloads?.length ? styles.primary : undefined} href={p.tryIt.url}>{p.tryIt.label}</a>}
           <a href={POLYMATH_SUBSCRIBE} target="_blank" rel="noreferrer">Subscribe to The Polymath <span aria-hidden="true">↗</span></a>
         </div>
+
+        {p.clip && (
+          <section className={styles.block} aria-labelledby="clip">
+            <h2 id="clip">See it turn</h2>
+            <video src={`/p/${p.slug}/files/${p.clip.file}`} width={p.clip.w} height={p.clip.h} autoPlay muted loop playsInline
+              poster={p.slides[0] ? `/p/${p.slug}/slides/${p.slides[0].file}` : undefined} aria-label={p.clip.alt} style={{ maxWidth: "100%", height: "auto" }} />
+            <p className={styles.quiet}>{p.clip.alt}</p>
+            {p.clip.credit && <p className={styles.quiet}>{p.clip.credit}</p>}
+          </section>
+        )}
+
+        {p.printText && p.printText.length > 0 && (
+          <section className={styles.block} aria-labelledby="print">
+            <h2 id="print">Print and fold</h2>
+            {p.printText.map((b) => (
+              <div key={b.heading}>
+                <h3>{b.heading}</h3>
+                {b.lines.map((l, i) => <p key={i}>{printLine(l)}</p>)}
+                {b.items && b.items.length > 0 && (b.list === "ol"
+                  ? <ol>{b.items.map((l, i) => <li key={i}>{printLine(l)}</li>)}</ol>
+                  : <ul>{b.items.map((l, i) => <li key={i}>{printLine(l)}</li>)}</ul>)}
+              </div>
+            ))}
+          </section>
+        )}
 
         {p.slides.length > 0 && (
           <section className={styles.block} aria-labelledby="slides">
