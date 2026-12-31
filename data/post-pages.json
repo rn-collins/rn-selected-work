@@ -35936,7 +35936,11 @@
    ],
    "legalNote": false,
    "hold": false,
-   "holdReason": ""
+   "holdReason": "",
+   "tryIt": {
+    "label": "Try it",
+    "url": "/interactives/rnc-tl-hawaii-wayfinding/interactive.html"
+   }
   },
   {
    "id": "tfh-mj-d2-ai-content-system",
@@ -36671,6 +36675,290 @@
    ],
    "hold": false,
    "holdReason": "posts January 6, 2027"
+  },
+  {
+   "id": "rnc-zine-how-it-was-built-01",
+   "slug": "how-it-was-built-our-lord-in-the-attic",
+   "date": "2027-01-04",
+   "time": "14:47 HST",
+   "title": "How it was built, No. 1: Our Lord in the Attic",
+   "series": "The Polymath",
+   "summary": "How do you fit a church inside three houses?",
+   "slides": [
+    {
+     "file": "01.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "An ornate altar card from the Mozes en Aaronkerk, Amsterdam, photographed in 1964: a rococo frame with a crest of scrolls, holding printed Latin Mass prayers in columns. The question \"How do you fit a church inside three houses?\" curves in black capitals just above the frame's crest.",
+     "credit": "Photo: G.Th. Delemarre (1964), Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0, adapted (type added, cropped)",
+     "url": "https://commons.wikimedia.org/wiki/File:Omlijstingen_van_canonborden_XVIIIc_-_Amsterdam_-_20013454_-_RCE.jpg"
+    },
+    {
+     "file": "02.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins' photo of the museum's white model of the house at Oudezijds Voorburgwal 40, Amsterdam, seen from outside. Text: 16,000 guilders for three houses. A canal house and two houses behind it, bought in 1661.",
+     "credit": "Photo: RN Collins; the model belongs to Museum Ons' Lieve Heer op Solder",
+     "url": ""
+    },
+    {
+     "file": "03.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins' photo looking up at dark wooden beams under a gallery with turned railings, held by angled wooden brackets, with a window at lower left. Text: The floor beams stood on edge. Beams on edge are stronger. Most builders laid them flat.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "04.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "A 1980 black-and-white photo of the attic church: two tiers of galleries with turned railings around an open space that rises to the ceiling, looking toward the organ at the far end, with an ornate hanging lamp at upper right. Text: Then they cut through the floors. The middle of two floors came out, 2.65 meters wide.",
+     "credit": "Photo: Gerard Dukker (1980), Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0, cropped",
+     "url": "https://commons.wikimedia.org/wiki/File:Interieur,_overzicht_naar_het_orgel_-_Amsterdam_-_20013747_-_RCE.jpg"
+    },
+    {
+     "file": "05.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins' photo looking down the attic church from a gallery: railings on both sides, thin vertical rods running up from the galleries to the roof, the altar painting at the far end under the IHS crest, with lit candles before it. Text: The roof holds up part of the church. Two iron rods tie the galleries to the roof.",
+     "credit": "Photo: RN Collins",
+     "url": ""
+    },
+    {
+     "file": "06.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "Two 1980 black-and-white photos of the main altar side by side. Left, the column base closed. Right, the same base opened out into a small pulpit. Text: The pulpit folds away. Left, folded away. Right, pulled out.",
+     "credit": "Photos: Gerard Dukker (1980), Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0, cropped",
+     "url": "https://commons.wikimedia.org/wiki/File:Interieur,_hoofdaltaar_met_preekstoel_-_Amsterdam_-_20013745_-_RCE.jpg"
+    },
+    {
+     "file": "07.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "RN Collins' photo of the museum's white model of the house, cut open to show every floor in section, with the church's galleries in the top floors. Text: Cut open, the house reads like a body. The whole house comes to The Polymath in February.",
+     "credit": "Photo: RN Collins; the model belongs to Museum Ons' Lieve Heer op Solder",
+     "url": ""
+    },
+    {
+     "file": "08.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "A text page headed Sources, listing the Getty Conservation Institute case study, the museum's monument page, Haarlem's Dagblad of 13 April 1940, and the photo credits and licences.",
+     "credit": "Sources page: RN Collins",
+     "url": ""
+    }
+   ],
+   "sources": [
+    {
+     "label": "Getty Conservation Institute, Our Lord in the Attic case study: Building; Construction: Building",
+     "url": "https://www.getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_building.html"
+    },
+    {
+     "label": "Getty Conservation Institute, Our Lord in the Attic case study: Building; Construction: Church",
+     "url": "https://www.getty.edu/conservation/publications_resources/teaching/case/olita/building/construction_church.html"
+    },
+    {
+     "label": "Getty Conservation Institute, Our Lord in the Attic case study: Building; Church",
+     "url": "https://www.getty.edu/conservation/publications_resources/teaching/case/olita/building/church.html"
+    },
+    {
+     "label": "Museum Ons' Lieve Heer op Solder, The monument",
+     "url": "https://opsolder.nl/en/the-monument/"
+    },
+    {
+     "label": "Haarlem's Dagblad, 13 April 1940, via Delpher",
+     "url": "https://www.delpher.nl/"
+    },
+    {
+     "label": "OpenStax, Anatomy and Physiology 2e, 1.6, CC BY-NC-SA 4.0",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+    },
+    {
+     "label": "Pulpit, open: photo Gerard Dukker, 1980, Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0 (beeldbank 20013746)",
+     "url": "https://commons.wikimedia.org/wiki/File:Interieur,_overzicht_hoofdaltaar_-_Amsterdam_-_20013746_-_RCE.jpg"
+    }
+   ],
+   "sourcesPage": "",
+   "longForm": "",
+   "reel": null,
+   "glossary": [],
+   "legalNote": false,
+   "hold": false,
+   "holdReason": "posts January 4, 2027",
+   "downloads": [
+    {
+     "label": "Download the zine, US Letter",
+     "file": "our-lord-in-the-attic-zine-letter.pdf",
+     "bytes": 1971160
+    },
+    {
+     "label": "Download the zine, A4",
+     "file": "our-lord-in-the-attic-zine-a4.pdf",
+     "bytes": 1966732
+    }
+   ],
+   "printText": [
+    {
+     "heading": "Header (top of each page)",
+     "lines": [
+      "Our Lord in the Attic. A fold-up zine by RN Collins. Page 1 of 2. Print at 100%, landscape.",
+      "Our Lord in the Attic. A fold-up zine by RN Collins. Page 2 of 2. Print at 100%, landscape."
+     ]
+    },
+    {
+     "heading": "Steps",
+     "lines": [],
+     "list": "ol",
+     "items": [
+      "Cut both pages on the solid lines. Fold each in half on the long dashed line, pictures out, and glue the halves back to back.",
+      "Glue the tab of page 1 under the start of page 2.",
+      "Fold on the short dashed lines so the walls stand at right angles.",
+      "Glue the last tab under the start of page 1. The houses stand on their own; the church is inside."
+     ]
+    },
+    {
+     "heading": "Words on the walls",
+     "lines": [],
+     "list": "ul",
+     "items": [
+      "Question wall: HOW DO YOU FIT A CHURCH INSIDE THREE HOUSES?",
+      "Label over the house fronts: Oudezijds Voorburgwal 38-40"
+     ]
+    },
+    {
+     "heading": "Credits wall",
+     "lines": [
+      "Outside walls: Photo: Gerard Dukker / Rijksdienst voor het Cultureel Erfgoed (20013742), 1980, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), cropped.",
+      "Question wall: Photo: Andy Li, 2024, Wikimedia Commons, CC0, cropped, letters added. Letters traced by RN Collins from the altar card in the front photo.",
+      "Back wall: Photo: Remi Mathis, 'Amsterdam - Heintje Hoekssteeg - House of the Priest of Ons' Lieve Heer op Solder', 2012, Wikimedia Commons, CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0), cropped.",
+      "Inside: the eight slides of this issue, with their credits on this wall. Of those, the slide 1 front picture is shared under CC BY-SA 4.0."
+     ]
+    },
+    {
+     "heading": "Sources",
+     "lines": [
+      "Getty Conservation Institute, Our Lord in the Attic case study: Building; Construction: Building; Construction: Church; Church. getty.edu/conservation",
+      "Museum Ons’ Lieve Heer op Solder, The monument. opsolder.nl/en/the-monument",
+      "Haarlem’s Dagblad, 13 April 1940, via Delpher. delpher.nl",
+      "RN Collins took the photos of the attic church and of the museum’s model of the house. The model belongs to Museum Ons’ Lieve Heer op Solder.",
+      "Front: photo G.Th. Delemarre, 1964, Rijksdienst voor het Cultureel Erfgoed (beeldbank 20013454), CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Adapted by RN Collins (type added, cropped). This front picture is shared under CC BY-SA 4.0.",
+      "The front shows altar cards from the Mozes en Aaronkerk, Amsterdam, another Amsterdam church that began as a hidden church, not the attic church.",
+      "Galleries: photo Gerard Dukker, 1980, Rijksdienst voor het Cultureel Erfgoed (beeldbank 20013747), CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped by RN Collins.",
+      "Pulpit: photos Gerard Dukker, 1980, Rijksdienst voor het Cultureel Erfgoed (beeldbank 20013746, 20013745), CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0). Cropped by RN Collins.",
+      "Made by RN Collins."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rnc-zine-turn-the-pole",
+   "slug": "turn-the-pole",
+   "date": "2027-01-11",
+   "time": "",
+   "title": "Turn the pole",
+   "series": "The Polymath",
+   "summary": "One sheet that folds into a three-sided standing pole.",
+   "slides": [
+    {
+     "file": "01.jpg",
+     "w": 720,
+     "h": 931,
+     "alt": "The printed sheet of Turn the pole: three tall panels side by side with a glue tab at the right, to cut out and fold into a standing pole. Left, a 1924 black-and-white photo of a sign pole on the Leidsestraat in Amsterdam, five dark boards with white Dutch lettering. Middle, a 2022 color photo of a round 30 sign with a red rim on a gray pole beside a tree and a parked bicycle. Right, the 1924 pole again, its boards repainted with this issue's words. The folding steps and the credits are printed below.",
+     "credit": "Zine: RN Collins",
+     "url": ""
+    }
+   ],
+   "sources": [],
+   "sourcesPage": "",
+   "longForm": "",
+   "reel": null,
+   "glossary": [],
+   "legalNote": false,
+   "hold": false,
+   "holdReason": "posts January 11, 2027",
+   "clip": {
+    "file": "turn-the-pole-clip.mp4",
+    "w": 1080,
+    "h": 1350,
+    "alt": "The Turn the pole sheet, folded into a three-sided pole, stands on wooden boards and turns to show each side: the 1924 Amsterdam street signs in black and white, then a 2022 color photo of a round 30 sign beside a bicycle, then the old signs repainted with this issue's words. No sound.",
+    "credit": "Wood photo: Georges Grondin, public domain. The pole's photos are credited under Credits below."
+   },
+   "downloads": [
+    {
+     "label": "Download the zine, US Letter",
+     "file": "turn-the-pole-zine-letter.pdf",
+     "bytes": 783098
+    },
+    {
+     "label": "Download the zine, A4",
+     "file": "turn-the-pole-zine-a4.pdf",
+     "bytes": 747502
+    }
+   ],
+   "printText": [
+    {
+     "heading": "Turn the pole",
+     "lines": [
+      "Slow streets, 12 and 30. A zine by RN Collins. Print at 100%, no scaling.",
+      "One sheet that folds into a three-sided standing pole."
+     ]
+    },
+    {
+     "heading": "Side 1: 1924",
+     "lines": [
+      "A black-and-white photo of a sign pole on the Leidsestraat in Amsterdam. Five dark boards with white Dutch lettering hang one above another."
+     ],
+     "list": "ul",
+     "items": [
+      "Diamond: VERBODEN VOOR RIJTUIGEN EN ONAANGESPANNEN TREKDIEREN, with weekday and Saturday hours. In English: No carriages or unhitched draft animals, with weekday and Saturday hours.",
+      "Pointed plank: GEDURENDE DENZELFDEN TIJD VERBODEN STIL TE STAAN MET RIJTUIGEN MOTORRIJTUIGEN EN RIJWIELEN. In English: During the same hours, no stopping with carriages, motor vehicles or bicycles.",
+      "Hexagon: VERBODEN TE BERYDEN MET HANDKARREN, with hours. In English: No handcarts, with hours.",
+      "Disc: MAXIMUM SNELHEID 12 KM PER UUR. In English: Maximum speed 12 km per hour.",
+      "Board: VOETGANGERS RECHTS HOUDEN. In English: Pedestrians keep right."
+     ]
+    },
+    {
+     "heading": "Side 2: 2022",
+     "lines": [
+      "A color photo of a round 30 sign with a red rim, on a leaning gray pole beside a tree and a parked bicycle in Amsterdam."
+     ]
+    },
+    {
+     "heading": "Side 3: what changed",
+     "lines": [
+      "The 1924 pole again, its boards repainted with this issue's words."
+     ],
+     "list": "ul",
+     "items": [
+      "SPEED SET AT 30. Amsterdam lowered the limit on most main roads from 50 to 30 on December 8, 2023.",
+      "RED RIM MEANS MAX. A blue board with a white number is advice to the driver.",
+      "A STREET SHARED. Niek de Boer developed the woonerf, a residential yard, in Emmen in 1968.",
+      "MAX SPEED. One Amsterdam street had a round sign that said 12 km an hour.",
+      "SPEED RAISES RISK. The deadly crash risk climbs much more steeply than speed, the WHO says."
+     ]
+    },
+    {
+     "heading": "How to fold it",
+     "lines": [],
+     "list": "ol",
+     "items": [
+      "Cut on the solid line.",
+      "Fold on the three dashed lines, pictures out.",
+      "Glue the tab under the far edge. The pole stands on its own.",
+      "Turn it: 1924, then 2022, then what changed."
+     ]
+    },
+    {
+     "heading": "Credits",
+     "lines": [
+      "Side 1 and side 3: Photo: unknown photographer, Leidsestraat, Amsterdam, 1924. Spaarnestad Photo (SFA004000339), public domain. Side 3 repaints its signs with this issue's words.",
+      "Side 2: Photo: RdA Suisse, Amsterdam, 2022, Flickr, CC BY 2.0 (creativecommons.org/licenses/by/2.0), cropped.",
+      "Letters traced by RN Collins from the 1924 signs. Made by RN Collins."
+     ]
+    }
+   ]
   }
  ]
 }

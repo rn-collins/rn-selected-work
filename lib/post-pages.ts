@@ -13,7 +13,17 @@ export type PostPage = {
   legalNote: boolean; hold: boolean; holdReason: string;
   safety?: string[];   // crisis and education lines printed under the summary (build_post_pages.py SAFETY_UNDER_SUMMARY)
   reel: PostReel | null; glossary: { term: string; definition: string }[];
+  // RN, Dec 26: "Download" offers a print-ready, foldable PDF and "Try it" opens the post's interactive. Files sit in
+  // data/post-pages/<slug>/files/ and are served by app/p/[slug]/files/[file]/route.ts behind the same gate as the page.
+  downloads?: PostDownload[];
+  // The printed sheet's own words, beside the button, because the PDFs have no text layer (Final check, Dec 26).
+  printText?: { heading: string; lines: string[]; items?: string[]; list?: "ol" | "ul" }[];
+  tryIt?: { label: string; url: string };
+  // A short silent loop of the made object (Zines, Dec 31), served from files/ like the PDFs. Its words are on the page as text.
+  clip?: PostClip;
 };
+export type PostClip = { file: string; w: number; h: number; alt: string; credit: string };
+export type PostDownload = { label: string; file: string; bytes: number };
 export type PostReel = { seconds: number; onScreen: string[]; spoken: string[]; sound: string[]; url: string };
 
 const all = fixCopy(data.posts as PostPage[]);
