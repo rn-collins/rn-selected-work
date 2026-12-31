@@ -33,6 +33,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: `Full text of ${a.title}, by ${a.author}, first published in ${journalName}, Issue ${a.issue} (${a.theme}).`,
     alternates: { canonical: `/writing/journal-of-biophilic-design/${a.slug}` },
     authors: [{ name: a.author }],
+    // M-0217: name the journal as the first publisher. The issues are paid ebooks, so no free copy of the article
+    // exists to be canonical: the page keeps its own address and says where it first appeared (citation tags here,
+    // schema.org isPartOf and isBasedOn below).
+    other: {
+      citation_title: a.title,
+      citation_author: a.author,
+      citation_journal_title: journalName,
+      citation_issue: String(a.issue),
+    },
   };
 }
 
@@ -49,6 +58,26 @@ export default async function JournalArticlePage({ params }: { params: Promise<{
   const standfirstChange = a.standfirst ? amended(-1, a.standfirst) : undefined;
   return (
     <CanonicalPage>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: a.title,
+            author: { "@type": "Person", name: a.author },
+            url: `https://rn-selected-work.vercel.app/writing/journal-of-biophilic-design/${a.slug}`,
+            isBasedOn: issueUrls[String(a.issue)] ?? journalUrl,
+            isPartOf: {
+              "@type": "PublicationIssue",
+              issueNumber: String(a.issue),
+              name: `${journalName}, Issue ${a.issue}: ${a.theme}`,
+              url: issueUrls[String(a.issue)] ?? journalUrl,
+              isPartOf: { "@type": "Periodical", name: journalName, url: journalUrl },
+            },
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
       <article className={`${styles.page} shell`}>
         <p className="eyebrow">
           {journalName} · Issue {a.issue} · {a.theme}
