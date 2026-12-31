@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Six selected public projects by RN Collins, spanning field reporting, science communication and independently built tools.">
+  <meta name="theme-color" content="#302038">
+  <title>Selected Works — RN Collins</title>
+  <link rel="canonical" href="https://rn-selected-work.vercel.app/selected-work">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon-v2.svg" type="image/svg+xml">
+  <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/icon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #302038; --deep: #261b2d; --cream: #fff3d6;
+      --lav: #e2c8ff; --yellow: #f8da91; --muted: #d3c4d6; --line: #9c87a6;
+      --pad: clamp(18px, 4.8vw, 64px);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --display: "Arial Black", "Arial Bold", Helvetica, Arial, sans-serif;
+      --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--ink); color: var(--cream); font: 16px/1.5 var(--body); }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+    a:hover { color: var(--yellow); }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 5px; }
+    .skip { position: absolute; z-index: 4; left: 16px; top: -90px; padding: 10px 14px; color: var(--ink); background: var(--yellow); }
+    .skip:focus { top: 16px; }
+    .shell { max-width: 1440px; margin: auto; padding: 0 var(--pad); }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 28px 0 20px; border-bottom: 1px solid var(--line); }
+    .brand { color: var(--yellow); font: bold 16px/1.3 var(--mono); letter-spacing: -.025em; text-transform: uppercase; }
+    .edition { font: 13px/1.3 var(--mono); color: var(--yellow); text-align: right; }
+    .edition a { margin-left: 12px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 0.34fr); gap: 34px; padding: clamp(30px, 5vw, 82px) 0 32px; border-bottom: 3px solid var(--yellow); align-items: end; }
+    h1 { margin: 0; color: var(--lav); font: 1000 clamp(61px, 10.1vw, 154px)/.79 var(--display); letter-spacing: -.115em; text-transform: uppercase; }
+    h1 span { display: block; color: var(--yellow); text-shadow: 0 .05em 0 #876b9b; padding-left: .095em; margin-top: .13em; }
+    .hero-job { border-left: 1px solid var(--line); padding-left: 22px; margin-bottom: 2px; }
+    .hero-job p { margin: 0 0 16px; font-size: clamp(15px,1.3vw,19px); line-height: 1.4; }
+    .hero-job strong { color: var(--lav); }
+    .hero-job a { color: var(--yellow); font-weight: 700; }
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 23px 0 24px; }
+    .filter { border: 1px solid var(--line); color: var(--cream); background: transparent; padding: 10px 15px; font: 700 13px/1 var(--mono); cursor: pointer; min-height: 42px; }
+    .filter:hover { border-color: var(--yellow); color: var(--yellow); }
+    .filter[aria-pressed=true] { border-color: var(--yellow); background: var(--yellow); color: var(--ink); }
+    .count { color: var(--muted); font: 12px/1.4 var(--mono); margin-left: auto; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 26px; }
+    article { display: flex; flex-direction: column; border-top: 2px solid var(--lav); padding-top: 17px; min-width: 0; }
+    article[hidden] { display: none; }
+    .meta { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 12px; row-gap: 3px; margin-bottom: 15px; font: 12px/1.35 var(--mono); color: var(--muted); }
+    .meta strong { color: var(--yellow); }
+    .panel { position: relative; aspect-ratio: 16/8.9; min-height: 165px; padding: clamp(17px, 3.2vw, 38px); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+    .panel .small { font: 700 13px/1.2 var(--mono); text-transform: uppercase; letter-spacing: -.035em; }
+    .panel .label { font: 900 clamp(34px, 4.5vw, 68px)/.84 var(--display); letter-spacing: -.09em; text-transform: uppercase; margin: 10px 0; }
+    .panel .label span { display: block; }
+    .panel .foot { font: 700 12px/1.25 var(--mono); letter-spacing: -.025em; }
+    .p-ddw { background: var(--yellow); color: var(--ink); }
+    .p-ddw .label { font-style: italic; }
+    .p-atlas { background: var(--lav); color: var(--deep); }
+    .p-atlas .label { display: flex; flex-direction: column; }
+    .p-atlas .label span+span { border-top: 2px solid var(--ink); margin-top: 6px; padding-top: 7px; }
+    .p-science { background: #e9e3ce; color: var(--deep); }
+    .p-science .label { font-size: clamp(35px, 4.2vw, 64px);  }
+    .p-science .label span:nth-child(2) { -webkit-text-stroke: 1.6px var(--deep); color: transparent; }
+    .p-reader { color: var(--yellow); background: #160f1b; border: 1px solid var(--line); }
+    .p-reader .label { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.075em; font-weight: 800; line-height: .80; }
+    .p-workbench { background: #c2dcad; color: #233020; }
+    .p-workbench .label { font-size: clamp(32px, 3.9vw, 55px); }
+    .p-patent { color: var(--deep); background: #f6b9a2; }
+    .p-patent .label { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.05em; text-transform: none; line-height: .88; font-weight: 700; font-style: italic; }
+    .copy { padding: 15px 0 10px; flex: 1; }
+    h2 { font-size: clamp(24px, 2.1vw, 32px); line-height: 1.10; margin: 0 0 9px; font-weight: 800; letter-spacing: -.035em; }
+    .copy p { color: var(--muted); font-size: 15.5px; line-height: 1.5; margin: 0; max-width: 60ch; }
+    .actions { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px 19px; font-weight: 700; font-size: 15px; margin: 4px 0 10px; }
+    .actions a:first-child { color: var(--yellow); }
+    .actions a:hover { text-decoration-thickness: 2px; }
+    .actions small { color: var(--muted); font-size: 13px; font-weight: normal; }
+    footer { display: flex; justify-content: space-between; gap: 32px; padding: 28px 0 38px; border-top: 3px solid var(--yellow); margin-top: 48px; }
+    footer h2 { font-size: 27px; color: var(--lav); }
+    footer p { margin: 0; color: var(--muted); }
+    .footlinks { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 20px; align-items: center; font-weight: 700; min-width: 210px; }
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: minmax(0,1fr); gap: 24px; }
+      h1 { font-size: clamp(58px, 12.6vw, 120px); }
+      .hero-job { padding-left: 0; border-left: 0; max-width: 46ch; }
+      .hero-job p { margin-bottom: 8px; }
+      .panel .label { font-size: clamp(31px, 5.3vw, 56px); }
+    }
+    @media (max-width: 600px) {
+      header { padding: 22px 0 17px; gap: 12px; }
+      .brand { font-size: 14px; }
+      .edition { font-size: 11px; }
+      .edition a { display: none; }
+      h1 { font-size: clamp(54px, 12.9vw, 82px); }
+      .hero { padding: 32px 0 25px; gap: 22px; }
+      .filters { gap: 8px; padding: 18px 0 23px; }
+      .filter { font-size: 12px; min-height: 44px; padding: 10px 11px; }
+      .count { flex-basis: 100%; margin-top: 2px; }
+      .grid { grid-template-columns: minmax(0,1fr); gap: 28px; }
+      .panel { aspect-ratio: 16/9; min-height: 170px; padding: 22px; }
+      .panel .label { font-size: clamp(35px, 9.3vw, 58px); }
+      footer { flex-direction: column; gap: 18px; margin-top: 37px; }
+      .footlinks { justify-content: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <div class="shell">
+    <header>
+      <a class="brand" href="https://rn-selected-work.vercel.app/">RN Collins</a>
+      <div class="edition">Public edition <a href="https://rn-selected-work.vercel.app/work">All work ↗</a></div>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="selected-title">
+        <h1 id="selected-title">Selected<span>Works</span></h1>
+        <div class="hero-job">
+          <p>Neuroscientist, builder, producer and knowledge content creator. A selection of my work in <strong>field reporting, science communication and building tools people can use.</strong></p>
+          <a href="https://rn-selected-work.vercel.app/work-with-me">Work with me ↗</a>
+        </div>
+      </section>
+
+      <nav class="filters" aria-label="Filter selected projects">
+        <button class="filter" type="button" aria-pressed="true" data-filter="all">All work</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="reporting">Reporting</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="science">Science</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="tools">Tools</button>
+        <span class="count" id="count" aria-live="polite">6 projects</span>
+      </nav>
+
+      <section id="work" class="grid" aria-label="Selected projects">
+        <article data-category="reporting science">
+          <div class="meta"><strong>Field reporting / Editorial</strong><span>Eindhoven · 2026</span></div>
+          <div class="panel p-ddw" aria-hidden="true">
+            <div class="small">Dutch Design Week</div>
+            <div class="label"><span>One body,</span><span>three</span><span>objects.</span></div>
+            <div class="foot">Design × anatomy</div>
+          </div>
+          <div class="copy">
+            <h2>One body, three objects</h2>
+            <p>A piece from Dutch Design Week on a maker’s guitar, glasses and shoes, using anatomy as a way to understand how design meets the body.</p>
+          </div>
+          <div class="actions">
+            <a href="https://rn-selected-work.vercel.app/p/one-body-three-objects">Read the piece ↗</a>
+            <a href="https://rn-selected-work.vercel.app/work/ddw-2026">DDW case study ↗</a>
+          </div>
+        </article>
+        <article data-category="reporting tools">
+          <div class="meta"><strong>Reporting / Digital atlas</strong><span>Netherlands · 2026</span></div>
+          <div class="panel p-atlas" aria-hidden="true">
+            <div class="small">Tech From Here</div>
+            <div class="label"><span>Amsterdam</span><span>Eindhoven</span></div>
+            <div class="foot">Two cities. A field atlas.</div>
+          </div>
+          <div class="copy">
+            <h2>Tech From Here: Amsterdam + Eindhoven</h2>
+            <p>A searchable collection of investigations from the Netherlands, designed around the source material, the findings and the limits of each piece.</p>
+          </div>
+          <div class="actions">
+            <a href="https://rn-selected-work.vercel.app/builds/tech-from-here-amsterdam-eindhoven">Explore the atlas project ↗</a>
+            <a href="https://rn-selected-work.vercel.app/writing/dutch-design-week">DDW long-form writing ↗</a>
+          </div>
+        </article>
+        <article data-category="science">
+          <div class="meta"><strong>Science / Interactive education</strong><span>Ask a Neuroscientist</span></div>
+          <div class="panel p-science" aria-hidden="true">
+            <div class="small">A question about collective behaviour</div>
+            <div class="label"><span>How a flock</span><span>turns</span><span>as one.</span></div>
+            <div class="foot">Research · visual story · quiz</div>
+          </div>
+          <div class="copy">
+            <h2>How a starling flock turns as one</h2>
+            <p>A sourced science story with a quiz and an interactive demonstration, grounded in field research on starlings and a computer model.</p>
+          </div>
+          <div class="actions">
+            <a href="https://askaneuroscientist.vercel.app/p/rom01-how-a-starling-flock-turns-as-one/">Read the science ↗</a>
+            <a href="https://askaneuroscientist.vercel.app/">Explore the series ↗</a>
+          </div>
+        </article>
+        <article data-category="reporting tools">
+          <div class="meta"><strong>Research / Publishing</strong><span>Institutions of One</span></div>
+          <div class="panel p-reader" aria-hidden="true">
+            <div class="small">Public Reader</div>
+            <div class="label"><span>The work.</span><span>The asset.</span><span>The person.</span></div>
+            <div class="foot">Independent research editions</div>
+          </div>
+          <div class="copy">
+            <h2>Institutions of One — Public Reader</h2>
+            <p>Public research editions about work and ownership, with a reader and a source desk. Educational material, not legal advice.</p>
+          </div>
+          <div class="actions">
+            <a href="https://rn-selected-work.vercel.app/builds/institutions-of-one-reader">Explore the reader project ↗</a>
+          </div>
+        </article>
+        <article data-category="tools">
+          <div class="meta"><strong>Research / Product design</strong><span>Source integrity</span></div>
+          <div class="panel p-workbench" aria-hidden="true">
+            <div class="small">Source Integrity Workbench</div>
+            <div class="label"><span>The claim.</span><span>The source.</span><span>The decision.</span></div>
+            <div class="foot">Document the review, not a promise of truth</div>
+          </div>
+          <div class="copy">
+            <h2>Source Integrity Workbench</h2>
+            <p>A tool for recording claims, inspecting their sources and keeping a review trail. The workflow documents the review; it does not certify truth.</p>
+          </div>
+          <div class="actions">
+            <a href="https://rn-selected-work.vercel.app/builds/provenance-verify">Explore the workbench project ↗</a>
+          </div>
+        </article>
+        <article data-category="tools">
+          <div class="meta"><strong>Legal education / Service design</strong><span>Inventors &amp; founders</span></div>
+          <div class="panel p-patent" aria-hidden="true">
+            <div class="small">Patent First Steps</div>
+            <div class="label"><span>So you have</span><span>an invention.</span></div>
+            <div class="foot">An independent education guide</div>
+          </div>
+          <div class="copy">
+            <h2>So You Have an Invention: First Steps</h2>
+            <p>A guide to the basics of intellectual property and next steps for early inventors, with routes to official resources. General information, not legal advice.</p>
+          </div>
+          <div class="actions">
+            <a href="https://rn-selected-work.vercel.app/work/patent-first-steps">Read the case study ↗</a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <h2>Read. Research. Think. Build.</h2>
+        <p>RN Collins · M.S. Anatomy &amp; Neurobiology</p>
+      </div>
+      <div class="footlinks">
+        <a href="https://rn-selected-work.vercel.app/work">All case studies ↗</a>
+        <a href="https://rn-selected-work.vercel.app/builds">Builds ↗</a>
+        <a href="https://rn-selected-work.vercel.app/work-with-me">Work with me ↗</a>
+      </div>
+    </footer>
+  </div>
+  <script>
+    (() => {
+      const buttons = [...document.querySelectorAll('.filter')];
+      const projects = [...document.querySelectorAll('article[data-category]')];
+      const count = document.getElementById('count');
+      function filter(value) {
+        let n = 0;
+        projects.forEach(project => {
+          const show = value === 'all' || project.dataset.category.split(' ').includes(value);
+          project.hidden = !show;
+          if (show) n++;
+        });
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === value)));
+        count.textContent = n + (n === 1 ? ' project' : ' projects');
+      }
+      buttons.forEach(button => button.addEventListener('click', () => filter(button.dataset.filter)));
+    })();
+  </script>
+</body>
+</html>

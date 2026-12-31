@@ -48,6 +48,7 @@ export default function Page() {
       <p>Every case study starts with a question I couldn’t leave alone. Each one shows the question, what I made and where it stands today, and links to the live site.</p>
       <div className="canonicalActions">
         <Link className="button" href="#primary-cases">Start with the case studies →</Link>
+        <Link className="button secondary" href="/selected-work">Browse six selected works →</Link>
         <Link className="button secondary" href="#build-atlas">Browse all the tools and guides →</Link>
         {publishedFashionExamples.length > 0 && <Link className="textlink" href="#fashion-tools">Try the fashion research tools →</Link>}
         <Link className="button secondary" href="/writing">Read my published writing →</Link>
