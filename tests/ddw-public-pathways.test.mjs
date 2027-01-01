@@ -47,3 +47,21 @@ test('image dialog moves focus, traps Tab, restores focus and previous body over
   assert.match(archive, /role="dialog" aria-modal="true"/);
   assert.match(archive, /setIndex=\{setViewerIndex\}/);
 });
+
+// The public selection is intentionally detached from complete source assets.
+// This checks presentation consistency, not underlying static-file access.
+test('current archive selection, room counts, leads, and related-work count agree', () => {
+  const selection = JSON.parse(read('data/ddw-archive.json'));
+  const ids = new Set(selection.assets.map(a => a.id));
+  assert.equal(selection.stats.shown, selection.assets.length);
+  assert.equal(ids.size, selection.assets.length);
+  assert.equal(selection.rooms.length, 14);
+  for (const room of selection.rooms) {
+    const photos = selection.assets.filter(a => a.room === room.key);
+    assert.equal(room.count, photos.length);
+    assert.ok(photos.some(a => a.id === room.lead));
+  }
+  assert.equal(selection.rooms.reduce((n, r) => n + r.count, 0), selection.stats.shown);
+  assert.match(paths.find(x => x.id === 'archive').detail, new RegExp('^' + selection.stats.shown + ' photographs'));
+  assert.equal(selection.stats.shown, 237);
+});
