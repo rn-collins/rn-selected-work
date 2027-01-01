@@ -1,5 +1,5 @@
 {
- "note": "Dutch Design Week's old site, site.ddw.nl, answers 503 \"We'll be back soon\" on every page (checked Dec 25 and Dec 31, 2026). Each address here was replaced only by a checked page: its programme page on ddw.nl (200, same title), or the Internet Archive's saved copy (status 200). Built by hq/departments/WEB/DDW-SITE-MOVE-2026-12-31.",
+ "note": "Dutch Design Week's old site, site.ddw.nl, answers 503 \"We'll be back soon\" on every page (checked Dec 25 and Dec 31, 2026). Each address here was replaced only by a checked page: its programme page on ddw.nl (200, same title), or the Internet Archive's saved copy (status 200). Built by hq/departments/WEB/DDW-SITE-MOVE-2026-12-31. Jan 1, 2027: nine more Internet Archive copies (the ten most-used dead addresses, less Facts & Figures, held for a numbers check).",
  "moves": {
   "https://ddw.nl/index.php/en/programme/dutch-invertuals": "https://ddw.nl/en/programme/archive/2026/dutch-invertuals",
   "https://ddw.nl/index.php/en/programme/sow-hemp": "https://ddw.nl/en/programme/archive/2026/sow-hemp",
@@ -38,6 +38,15 @@
   "https://site.ddw.nl/en/programme/9774/the-language-of-sustainability": "https://web.archive.org/web/20251108193951/https://site.ddw.nl/en/programme/9774/the-language-of-sustainability",
   "https://site.ddw.nl/en/programme/9961/packet-run": "https://web.archive.org/web/20260712153325/https://site.ddw.nl/en/programme/9961/packet-run",
   "https://site.ddw.nl/en/video/384/ddw23-area-recap-canal": "https://web.archive.org/web/20260216203118/https://site.ddw.nl/en/video/384/ddw23-area-recap-canal",
-  "https://site.ddw.nl/en/video/43/ddw19-design-area": "https://web.archive.org/web/20260216212436/https://site.ddw.nl/en/video/43/ddw19-design-area"
+  "https://site.ddw.nl/en/video/43/ddw19-design-area": "https://web.archive.org/web/20260216212436/https://site.ddw.nl/en/video/43/ddw19-design-area",
+  "https://site.ddw.nl/en/news/54/daring-dutch-design-awards-finalists": "https://web.archive.org/web/20190723074447/https://www.ddw.nl/en/news/54/daring-dutch-design-awards-finalists",
+  "https://site.ddw.nl/en/video/398/ddw24-area-recap-hallenweg-west": "https://web.archive.org/web/20241107214431/https://ddw.nl/en/video/398/ddw24-area-recap-hallenweg-west",
+  "https://site.ddw.nl/en/news/61/dutch-design-week-announces-music-programme": "https://web.archive.org/web/20211024064141/https://ddw.nl/en/news/61/dutch-design-week-announces-music-programme",
+  "https://site.ddw.nl/en/news/23/dutch-design-awards-announces-finalists": "https://web.archive.org/web/20190524201148/https://www.ddw.nl/en/news/23/dutch-design-awards-announces-finalists",
+  "https://site.ddw.nl/en/news/636/apply-now-for-dutch-design-awards-2021": "https://web.archive.org/web/20210227131050/https://ddw.nl/en/news/636/apply-now-for-dutch-design-awards-2021",
+  "https://site.ddw.nl/en/programme/8186/de-collectie-is-de-edelkoort-collectie": "https://web.archive.org/web/20221005045609/https://ddw.nl/en/programme/8186/de-collectie-is-de-edelkoort-collectie",
+  "https://site.ddw.nl/en/magazine-archive/214/daily-design-area-recap-hallenweg": "https://web.archive.org/web/20190502105548/https://www.ddw.nl/en/magazine-archive/214/daily-design-area-recap-hallenweg",
+  "https://site.ddw.nl/en/press1/press-archive/130/muziekprogramma-dutch-design-week-compleet": "https://web.archive.org/web/20250419090421/https://ddw.nl/en/press1/press-archive/130/music-programme-dutch-design-week-complete",
+  "https://site.ddw.nl/en/magazine-archive/400/close-up-ketelhuisplein": "https://web.archive.org/web/20191122112707/https://www.ddw.nl/en/magazine-archive/400/close-up-ketelhuisplein"
  }
 }
