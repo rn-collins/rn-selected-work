@@ -46,7 +46,7 @@ const FIGURES: CaseFigure[] = [
   {
     src: `${IMG}/atelier-fig-tartlets.jpg`, w: 900, h: 1200, credit: PHOTO,
     alt: "Small tartlets topped with violet petals and curls of green on a glossy brown tray cut into a lattice.",
-    caption: "Tartlets on a cut grid at Atelier Fig.’s breakfast inside Fringe.",
+    caption: "Tartlets from Atelier Nori’s breakfast at Atelier Fig.’s Fringe exhibition.",
   },
   {
     src: `${IMG}/when-tree-types-matter.jpg`, w: 900, h: 1200, credit: PHOTO,
