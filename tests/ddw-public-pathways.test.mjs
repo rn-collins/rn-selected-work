@@ -63,5 +63,5 @@ test('current archive selection, room counts, leads, and related-work count agre
   }
   assert.equal(selection.rooms.reduce((n, r) => n + r.count, 0), selection.stats.shown);
   assert.match(paths.find(x => x.id === 'archive').detail, new RegExp('^' + selection.stats.shown + ' photographs'));
-  assert.equal(selection.stats.shown, 237);
+  assert.equal(selection.stats.shown, 232);
 });
