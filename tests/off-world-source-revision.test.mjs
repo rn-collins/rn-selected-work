@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { applyOffWorldSourceRevision as revise, ARTICLE_IMAGES, OFF_WORLD_ID, OFF_WORLD_PUBLICATION_DATE } from '../lib/off-world-source-revision.ts';
+import { applyOffWorldSourceRevision as revise, ARTICLE_IMAGES, ARTICLE_MEDIA_IDS, OFF_WORLD_ID, OFF_WORLD_PUBLICATION_DATE } from '../lib/off-world-source-revision.ts';
 const original = JSON.parse(readFileSync(new URL('../tests/fixtures/off-world-source-revision.json', import.meta.url), 'utf8'));
 const input = original.record;
 const release = original.release;
@@ -47,39 +47,48 @@ test('publication and DDW origin have different exact URLs; release gate preserv
   assert.ok(layout.includes('Article published ${longDate(article.publishedOn)}'));
   assert.ok(layout.includes('Source record dated {longDate(p.date)}'));
 });
-test('annotated claim/reference links and scientific cautions reconcile without duplicates', () => {
-  assert.equal(revised.extra.claims.length, 8);
-  assert.equal(revised.extra.claims.filter(c => c.claim.includes('Porcelain is a type of ceramic')).length, 1);
+test('current claims, eight annotated current sources and separated background', () => {
+  assert.equal(revised.extra.claims.length, 9);
+  assert.equal(revised.extra.annotations.length, 8);
+  assert.equal(revised.research.length, 8);
+  assert.equal(revised.other.length, 35);
+  assert.equal(revised.extra.could_be_wrong.length, 5);
+  assert.equal(revised.extra.glossary.length, 8);
   assert.ok(revised.extra.glossary.find(g => g.term === 'Porcelain').plain.includes('vary'));
   assert.ok(revised.extra.glossary.find(g => g.term === 'Vitrification'));
-  assert.equal(revised.extra.annotations.length, 30);
-  assert.equal(revised.research.length + revised.other.length, 43);
-  assert.equal(revised.extra.could_be_wrong.length, 7);
-  assert.equal(revised.extra.glossary.length, 8);
   const urls = revised.research.concat(revised.other).map(x => x.url).filter(Boolean);
   assert.equal(new Set(urls).size, urls.length);
-  assert.ok(revised.extra.annotations.every(a => !a.doi || urls.includes(a.doi)));
+  assert.ok(revised.extra.annotations.every(a => revised.research.some(r => r.url === a.doi)));
+  assert.ok(revised.other.every(r => r.label.startsWith('Earlier research / related reading: ')));
   const text = JSON.stringify(revised);
-  for (const bad of [ 'https://ddw.nl/programme/2075/press-kit.zip', 'https://dbnl.org/', 'https://mondriaanfonds.nl/', 'bibliotheek.nl/catalogus/titel.428755178', 'Porcelain is fired above 1,300 degrees Celsius, which makes the surface', 'so its surface melts', '71 pages' ]) assert.ok(!text.includes(bad), bad);
-  for (const wanted of [ 'https://www.dbnl.org/tekst/', 'https://www.mondriaanfonds.nl/', 'https://ddw.nl/en/press/image-bank', 'https://ceramica-ch.ch/en/pottery-fabric/porcelain/', 'MHI_AppP_CeramicGlassStoneObjects.pdf#page=6', 'prior', 'not re-inspected', 'not establish living mold' ]) {
-    if (wanted === 'prior') continue;
-    assert.ok(text.includes(wanted), wanted);
-  }
+  for (const bad of [ 'https://ddw.nl/programme/2075/press-kit.zip', 'https://dbnl.org/', 'https://mondriaanfonds.nl/', 'bibliotheek.nl/catalogus/titel.428755178', 'Porcelain is fired above 1,300 degrees Celsius, which makes the surface', 'so its surface melts', '71 pages', 'on tape' ]) assert.ok(!text.includes(bad), bad);
+  for (const wanted of [ 'December 4, 2026', 'https://pubmed.ncbi.nlm.nih.gov/2672802/', 'https://www.dbnl.org/tekst/', 'https://www.mondriaanfonds.nl/', 'https://ddw.nl/en/press/image-bank', 'https://ceramica-ch.ch/en/pottery-fabric/porcelain/', 'MHI_AppP_CeramicGlassStoneObjects.pdf#page=6', 'correspondence kept private', 'raw interview and the full exhibition checklist were unavailable', '26 U.S. states' ]) assert.ok(text.includes(wanted), wanted);
+  assert.ok(!revised.extra.claims.some(c => /work list|plinth label|mold glaze|1,300|10\/6|43 of 100/i.test(c.claim)));
 });
-test('exact twelve corrected article figures and thumbnail, plus ten original carousel credits', () => {
-  assert.equal(ARTICLE_IMAGES.length, 13);
-  assert.equal(bodyImages.length, 12);
+test('exact five original article figures and matching thumbnail, plus ten original carousel credits', () => {
+  assert.deepEqual(ARTICLE_MEDIA_IDS, [
+    'dcc7d754-1474-4d53-bf95-42d10949bcca', 'aa204b39-7ecb-433d-a8b3-9e1890a76741',
+    'a14e4339-9566-41e0-b76e-48478299ac7e', '7f669086-72df-4dae-bed7-174704a7090c',
+    '02c841f9-54b4-46bc-9fa1-15331b30c2b6',
+  ]);
+  assert.equal(ARTICLE_IMAGES.length, 6);
+  assert.equal(bodyImages.length, 5);
   assert.equal(revised.images.filter(x => x.where === 'Article sharing thumbnail').length,1);
   assert.equal(carousel.length,10);
-  assert.equal(revised.images.length,23);
-  assert.equal(new Set(revised.images.map(x => x.where)).size,23);
-  assert.ok(bodyImages.find(x => x.where === 'Article figure 3').what.includes('Minjeong Park and Radina Putri'));
-  assert.ok(bodyImages.find(x => x.where === 'Article figure 6').what.includes('Radina Putri'));
-  assert.ok(bodyImages.find(x => x.where === 'Article figure 10').changes.includes('wider frame showing unrelated paintings is not included'));
+  assert.equal(revised.images.length,16);
+  assert.equal(new Set(revised.images.map(x => x.where)).size,16);
+  assert.deepEqual(bodyImages.map(x => x.what), [
+    'Galerie Nasty Alice, Eindhoven, October 19, 2026.',
+    'Minjeong Park’s ceramic hat at OFF WORLD, October 19, 2026.',
+    'The OFF WORLD installation by Minjeong Park and Radina Putri, October 19, 2026.',
+    'A pale-blue jug and smaller mottled vessels at OFF WORLD, October 19, 2026.',
+    'A green ceramic disc with a central opening at OFF WORLD, October 19, 2026.',
+  ]);
+  assert.ok(bodyImages.find(x => x.where === 'Article figure 2').changes.includes('wider frame showing unrelated paintings is not included'));
+  assert.ok(bodyImages.find(x => x.where === 'Article figure 4').changes.includes('Cropped frame'));
+  assert.ok(bodyImages.every(x => x.credit === 'Photo: RN Collins. Editorial use only.' && !x.url));
   assert.ok(carousel.find(x => x.where === 'Carousel slide 4').changes.includes('separate reuse clearance or replacement'));
-  assert.ok(bodyImages.find(x => x.where === 'Article figure 8').url.endsWith('Alice_par_John_Tenniel_23.png'));
-  assert.ok(bodyImages.find(x => x.where === 'Article figure 9').url.endsWith('Alice_par_John_Tenniel_25.png'));
-  assert.ok(bodyImages.filter(x => x.credit.includes('editorial press use only')).length === 2);
+  assert.ok(revised.images.find(x => x.where === 'Article sharing thumbnail').what.includes('matches figure 1'));
 });
 test('reapplying overlay is idempotent', () => {
   assert.deepEqual(revise(revised), revised);
