@@ -109,3 +109,21 @@ test('current-delivery restriction covers all 44 known original gallery assets a
   for (const path of ['/field-kits/ddw-2026','/work/ddw-2026','/work/ddw-2026/novya-flask.jpg','/work/ddw-2026/biodesign-warehouse-crop.jpg','/work/ddw-2026/eline-laauwen-glass-brace-crop.jpg','/sources/tfh/ddw26-rnc-015','/writing/dutch-design-week']) assert.ok(!isWithheldDdwRequest(base + path));
   assert.ok(!isWithheldDdwRequest(base + '/_next/image?url=' + encodeURIComponent('https://example.com/field-kits/ddw-2026/D1-P-0310.webp')));
 });
+
+test('verified work credits remain separate from photo authorship and do not change the selection', () => {
+  const selection = JSON.parse(read('data/ddw-archive.json'));
+  const credits = selection.assets.filter(a => a.workCredit);
+  assert.equal(credits.length, 40);
+  assert.equal(selection.stats.shown, 228);
+  const credit = id => credits.find(a => a.id === id)?.workCredit;
+  assert.match(credit('D1-P-0456'), /Judith Sanders/);
+  assert.match(credit('D2-P-0665'), /Atelier Nori.*Atelier Fig/);
+  assert.match(credit('D2-P-0332'), /Foreground stool: Fray.*Annick de Waal/);
+  assert.match(credit('D2-P-0345'), /Exhibition label:.*traditional/);
+  assert.match(credit('D2-P-0434'), /REWOVEN.*Academy of Design.*local designers and makers/);
+  assert.equal(credit('D2-P-0281'), undefined);
+  assert.match(archive, /a.workCredit/);
+  assert.match(archive, /Photo: RN Collins/);
+  assert.match(casePage, /Atelier Nori’s breakfast/);
+  assert.ok(credits.every(a=>typeof a.workCredit === 'string' && !/private correspondence|consent|permission|@.*\.com|https:\/\//.test(a.workCredit)));
+});

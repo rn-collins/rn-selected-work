@@ -11,7 +11,7 @@ import { DDW_PUBLIC_PATHWAYS } from "../../lib/ddw-public-pathways";
 
 export type Asset = {
   id: string; cap: string; tag: "space" | "work" | "people"; star: boolean; mat: string; room: string; day: "D1" | "D2";
-  tm: string; src: string; w: number; h: number; hue: number; avg: string; file?: string; cropped?: boolean;
+  tm: string; src: string; w: number; h: number; hue: number; avg: string; file?: string; cropped?: boolean; workCredit?: string;
 };
 export type Room = {
   key: string; day: "D1" | "D2"; title: string; place: string; ll: [number, number]; lead: string; count: number;
@@ -105,7 +105,7 @@ function Viewer({ list, index, setIndex }: { list: Asset[]; index: number | null
       onTouchEnd={(e) => { if (x0.current === null) return; const dx = e.changedTouches[0].clientX - x0.current; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); x0.current = null; }}>
       <figure key={a.id}>
         <img src={pic(a, "f")} alt={a.cap} width={a.w} height={a.h} />
-        <figcaption>{a.cap}<span>{a.tm} · {index + 1} / {list.length} · Photo: RN Collins{a.cropped ? " (cropped)" : ""}</span></figcaption>
+        <figcaption>{a.cap}{a.workCredit ? <span>{a.workCredit}</span> : null}<span>{a.tm} · {index + 1} / {list.length} · Photo: RN Collins{a.cropped ? " (cropped)" : ""}</span></figcaption>
       </figure>
       <button type="button" className={`${s.vBtn} ${s.vPrev}`} onClick={() => go(-1)} aria-label="Previous photo">←</button>
       <button type="button" className={`${s.vBtn} ${s.vNext}`} onClick={() => go(1)} aria-label="Next photo">→</button>
@@ -166,7 +166,7 @@ function RoomSection({ room, n, assets, posts, onOpen, onDone }: {
               <button type="button" onClick={() => onOpen(list, j + 1)} aria-label={`Open full screen: ${a.cap}`} style={{ background: a.avg }}>
                 <img src={pic(a, "f")} alt={a.cap} width={a.w} height={a.h} loading="lazy" decoding="async" />
               </button>
-              <p>{a.cap}</p>
+              <p>{a.cap}{a.workCredit ? <> · {a.workCredit}</> : null}</p>
             </li>
           ))}
         </ul>
