@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  essaysByFamily, essayPath, families, FAMILY_BLURB, readingMinutes, releasedDdwEssays, releasedWords,
+  essayPath, families, FAMILY_BLURB, readingMinutes, releasedDdwEssays, sourcesPath,
 } from "../../../lib/ddw-essays";
 import styles from "./ddw.module.css";
 
@@ -17,7 +17,10 @@ export function generateMetadata(): Metadata {
 }
 
 export default function DutchDesignWeekIndex() {
-  const essays = releasedDdwEssays();
+  const now = new Date();
+  const essays = releasedDdwEssays(now);
+  const words = essays.reduce((sum, e) => sum + e.words, 0);
+  const refs = essays.reduce((sum, e) => sum + e.sources.length, 0);
   return (
     <main className={`${styles.page} shell`}>
       <p className="eyebrow">Dutch Design Week</p>
@@ -31,19 +34,19 @@ export default function DutchDesignWeekIndex() {
       </p>
       <p className={styles.count}>
         {essays.length === 0
-          ? "Each essay appears here on the day its social post goes up."
-          : <>{essays.length} essays · {releasedWords().toLocaleString("en-US")} words · by RN Collins</>}
+          ? "No essays have been published here yet."
+          : <>{essays.length} {essays.length === 1 ? "essay" : "essays"} · {words.toLocaleString("en-US")} words · {refs.toLocaleString("en-US")} source references · by RN Collins</>}
       </p>
       <p>
-        The image gallery is open and has no released works.{" "}
-        <a href="https://tech-from-here-netherlands-field-ki.vercel.app/gallery">Open the gallery</a>.
-        Essays published on this site are listed here. The field kit’s essay and research collections stay behind owner sign-in, with their downloads, and are not linked.
+        The essays below are the ones currently published on this site. Explore the{" "}
+        <Link href="/field-kits/ddw-2026">2026 photographic field archive</Link> or the separate{" "}
+        <a href="https://tech-from-here-netherlands-field-ki.vercel.app/gallery">image gallery</a>, which shows works as they are released. The field kit’s private research, essays and downloads remain restricted.
       </p>
-      {families().map((family) => {
-        const group = essaysByFamily(family);
+      {families(now).map((family) => {
+        const group = essays.filter((e) => e.family === family);
         return (
-          <section className={styles.group} key={family} id={family}>
-            <h2>{group[0].familyLabel}</h2>
+          <section className={styles.group} key={family} id={family} aria-labelledby={`${family}-heading`}>
+            <h2 id={`${family}-heading`}>{group[0].familyLabel}</h2>
             <p>{FAMILY_BLURB[family]}</p>
             <ul className={styles.list}>
               {group.map((e) => (
@@ -52,6 +55,9 @@ export default function DutchDesignWeekIndex() {
                     <b>{e.title}</b>
                     <span>{e.subtitle}</span>
                     <em>{readingMinutes(e)} minute read · {e.sources.length} sources</em>
+                  </Link>
+                  <Link href={sourcesPath(e)} className={styles.sourceLink} aria-label={`Sources and image credits for ${e.title}`}>
+                    Sources and image credits
                   </Link>
                 </li>
               ))}
