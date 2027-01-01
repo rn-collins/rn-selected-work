@@ -11,7 +11,7 @@ import { DDW_PUBLIC_PATHWAYS } from "../../lib/ddw-public-pathways";
 
 export type Asset = {
   id: string; cap: string; tag: "space" | "work" | "people"; star: boolean; mat: string; room: string; day: "D1" | "D2";
-  tm: string; src: string; w: number; h: number; hue: number; avg: string;
+  tm: string; src: string; w: number; h: number; hue: number; avg: string; file?: string; cropped?: boolean;
 };
 export type Room = {
   key: string; day: "D1" | "D2"; title: string; place: string; ll: [number, number]; lead: string; count: number;
@@ -29,7 +29,7 @@ const BASE = "/field-kits/ddw-2026";
 const DAY = { D1: "Saturday, Oct 17", D2: "Sunday, Oct 18" } as const;
 const SHORT: Record<string, string> = { hotel: "Hotel", burgers: "Burgers", area51: "Area51", klokgebouw: "Klok", mu: "MU", pieteek: "Eek", cowboys: "Cowboys",
   centre: "Centre", hallenweg: "Fig", plugin: "Plug In", press: "Press", wwij: "WWij", powerhouse: "Powerhouse", tac: "TAC" };
-const pic = (id: string, size: "t" | "f") => (size === "f" ? `${BASE}/${id}.webp` : `${BASE}/t/${id}.webp`);
+const pic = (asset: Asset, size: "t" | "f") => `${BASE}/${size === "t" ? "t/" : ""}${asset.file ?? (asset.id + ".webp")}`;
 
 /* ---------- small hooks ---------- */
 function useSeen<T extends Element>(margin = "0px 0px -15% 0px") {
@@ -104,8 +104,8 @@ function Viewer({ list, index, setIndex }: { list: Asset[]; index: number | null
       onTouchStart={(e) => (x0.current = e.touches[0].clientX)}
       onTouchEnd={(e) => { if (x0.current === null) return; const dx = e.changedTouches[0].clientX - x0.current; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); x0.current = null; }}>
       <figure key={a.id}>
-        <img src={pic(a.id, "f")} alt={a.cap} width={a.w} height={a.h} />
-        <figcaption>{a.cap}<span>{a.tm} · {index + 1} / {list.length} · Photo: RN Collins</span></figcaption>
+        <img src={pic(a, "f")} alt={a.cap} width={a.w} height={a.h} />
+        <figcaption>{a.cap}<span>{a.tm} · {index + 1} / {list.length} · Photo: RN Collins{a.cropped ? " (cropped)" : ""}</span></figcaption>
       </figure>
       <button type="button" className={`${s.vBtn} ${s.vPrev}`} onClick={() => go(-1)} aria-label="Previous photo">←</button>
       <button type="button" className={`${s.vBtn} ${s.vNext}`} onClick={() => go(1)} aria-label="Next photo">→</button>
@@ -147,7 +147,7 @@ function RoomSection({ room, n, assets, posts, onOpen, onDone }: {
       <div className={s.roomHead}>
         {list[0] ? (
           <button type="button" className={s.roomBg} onClick={() => onOpen(list, 0)} aria-label={`Open full screen: ${list[0].cap}`} style={{ background: list[0].avg }}>
-            <img src={pic(list[0].id, "f")} alt={list[0].cap} width={list[0].w} height={list[0].h} loading="lazy" decoding="async" />
+            <img src={pic(list[0], "f")} alt={list[0].cap} width={list[0].w} height={list[0].h} loading="lazy" decoding="async" />
           </button>
         ) : null}
         <div className={s.roomText}>
@@ -164,7 +164,7 @@ function RoomSection({ room, n, assets, posts, onOpen, onDone }: {
           {rest.map((a, j) => (
             <li key={a.id}>
               <button type="button" onClick={() => onOpen(list, j + 1)} aria-label={`Open full screen: ${a.cap}`} style={{ background: a.avg }}>
-                <img src={pic(a.id, "f")} alt={a.cap} width={a.w} height={a.h} loading="lazy" decoding="async" />
+                <img src={pic(a, "f")} alt={a.cap} width={a.w} height={a.h} loading="lazy" decoding="async" />
               </button>
               <p>{a.cap}</p>
             </li>
@@ -227,7 +227,7 @@ function Games({ rooms, assets }: { rooms: Room[]; assets: Asset[] }) {
       {game && q && (
         <div className={s.quiz} key={round}>
           <p className={s.meta}>{round + 1} of {qs.length} · score {score}</p>
-          <img src={pic(q.a.id, "t")} alt={pickd ? q.a.cap : "Guess from this photo"} width={q.a.w} height={q.a.h} />
+          <img src={pic(q.a, "t")} alt={pickd ? q.a.cap : "Guess from this photo"} width={q.a.w} height={q.a.h} />
           <div className={s.opts}>
             {q.opts.map((o) => (
               <button key={o} type="button" onClick={() => answer(o)} className={pickd ? (o === q.right ? s.right : o === pickd ? s.wrong : s.faded) : undefined}>{label(o)}</button>
@@ -281,7 +281,7 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
         {hero ? (
           <button type="button" className={s.heroBg} onClick={() => setHi((i) => (i + 1) % heroPics.length)}
             aria-label={`Show another photo (${hi + 1} of ${heroPics.length}). Now: ${hero.cap}`}>
-            <img key={hero.id} src={pic(hero.id, "f")} alt="" width={hero.w} height={hero.h} fetchPriority="high" />
+            <img key={hero.id} src={pic(hero, "f")} alt="" width={hero.w} height={hero.h} fetchPriority="high" />
           </button>
         ) : null}
         <h1 className={s.h1}><span>DDW</span><b>26</b><em>The Archive</em></h1>

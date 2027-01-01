@@ -34,8 +34,8 @@ const IMG = "/work/ddw-2026";
 const PHOTO = "Photo: RN Collins";
 const FIGURES: CaseFigure[] = [
   {
-    src: `${IMG}/biodesign-warehouse.jpg`, w: 900, h: 1200, credit: PHOTO,
-    alt: "A crowd of visitors in a dark hall under scaffolding and ducts. Signs read Welcome to the Biodesign Warehouse and Microbial Service Desk, above shelves of glass jars.",
+    src: `${IMG}/biodesign-warehouse-crop.jpg`, w: 900, h: 570, credit: "Photo: RN Collins (cropped)",
+    alt: "Scaffolding, overhead ducts and signs welcoming visitors to the Biodesign Warehouse.",
     caption: "The Biodesign Warehouse, curated by Emma van der Leest and designed by Hilde Koenders.",
   },
   {
@@ -56,9 +56,9 @@ const FIGURES: CaseFigure[] = [
 ];
 
 const ELINE: CaseFigure = {
-  src: `${IMG}/eline-laauwen-glass-brace.jpg`, w: 1280, h: 720, credit: "Photo: RN Collins, a frame from my body camera",
-  alt: "Glass artist Eline Laauwen, in black with a red belt, talks with open hands beside a clear glass back brace with branching red lines on a metal stand. A white board of small glass pieces under her name stands behind her.",
-  caption: "Eline Laauwen beside her glass back brace at Piet Hein Eek.",
+  src: `${IMG}/eline-laauwen-glass-brace-crop.jpg`, w: 415, h: 720, credit: "Photo: RN Collins, cropped from a body-camera frame",
+  alt: "A transparent glass back brace with branch-like red lines and black straps, on a white display.",
+  caption: "Eline Laauwen’s glass back brace at Piet Hein Eek.",
 };
 
 // RN Collins DDW lane posts shown as covers: ones the photo desk checked for this page (no children in frame). A cover
