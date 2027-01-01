@@ -1,3 +1,4 @@
+import { historicalProjectionReady } from "./historical-projection";
 import dda from "../data/essays-dda.json";
 import ddw26 from "../data/essays-ddw26.json";
 import ddw27 from "../data/essays-ddw27.json";
@@ -45,8 +46,8 @@ const definitions: Omit<EssayAccount, "essays">[] = [
 const data: Record<string, Essay[]> = { ddw26: all(ddw26), venues: all(venues), makers: all(makers), editions: all(editions), dda: all(dda), ddw27: all(ddw27), kbyg: all(kbyg) };
 
 export const essayAccounts: EssayAccount[] = definitions
-  .map((d) => ({ ...d, essays: data[d.key] }))
-  .filter((a) => a.essays.length > 0);
+  .filter((d) => data[d.key].length > 0)
+  .map((d) => ({ ...d, essays: data[d.key].filter((e) => historicalProjectionReady(d.key, e)) }));
 
 export function essayAccount(key: string) {
   return essayAccounts.find((a) => a.key === key);
