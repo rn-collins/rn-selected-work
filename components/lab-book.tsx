@@ -112,7 +112,7 @@ const cite = (label: string) => label.replace(/\s*\((?:read|seen|checked)[^)]*\)
 // stickers; more puffy stickers, RN Collins's own, not AaN's). A sticker row under the title gives the page's counts.
 // An RN Collins post's source page from its package record (lib/sources-lab-rnc.ts). Its annotated sources
 // may have no link (an archive record, a conversation), so those draw from the annotation alone; no AaN question links.
-export async function LabBook({ p, links, brand = "aan", shortPath, page, clientLine = true, note, sound = [] }: { p: SourcePost; links: ReactNode; brand?: "aan" | "fnm" | "rnc"; shortPath?: string; page?: string; clientLine?: boolean; note?: string; sound?: SoundCredit[] }) {
+export async function LabBook({ p, links, brand = "aan", shortPath, page, clientLine = true, note, sound = [], article }: { p: SourcePost; links: ReactNode; brand?: "aan" | "fnm" | "rnc"; shortPath?: string; page?: string; clientLine?: boolean; note?: string; sound?: SoundCredit[]; article?: { url: string; label: string; publishedOn: string } }) {
   const x = p.extra ?? {};
   // The post's own slides, from its page on the AaN site, once that page is released and actually up.
   const site = aanSite as unknown as { base: string; posts: Record<string, { path: string; releasedAt: string; hold: boolean }> };
@@ -202,7 +202,8 @@ export async function LabBook({ p, links, brand = "aan", shortPath, page, client
             <h1 className={s.title}>{p.title}</h1>
             <p className={s.meta}>
               <span>{p.series}</span>
-              <span>{dated ? `${brand === "fnm" ? "Published" : "Posted"} ${longDate(p.date)}` : "Not yet published"}</span>
+              <span>{article ? `Article published ${longDate(article.publishedOn)}` : dated ? `${brand === "fnm" ? "Published" : "Posted"} ${longDate(p.date)}` : "Not yet published"}</span>
+              {article && dated && <span>Source record dated {longDate(p.date)}</span>}
               {x.last_checked && <span>Last checked {longDate(x.last_checked)}</span>}
               {x.start_here?.reading_minutes ? <span>{x.start_here.reading_minutes} min read</span> : null}
               <a href="#cite">Cite this page</a>
@@ -251,7 +252,8 @@ export async function LabBook({ p, links, brand = "aan", shortPath, page, client
             <div className={s.startGrid}>
               <div>
                 {x.start_here?.summary?.length ? <ul className={s.summary}>{x.start_here.summary.map((l) => <li key={l}>{l}</li>)}</ul> : <p className={s.lede}>{brand === "fnm" ? "Every source behind this article, and further resources, each linked to the original." : brand === "rnc" ? "Every source behind this post, and further resources, each linked to the original." : "The studies, records and images behind this post, each linked to the original."}</p>}
-                {p.origin && <p className={s.small}><Out href={p.origin.url}>Read the article: {firstPerson(p.origin.label)}</Out></p>}
+                {article && <p className={s.small}><Out href={article.url}>Read the article: {article.label}</Out></p>}
+                {p.origin && <p className={s.small}><Out href={p.origin.url}>{article ? "Exhibition source: " : "Read the article: "}{firstPerson(p.origin.label)}</Out></p>}
                 {p.interactive && (
                   <p className={s.tryit}><a className={`${s.sticker} ${s.sun}`} href={p.interactive.file.startsWith("interactives/") ? `/${p.interactive.file}` : `/interactives/${p.interactive.file.split("/").slice(-2, -1)[0]}/interactive.html`}>Try it yourself: {p.interactive.title} <span aria-hidden="true">→</span></a></p>
                 )}
