@@ -7,6 +7,7 @@ import { publicPosts, longDate as postDate } from "../../../lib/post-pages";
 import { sourcePosts, longDate } from "../../../lib/aan-sources";
 import { releasedDdwEssays } from "../../../lib/ddw-essays";
 import { hawaiiToday } from "../../../lib/releases";
+import { DDW_PUBLIC_PATHWAYS } from "../../../lib/ddw-public-pathways";
 import aanSite from "../../../data/aan-site.json";
 
 // Dutch Design Week 2026 case study (RN, Dec 10, 2026, multiple choice: "Give DDW its own page (Recommended)", then
@@ -17,7 +18,7 @@ import aanSite from "../../../data/aan-site.json";
 export const revalidate = 3600;
 
 const description =
-  "I filmed three days of Dutch Design Week 2026 and turned the footage into posts for two brands and maker interviews, with films planned. Every claim sourced.";
+  "I filmed three days of Dutch Design Week 2026 and turned the footage into posts for two brands and maker interviews, with published source records and films in development.";
 // Placeholder card in the site's brand until the final thumbnail from brand/link-previews/FINAL-2026-12-10/ is swapped in.
 const OG = { url: "/og/ddw-2026.png", width: 1200, height: 630, alt: "RN Collins case study: I filmed three days of Dutch Design Week. It became months of posts." };
 
@@ -69,9 +70,9 @@ const FEATURED = [
 
 const STEPS: [string, string][] = [
   ["I went as accredited press.", "Mahalo to Dutch Design Week for the press pass."],
-  ["Everyone I filmed agreed to it.", "Makers are credited by name."],
+  ["I ask permission before recording interviews.", "I credit makers by name where identified and review imagery for its intended editorial use."],
   ["Every file went into one ledger.", "Each photo and clip has its day and what it shows, so any post traces back to the file it came from."],
-  ["Every claim has a source.", "Each one is checked against its primary source, and each post links a public sources page."],
+  ["Primary sources come first.", "Published source records show the evidence, credits and limitations; where a recording is unavailable, I rely on corroborated reporting."],
   ["Design and science went to different brands.", "The makers and materials ran on RN Collins. The brain and body ran on Ask a Neuroscientist."],
 ];
 
@@ -102,18 +103,33 @@ export default function Page() {
           code="17.10.26"
           title="I filmed three days of Dutch Design Week."
           highlight="It became months of posts."
-          lede="In October 2026 I covered Dutch Design Week in Eindhoven with a body camera and an iPhone. The footage became posts for two brands and maker interviews. Films come next."
-          disclosure="Mahalo to Dutch Design Week for the press pass."
+          lede="In October 2026 I covered Dutch Design Week in Eindhoven with a body camera and an iPhone. The footage became posts for two brands, maker interviews and an interactive archive. Films are in development."
+          disclosure="Independent reporting as accredited press. Mahalo to Dutch Design Week for the press pass."
           actions={
             <>
-              <Link className="rb-btn" href="/contact">Bring me to your event →</Link>
-              <a className="rb-link" style={{ color: "var(--rb-lime)" }} href="/field-kits/ddw-2026">Walk my DDW photo archive →</a>
-              <a className="rb-link" style={{ color: "var(--rb-lime)" }} href="/work-with-me">See every service →</a>
+              <a className="rb-btn" href="#published">Explore the published work ↓</a>
+              <Link className="rb-link" style={{ color: "var(--rb-lime)" }} href="/field-kits/ddw-2026">Walk the photo archive →</Link>
+              <Link className="rb-link" style={{ color: "var(--rb-lime)" }} href="/contact">Bring me to your event →</Link>
             </>
           }
         />
 
-        <Tape words={["Field footage", "Posts for two brands", "Maker interviews", "Films", "Every claim sourced"]} />
+        <Tape words={["Field footage", "Posts for two brands", "Maker interviews", "Films in development", "Published source records"]} />
+
+        <nav className="rb-sec" aria-labelledby="published">
+          <div className="rb-w">
+            <h2 id="published">Explore the work <i>that is live.</i></h2>
+            <ul className="rb-rows">
+              {DDW_PUBLIC_PATHWAYS.filter((item) => item.id !== "case").map((item) => (
+                <li key={item.id}>
+                  <a href={item.href}>
+                    <b>{item.title}</b><span>{item.detail}</span><i aria-hidden="true">→</i>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
 
         <CaseSection id="captured" n="01" plaque="What I captured" title="Three days," second="logged file by file." tone="lime">
           <div className="rb-case-prose">
@@ -133,12 +149,12 @@ export default function Page() {
           <CaseFigures figures={FIGURES} />
         </CaseSection>
 
-        <CaseSection id="rn-collins" n="02" plaque="The RN Collins posts" title="70 posts," second="one a day.">
+        <CaseSection id="rn-collins" n="02" plaque="The RN Collins posts" title="70 stories planned," second="one at a time.">
           <div className="rb-case-prose">
             <p>
-              The design side runs on RN Collins: the makers, the materials and what I saw on the floor. The 70 posts go out
-              one a day from November 30, 2026 to February 7, 2027. Each is a carousel and a Reel, with its own page on this
-              site and a public sources page.
+              The design side runs on RN Collins: the makers, the materials and what I saw on the floor. The series is planned
+              for 70 stories; {lane.length} are publicly accessible here in the Netherlands lane as of {postDate(today)}.
+              The remaining material follows its editorial and release review, not a promise of availability on a particular date.
             </p>
           </div>
           {tiles.length > 0 && <CaseTiles tiles={tiles} />}
@@ -150,9 +166,9 @@ export default function Page() {
         <CaseSection id="aan" n="03" plaque="The science posts" title="The science ran on" second="Ask a Neuroscientist." tone="blue">
           <div className="rb-case-prose">
             <p>
-              {aanAll.length} posts on Ask a Neuroscientist, my science brand, explain what work shown at the festival does to
-              the brain, the senses, the body and living materials. They started on {longDate(aanAll[0].date)}, and each one has a public
-              sources page.
+              The planned set of {aanAll.length} Ask a Neuroscientist stories explores the brain, the senses, the body and living
+              materials in the work shown at the festival. {aanLive.length} are publicly linked here; the series began in December 2026.
+              Only released pieces appear in this list.
             </p>
           </div>
           {aanLive.length > 0 && (
@@ -177,20 +193,19 @@ export default function Page() {
               stand at Piet Hein Eek. Over the three days I also recorded makers, curators and guides at their stands and on
               press tours.
             </p>
-            <p>Every quote is checked against the recording before it runs.</p>
+            <p>I check quotations against the original recordings where available, and use corroborated written reporting when they are not.</p>
           </div>
           <CaseFigures figures={[ELINE]} />
         </CaseSection>
 
-        <CaseSection id="films" n="05" plaque="The films" title="One master film," second="three day films." tone="lime">
+        <CaseSection id="films" n="05" plaque="The films" title="Films" second="in development." tone="lime">
           <div className="rb-case-prose">
             <p>
-              The footage is planned as films for my YouTube channel. A film for each day I was there is set for January 17,
-              18 and 19, 2027, three months after each day. A 35 to 40 minute master film with everything I filmed is set for
-              January 25, 2027.
+              I am developing a film for each of the three days and a longer master film for my YouTube channel.
+              The films are not yet published; release timing depends on the editorial and footage-clearance work.
             </p>
             <p>
-              Each RN Collins post also has a long form written for The Polymath, my newsletter.
+              Selected stories are also published as long-form essays on The Polymath, my newsletter.
               {essays.length > 0 && (
                 <>
                   {" "}My {essays.length === 1 ? "essay" : `${essays.length} essays`} on the festival’s makers, venues and
@@ -201,7 +216,7 @@ export default function Page() {
           </div>
         </CaseSection>
 
-        <CaseSection id="method" n="06" plaque="How I worked" title="Checked before" second="it went out.">
+        <CaseSection id="method" n="06" plaque="How I worked" title="How I work" second="with evidence.">
           <ol className="rb-steps">
             {STEPS.map(([step, detail]) => (
               <li key={step}>

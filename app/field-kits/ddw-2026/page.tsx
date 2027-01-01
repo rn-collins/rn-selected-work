@@ -24,13 +24,13 @@ const HOW = [
   { t: "Capture", d: "iPhone and a DJI camera, on foot, both days." },
   { t: "Log", d: "5,446 files, each with a time, a place, what it shows and a flag for anything that can't run." },
   { t: "Edit", d: `Repeats and soft frames out, by machine and then by eye: ${data.stats.shown} photos left. Video plays as video, never as stills.` },
-  { t: "Clear", d: "No children, smoking, private details or strangers' close faces." },
+  { t: "Clear", d: "Screen for children, smoking, private details and strangers’ close faces; review images for their intended editorial use." },
   { t: "Build", d: "One record feeds the posts, the captions and this archive." },
 ];
 const OFFER = [
   { t: "Event coverage", d: "Photo and video at your event, logged so any frame takes a minute to find." },
   { t: "An archive like this", d: "Your event as a story people scroll, swipe and play: every stop, every photo, captioned." },
-  { t: "Posts from the floor", d: "Fact-checked carousels, Reels and newsletters for each platform, with every image licensed." },
+  { t: "Posts from the floor", d: "Fact-checked carousels, Reels and newsletters, with image permissions reviewed for their intended use." },
   { t: "COO for your business", d: "The logging, editing and publishing workflows behind this archive, set up for your team." },
 ];
 
@@ -69,7 +69,7 @@ export default function DdwArchivePage() {
             <Link className={`${s.cta} ${s.alt}`} href="/media-kit">Media kit and rates</Link>
           </p>
           <p className={s.foot}>
-            All photos: RN Collins, Dutch Design Week 2026, Eindhoven. Makers and projects are named only where their own signs or words name them. This is not an official Dutch Design Week site. Also: <a href="https://htw-field-kit.vercel.app">my Hawaiʻi Tech Week field kit</a>.
+            All photos: RN Collins, Dutch Design Week 2026, Eindhoven. Makers and projects are named only where their own signs or words name them. This independent field archive is not an official Dutch Design Week site or a complete event archive. Also: <a href="https://htw-field-kit.vercel.app">my Hawaiʻi Tech Week field kit</a>.
           </p>
         </div>
       </section>
