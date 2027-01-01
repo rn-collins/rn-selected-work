@@ -1,3 +1,4 @@
+import { historicalProjectionReady } from "./historical-projection";
 import data from "../data/ddw-essays.json";
 import { isReleased, release } from "./releases";
 
@@ -26,7 +27,7 @@ export type Essay = {
   words: number;
 };
 
-export const essays = data as Essay[];
+export const essays = (data as Essay[]).filter((e) => historicalProjectionReady(e.family, e));
 
 export const FAMILY_ORDER = ["ddw27", "makers", "venues", "editions", "dda"] as const;
 

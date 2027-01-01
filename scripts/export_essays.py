@@ -1,7 +1,7 @@
 """Export RN Collins' long-form essays to data/essays-<account>.json for the /essays pages.
 
-    python3 scripts/export_essays.py /path/to/content-studio            # every account
-    python3 scripts/export_essays.py /path/to/content-studio ddw26 dda  # some accounts
+    python3 scripts/export_essays.py /path/to/content-studio            # every non-historical account
+    python3 scripts/export_essays.py /path/to/content-studio ddw26 kbyg  # some non-historical accounts
 
 The content-studio folder holds render-kit/article_registry.json. Each registry entry whose long_form.kind is
 "unpublished_essay" and whose long_form.essay_path points at an existing article.json is exported, with the
@@ -27,6 +27,15 @@ sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 ACCOUNTS = ["ddw26", "venues", "makers", "editions", "dda", "ddw27", "kbyg"]
+HISTORICAL_ACCOUNTS = frozenset({"venues", "makers", "editions", "dda", "ddw27"})
+
+
+def public_export_accounts(accounts):
+    """Do not write a historical manuscript to this public repository."""
+    if HISTORICAL_ACCOUNTS.intersection(accounts):
+        raise SystemExit("Historical DDW manuscripts must stay in the owner-private source repository. "
+                         "Use the reviewed public metadata projection workflow instead.")
+    return accounts or [a for a in ACCOUNTS if a not in HISTORICAL_ACCOUNTS]
 
 # --- cleaning rules shared with the sources pages ---------------------------------------------------------
 DROP_URL = re.compile(r"/contact|/download$|programme\?page=|/press2?$|\.zip($|\?)", re.I)
@@ -199,6 +208,7 @@ def export_one(entry, staging, source_slugs, problems):
 
 
 def main(staging, accounts):
+    accounts = public_export_accounts(accounts)
     reg = load(os.path.join(staging, "render-kit", "article_registry.json"))
     source_slugs = {}
     for a in ACCOUNTS:
@@ -215,6 +225,8 @@ def main(staging, accounts):
             waiting.append(e["id"])
             continue
         acc = e["sources_slug"]["account"]
+        if acc in HISTORICAL_ACCOUNTS:
+            continue
         if acc not in by_acc:
             problems.append(f"{e['id']}: unknown account {acc}")
             continue
@@ -245,5 +257,5 @@ def main(staging, accounts):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    accs = sys.argv[2:] or ACCOUNTS
+    accs = sys.argv[2:]
     sys.exit(main(os.path.abspath(sys.argv[1]), accs))
