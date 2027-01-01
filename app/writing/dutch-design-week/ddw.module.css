@@ -28,6 +28,7 @@
 .list{display:grid;gap:2px;margin:0;padding:0;list-style:none}
 .list li{border-top:1px solid var(--line)}
 .list a{display:grid;gap:4px;padding:16px 0;color:var(--ink);text-decoration:none}
+.list .sourceLink{display:inline-block;padding:0 0 16px;font-size:14px;text-decoration:underline;text-underline-offset:3px}
 .list a:hover b,.list a:focus-visible b{text-decoration:underline;text-underline-offset:3px}
 .list b{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:20px;line-height:1.25}
 .list span{font-size:15px;line-height:1.5}
