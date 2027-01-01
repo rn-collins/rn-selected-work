@@ -7,6 +7,7 @@
 // own plain header stays on top), a hero photo you can tap to switch, and mobile first. No preloader: most people arrive from a link on a phone.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import s from "../../app/field-kits/ddw-2026/ddw.module.css";
+import { DDW_PUBLIC_PATHWAYS } from "../../lib/ddw-public-pathways";
 
 export type Asset = {
   id: string; cap: string; tag: "space" | "work" | "people"; star: boolean; mat: string; room: string; day: "D1" | "D2";
@@ -67,16 +68,38 @@ function Sticker({ room, n, on }: { room: Room; n: number; on: boolean }) {
 function Viewer({ list, index, setIndex }: { list: Asset[]; index: number | null; setIndex: (i: number | null) => void }) {
   const go = useCallback((d: number) => setIndex(index === null ? null : (index + d + list.length) % list.length), [index, list.length, setIndex]);
   const x0 = useRef<number | null>(null);
+  const dialog = useRef<HTMLDivElement | null>(null);
+  const closeButton = useRef<HTMLButtonElement | null>(null);
+  const open = index !== null;
+  useEffect(() => {
+    if (!open) return;
+    const prior = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButton.current?.focus();
+    return () => { document.body.style.overflow = overflow; if (prior?.isConnected) prior.focus(); };
+  }, [open]);
   useEffect(() => {
     if (index === null) return;
-    const k = (e: KeyboardEvent) => { if (e.key === "Escape") setIndex(null); if (e.key === "ArrowRight") go(1); if (e.key === "ArrowLeft") go(-1); };
-    document.addEventListener("keydown", k); document.body.style.overflow = "hidden";
-    return () => { document.removeEventListener("keydown", k); document.body.style.overflow = ""; };
+    const k = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { e.preventDefault(); setIndex(null); }
+      if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+      if (e.key === "Tab") {
+        const buttons = dialog.current?.querySelectorAll<HTMLButtonElement>("button:not([disabled])");
+        if (!buttons?.length) return;
+        const first = buttons[0], last = buttons[buttons.length - 1];
+        if (e.shiftKey && (document.activeElement === first || !dialog.current?.contains(document.activeElement))) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && (document.activeElement === last || !dialog.current?.contains(document.activeElement))) { e.preventDefault(); first.focus(); }
+      }
+    };
+    document.addEventListener("keydown", k);
+    return () => document.removeEventListener("keydown", k);
   }, [index, go, setIndex]);
   if (index === null || !list[index]) return null;
   const a = list[index];
   return (
-    <div className={s.viewer} role="dialog" aria-modal="true" aria-label="Photo viewer" style={{ background: a.avg }}
+    <div ref={dialog} className={s.viewer} role="dialog" aria-modal="true" aria-label="Photo viewer" style={{ background: a.avg }}
       onClick={(e) => e.target === e.currentTarget && setIndex(null)}
       onTouchStart={(e) => (x0.current = e.touches[0].clientX)}
       onTouchEnd={(e) => { if (x0.current === null) return; const dx = e.changedTouches[0].clientX - x0.current; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); x0.current = null; }}>
@@ -86,7 +109,7 @@ function Viewer({ list, index, setIndex }: { list: Asset[]; index: number | null
       </figure>
       <button type="button" className={`${s.vBtn} ${s.vPrev}`} onClick={() => go(-1)} aria-label="Previous photo">←</button>
       <button type="button" className={`${s.vBtn} ${s.vNext}`} onClick={() => go(1)} aria-label="Next photo">→</button>
-      <button type="button" className={s.vClose} onClick={() => setIndex(null)}>Close</button>
+      <button ref={closeButton} type="button" className={s.vClose} onClick={() => setIndex(null)}>Close</button>
     </div>
   );
 }
@@ -238,6 +261,7 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
   const [got, addSticker] = useStickers();
   const [cur, setCur] = useState<string | null>(null);
   const [view, setView] = useState<{ list: Asset[]; i: number | null }>({ list: [], i: null });
+  const setViewerIndex = useCallback((i: number | null) => setView((v) => ({ ...v, i })), []);
   const [heroRef, heroSeen] = useSeen<HTMLElement>("0px");
   // The hero photo: one lead photo per stop, in route order; tapping it switches to the next.
   const heroPics = useMemo(() => rooms.map((r) => assets.find((a) => a.id === r.lead)).filter((a): a is Asset => !!a), [rooms, assets]);
@@ -267,9 +291,21 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
           <p>It really was an entire weekend of awe and wonder, with the coolest, chillest, most creative people.</p>
           <p>This is everything I saw, day by day.</p>
         </div>
-        <p className={s.meta}>{data.stats.shown} photos · {rooms.length} stops · 2 days in Eindhoven · tap the photo to switch it</p>
-        <a className={s.down} href={`#room-${rooms[0].key}`}>Walk my route ↓</a>
+        <p className={s.meta}>{data.stats.shown} photos · {rooms.length} stops · October 17–18, 2026 · tap the photo to switch it</p>
+        <div className={s.heroActions}>
+          <a className={s.down} href={`#room-${rooms[0].key}`}>Walk my route ↓</a>
+          <a className={s.more} href="#ddw-public-work">Related published work ↓</a>
+        </div>
       </header>
+
+      <nav id="ddw-public-work" className={s.related} aria-labelledby="ddw-related-title">
+        <h2 id="ddw-related-title">Beyond the photographs</h2>
+        <ul>
+          {DDW_PUBLIC_PATHWAYS.filter((item) => item.id !== "archive").map((item) => (
+            <li key={item.id}><a href={item.href}><b>{item.title}</b><span>{item.detail}</span></a></li>
+          ))}
+        </ul>
+      </nav>
 
       <nav className={`${s.route} ${cur ? s.routeOn : ""}`} aria-label="My route">
         <span className={s.routeNow}>{ci >= 0 ? <><b>{String(ci + 1).padStart(2, "0")}</b>{rooms[ci].title}</> : "My route"}</span>
@@ -306,7 +342,7 @@ export function DdwArchive({ data, roomPosts = {} }: { data: Archive; roomPosts?
         <Games rooms={rooms} assets={assets} />
       </section>
 
-      <Viewer list={view.list} index={view.i} setIndex={(i) => setView((v) => ({ ...v, i }))} />
+      <Viewer list={view.list} index={view.i} setIndex={setViewerIndex} />
     </>
   );
 }
