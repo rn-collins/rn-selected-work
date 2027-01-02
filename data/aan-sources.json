@@ -22318,12 +22318,8 @@
      "url": "https://www.inaturalist.org/observations/202803785"
     },
     {
-     "label": "Image record: The Metropolitan Museum of Art, Shellac Specimen for Jade Carving, China, 20th century, accession 1981.296.34, Gift of Joan Hartman-Goldsmith, 1981 (Open Access, public domain)",
+     "label": "Image record: The Metropolitan Museum of Art, Shellac Specimen for Jade Carving, China, 20th century, accession 1981.296.34, Gift of Joan Hartman-Goldsmith, 1981 (The Metropolitan Museum of Art, Open Access (public domain))",
      "url": "https://www.metmuseum.org/art/collection/search/62086"
-    },
-    {
-     "label": "Sound, Animated Reel (12:00): Sound: Musopen, Johannes Brahms · Symphony No. 2 in D major, Op. 73 · 1. Allegro non troppo (2012), Internet Archive, Public Domain Mark. Sound logo: collettivocromocinque (radio aporee) and an Internet Archive uploader, public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); A Clock in the Kingdom (CC0).",
-     "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
     {
      "label": "Sound, Slideshow Reel (15:00): Sound: Musopen, Frédéric Chopin, Polonaise in B-flat minor, B. 13, Internet Archive, CC0. Sound logo: Patrick Lauser, A Clock in the Kingdom and D. D. Teoli Jr., Internet Archive, CC0 and public domain; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page)",
@@ -120888,7 +120884,7 @@
     {
      "where": "Slide 2",
      "what": "Blume C et al. (2019), Fig. 1: Input and output pathways to/from the suprachiasmatic nuclei ( SCN )",
-     "credit": "Blume C et al. (2019), Somnologie : Schlafforschung und Schlafmedizin = Somnology : sleep research and sleep medicine, Fig. 1 (CC BY)",
+     "credit": "Adapted from Blume et al. (2019), Somnologie, Fig. 1 (labels replaced with numbers and a new key by Ask a Neuroscientist), CC BY 4.0",
      "url": "https://doi.org/10.1007/s11818-019-00215-x",
      "card": false
     },
