@@ -7,8 +7,9 @@ import path from "node:path";
 // tell), and "Build index: 74 builds" reads "74 builds" (insider word).
 // Dec 1 (RN: "figure it out yourself"): AI integration as your COO, $3,500 setup then $2,000 a month (the kit's own
 // anchors: a content studio build is $7,500 and the advisory retainer $2,000 a month); the Polymath offer reads
-// "Limited to 3" (a rule RN set) instead of "3 spots" (a claim about how many are left). Re-copy it to data/media-kit.html when the
-// studio updates the kit.
+// "Limited to 3" (a rule RN set) instead of "3 spots" (a claim about how many are left).
+// Dec 21: data/media-kit.html is now the source. Edit prices there; never re-copy the older studio file over it (that copy
+// lacks the COO card and the Dec 21 seat sizes: from $2,000, $4,600 and $9,900 a month, RN "Yes, put them live").
 export const dynamic = "force-static";
 
 type Audience = { asOf: string; threshold: number; networks: { brand: string; network: string; followers: number | null }[] };
