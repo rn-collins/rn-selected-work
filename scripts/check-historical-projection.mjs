@@ -9,9 +9,10 @@ const historicalId = (id) => typeof id === 'string' && FAMILIES.includes(id.spli
 const require = (condition, message) => {
   if (!condition) throw new Error('Historical projection rejected: ' + message);
 };
-const ownKeys = (obj, keys, label) => {
+const ownKeys = (obj, keys, label, optional = []) => {
   require(obj !== null && typeof obj === 'object' && !Array.isArray(obj), label + ' is not an object');
-  require(Object.keys(obj).sort().join('|') === [...keys].sort().join('|'), label + ' has unexpected/missing fields');
+  const present = Object.keys(obj).filter((key) => !optional.includes(key));
+  require(present.sort().join('|') === [...keys].sort().join('|'), label + ' has unexpected/missing fields');
 };
 const isIdentity = (value) => typeof value === 'string' && /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(value);
 const isArray = (value) => Array.isArray(value);
@@ -27,14 +28,15 @@ function index(rows, id, label) {
   }
   return result;
 }
-function verifyRow(row, keys, pid, emptyFields, alwaysEmpty = []) {
-  ownKeys(row, keys, pid);
+function verifyRow(row, keys, pid, emptyFields, alwaysEmpty = [], optional = []) {
+  ownKeys(row, keys, pid, optional);
   require(typeof row.publicProjection === 'boolean', pid + ' projection marker is missing');
   for (const key of alwaysEmpty) {
     require(isArray(row[key]) && row[key].length === 0, pid + ' contains body/tag content');
   }
+  if (row.sourcesOnly !== undefined) require(row.sourcesOnly === true, pid + ' sources-only marker must be true or absent');
   for (const key of emptyFields) {
-    if (!row.publicProjection) require(noContent(row[key]), pid + ' contains unopened metadata/source content');
+    if (!row.publicProjection && !row.sourcesOnly) require(noContent(row[key]), pid + ' contains unopened metadata/source content');
   }
 }
 
@@ -74,13 +76,28 @@ export function validateHistoricalProjection(dataDir, date = new Intl.DateTimeFo
       ['familyLabel','title','subtitle','byline','description','sources','words'], ['tags','sections']);
     verifyRow(essay, ['id','registryId','date','publicProjection','title','subtitle','seoTitle','description','byline','words','blocks','sources'], pid,
       ['title','subtitle','seoTitle','description','byline','words','sources'], ['blocks']);
+    // Only the source dossier may carry sourcesOnly; the legacy and essay rows reject it as an unknown field.
     verifyRow(dossier, ['slug','date','id','publicProjection','title','series','origin','research','other','images'], pid,
-      ['title','series','origin','research','other','images']);
+      ['title','series','origin','research','other','images'], [], ['sourcesOnly']);
     require(isIdentity(essay.id) && isIdentity(essay.registryId) && isIdentity(dossier.id) && isIdentity(dossier.slug), pid + ' missing canonical identity');
     require(!registryIds.has(essay.registryId), pid + ' duplicates registry identity');
     registryIds.add(essay.registryId);
     require(row.publicProjection === essay.publicProjection && row.publicProjection === dossier.publicProjection, pid + ' inconsistent projection marker');
     require(release.releasedAt === (dossier.date || ''), pid + ' release/dossier date mismatch');
+    if (dossier.sourcesOnly) {
+      // Sources-only (Jan 2, 2027): the dated sources page opens with title, sources and image credits. Its article
+      // stays held, so nothing here may point to The Polymath, and the release date gates it on the page itself.
+      require(!row.publicProjection, pid + ' is both projected and sources-only');
+      require(!release.hold && release.releasedAt, pid + ' sources-only record has no release or is held');
+      require(!links[pid], pid + ' sources-only record has a publication link');
+      require(dossier.title, pid + ' lacks public display metadata');
+      require(dossier.origin === null, pid + ' sources-only record must not link its article');
+      require(!JSON.stringify(dossier).includes('polymath-rn-collins.beehiiv.com'), pid + ' sources-only record links The Polymath');
+      for (const item of dossier.research) ownKeys(item,['label','url'], pid + ' research source');
+      for (const item of dossier.other) ownKeys(item,['label','url'], pid + ' other source');
+      // Licence name, link and changes are the credit a CC licence asks for; the page shows them (lib/sources.ts ImageCredit).
+      for (const item of dossier.images) ownKeys(item,['card','credit','url','what','where'], pid + ' image credit', ['changes','licence_label','licence_url']);
+    }
     if (row.publicProjection) {
       require(!release.hold && release.releasedAt && release.releasedAt <= date, pid + ' opens before release or despite hold');
       require(/^https:\/\/polymath-rn-collins\.beehiiv\.com\/p\/[a-z0-9-]+\/?$/.test(links[pid] || ''), pid + ' lacks a canonical public link');
@@ -93,13 +110,14 @@ export function validateHistoricalProjection(dataDir, date = new Intl.DateTimeFo
       if (dossier.origin !== null) ownKeys(dossier.origin,['kind','label','url'], pid + ' source origin');
     }
   }
-  return { historical: legacy.size, projected: [...legacy.values()].filter((row) => row.publicProjection).length };
+  return { historical: legacy.size, projected: [...legacy.values()].filter((row) => row.publicProjection).length,
+    sourcesOnly: [...dossiers.values()].filter((row) => row.sourcesOnly).length };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   try {
     const result = validateHistoricalProjection(path.resolve('data'));
-    console.log('Historical projection verified:', result.historical, 'identities;', result.projected, 'public records; no manuscript bodies');
+    console.log('Historical projection verified:', result.historical, 'identities;', result.projected, 'public records;', result.sourcesOnly, 'sources-only records; no manuscript bodies');
   } catch (error) {
     console.error(error.message);
     process.exitCode = 1;

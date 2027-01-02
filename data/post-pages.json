@@ -36961,6 +36961,98 @@
    ]
   },
   {
+   "id": "mot-27th-amendment-map",
+   "slug": "27th-amendment-map",
+   "date": "2027-01-12",
+   "time": "10:30 HST",
+   "title": "It took 202 years to add one amendment",
+   "series": "",
+   "summary": "It took 202 years to add this rule to the Constitution. In 1789, Congress proposed an amendment about its own pay. A change to what members earn can’t start until after the next House election. By the end of 1791, six states had ratified it. Then it mostly sat there. Ohio ratified it in 1873 to protest a pay raise for Congress. Wyoming ratified it in 1978. In 1982, Gregory D. Watson, a student at the University of Texas at Austin, wrote a paper arguing that states could still ratify it, because Congress had never set a deadline. He got a C. Watson started a campaign. Many people also opposed pay raises for Congress, and more than 30 state legislatures ratified it from the mid-1980s to the early 1990s. On May 7, 1992, it became the 27th Amendment. In 2017, the C was changed to an A.",
+   "slides": [
+    {
+     "file": "01.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "A white outline map of the United States on a near-black background. The 39 states that had said yes by May 7, 1992, are yellow. The 11 left dark are Washington, California, Nebraska, Illinois, Kentucky, Mississippi, New York, Pennsylvania, Massachusetts, Rhode Island and Hawaiʻi. Slide text: 202 years. To add one amendment.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    },
+    {
+     "file": "02.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "The same map with no states filled in. Slide text: The 27th Amendment delays any change to Congress’s pay until after a House election.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    },
+    {
+     "file": "03.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "The same map with the first six states in yellow: Maryland, North Carolina, South Carolina, Delaware, Vermont and Virginia. Slide text: Congress proposed it in 1789. By the end of 1791, six states had said yes.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    },
+    {
+     "file": "04.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "The same map. Ohio and Wyoming are new, in yellow. The first six states are now cream. Slide text: Ohio’s yes in 1873 protested a raise for Congress. Wyoming said yes in 1978.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    },
+    {
+     "file": "05.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "The same map with no new states. The same eight are all cream: Maryland, North Carolina, South Carolina, Delaware, Vermont, Virginia, Ohio and Wyoming. Slide text: In 1982, a student wrote that it could still pass. He got a C.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    },
+    {
+     "file": "06.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "The same map. Seven states are new, in yellow: Maine, Colorado, South Dakota, New Hampshire, Arizona, Tennessee and Oklahoma. The earlier eight are cream. Slide text: He started a campaign. By the end of 1985, 15 states were in.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    },
+    {
+     "file": "07.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "The same map, now more than half filled. Seventeen states are new, in yellow: New Mexico, Indiana, Utah, Arkansas, Montana, Connecticut, Wisconsin, Georgia, West Virginia, Louisiana, Iowa, Idaho, Nevada, Alaska, Oregon, Minnesota and Texas. The earlier 15 are cream. Slide text: Congress’s pay raises were unpopular. By the end of 1989, 32 states were in.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    },
+    {
+     "file": "08.jpg",
+     "w": 720,
+     "h": 900,
+     "alt": "The same map. The last seven states are new, in yellow: Kansas, Florida, North Dakota, Alabama, Missouri, Michigan and New Jersey. The earlier 32 are cream. Slide text: On May 7, 1992, it reached 39 states and became part of the Constitution.",
+     "credit": "Map: RN Collins. State outlines: U.S. Census Bureau, via us-atlas."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Constitution Annotated (Congressional Research Service, Library of Congress), Amdt27.2.5 Ratification of the Twenty-Seventh Amendment",
+     "url": "https://constitution.congress.gov/browse/essay/amdt27-2-5/ALDE_00013835/"
+    },
+    {
+     "label": "House Document 110-50, The Constitution of the United States of America, As Amended (2007): ratification dates for the 27th Amendment, printed pages 26 and 27",
+     "url": "https://www.govinfo.gov/app/details/CDOC-110hdoc50"
+    },
+    {
+     "label": "U.S. Census Bureau, Cartographic Boundary Files (state outlines)",
+     "url": "https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html"
+    },
+    {
+     "label": "us-atlas, the Census Bureau state outlines as TopoJSON",
+     "url": "https://github.com/topojson/us-atlas"
+    }
+   ],
+   "sourcesPage": "",
+   "longForm": "",
+   "reel": null,
+   "glossary": [],
+   "legalNote": true,
+   "hold": false,
+   "holdReason": ""
+  },
+  {
    "id": "rnc-can-i-01-sell-a-song",
    "slug": "can-i-sell-a-song-i-bought",
    "date": "2027-01-18",

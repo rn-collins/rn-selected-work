@@ -58,3 +58,32 @@ test('unknown fields inside public sources fail', t => {
   const d=fixture(t); mutate(d,'sources-makers.json',x=>{x.posts.find(r=>r.publicProjection).research[0].notes='test only'});
   assert.throws(()=>validateHistoricalProjection(d,date),/fields/);
 });
+// Sources-only records (Jan 2, 2027): title, sources and image credits open on the release date; the article stays held.
+const so = (x) => x.posts.find(r => r.sourcesOnly);
+test('sources-only record passes with no article link', t => { const d=fixture(t); assert.ok(validateHistoricalProjection(d,date).sourcesOnly >= 1); });
+test('sources-only record may not link its article', t => {
+  const d=fixture(t); mutate(d,'sources-ddw27.json',x=>{so(x).origin={kind:'article',label:'test only',url:'https://polymath-rn-collins.beehiiv.com/p/test-only'}});
+  assert.throws(()=>validateHistoricalProjection(d,date),/must not link its article/);
+});
+test('sources-only record may not carry a publication link', t => {
+  const d=fixture(t); const id=JSON.parse(fs.readFileSync(path.join(d,'sources-ddw27.json'),'utf8')).posts.find(r=>r.sourcesOnly).slug;
+  mutate(d,'polymath-links.json',x=>{x.links['ddw27/'+id]='https://polymath-rn-collins.beehiiv.com/p/test-only'});
+  assert.throws(()=>validateHistoricalProjection(d,date),/has a publication link/);
+});
+test('sources-only record may not name The Polymath in its sources', t => {
+  const d=fixture(t); mutate(d,'sources-ddw27.json',x=>{so(x).other.push({label:'test only',url:'https://polymath-rn-collins.beehiiv.com/p/test-only'})});
+  assert.throws(()=>validateHistoricalProjection(d,date),/links The Polymath/);
+});
+test('held sources-only record fails', t => {
+  const d=fixture(t); const id=JSON.parse(fs.readFileSync(path.join(d,'sources-ddw27.json'),'utf8')).posts.find(r=>r.sourcesOnly).slug;
+  mutate(d,'releases.json',x=>{x.pieces.find(r=>r.id==='ddw27/'+id).hold=true});
+  assert.throws(()=>validateHistoricalProjection(d,date),/no release or is held/);
+});
+test('sources-only marker on an essay row fails', t => {
+  const d=fixture(t); mutate(d,'essays-ddw27.json',x=>{x.posts[0].sourcesOnly=true});
+  assert.throws(()=>validateHistoricalProjection(d,date),/fields/);
+});
+test('sources-only marker must be true', t => {
+  const d=fixture(t); mutate(d,'sources-ddw27.json',x=>{so(x).sourcesOnly=false});
+  assert.throws(()=>validateHistoricalProjection(d,date),/must be true or absent/);
+});
