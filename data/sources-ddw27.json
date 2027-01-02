@@ -31,24 +31,170 @@
       "date": "2027-01-26",
       "id": "DDW-03",
       "publicProjection": false,
-      "title": "",
-      "series": "",
+      "title": "Your material has a biography. Where is it?",
+      "series": "Dutch Design Week essays",
       "origin": null,
       "research": [],
-      "other": [],
-      "images": []
+      "other": [
+        {
+          "label": "Library About: stated collection and documentation purpose",
+          "url": "https://www.biomaterialslibrary.com/about"
+        },
+        {
+          "label": "Archived DDW25 exhibition account",
+          "url": "https://ddw.nl/en/programme/archive/2026/biomaterials-library-lithuanian-baltic-creators"
+        },
+        {
+          "label": "SUTD Library material samples: photographer’s identified collection image and CC BY-SA 4.0 file record",
+          "url": "https://commons.wikimedia.org/wiki/File:Material_samples,_SUTD_Library,_Singapore_University_of_Technology_and_Design_-_20150602-01.jpg"
+        },
+        {
+          "label": "SSP Rangers member about to collect coffee grounds for compost, 16 April 2022: photographer’s file description, CC0",
+          "url": "https://commons.wikimedia.org/wiki/File:SSP_Rangers_collecting_coffee_grounds_from_Press_The_Button_on_2022-04-16.jpg"
+        }
+      ],
+      "images": [
+        {
+          "where": "Slide 1",
+          "what": "",
+          "credit": "Photo: Sarmite Polakova/Dutch Design Week",
+          "url": "https://ddw.nl/en/programme/biomaterials-library-lithuanian-baltic-creators",
+          "card": false
+        },
+        {
+          "where": "Slide 2",
+          "what": "",
+          "credit": "Source: Biomaterials Library/DDW press kit",
+          "url": "https://ddw.nl/en/programme/biomaterials-library-lithuanian-baltic-creators",
+          "card": false
+        },
+        {
+          "where": "Slide 3",
+          "what": "",
+          "credit": "Source: Biomaterials Library/DDW press kit",
+          "url": "https://ddw.nl/en/programme/biomaterials-library-lithuanian-baltic-creators",
+          "card": false
+        },
+        {
+          "where": "Slide 4",
+          "what": "",
+          "credit": "Photo: Indrė Spitrytė-Mikuckė",
+          "url": "https://ddw.nl/en/programme/biomaterials-library-lithuanian-baltic-creators",
+          "card": false
+        }
+      ],
+      "sourcesOnly": true
     },
     {
       "slug": "new-material-credit",
       "date": "2027-01-28",
       "id": "DDW-04",
       "publicProjection": false,
-      "title": "",
-      "series": "",
+      "title": "Who gets credit for a new material?",
+      "series": "Dutch Design Week essays",
       "origin": null,
       "research": [],
-      "other": [],
-      "images": []
+      "other": [
+        {
+          "label": "Current DDW 2026 SOW HEMP! program: role-separated colophon and image credits",
+          "url": "https://ddw.nl/en/programme/archive/2026/sow-hemp"
+        },
+        {
+          "label": "Biomaterials Library About: stated purpose and organization credits",
+          "url": "https://www.biomaterialslibrary.com/about"
+        },
+        {
+          "label": "Textielmuseum hemp sample cabinet: interior attribution, photographer credit and CC BY-SA 4.0 file record",
+          "url": "https://commons.wikimedia.org/wiki/File:Textielmuseum-cabinet-12.jpg"
+        }
+      ],
+      "images": [
+        {
+          "where": "Slide 1",
+          "what": "A folded hemp and wool panel standing in a bright interior beside a window",
+          "credit": "Photo: Maria Michopulu",
+          "url": "https://ddw.nl/en/programme/archive/2026/sow-hemp",
+          "card": false
+        },
+        {
+          "where": "Slide 2",
+          "what": "Illustrative photo: a model in pale clothing holds a woven hemp bag among dark basalt columns",
+          "credit": "Photo: Emma Lea Nikodymova",
+          "url": "https://ddw.nl/en/programme/archive/2026/sow-hemp",
+          "card": false
+        },
+        {
+          "where": "Slide 3",
+          "what": "A large pale relief panel of felted hemp fibre showing figures in motion, standing outdoors on a grass bank",
+          "credit": "Photo: Emma Lea Nikodymova",
+          "url": "https://ddw.nl/en/programme/archive/2026/sow-hemp",
+          "card": false
+        },
+        {
+          "where": "Slide 4a",
+          "what": "A wooden tray from the Textielmuseum sample cabinet in Tilburg holding hemp stem, fibre, yarn, cord and woven textile",
+          "credit": "Photo: Joep Vogels",
+          "url": "https://commons.wikimedia.org/wiki/File:Textielmuseum-cabinet-12.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 4b",
+          "what": "Illustrative photo: a second tray from the same Textielmuseum cabinet, holding Manila hemp, banana leaf fibre, sisal rope, abaca and raffia in labeled compartments",
+          "credit": "Photo: Joep Vogels",
+          "url": "https://commons.wikimedia.org/wiki/File:Textielmuseum-cabinet-11.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 5",
+          "what": "Illustrative photo: a cabinet tray with many different bast fibre samples side by side: raw and spun nettle fibre, hand-tied cords, a glass and nettle-yarn jewelry piece, and woven red and grey cloth",
+          "credit": "Photo: Joep Vogels",
+          "url": "https://commons.wikimedia.org/wiki/File:Textielmuseum-cabinet-13.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 6",
+          "what": "A leaf-shaped place mat of Manila hemp mesh with a paper maker label sewn to its stalk, photographed flat on white for the Textielmuseum cabinet",
+          "credit": "Photo: Joep Vogels",
+          "url": "https://commons.wikimedia.org/wiki/File:Textielmuseum-cabinet-08.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 7",
+          "what": "Amber Waste is Bliss by Agnė Kučerenkaitė: amber, brown and gray tiles and slabs, from the Biomaterials Library's DDW 2026 press kit",
+          "credit": "Photo: Agnė Kučerenkaitė, DDW press kit",
+          "url": "https://ddw.nl/en/programme/biomaterials-library-lithuanian-baltic-creators",
+          "card": false
+        },
+        {
+          "where": "Slide 8",
+          "what": "A tufted armchair covered in red, orange, black and grey wool and hemp patterns, photographed in warm light",
+          "credit": "Photo: Maria Michopulu",
+          "url": "https://ddw.nl/en/programme/archive/2026/sow-hemp",
+          "card": false
+        },
+        {
+          "where": "Slide 9a",
+          "what": "Illustrative photo: the inside of a Textielmuseum cabinet tray with its plywood compartments, holding flax stem, fibre, linen cloth and a woven sample",
+          "credit": "Photo: Joep Vogels",
+          "url": "https://commons.wikimedia.org/wiki/File:Textielmuseum-cabinet-02.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 9b",
+          "what": "Illustrative photo: a plywood tray from the Textielmuseum cabinet in Tilburg holding paper textiles, printed and woven samples, cord and raffia, with a handwritten paper label naming a firm",
+          "credit": "Photo: Joep Vogels",
+          "url": "https://commons.wikimedia.org/wiki/File:Textielmuseum-cabinet-14.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 10",
+          "what": "Illustrative photo: two people in black balaclavas and yellow safety vests hold up a wooden weaving frame with an orange and grey hemp tapestry",
+          "credit": "Photo: Jan Cestr",
+          "url": "https://ddw.nl/en/programme/archive/2026/sow-hemp",
+          "card": false
+        }
+      ],
+      "sourcesOnly": true
     },
     {
       "slug": "new-hemp-interiors",
@@ -151,12 +297,75 @@
       "date": "2027-01-04",
       "id": "DDW-13",
       "publicProjection": false,
-      "title": "",
-      "series": "",
+      "title": "Who gets to decide what gets seen?",
+      "series": "Dutch Design Week essays",
       "origin": null,
       "research": [],
-      "other": [],
-      "images": []
+      "other": [
+        {
+          "label": "Current DDW26 Table of Power exhibitor account",
+          "url": "https://ddw.nl/en/programme/table-of-power"
+        }
+      ],
+      "images": [
+        {
+          "where": "Slide 1",
+          "what": "A long, narrow dark metal table runs away from the camera between two walls of silver metal tiles, with angular wooden stools along both sides and two tall white lamp columns hanging on either side.",
+          "credit": "Photo: © Frank Penders, press kit",
+          "url": "https://ddw.nl/en/programme/table-of-power",
+          "card": false
+        },
+        {
+          "where": "Slide 2",
+          "what": "A long dark table set with candles, small white dishes, bottles and place settings runs between two walls of silver tiles, with wooden stools on both sides and tall white lamps hanging overhead.",
+          "credit": "Photo: © Frank Penders, press kit",
+          "url": "https://ddw.nl/en/programme/table-of-power",
+          "card": false
+        },
+        {
+          "where": "Slide 3",
+          "what": "Page 1 of the Dutch Design Week press kit for Table of Power, by the designers collective SHOW NOT SHOW: the title refers to Jacqueline Hassink's project The Table of Power, in which she photographed the boardroom tables of major multinationals as symbols of institutional power.",
+          "credit": "Source: Table of Power, DDW press kit",
+          "url": "https://ddw.nl/en/programme/table-of-power",
+          "card": false
+        },
+        {
+          "where": "Slide 4",
+          "what": "A sturdy stool made of thick pale wooden beams crossed in an X shape stands on a gray concrete floor in front of a brushed metal table base.",
+          "credit": "Photo: © Frank Penders, press kit",
+          "url": "https://ddw.nl/en/programme/table-of-power",
+          "card": false
+        },
+        {
+          "where": "Slide 5",
+          "what": "A white bowl of sliced vegetables with a red leaf and herbs sits on a metal table among glasses of red wine, water bottles and cutlery on gray napkins, with a candle glowing behind.",
+          "credit": "Photo: © Frank Penders, press kit",
+          "url": "https://ddw.nl/en/programme/table-of-power",
+          "card": false
+        },
+        {
+          "where": "Slide 6",
+          "what": "Two fields from Dutch Design Week's press accreditation form: a request for recent coverage of DDW or proof of publication of a similar event signed with your name, with a box for Link 1, and the question what subject you plan to report on, with a box for Subject 1.",
+          "credit": "Source: DDW press accreditation form",
+          "url": "https://ddw.nl/press/accreditation",
+          "card": false
+        },
+        {
+          "where": "Slide 7",
+          "what": "Seen from above, a tall white segmented lamp lies lengthwise on a dark mottled table, with thin metal shelves on both sides and a small half-round metal object at one end.",
+          "credit": "Photo: Frank Penders, press kit",
+          "url": "https://ddw.nl/en/programme/table-of-power",
+          "card": false
+        },
+        {
+          "where": "Slide 8",
+          "what": "A large printed wall panel headed Table of Power hangs above a glossy dark brown desk with drawers, a pale blue blocky chair and a red sculpted candle holder.",
+          "credit": "Photo: © Frank Penders, press kit",
+          "url": "https://ddw.nl/en/programme/table-of-power",
+          "card": false
+        }
+      ],
+      "sourcesOnly": true
     },
     {
       "slug": "new-living-care",
@@ -247,12 +456,141 @@
       "date": "2027-01-16",
       "id": "DDW-21",
       "publicProjection": false,
-      "title": "",
-      "series": "",
+      "title": "Who has to stand while the bus is late?",
+      "series": "Dutch Design Week essays",
       "origin": null,
-      "research": [],
-      "other": [],
-      "images": []
+      "research": [
+        {
+          "label": "Fan, Guthrie and Levinson, Perception of Waiting Time at Transit Stops and Stations, CTS 16-01, University of Minnesota (2016)",
+          "url": "https://www.cts.umn.edu/publications/report/perception-of-waiting-time-at-transit-stops-and-stations"
+        },
+        {
+          "label": "Department for Transport, Inclusive Mobility",
+          "url": "https://assets.publishing.service.gov.uk/media/61d32bb7d3bf7f1f72b5ffd2/inclusive-mobility-a-guide-to-best-practice-on-access-to-pedestrian-and-transport-infrastructure.pdf"
+        },
+        {
+          "label": "Provincie Zuid-Holland, Haltevisie (in Dutch)",
+          "url": "https://www.zuid-holland.nl/publish/library/55/haltevisie_zuid-holland_publicatie.pdf"
+        },
+        {
+          "label": "Besluit toegankelijkheid van het openbaar vervoer (in Dutch)",
+          "url": "https://zoek.officielebekendmakingen.nl/stb-2011-225.html"
+        },
+        {
+          "label": "Tweede Kamer, Kamerstuk 23645, nr. 785 (in Dutch)",
+          "url": "https://zoek.officielebekendmakingen.nl/kst-23645-785.html"
+        },
+        {
+          "label": "NOS, February 24, 2026 (in Dutch)",
+          "url": "https://nos.nl/l/2603791"
+        }
+      ],
+      "other": [
+        {
+          "label": "Current DDW2026 program",
+          "url": "https://ddw.nl/en/programme/waiting-for-the-bus-2"
+        },
+        {
+          "label": "Active Travel England, Benches and resting points (activetravelengland.gov.uk), Crown copyright.",
+          "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points"
+        }
+      ],
+      "images": [
+        {
+          "where": "Slide 1",
+          "what": "",
+          "credit": "Photo: Luca Ortmann",
+          "url": "https://ddw.nl/en/programme/waiting-for-the-bus-2",
+          "card": false
+        },
+        {
+          "where": "Slide 2",
+          "what": "",
+          "credit": "Source: ddw.nl (2025 listing)",
+          "url": "https://ddw.nl/en/programme/archive/2025/waiting-for-the-bus",
+          "card": false
+        },
+        {
+          "where": "Slide 3",
+          "what": "",
+          "credit": "Photo: Luca Ortmann",
+          "url": "https://ddw.nl/en/programme/waiting-for-the-bus-2",
+          "card": false
+        },
+        {
+          "where": "Slide 4a",
+          "what": "",
+          "credit": "Photo: Luca Ortmann",
+          "url": "https://ddw.nl/en/programme/waiting-for-the-bus-2",
+          "card": false
+        },
+        {
+          "where": "Slide 4b",
+          "what": "",
+          "credit": "Photo: Max Kneefel/DDW, by permission",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/54901781108/",
+          "card": false
+        },
+        {
+          "where": "Slide 5",
+          "what": "",
+          "credit": "Source: Active Travel England guidance, Crown copyright",
+          "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
+          "card": false
+        },
+        {
+          "where": "Slide 6a",
+          "what": "",
+          "credit": "Source: Active Travel England guidance, Crown copyright",
+          "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
+          "card": false
+        },
+        {
+          "where": "Slide 6b",
+          "what": "",
+          "credit": "Source: University of Minnesota, CTS report 16-01 (2016), p. 28",
+          "url": "https://www.cts.umn.edu/publications/report/perception-of-waiting-time-at-transit-stops-and-stations",
+          "card": false,
+          "changes": "Frame: Hannes Grobe, CC BY 3.0 (creativecommons.org/licenses/by/3.0), cropped.",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+          "licence_label": "CC BY 3.0"
+        },
+        {
+          "where": "Slide 7a",
+          "what": "",
+          "credit": "Source: Active Travel England guidance, Crown copyright",
+          "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
+          "card": false
+        },
+        {
+          "where": "Slide 7b",
+          "what": "",
+          "credit": "Source: Active Travel England guidance, Crown copyright",
+          "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
+          "card": false,
+          "changes": "Frame: Hannes Grobe, CC BY 3.0 (creativecommons.org/licenses/by/3.0), cropped.",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+          "licence_label": "CC BY 3.0"
+        },
+        {
+          "where": "Slide 8a",
+          "what": "",
+          "credit": "Source: Active Travel England guidance, Crown copyright",
+          "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
+          "card": false
+        },
+        {
+          "where": "Slide 8b",
+          "what": "",
+          "credit": "Source: Active Travel England guidance, Crown copyright",
+          "url": "https://www.activetravelengland.gov.uk/planning-active-places/benches-and-resting-points",
+          "card": false,
+          "changes": "Frame: Hannes Grobe, CC BY 3.0 (creativecommons.org/licenses/by/3.0), cropped.",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+          "licence_label": "CC BY 3.0"
+        }
+      ],
+      "sourcesOnly": true
     },
     {
       "slug": "essay-river-representation",
@@ -271,24 +609,221 @@
       "date": "2027-01-20",
       "id": "DDW-23",
       "publicProjection": false,
-      "title": "",
-      "series": "",
+      "title": "What does a new material story forget?",
+      "series": "Dutch Design Week essays",
       "origin": null,
       "research": [],
-      "other": [],
-      "images": []
+      "other": [
+        {
+          "label": "Current DDW2026 program",
+          "url": "https://ddw.nl/en/programme/50-jaar-biologisch-en-biobased-bouwen-in-nederland"
+        },
+        {
+          "label": "VIBA own history/archive index: dated organisational record, not technical performance proof",
+          "url": "https://vibavereniging.nl/viba-sinds-1976/"
+        }
+      ],
+      "images": [
+        {
+          "where": "Slide 1",
+          "what": "",
+          "credit": "Photo: Rosemoon, CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File%3AGM0397_NRE_Gasfabriek_5_en_3A%2C_Eindhoven.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 2",
+          "what": "",
+          "credit": "Photo: Rosemoon, CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:GM0398_NRE_Gasfabriek_24_en_26,_Eindhoven.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 3",
+          "what": "",
+          "credit": "Source: 50 jaar bouwen, DDW press kit",
+          "url": "https://ddw.nl/en/programme/50-jaar-biologisch-en-biobased-bouwen-in-nederland",
+          "card": false
+        },
+        {
+          "where": "Slide 4a",
+          "what": "",
+          "credit": "Photo: Max Kneefel / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322590924/",
+          "card": false
+        },
+        {
+          "where": "Slide 4b",
+          "what": "",
+          "credit": "Photo: Max Kneefel / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322571349/",
+          "card": false
+        },
+        {
+          "where": "Slide 5a",
+          "what": "",
+          "credit": "Photo: Pavouk, CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File%3ACentrum_veronica_hostetin.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 5b",
+          "what": "",
+          "credit": "Photo: Pavouk, CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File%3ACentrum_veronica_hostetin.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 6",
+          "what": "",
+          "credit": "Photo: Pengo, CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File%3ATruth_window_01_Pengo.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 7",
+          "what": "",
+          "credit": "Source: Het Nieuwe Inst., No restrictions",
+          "url": "https://commons.wikimedia.org/wiki/File%3AGestandaardiseerde_woningbouw_-_Standardized_housing_%289322119032%29.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 8",
+          "what": "",
+          "credit": "Photo: Van Houten, RCE, CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File%3ABoerderij_-_Laren_-_20129433_-_RCE.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 9a",
+          "what": "",
+          "credit": "Image: Wojtkowska-Guicherit, DDW press kit",
+          "url": "https://ddw.nl/en/programme/50-jaar-biologisch-en-biobased-bouwen-in-nederland",
+          "card": false
+        },
+        {
+          "where": "Slide 9b",
+          "what": "",
+          "credit": "Photo: Max Kneefel / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322473298/",
+          "card": false
+        },
+        {
+          "where": "Slide 10",
+          "what": "",
+          "credit": "Photo: Cleo Goossens / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322111736/",
+          "card": false
+        }
+      ],
+      "sourcesOnly": true
     },
     {
       "slug": "essay-archaeology-status",
       "date": "2027-01-23",
       "id": "DDW-24",
       "publicProjection": false,
-      "title": "",
-      "series": "",
+      "title": "When does a find become a feedstock?",
+      "series": "Dutch Design Week essays",
       "origin": null,
       "research": [],
-      "other": [],
-      "images": []
+      "other": [
+        {
+          "label": "Current DDW2026 program",
+          "url": "https://ddw.nl/en/programme/ex-situ-matter-in-translation"
+        },
+        {
+          "label": "South Holland archaeological depot: finds/documentation and institutional loan procedure",
+          "url": "https://archeologie.zuid-holland.nl/over-het-depot"
+        }
+      ],
+      "images": [
+        {
+          "where": "Slide 1",
+          "what": "A cardboard box of large pale bones and stones, deselected archaeological finds from South Holland, photographed in storage",
+          "credit": "Source: DDW / EX SITU",
+          "url": "https://ddw.nl/en/programme/ex-situ-matter-in-translation",
+          "card": false
+        },
+        {
+          "where": "Slide 2",
+          "what": "Dark, worn leather pieces including part of a shoe, lying in a clear plastic find bag with a paper label inside",
+          "credit": "Source: DDW / EX SITU",
+          "url": "https://ddw.nl/en/programme/ex-situ-matter-in-translation",
+          "card": false
+        },
+        {
+          "where": "Slide 3",
+          "what": "Overhead photograph on white of eight dark bowls holding sorted archaeological materials from South Holland: bone, flint, ceramic, glass, iron, wood and stone",
+          "credit": "Source: DDW / EX SITU",
+          "url": "https://ddw.nl/en/programme/ex-situ-matter-in-translation",
+          "card": false
+        },
+        {
+          "where": "Slide 4a",
+          "what": "A cracked cream-colored Roman jug stands on a bare floor with other pots behind it in a storage room of the Provincial Archaeological Depot of South Holland, photographed in 2009",
+          "credit": "Photo: PHC Zuid-Holland",
+          "url": "https://commons.wikimedia.org/wiki/File:Romeins_aardewerk_2.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 4b",
+          "what": "An aisle with yellow floor markings and a pedestrian symbol beside metal racks that hold dark waterlogged wood and standing stones, with numbered shelf labels",
+          "credit": "Source: DDW / EX SITU",
+          "url": "https://ddw.nl/en/programme/ex-situ-matter-in-translation",
+          "card": false
+        },
+        {
+          "where": "Slide 5",
+          "what": "Stacked dark archaeological oak logs with cut ends, kept in storage",
+          "credit": "Source: DDW / EX SITU",
+          "url": "https://ddw.nl/en/programme/ex-situ-matter-in-translation",
+          "card": false
+        },
+        {
+          "where": "Slide 6",
+          "what": "A hand holds a medieval Pingsdorf pottery sherd with painted stripes over a table at the Provincial Archaeological Depot of South Holland, with labeled find bags beside it",
+          "credit": "Photo: Jacob de Baan",
+          "url": "https://commons.wikimedia.org/wiki/File:Scherf_met_verfstrepen_van_Duits_Pingsdorf_aardewerk_gevonden_in_Spijkenisse_1963.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 7",
+          "what": "Illustrative photo: a Roman ceramic strainer from the Provincial Archaeological Depot of South Holland, with find numbers handwritten on its sherds (find number 42674, Spijkenisse)",
+          "credit": "Source: Provinciaal Depot Zuid-Holland",
+          "url": "https://commons.wikimedia.org/wiki/File:42674_Romeinse_vergiet_Spijkenisse_1980s.jpg",
+          "card": false
+        },
+        {
+          "where": "Slide 8",
+          "what": "A necklace by Judith Bloedjes, Thread of Time, made with fragments of archaeological clay pipes strung on a wire with metal rings, photographed on white",
+          "credit": "Photo: Pim Rusch",
+          "url": "https://ddw.nl/en/programme/thread-of-time",
+          "card": false
+        },
+        {
+          "where": "Slide 9a",
+          "what": "Iridescent shards of archaeological glass, a bottle neck, bowl bases and curved fragments, lying on a gray tray and in a clear plastic find bag, with the vertical EX SITU wordmark at the right edge",
+          "credit": "Source: DDW / EX SITU",
+          "url": "https://ddw.nl/en/programme/item-10",
+          "card": false
+        },
+        {
+          "where": "Slide 9b",
+          "what": "Three red Roman sigillata pottery shards on brown card, one a curved rim fragment and two flat pieces with a molded ridge, with the vertical EX SITU wordmark at the left edge",
+          "credit": "Source: DDW / EX SITU",
+          "url": "https://ddw.nl/en/programme/future-unearthed",
+          "card": false
+        },
+        {
+          "where": "Slide 10",
+          "what": "Close-up of a necklace by Judith Bloedjes: pieces of archaeological flint set in white metal rings joined by a thin wire, photographed alone on white and cropped to the rings",
+          "credit": "Photo: Pim Rusch, cropped",
+          "url": "https://ddw.nl/en/programme/thread-of-time",
+          "card": false
+        }
+      ],
+      "sourcesOnly": true
     },
     {
       "slug": "essay-biology-intention",

@@ -1,4 +1,4 @@
-import { historicalProjectionReady } from "./historical-projection";
+import { historicalSourcesReady } from "./historical-projection";
 import aanf from "../data/sources-aan-f.json";
 import clr from "../data/sources-clr.json";
 import dda from "../data/sources-dda.json";
@@ -56,6 +56,8 @@ export type SourcePost = {
   research: SourceLink[]; other: SourceLink[]; images: ImageCredit[]; note?: string;
   // Dated correction notes, shown beside the article link (e.g. where a published article differs from primary sources).
   corrections?: { date: string; change: string }[];
+  // Sources-only record (lib/historical-projection.ts): title, sources and image credits, nothing from the article.
+  sourcesOnly?: boolean;
 };
 export type Account = {
   key: string; name: string; blurb: string; timeZone: string; posts: SourcePost[]; intro?: string;
@@ -68,15 +70,15 @@ const TAKEOVER_INTRO = "The sources and the image credits behind this post, link
 export const accounts: Account[] = [
   { key: "ddw26", name: "Dutch Design Week 2026", timeZone: "Europe/Amsterdam", posts: sorted(ddw26),
     blurb: "Sets on the Dutch Design Week 2026 program: the listing, the sources and where each image comes from." },
-  { key: "venues", name: "Dutch Design Week venues", timeZone: "Europe/Amsterdam", posts: sorted(venues).filter((p) => historicalProjectionReady("venues", p)),
+  { key: "venues", name: "Dutch Design Week venues", timeZone: "Europe/Amsterdam", posts: sorted(venues).filter((p) => historicalSourcesReady("venues", p)),
     blurb: "Eindhoven places that host Dutch Design Week, traced through the archive: sources and image credits." },
-  { key: "makers", name: "Dutch Design Week makers", timeZone: "Europe/Amsterdam", posts: sorted(makers).filter((p) => historicalProjectionReady("makers", p)),
+  { key: "makers", name: "Dutch Design Week makers", timeZone: "Europe/Amsterdam", posts: sorted(makers).filter((p) => historicalSourcesReady("makers", p)),
     blurb: "Makers and studios in the Dutch Design Week archive: sources and image credits." },
-  { key: "editions", name: "Dutch Design Week editions", timeZone: "Europe/Amsterdam", posts: sorted(editions).filter((p) => historicalProjectionReady("editions", p)),
+  { key: "editions", name: "Dutch Design Week editions", timeZone: "Europe/Amsterdam", posts: sorted(editions).filter((p) => historicalSourcesReady("editions", p)),
     blurb: "Dutch Design Week year by year, 2015 to 2025: sources and image credits." },
-  { key: "ddw27", name: "Dutch Design Week essays", timeZone: "Europe/Amsterdam", posts: sorted(ddw27).filter((p) => historicalProjectionReady("ddw27", p)),
+  { key: "ddw27", name: "Dutch Design Week essays", timeZone: "Europe/Amsterdam", posts: sorted(ddw27).filter((p) => historicalSourcesReady("ddw27", p)),
     blurb: "Essays on work in the Dutch Design Week 2026 program: the sources and where each image comes from." },
-  { key: "dda", name: "Dutch Design Awards", timeZone: "Europe/Amsterdam", posts: sorted(dda).filter((p) => historicalProjectionReady("dda", p)),
+  { key: "dda", name: "Dutch Design Awards", timeZone: "Europe/Amsterdam", posts: sorted(dda).filter((p) => historicalSourcesReady("dda", p)),
     blurb: "The Dutch Design Awards year by year in the official photo archive: sources and image credits." },
   { key: "htw", name: "Tech From Here: Hawaiʻi", timeZone: "Pacific/Honolulu", posts: sorted(htw),
     blurb: "Stories about the technology Hawaiʻi gave the world: the sources and where each image comes from." },

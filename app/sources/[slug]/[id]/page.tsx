@@ -107,7 +107,8 @@ export default async function SourcePage({ params }: Params) {
     />
   );
   // RN Collins sticker look (RN, Nov 24, 2026) for every page with a 16-section record; the rest keep the design below.
-  const lab = labForPage(`${slug}/${p.slug}`, p, origin);
+  // A sources-only record shows the title, sources and image credits only, so it skips the 16-section record.
+  const lab = p.sourcesOnly ? undefined : labForPage(`${slug}/${p.slug}`, p, origin);
   if (lab) return (
     <CanonicalPage>
       <LabBook p={lab} brand="rnc" page={`/sources/${slug}/${p.slug}`} shortPath={`/sources/${slug}/${p.slug}`} note={p.note} links={pieceLinks} />
