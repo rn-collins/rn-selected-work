@@ -103,12 +103,211 @@
       "date": "2027-01-17",
       "id": "E2023",
       "publicProjection": false,
-      "title": "",
-      "series": "",
+      "title": "Dutch Design Week 2023 in the official photo archive",
+      "series": "Dutch Design Week editions",
       "origin": null,
       "research": [],
-      "other": [],
-      "images": []
+      "other": [
+        {
+          "label": "DDW press release, Picture This: DDW23, the best of all weeks",
+          "url": "https://archive.ddw.nl/en/press1/press-archive/817/picture-this-ddw23-the-best-of-all-weeks"
+        },
+        {
+          "label": "DDW press release, Save the Date: Dutch Design Week 2023",
+          "url": "https://archive.ddw.nl/en/press1/press-archive/814/save-the-date-dutch-design-week-2023"
+        },
+        {
+          "label": "DDW press release, Programme Dutch Design Week Now Live",
+          "url": "https://archive.ddw.nl/en/press1/press-archive/825/programme-dutch-design-week-now-live"
+        },
+        {
+          "label": "DDW press release, Picture This: Dutch Design Week 2023",
+          "url": "https://archive.ddw.nl/en/press1/press-archive/839/picture-this-dutch-design-week-2023"
+        },
+        {
+          "label": "DDW press release, Dutch Design Week 2023 keeps moving forward",
+          "url": "https://archive.ddw.nl/en/press1/press-archive/874/dutch-design-week-2023-keeps-moving-forward"
+        },
+        {
+          "label": "DDW press release, Dutch Design Foundation taking on the Public Design Practice",
+          "url": "https://archive.ddw.nl/en/press1/press-archive/828/dutch-design-foundation-taking-on-the-public-design-practice"
+        },
+        {
+          "label": "DDW press release, Katja Pahnke and Martijn Paulen new management",
+          "url": "https://archive.ddw.nl/en/press1/press-archive/837/katja-pahnke-and-martijn-paulen-will-form-the-new-management-of-dutch-design-foundation"
+        },
+        {
+          "label": "Het Koninklijk Huis, Koningin Maxima bezoekt Dutch Design Week 2023",
+          "url": "https://www.koninklijkhuis.nl/actueel/nieuws/2023/10/23/koningin-maxima-bezoekt-dutch-design-week-2023-in-eindhoven"
+        },
+        {
+          "label": "Dutch Design Awards, Makership, research and collaboration rewarded in DDA 2023",
+          "url": "https://www.dutchdesignawards.nl/en/update/creatorship-research-and-collaboration-rewarded-in-winners-dutch-design-awards-2023/"
+        },
+        {
+          "label": "Dutch Design Awards, Bosk (2023 Habitat winner)",
+          "url": "https://www.dutchdesignawards.nl/en/gallery/bosk/"
+        },
+        {
+          "label": "Dutch Design Awards, The public has spoken (Public Award 2023)",
+          "url": "https://www.dutchdesignawards.nl/en/update/the-public-has-spoken-the-winner-of-the-dda-public-award-is/"
+        },
+        {
+          "label": "Dutch Design Week, Facts & Figures (press page)",
+          "url": "https://site.ddw.nl/en/press1/facts-figures"
+        },
+        {
+          "label": "DDW official Flickr albums 2023",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/albums/"
+        },
+        {
+          "label": "Dutch Design Week, About DDW",
+          "url": "https://web.archive.org/web/20261008053227/https://site.ddw.nl/en/about-ddw"
+        },
+        {
+          "label": "DDW news, Dutch Design Week Day 1",
+          "url": "https://archive.ddw.nl/en/news/856/dutch-design-week-day-1"
+        },
+        {
+          "label": "DDW news, Dutch Design Week 2023 Grand Opening",
+          "url": "https://archive.ddw.nl/en/news/858/dutch-design-week-2023-grand-opening"
+        },
+        {
+          "label": "DDW news, Dutch Design Week Day 3",
+          "url": "https://archive.ddw.nl/en/news/860/dutch-design-week-day-3"
+        },
+        {
+          "label": "DDW news, Dutch Design Week Day 4",
+          "url": "https://archive.ddw.nl/en/news/864/dutch-design-week-day-4"
+        },
+        {
+          "label": "DDW news, Dutch Design Week Day 6",
+          "url": "https://archive.ddw.nl/en/news/867/dutch-design-week-day-6"
+        },
+        {
+          "label": "DDW news, Dutch Design Week Day 8",
+          "url": "https://archive.ddw.nl/en/news/870/dutch-design-week-day-8"
+        },
+        {
+          "label": "DDW news, Dutch Design Week Day 9",
+          "url": "https://archive.ddw.nl/en/news/872/dutch-design-week-day-9"
+        },
+        {
+          "label": "4TU Design United, 2023 Ever-changing Relationships",
+          "url": "https://www.4tu.nl/du/editions/2023%20Ever-changing%20Relationships/"
+        },
+        {
+          "label": "DDW news, Yinka Ilori: my mission is all about creating moments of joy in public spaces",
+          "url": "https://archive.ddw.nl/en/news/841/yinka-ilori-my-mission-is-all-about-creating-moments-of-joy-in-public-spaces"
+        },
+        {
+          "label": "DDW news, Stefan Diez: there is no contradiction between good and sustainable design",
+          "url": "https://archive.ddw.nl/en/news/845/stefan-diez-there-is-no-contradiction-between-good-and-sustainable-design"
+        },
+        {
+          "label": "DDW news, Discover the seven selected designers of the Secrid Talent Podium",
+          "url": "https://archive.ddw.nl/en/news/851/discover-the-seven-selected-designers-of-the-secrid-talent-podium"
+        },
+        {
+          "label": "DDW news, Picture This: we're done with the throwaway society",
+          "url": "https://archive.ddw.nl/en/news/835/picture-this-were-done-with-the-throwaway-society"
+        },
+        {
+          "label": "DDW news, Dutch Design Foundation presents Mission Club",
+          "url": "https://archive.ddw.nl/en/news/873/dutch-design-foundation-presents-mission-club"
+        },
+        {
+          "label": "DDW news, Dutch Design Week signs the Green Deal Event",
+          "url": "https://archive.ddw.nl/en/news/813/dutch-design-week-signs-the-green-deal-event"
+        }
+      ],
+      "images": [
+        {
+          "where": "Slide 1a",
+          "what": "A yellow geodesic dome with an open front stands on a gray floor in a bright hall with a timber ceiling. Its side panel reads The Embassy of Food, its inner walls are covered in hand-drawn routes and figures, and two visitors, one seen from behind, stand inside. A photograph of Dutch Design Week 2023 from the edition's official archive, Evoluon album, file 20231020 DDW2023 Evoluon (c) about.today 130552_49A1080_LR",
+          "credit": "Photo: about.today / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53346548398/",
+          "card": false
+        },
+        {
+          "where": "Slide 1b",
+          "what": "A yellow geodesic dome with an open front stands on a gray floor in a bright hall with a timber ceiling. Its side panel reads The Embassy of Food, its inner walls are covered in hand-drawn routes and figures, and two visitors, one seen from behind, stand inside. A photograph of Dutch Design Week 2023 from the edition's official archive, Evoluon album, file 20231020 DDW2023 Evoluon (c) about.today 130552_49A1080_LR",
+          "credit": "Photo: about.today / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53346548398/",
+          "card": false
+        },
+        {
+          "where": "Slide 2",
+          "what": "Black line drawings on the white panels of a dome at the Evoluon: a vertical farm with shelves of seedlings, a data farmer with a grid and drones, and a cultured-meat farm with a cow, labelled in Dutch; no people. It is a 2023 photograph from the Evoluon album the slide counts",
+          "credit": "Photo: about.today / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53346548358/",
+          "card": false
+        },
+        {
+          "where": "Slide 3",
+          "what": "A corner room of a villa with floral wallpaper, wooden window frames, stained glass and a parquet floor, holding mirror-steel plinths, small white tables and a white sculpted leg on a patch of gravel. No people appear. It is a 2023 photograph from the Albert van Abbehuis album, used because the sentence is about this address",
+          "credit": "Photo: B. Bollmann / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322406179/",
+          "card": false
+        },
+        {
+          "where": "Slide 4",
+          "what": "A wall of black and white knotted rope on plywood at Canal, with glass jars on a plinth in front; two visitors stand looking at the wall with their backs to the camera. It is a 2023 photograph from the Kiki & Joost album the slide counts",
+          "credit": "Photo: Nick Bookelaar / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322648009/",
+          "card": false
+        },
+        {
+          "where": "Slide 5",
+          "what": "Under a glass roof, round tables hold landscape models in green wool, wood and dark inlay, with boards headed Possible Landscapes, Urban and Rural behind them. Three visitors talk at mid distance. It is a 2023 photograph from the Embassy of Circular & Biobased Building album, used because the sentence is about the embassies",
+          "credit": "Photo: Max Kneefel / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322242156/",
+          "card": false
+        },
+        {
+          "where": "Slide 6",
+          "what": "Two visitors seen from behind stand in front of a large lit yellow textile work on a white wall, with a dark branching sculpture at the right. It is a 2023 photograph from the Design Academy Eindhoven Graduation Show album, used because the sentence is about this show",
+          "credit": "Photo: Cleo Goossens / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322094671/",
+          "card": false
+        },
+        {
+          "where": "Slide 7",
+          "what": "Glass-walled exhibition cases in a dim hall under blue light. The nearest case is headed Communication Nominee, with the title ...staat, The New Stijl, beside a screen of magazine pages, a table with books and a banner with the Dutch Design Awards diamond logo. No people appear. It is a 2023 photograph from the Dutch Design Awards album at MicroLab, used because the sentence is about the awards exhibition. It does not show Bosk",
+          "credit": "Photo: Nick Bookelaar / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322626988/",
+          "card": false
+        },
+        {
+          "where": "Slide 8",
+          "what": "A close view of timber beams edged in glowing pink, with a thin white light strip along one beam and a steel bracket at a joint, in a tall hall with a plywood wall behind. No people appear. A photograph from the DDW 2023 archive, file Canal_KikiandJoost_NickBookelaar_22102023-01107 in the Kiki & Joost album, credited to Nick Bookelaar; its file title gives the date and photographer, which is what this slide is about",
+          "credit": "Photo: Nick Bookelaar / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322758990/",
+          "card": false
+        },
+        {
+          "where": "Slide 9a",
+          "what": "A terracotta tower of stacked 3D-printed rings in different textures, topped by a pot with a small green plant and surrounded by grass, in a greenhouse where visitors talk out of focus behind it. A photograph from the DDW 2023 archive, file StrijpS_Ketelhuisplein_AmbassyOfCircularAndBiobased_CleoGoossens_26102023_01LR in the Embassy of Circular & Biobased Building album, credited to Cleo Goossens; its file title gives the date and photographer, which is what this slide is about",
+          "credit": "Photo: Cleo Goossens / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322155661/",
+          "card": false
+        },
+        {
+          "where": "Slide 9b",
+          "what": "A visitor in a brown quilted coat with a patterned bag crouches in a wood-paneled bay window with a white radiator and a parquet floor, reading a sheet of paper beside two low plywood stools. Her face is turned away and hidden by her hair. Tall trees and a fenced street show through the windows, and part of a pale sculpture and a bed of dark pellets show at the lower right. It is a 2023 photograph from the Albert van Abbehuis album, whose title names Collective Doh",
+          "credit": "Photo: B. Bollmann / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322516165/",
+          "card": false
+        },
+        {
+          "where": "Slide 10",
+          "what": "A tall black arc made of stacked discs curves over a villa room with a parquet floor and white walls while three visitors look up at it, one leaning back with a backpack. A photograph from the DDW 2023 archive, file Centre_AlbertvanAbbehuis_CollectiveDoh_BoudewijnBollmann_21oktober2023 07 in the Albert van Abbehuis album, credited to Boudewijn Bollmann; its file title gives the date and photographer, which is what this slide is about",
+          "credit": "Photo: B. Bollmann / Dutch Design Week",
+          "url": "https://www.flickr.com/photos/dutchdesignweekeindhoven/53322406189/",
+          "card": false
+        }
+      ],
+      "sourcesOnly": true
     },
     {
       "slug": "2024",
