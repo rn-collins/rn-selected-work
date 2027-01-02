@@ -120865,6 +120865,10 @@
    ],
    "other": [
     {
+     "label": "Adapted from Brown et al. (2022), PLOS Biology, Fig. 1B (cropped; labels reworded in plain English by Ask a Neuroscientist), CC BY 4.0",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
      "label": "Sound, Animated Reel (09:00): Sound: Musopen, Wolfgang Amadeus Mozart · Symphony No. 40 in G minor, K. 550 · 2. Andante (2012), Internet Archive, Public Domain Mark. Sound logo: David J. Ring, Jr. (N1EA), Internet Archive, CC0; Sound effects: real recordings from radio aporee and the Internet Archive (credits on the sources page) Sound effects by: Patrick Lauser (CC0); Michael Mol (CC BY 3.0 US).",
      "url": "https://archive.org/details/MusopenCollectionAsFlac"
     },
@@ -120877,7 +120881,7 @@
     {
      "where": "Slide 1",
      "what": "Brown et al. (2022), Figure 2, panel D: normalized responses to melanopic light, with the night-time sleep, evening home and daytime indoor ranges the targets come from",
-     "credit": "Brown et al. (2022), PLOS Biology, cropped from Fig. 2, CC BY",
+     "credit": "Adapted from Brown et al. (2022), PLOS Biology, Fig. 2D (cropped; labels reworded in plain English by Ask a Neuroscientist), CC BY 4.0",
      "url": "https://doi.org/10.1371/journal.pbio.3001571",
      "card": false
     },
@@ -120891,7 +120895,7 @@
     {
      "where": "Slide 3",
      "what": "Brown et al. (2022), Figure 1, panel B: daylight weighted by melanopic sensitivity (blue, peak near 480 nm) and by the eye's photopic sensitivity (green)",
-     "credit": "Brown et al. (2022), PLOS Biology, cropped from Fig. 1, CC BY",
+     "credit": "Adapted from Brown et al. (2022), PLOS Biology, Fig. 1B (cropped; labels reworded in plain English by Ask a Neuroscientist), CC BY 4.0",
      "url": "https://doi.org/10.1371/journal.pbio.3001571",
      "card": false
     },
@@ -120905,7 +120909,7 @@
     {
      "where": "Slide 5",
      "what": "Brown TM et al. (2022), Fig 3: Impact of divergent spectral composition of electrical white light sources on melanopic efficiency",
-     "credit": "Brown TM et al. (2022), PLoS biology, cropped from Fig 3, panels B and D (CC BY)",
+     "credit": "Adapted from Brown et al. (2022), PLOS Biology, Fig. 3B and 3D (cropped; labels reworded in plain English by Ask a Neuroscientist), CC BY 4.0",
      "url": "https://doi.org/10.1371/journal.pbio.3001571",
      "card": false
     },
@@ -132576,7 +132580,16 @@
      "url": "https://doi.org/10.3390/jcm12165272"
     }
    ],
-   "other": [],
+   "other": [
+    {
+     "label": "Sound effect (Reel re-cut v1): camera shutter, 'Camera Shutter Sound' by A Clock in the Kingdom, Internet Archive, CC0",
+     "url": "https://archive.org/details/CameraShutterSound"
+    },
+    {
+     "label": "Sound effect (Reel re-cut v1): page turn, 'Book sound effects' by Patrick Lauser, Internet Archive, CC0",
+     "url": "https://archive.org/details/book-sound-effects"
+    }
+   ],
    "images": [
     {
      "where": "Slide 1",
