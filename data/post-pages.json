@@ -36679,7 +36679,7 @@
   {
    "id": "rnc-zine-how-it-was-built-01",
    "slug": "how-it-was-built-our-lord-in-the-attic",
-   "date": "2027-01-04",
+   "date": "",
    "time": "14:47 HST",
    "title": "How it was built, No. 1: Our Lord in the Attic",
    "series": "The Polymath",
@@ -36785,8 +36785,8 @@
    "reel": null,
    "glossary": [],
    "legalNote": false,
-   "hold": false,
-   "holdReason": "posts January 4, 2027",
+   "hold": true,
+   "holdReason": "held until the coordinator says so: waiting for free archive photos (RN, Jan 1, 2027)",
    "downloads": [
     {
      "label": "Download the zine, US Letter",
